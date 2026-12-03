@@ -137,7 +137,9 @@ def derive():
         if isinstance(d, dict) and d.get("compiled_at"):
             compiled.append(d["compiled_at"][:10])
     v["catalog"] = briefings_catalog()
-    published = [b for b in v["catalog"] if not b.get("upcoming")]
+    # Une entrée annoncée (upcoming) ou en préparation (inProgress) n'a pas
+    # de page publiée : elle ne peut pas devenir la « dernière dépêche ».
+    published = [b for b in v["catalog"] if not b.get("upcoming") and not b.get("inProgress")]
     latest = sorted(published, key=lambda b: (b["date"], b["num"]))[-1]
     v["dispatch"] = latest
     v["last_update"] = max(compiled + [v["veille_last"], latest["date"]])

@@ -4,6 +4,27 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.2] · 2026-12-03
+
+### Added · catalogue entry for the economiesuisse special debrief
+
+- `briefings.html`: entry `#S01`, debrief of the economiesuisse round
+  table of 5 November 2026 in Lausanne, « Les PME utilisent déjà l'IA.
+  En 2027, elles devront savoir dire ce qu'elles en font. »
+- Deliberately without a link: `special: true` and `inProgress: true`,
+  two flags the renderer already supports. The card shows « Édition
+  spéciale » and « En cours de rédaction », a plain-text title and
+  « Publication imminente » instead of the reading link. No change to the
+  renderer or the CSS
+- Numbered outside the series (`S01`), since #011 is the Switzerland 2027
+  roadmap; listed first in the catalogue
+
+### Fixed · latest dispatch on the home page
+
+- `tools/sync_data.py` now ignores entries in preparation (`inProgress`)
+  as well as announced ones (`upcoming`) when choosing the « Dernière
+  dépêche » of the home page, which stays on #010
+
 ## [0.6.1] · 2026-10-18
 
 ### Changed · full-width text and blocks on desktop, block consistency
