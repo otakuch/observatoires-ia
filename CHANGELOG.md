@@ -4,6 +4,33 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.17] · 2026-12-05
+
+### Added · WEF Future of Jobs Report 2027 (Insight Report, décembre 2026)
+
+Source classée T2 (institution internationale, enquête employeurs).
+Confiance C2 pour les chiffres mondiaux, C3 pour les fiches Suisse et
+France (nombre de répondants nationaux non publié, seuil de 20 réponses).
+
+- **metiers-ia-ch.json** · champ `wef_fojr_2027` sur 20 métiers NP 2010 :
+  rôle WEF, croissance nette 2027-2032 en %, périmètre CH ou mondial.
+- **metiers-ia-fr.json** · même champ sur 13 métiers ROME, valeur France
+  quand le rapport la publie, sinon mondiale.
+- **schemas/metiers-ia.schema.json** · déclaration du champ.
+- **indicateurs-ia-ch.json / indicateurs-ia-fr.json** · le WEF ajouté
+  comme source qualitative sur 4 indicateurs (churn CH 16 %, FR 20 %,
+  augmentation sous supervision humaine), sans valeur dans la médiane car
+  les concepts ne se recouvrent pas.
+- **veille.json** · 2 entrées (CH, FR), titres et extraits FR et EN.
+- **timeline-ia-emploi.json** · jalon décembre 2026, 105 jalons.
+- **methodologie.html** · description du champ `wef_fojr_2027` et
+  compteur de jalons, FR et EN.
+
+### Unchanged
+
+Aucun score d'exposition n'est créé ni modifié : le WEF ne publie pas de
+score par métier. Les médianes des indicateurs restent identiques.
+
 ## [0.3.16] · 2026-05-08
 
 ### Removed · 9 sections including duplicate ARCHÉTYPES blocks

@@ -171,6 +171,23 @@
                 }
               }
             }
+          },
+          "wef_fojr_2027": {
+            "type": "object",
+            "description": "Signal WEF Future of Jobs Report 2027 (décembre 2026) rattaché au métier : croissance nette des effectifs 2027-2032 anticipée par les employeurs pour le rôle WEF correspondant. Ce n'est pas un score d'exposition à l'IA et il n'entre ni dans exposure_score_primary ni dans exposure_score_avg.",
+            "required": ["role_wef", "net_growth_pct", "scope", "horizon", "tier", "confidence", "citation"],
+            "properties": {
+              "role_wef": { "type": "string", "description": "Intitulé du rôle dans la taxonomie WEF (O*NET croisé ISCO-08)" },
+              "net_growth_pct": { "type": "number", "description": "Croissance nette en % des effectifs actuels du rôle, création moins suppression" },
+              "scope": { "type": "string", "enum": ["CH", "FR", "GLOBAL"], "description": "Périmètre de la valeur : fiche économie pays ou moyenne mondiale" },
+              "global_net_growth_pct": { "type": "number", "description": "Valeur mondiale affichée en regard sur la fiche pays" },
+              "horizon": { "type": "string" },
+              "tier": { "type": "integer", "minimum": 1, "maximum": 4 },
+              "confidence": { "type": "string", "enum": ["C1", "C2", "C3", "C4"] },
+              "citation": { "type": "string" },
+              "url": { "type": "string", "format": "uri" },
+              "nature": { "type": "string" }
+            }
           }
         }
       }
