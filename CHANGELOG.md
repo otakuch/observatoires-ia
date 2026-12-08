@@ -4,6 +4,27 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · treemap dashboards `/ch/` and `/fr/`
+
+### Changed · one Ciel & Marine interface for both countries
+
+- `ch/` and `fr/` now hold the live dashboards (first commit: files as
+  deployed, unchanged), so the repository matches the server
+- `assets/ciel-marine-tableaux.css` and `assets/ciel-marine-tableaux.js`:
+  one style layer and one treemap renderer, injected identically into both
+  pages by `tools/inject_tableaux.py` (between `CMT:BEGIN` / `CMT:END`)
+- Charter: navy header, blue for interaction only, orange exposure scale
+  (`--exp-1` to `--exp-5`) on tiles and legend, Figtree throughout
+- Same level of detail: domain tiles show name, average score, number of
+  jobs and a « détail » hint; job tiles show name and weighted score;
+  same back bar, legend, summary bar and detail panel order
+- Switzerland: skip link, ARIA tabs, FR/CH switch, « Plus » menu (À propos,
+  Formations), same tab order as France; empty « Régulation » list column
+  removed; long reinvention note folded into a disclosure
+- France: header subtitle and legend title aligned on Switzerland
+- No data, score, source, job or domain label changed (checked by comparing
+  the inline data arrays before and after)
+
 ## [0.6.2] · 2026-12-03
 
 ### Added · catalogue entry for the economiesuisse special debrief

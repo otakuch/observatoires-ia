@@ -1364,8 +1364,264 @@ body:has(#tab-form.on) footer {
 /* ════════════════════════════ TAB CARTE ════════════════════════════ */
 /* ══════════════════════════════════════════════════════════════════ */
 </style>
-<body>
+<style id="cmTableaux">/* CMT:BEGIN */
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap');
+/* ==================================================================== */
+/* CIEL & MARINE · tableaux de bord treemap /ch/ et /fr/ · v1.0          */
+/* 9 décembre 2026                                                       */
+/* Source canonique : assets/ciel-marine-tableaux.css                    */
+/* Injectée telle quelle dans ch/index.html et fr/index.html par         */
+/* tools/inject_tableaux.py, entre marqueurs, juste avant <body>.        */
+/* Une seule feuille pour les deux pays : toute règle vaut pour les deux.*/
+/*                                                                      */
+/* Une couleur, un sens (charte du site principal) :                    */
+/*   marine  = structure (en-tête, barre de retour, sélection)          */
+/*   bleu    = interactif, et rien d'autre (--signal)                   */
+/*   orange  = exposition à l'IA, réservé à l'analyse (--exp-1 à 5)     */
+/* Aucune donnée modifiée : jetons, mise en forme et ordre de source.   */
+/* ==================================================================== */
 
+/* --- 0 · Figtree servie par le site (assets/fonts), Google en secours -- */
+@font-face{font-family:"Figtree";font-style:normal;font-weight:300;font-display:swap;src:url(../assets/fonts/figtree-latin-300-normal.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/figtree-latin-400-normal.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:italic;font-weight:400;font-display:swap;src:url(../assets/fonts/figtree-latin-400-italic.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:500;font-display:swap;src:url(../assets/fonts/figtree-latin-500-normal.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:600;font-display:swap;src:url(../assets/fonts/figtree-latin-600-normal.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:700 900;font-display:swap;src:url(../assets/fonts/figtree-latin-700-normal.woff2) format("woff2");}
+
+/* --- 1 · Jetons Ciel & Marine · thème clair --------------------------- */
+:root{
+  --cm-navy:#103454; --cm-navy-soft:#184864; --cm-band:#30709C;
+  --cm-sky:#43A5E4; --cm-on-sky:#0E2D49; --cm-sky-light:#89C4E9;
+  --cm-on-navy:#FFFFFF; --cm-on-navy-muted:#D9E4F2;
+  --cm-sans:"Figtree","Instrument Sans","Helvetica Neue",Arial,sans-serif;
+  --cm-mono:"IBM Plex Mono",ui-monospace,monospace;
+
+  --paper:#FFFFFF; --paper-2:#F4FAFD; --surface:#FFFFFF;
+  --rule:#E3EEF6; --rule-strong:#103454;
+  --ink:#1A1D21; --ink-sec:#5F6368; --muted:#647092;
+  --signal:#1C77BA; --signal-hover:#155E94; --on-signal:#FFFFFF;
+  --accent:#30709C;
+  --exp-1:#FFF1DD; --exp-2:#FFD49A; --exp-3:#FFAE4D; --exp-4:#E67E00; --exp-5:#8F4A00;
+  --on-exp:#1A1D21; --on-exp-5:#FFFFFF;
+  --r-1:4px; --r-2:8px;
+  --shadow-1:0 8px 24px rgba(16,52,84,.08);
+  --font-sans:var(--cm-sans);
+
+  /* Alias des deux pages vers les jetons (mêmes noms courts en FR et CH) */
+  --bg:var(--paper-2); --bg2:var(--paper-2); --sf:var(--surface); --sf2:var(--paper-2); --sf3:var(--paper-2);
+  --br:var(--rule); --br2:color-mix(in srgb,var(--rule) 55%,transparent); --br3:#B9D3E6;
+  --tx:var(--ink); --tx2:var(--ink-sec); --tx3:var(--muted); --tx4:var(--rule);
+  --acc:var(--signal); --shadow:var(--shadow-1);
+  --interactive:var(--signal); --interactive-hover:var(--signal-hover);
+}
+
+/* --- 2 · Thème sombre (dérivé du marine, comme le site principal) ----- */
+html[data-theme="dark"],[data-theme="dark"]{
+  --cm-navy:#0F2A44; --cm-navy-soft:#133556;
+  --paper:#0B1E31; --paper-2:#0F2A44; --surface:#102B45;
+  --rule:#1C3F60; --rule-strong:#EEF4FA;
+  --ink:#EEF4FA; --ink-sec:#B7C6D6; --muted:#93A6C0;
+  --signal:#6EB7E5; --signal-hover:#9DCDEF; --on-signal:#0B1E31;
+  --accent:#89C4E9;
+  --shadow-1:0 8px 24px rgba(0,0,0,.35);
+  --bg:var(--paper); --bg2:var(--paper-2); --sf:var(--surface); --sf2:var(--paper-2); --sf3:var(--paper-2);
+  --br:var(--rule); --br3:#2B5578;
+  --tx:var(--ink); --tx2:var(--ink-sec); --tx3:var(--muted);
+  --acc:var(--signal);
+}
+
+/* --- 3 · Typographie : une famille sans, chasse fixe pour les sources -- */
+body,body *:not(code):not(pre):not(kbd){ font-family:var(--cm-sans) !important; }
+.reg-chip,.src-tag,.meth-src,.pcode{ font-family:var(--cm-mono) !important; }
+.sv,.psn,.badge b,#ssvg text{ font-variant-numeric:tabular-nums; }
+::selection{ background:var(--cm-sky); color:var(--cm-on-sky); }
+
+/* --- 4 · En-tête marine ------------------------------------------------ */
+.hd{ background:var(--cm-navy) !important; border-bottom:0 !important; padding:10px 20px !important; min-height:60px; }
+.hd-t h1{ color:var(--cm-on-navy) !important; font-size:clamp(14px,1.6vw,18px) !important; font-weight:700 !important;
+  letter-spacing:.02em !important; text-transform:none !important; }
+.hd-t .sub{ display:block !important; }
+.hd-t .sub,.hd-sub,.hd-sub-link{ color:var(--cm-on-navy-muted) !important; font-size:12px !important; margin-top:2px; }
+.hd-sub-link:hover{ color:var(--cm-sky-light) !important; }
+.hd-r{ gap:8px !important; }
+.hd .badge{ background:rgba(255,255,255,.08) !important; border:1px solid rgba(255,255,255,.22) !important;
+  color:var(--cm-on-navy-muted) !important; font-size:12px !important; border-radius:999px !important; padding:4px 12px !important; }
+.hd .badge b{ color:var(--cm-on-navy) !important; }
+.hd .th-btn{ background:transparent !important; border:1px solid rgba(255,255,255,.28) !important; border-radius:999px !important; }
+.hd .th-btn svg{ stroke:var(--cm-on-navy) !important; }
+.hd .th-btn:hover{ border-color:var(--cm-sky) !important; }
+.lang-sw{ display:inline-flex; gap:2px; border:1px solid rgba(255,255,255,.28); border-radius:999px; padding:2px; }
+.lang-btn{ background:transparent !important; border:0 !important; color:var(--cm-on-navy-muted) !important;
+  font-size:12px !important; font-weight:600 !important; padding:3px 9px !important; border-radius:999px !important; min-height:0; }
+.lang-btn.on{ background:var(--cm-sky) !important; color:var(--cm-on-sky) !important; }
+.lang-btn:not(.on):hover{ color:var(--cm-on-navy) !important; }
+.hd :focus-visible{ outline:2px solid var(--cm-sky) !important; outline-offset:2px; }
+
+/* --- 5 · Onglets : même barre, même ordre, même menu « Plus » --------- */
+nav.tabs{ background:var(--surface) !important; border-bottom:1px solid var(--rule) !important;
+  position:sticky; top:0; z-index:20; align-items:stretch; scroll-snap-type:x proximity; }
+nav.tabs .tab{ font-size:13px !important; font-weight:600 !important; padding:12px 16px !important; color:var(--ink-sec) !important;
+  background:transparent !important; border-radius:0 !important; scroll-snap-align:start; }
+nav.tabs .tab:hover{ color:var(--ink) !important; }
+nav.tabs .tab.on,nav.tabs .tab-plus-toggle[aria-expanded="true"]{ color:var(--signal) !important; }
+nav.tabs .tab::after{ background:var(--signal) !important; height:2px; }
+nav.tabs .tab-home{ color:var(--ink-sec) !important; border-right:1px solid var(--rule) !important; text-decoration:none !important; display:inline-flex !important; align-items:center; }
+nav.tabs .tab-home:hover{ color:var(--signal) !important; background:var(--paper-2) !important; }
+/* L'ancienne pastille « Mon Bilan Métier » (CH) devient un onglet ordinaire */
+nav.tabs .tab-diag{ background:transparent !important; color:var(--ink-sec) !important; border-radius:0 !important; box-shadow:none !important; }
+nav.tabs .tab-diag.on{ color:var(--signal) !important; }
+.tab-plus{ position:relative; display:inline-flex; }
+.tab-plus-menu{ position:absolute; top:100%; left:0; z-index:60; min-width:200px; background:var(--surface);
+  border:1px solid var(--rule); border-radius:var(--r-2); box-shadow:var(--shadow-1); padding:6px; display:flex; flex-direction:column; }
+.tab-plus-menu[hidden]{ display:none !important; }
+.tab-plus-item{ font-size:13px; font-weight:600; text-align:left; padding:9px 12px; border:0; background:transparent;
+  color:var(--ink-sec); border-radius:var(--r-1); cursor:pointer; white-space:nowrap; }
+.tab-plus-item:hover{ background:var(--paper-2); color:var(--ink); }
+.tab-plus-item.on{ color:var(--signal); }
+.country-switch{ display:inline-flex !important; align-items:center; margin:0 12px 0 auto !important; gap:2px; padding:2px !important; flex-shrink:0;
+  border:1px solid var(--rule) !important; border-radius:999px !important; background:var(--surface) !important; align-self:center; }
+.country-switch .cs-opt{ font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; text-decoration:none;
+  color:var(--ink-sec); border:0; line-height:1.4; }
+.country-switch .cs-opt.on{ background:var(--signal); border-color:var(--signal); color:var(--on-signal); }
+.country-switch .cs-opt:not(.on):hover{ color:var(--signal); background:var(--paper-2); }
+.skip-link{ position:absolute; left:-9999px; top:0; z-index:999; background:var(--signal); color:var(--on-signal);
+  padding:8px 16px; border-radius:var(--r-1); font-size:14px; font-weight:600; text-decoration:none; }
+.skip-link:focus{ left:8px; top:8px; }
+
+/* --- 6 · Barre d'outils : trois rangées identiques, puis Réglementation (FR) */
+.tb{ background:var(--surface) !important; border-bottom:1px solid var(--rule) !important; padding:0 !important; }
+.tb-top-row{ display:flex !important; align-items:center; gap:10px !important; padding:10px 20px 6px !important; flex-wrap:wrap; }
+.tb-domain-row,.tb-impact-row,.tb-reg-row,#reg-bar{ display:flex !important; align-items:center; gap:6px !important;
+  padding:6px 20px !important; border:0 !important; background:transparent !important; overflow-x:auto; scrollbar-width:thin; flex-wrap:nowrap !important; }
+.tb-reg-row,#reg-bar{ padding-bottom:10px !important; }
+.tb .tbl,.tb-impact-row > span:first-child,.tb-reg-row .tbl{ font-size:12px !important; font-weight:600 !important; color:var(--muted) !important;
+  text-transform:none !important; letter-spacing:0 !important; white-space:nowrap; margin-right:4px; }
+.tb-impact-row > span:last-child:not(:first-child){ display:none !important; } /* note d'aide FR, redondante avec le libellé */
+.chip,.chip-d,.chip-impact,.impact-btn,.reg-chip{
+  font-size:12.5px !important; font-weight:500 !important; padding:4px 12px !important; border-radius:999px !important;
+  border:1px solid var(--rule) !important; background:var(--surface) !important; color:var(--ink-sec) !important;
+  cursor:pointer; white-space:nowrap; line-height:1.4; box-shadow:none !important; flex-shrink:0; }
+.reg-chip{ font-size:11.5px !important; }
+.chip:hover,.chip-d:hover,.chip-impact:hover,.impact-btn:hover,.reg-chip:hover{ border-color:var(--signal) !important; color:var(--signal) !important; }
+.chip.on,.chip-d.on,.chip-impact.on,.impact-btn.on,.reg-chip.on,
+.tb [data-impact].on,.tb [data-impact][data-impact].on{
+  background:var(--signal) !important; border-color:var(--signal) !important; color:var(--on-signal) !important; }
+.chip-d::before{ display:none !important; }
+.srch{ font-size:14px !important; padding:6px 12px !important; border-radius:999px !important; border:1px solid var(--rule) !important;
+  background:var(--paper-2) !important; color:var(--ink) !important; flex:1 1 180px !important; min-width:150px !important; max-width:280px !important; width:auto !important; }
+.srch:focus{ border-color:var(--signal) !important; outline:none; }
+.vbtns{ margin-left:auto; display:inline-flex !important; border:1px solid var(--rule); border-radius:999px; padding:2px; gap:2px !important; }
+.vbtn{ border:0 !important; background:transparent !important; color:var(--ink-sec) !important; font-size:12.5px !important; font-weight:600 !important;
+  padding:4px 12px !important; border-radius:999px !important; }
+.vbtn.on{ background:var(--cm-navy) !important; color:var(--cm-on-navy) !important; }
+html[data-theme="dark"] .vbtn.on{ background:var(--signal) !important; color:var(--on-signal) !important; }
+
+/* --- 7 · Barre de retour du treemap : bande marine claire, même place --- */
+#tm-back-bar{ align-items:center; gap:12px; flex-wrap:wrap; padding:8px 20px !important; background:var(--paper-2) !important;
+  border-top:0 !important; border-bottom:1px solid var(--rule) !important; margin:0 !important; }
+#tm-back-bar.visible{ display:flex !important; }
+#tm-back-btn{ display:inline-flex; align-items:center; gap:6px; font-size:13px !important; font-weight:600 !important; padding:5px 14px !important;
+  border-radius:999px !important; border:1px solid var(--signal) !important; background:var(--surface) !important; color:var(--signal) !important; cursor:pointer; }
+#tm-back-btn:hover{ background:var(--signal) !important; color:var(--on-signal) !important; }
+#tm-back-btn svg{ stroke:currentColor; }
+#tm-domain-label{ font-size:15px !important; font-weight:700 !important; color:var(--ink) !important; }
+#tm-domain-stats{ font-size:13px !important; color:var(--muted) !important; }
+
+/* --- 8 · Treemap ----------------------------------------------------- */
+.cwrap{ background:var(--paper-2) !important; }
+#ssvg text{ font-family:var(--cm-sans) !important; }
+
+/* --- 9 · Légende et barre de synthèse : mêmes éléments des deux côtés -- */
+.lgd{ display:flex !important; align-items:center; gap:10px !important; flex-wrap:wrap; padding:8px 20px !important;
+  background:var(--surface) !important; border-top:1px solid var(--rule) !important; border-bottom:0 !important; font-size:12px; }
+.lgd-title{ font-size:12px; font-weight:600; color:var(--ink); white-space:nowrap; }
+.lgq{ display:flex; gap:4px !important; flex-wrap:wrap; }
+.qb{ font-size:11.5px !important; font-weight:600 !important; padding:3px 10px !important; border-radius:var(--r-1) !important; }
+.lgq .qb:nth-child(1){ background:var(--exp-1) !important; color:var(--on-exp) !important; box-shadow:inset 0 0 0 1px #F2DDBE; }
+.lgq .qb:nth-child(2){ background:var(--exp-2) !important; color:var(--on-exp) !important; }
+.lgq .qb:nth-child(3){ background:var(--exp-3) !important; color:var(--on-exp) !important; }
+.lgq .qb:nth-child(4){ background:var(--exp-4) !important; color:var(--on-exp) !important; }
+.lgq .qb:nth-child(5){ background:var(--exp-5) !important; color:var(--on-exp-5) !important; }
+.anote{ margin-left:auto; color:var(--muted) !important; font-size:12px !important; }
+.anote strong{ color:var(--ink-sec) !important; font-weight:600; }
+#tab-matrix .sbar,.sbar{ display:flex !important; gap:28px !important; padding:8px 20px !important; background:var(--surface) !important;
+  border-top:1px solid var(--rule) !important; border-bottom:0 !important; flex-wrap:wrap; }
+.sbar > div{ display:flex !important; flex-direction:column !important; align-items:flex-start !important; gap:0 !important; }
+.sv{ font-size:18px !important; font-weight:700 !important; color:var(--cm-navy) !important; line-height:1.2; }
+html[data-theme="dark"] .sv{ color:var(--ink) !important; }
+.sk{ font-size:12px !important; color:var(--muted) !important; }
+
+/* --- 10 · Panneau de détail et fenêtre de synthèse -------------------- */
+.panel{ background:var(--surface) !important; }
+.panel.open{ border-left:1px solid var(--rule) !important; box-shadow:-8px 0 24px rgba(16,52,84,.06); }
+.pcode{ color:var(--muted) !important; font-size:11px !important; }
+.ptitle{ font-size:17px !important; font-weight:700 !important; color:var(--ink) !important; line-height:1.3; }
+.pdom{ font-size:13px !important; color:var(--accent) !important; font-weight:600; }
+.psn{ font-size:28px !important; font-weight:700 !important; }
+.pbar{ background:var(--paper-2) !important; border-radius:999px !important; }
+.pbf{ border-radius:999px !important; }
+.psec{ font-size:12px !important; font-weight:700 !important; color:var(--cm-navy) !important; text-transform:uppercase; letter-spacing:.06em; }
+html[data-theme="dark"] .psec{ color:var(--cm-sky-light) !important; }
+.psum{ font-size:14px !important; line-height:1.6 !important; color:var(--ink-sec) !important; }
+.reinv-note{ margin:4px 0 10px; font-size:12.5px; color:var(--ink-sec); }
+.reinv-note summary{ cursor:pointer; color:var(--signal); font-weight:600; font-size:12.5px; }
+.reinv-note > div{ margin-top:6px; line-height:1.55; }
+.popup{ border-radius:var(--r-2) !important; border:1px solid var(--rule) !important; box-shadow:0 16px 40px rgba(16,52,84,.18) !important; background:var(--surface) !important; }
+.popup-header{ background:var(--cm-navy) !important; border-bottom:0 !important; }
+.popup-header .popup-title{ color:var(--cm-on-navy) !important; }
+.popup-header .popup-domain{ color:var(--cm-sky-light) !important; }
+.popup-close{ color:var(--cm-on-navy) !important; }
+.popup-btn{ background:var(--signal) !important; color:var(--on-signal) !important; border:0 !important; border-radius:999px !important; font-weight:600 !important; }
+.popup-btn:hover{ background:var(--signal-hover) !important; }
+.popup-score-bar{ background:var(--paper-2) !important; border-radius:999px !important; }
+
+/* --- 11 · Vue liste ---------------------------------------------------- */
+.lt th{ background:var(--paper-2) !important; color:var(--cm-navy) !important; font-size:12px !important; font-weight:700 !important; }
+html[data-theme="dark"] .lt th{ color:var(--cm-sky-light) !important; }
+.lt td{ border-bottom:1px solid var(--rule) !important; }
+.lt tr:hover td{ background:var(--paper-2) !important; }
+.rpill{ background:var(--paper-2) !important; color:var(--signal) !important; border-radius:999px !important; }
+
+/* --- 12 · Pied de page ------------------------------------------------ */
+footer,#dash-footer{ background:var(--cm-navy) !important; color:var(--cm-on-navy-muted) !important; border-top:0 !important; }
+footer a,#dash-footer a{ color:var(--cm-on-navy) !important; }
+footer *,#dash-footer *{ color:inherit; }
+
+/* --- 13 · Accessibilité commune ---------------------------------------- */
+:where(button,a,input,select,textarea,[tabindex],.chip,.chip-d,.chip-impact,.reg-chip):focus-visible{ outline:2px solid var(--signal); outline-offset:2px; }
+@media (prefers-reduced-motion:reduce){ *,*::before,*::after{ animation-duration:.01ms !important; transition-duration:.01ms !important; } }
+@media (pointer:coarse){
+  nav.tabs .tab,.vbtn,.chip,.chip-d,.chip-impact,.impact-btn,.reg-chip,.th-btn,.lang-btn,.cs-opt,#tm-back-btn{ min-height:40px; }
+}
+
+/* --- 14 · Tablette et téléphone : mêmes paliers des deux côtés --------- */
+@media (max-width:900px){
+  .hd{ padding:8px 14px !important; }
+  .tb-top-row,.tb-domain-row,.tb-impact-row,.tb-reg-row,#reg-bar,#tm-back-bar,.lgd,.sbar{ padding-left:14px !important; padding-right:14px !important; }
+  .anote{ margin-left:0; flex-basis:100%; }
+}
+@media (max-width:780px){
+  #tab-matrix.on{ overflow-y:auto !important; }
+  #tab-matrix .main-wrap,#mwrap{ flex:0 0 auto !important; min-height:clamp(340px,52dvh,560px) !important; }
+  .cwrap{ min-height:clamp(340px,52dvh,560px) !important; }
+  .tb-reg-row .chips,#rchips{ flex-wrap:nowrap !important; }
+  body:has(#tab-matrix.on) footer,body:has(#tab-matrix.on) #dash-footer{ display:none !important; }
+}
+@media (max-width:640px){
+  .hd .hd-badge-count{ display:inline-block !important; }
+  .hd-t .sub,.hd-sub{ display:none !important; }
+  .country-switch{ margin-right:8px !important; }
+  .hd .badge:not(.hd-badge-count){ display:none !important; }
+  .tb .tbl,.tb-impact-row > span:first-child,.tb-reg-row .tbl{ min-width:0; }
+  .srch{ font-size:16px !important; flex-basis:100% !important; max-width:none !important; order:3; }
+  .vbtns{ margin-left:auto; }
+  #tab-matrix .sbar,.sbar{ display:none !important; }
+  .lgd .lgd-title{ flex-basis:100%; }
+}
+/* CMT:END */</style>
+<body>
+<a class="skip-link" href="#main-tabs">Aller au contenu</a>
 <header class="hd">
   <div class="hd-t">
     <h1 data-i18n="hd_title">L'IA dans les Métiers : Observatoire (Suisse)</h1>
@@ -1378,7 +1634,7 @@ body:has(#tab-form.on) footer {
       <button class="lang-btn" data-lang="it">IT</button>
       <button class="lang-btn" data-lang="en">EN</button>
     </div>
-    <div class="badge"><b id="bt">…</b> <span data-i18n="metiers">métiers</span></div>
+    <div class="badge hd-badge-count"><b id="bt">…</b> <span data-i18n="metiers">métiers</span></div>
     <div class="badge"><span data-i18n="moy_pond">Moy. pondérée</span> <b id="ba">…</b>/10</div>
     <button class="th-btn" id="thbtn" aria-label="Basculer thème clair/nuit">
       <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="4.22" y1="4.22" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.78" y2="19.78"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/><line x1="4.22" y1="19.78" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.78" y2="4.22"/></svg>
@@ -1388,16 +1644,25 @@ body:has(#tab-form.on) footer {
 </header>
 
 <!-- TABS -->
-<nav class="tabs">
-  <a class="tab tab-home" href="https://observatoire.naullynicolas.ch/index.html" target="_blank" rel="noopener" data-i18n="tab_home" style="display:inline-flex;align-items:center;gap:5px;text-decoration:none">↩ Accueil observatoire</a>
-  <button class="tab" data-tab="intro" data-i18n="tab_intro">À propos</button>
-  <button class="tab on" data-tab="matrix" data-i18n="tab_matrix">Exposition des tâches</button>
-  <button class="tab" data-tab="disp" data-i18n="tab_disp">Exposition → Emploi</button>
-  <button class="tab" data-tab="usage" data-i18n="tab_usage"><span data-i18n="tab_usage">Usage IA Suisse</span></button>
-  <button class="tab" data-tab="meth" data-i18n="tab_meth">Méthodologie</button>
-  <button class="tab" data-tab="form" data-i18n="tab_form">📚 Formations</button>
-  <button class="tab" data-tab="changelog" data-i18n="tab_changelog">🔄 Mises à jour</button>
-  <button class="tab tab-diag" data-tab="diag" data-i18n="tab_diag">📋 Mon Bilan Métier</button>
+<nav class="tabs" id="main-tabs" role="tablist" aria-label="Sections du tableau de bord">
+  <a class="tab tab-home" href="https://observatoire.naullynicolas.ch/index.html" rel="noopener" data-i18n="tab_home" title="Retour à l'accueil de l'observatoire">↩ Accueil observatoire</a>
+  <button class="tab on" data-tab="matrix" role="tab" aria-selected="true" data-i18n="tab_matrix">Exposition des tâches</button>
+  <button class="tab" data-tab="disp" role="tab" aria-selected="false" data-i18n="tab_disp">Exposition → Emploi</button>
+  <button class="tab" data-tab="usage" role="tab" aria-selected="false" data-i18n="tab_usage">Usage IA Suisse</button>
+  <button class="tab" data-tab="meth" role="tab" aria-selected="false" data-i18n="tab_meth">Méthodologie</button>
+  <button class="tab" data-tab="changelog" role="tab" aria-selected="false" data-i18n="tab_changelog">Mises à jour</button>
+  <button class="tab" data-tab="diag" role="tab" aria-selected="false" data-i18n="tab_diag">Mon Bilan Métier</button>
+  <!-- Onglets propres à la Suisse : boutons conservés (scripts existants), affichés via le menu Plus -->
+  <button class="tab" data-tab="intro" role="tab" aria-selected="false" data-i18n="tab_intro" hidden>À propos</button>
+  <button class="tab" data-tab="form" role="tab" aria-selected="false" data-i18n="tab_form" hidden>Formations</button>
+  <div class="tab-plus" id="tab-plus-wrap">
+   <button class="tab tab-plus-toggle" id="tab-plus-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tab-plus-menu"><span id="tab-plus-lbl">Plus</span> ▾</button>
+   <div class="tab-plus-menu" id="tab-plus-menu" role="menu" hidden>
+    <button class="tab-plus-item" data-plus="intro" role="menuitem" data-i18n="tab_intro">À propos</button>
+    <button class="tab-plus-item" data-plus="form" role="menuitem" data-i18n="tab_form">Formations</button>
+   </div>
+  </div>
+  <div class="country-switch" role="group" aria-label="Choisir l'observatoire national"><a class="cs-opt" href="https://observatoire.naullynicolas.ch/fr/" title="Basculer vers l'observatoire français">FR</a><a class="cs-opt on" href="https://observatoire.naullynicolas.ch/ch/" aria-current="page">CH</a></div>
 </nav>
 
 
@@ -1519,7 +1784,7 @@ body:has(#tab-form.on) footer {
 </div>
 
 <!-- ═══════════════════════════════════════════════════════ TAB 1: MATRIX ═══ -->
-<div id="tab-matrix" class="tab-content on">
+<div id="tab-matrix" class="tab-content on" role="tabpanel">
   <div class="tb">
     <!-- Ligne 1 : expo filter + search + view toggle -->
     <div class="tb-top-row">
@@ -1560,13 +1825,16 @@ body:has(#tab-form.on) footer {
 
     <!-- Ligne 3 : impact type filter -->
     <div class="tb-impact-row" id="impact-row" style="display:flex;align-items:center;gap:6px;padding:6px 16px;border-bottom:1px solid var(--br);flex-wrap:wrap;overflow-x:auto;scrollbar-width:none;">
-      <span style="font-size:11px;font-weight:600;color:var(--tx3);font-family:'Inter',sans-serif;white-space:nowrap;" data-i18n="impact_label">Impact</span>
+      <span style="font-size:11px;font-weight:600;color:var(--tx3);font-family:'Inter',sans-serif;white-space:nowrap;" data-i18n="impact_label">Impact IA</span>
       <div class="chip-impact on" data-impact="all" style="border-color:var(--br);" data-i18n="impact_all">Tous</div>
-      <div class="chip-impact" data-impact="compression" style="--iclr:var(--acc);border-color:var(--acc);color:var(--acc);" data-i18n-html="impact_compression">📉 Compression de volume</div>
+      <div class="chip-impact" data-impact="compression" style="--iclr:var(--acc);border-color:var(--acc);color:var(--acc);" data-i18n-html="impact_compression">Compression de volume</div>
       <div class="chip-impact" data-impact="polarisation" style="--iclr:var(--acc2);border-color:var(--acc2);color:var(--acc2);" data-i18n-html="impact_polarisation">↔ Polarisation de valeur</div>
-      <div class="chip-impact" data-impact="resistance" style="--iclr:#0a9652;border-color:#0a9652;color:#0a9652;" data-i18n-html="impact_resistance">🛡 Résistance structurelle</div>
+      <div class="chip-impact" data-impact="resistance" style="--iclr:#0a9652;border-color:#0a9652;color:#0a9652;" data-i18n-html="impact_resistance">Résistance structurelle</div>
     </div>
-    <!-- Back button for drill-down -->
+
+  </div>
+
+  <!-- Back button for drill-down -->
     <div id="tm-back-bar" style="display:none;padding:6px 16px;background:var(--bg2);border-bottom:1px solid var(--br);align-items:center;gap:8px;flex-wrap:wrap;">
       <button id="tm-back-btn" onclick="tmBack()" style="display:flex;align-items:center;gap:6px;background:var(--sf);border:1px solid var(--br);border-radius:8px;padding:5px 12px;font-size:12px;font-weight:600;color:var(--tx2);cursor:pointer;font-family:'Inter',sans-serif;transition:all .15s;">
         <span style="font-size:16px;line-height:1">↑</span> <span data-i18n="btn_back_domain">Retour aux domaines</span>
@@ -1574,9 +1842,6 @@ body:has(#tab-form.on) footer {
       <div id="tm-domain-label" style="font-size:13px;font-weight:700;color:var(--tx);font-family:'Inter',sans-serif;"></div>
       <div id="tm-domain-stats" style="font-size:11px;color:var(--tx3);font-family:'IBM Plex Mono',monospace;margin-left:4px;"></div>
     </div>
-
-  </div>
-
   <div class="main-wrap" id="mwrap">
     <div class="cwrap" id="cwrap"><svg id="ssvg"></svg></div>
     <div class="panel" id="panel">
@@ -1587,14 +1852,15 @@ body:has(#tab-form.on) footer {
         <div class="pdom" id="pdom"></div>
         <div class="psr"><div class="psn" id="psn"></div><div class="psd"><div class="pslab" id="pslab"></div><div class="pbar"><div class="pbf" id="pbf"></div></div><div class="qtag" id="pqtag"></div></div></div>
         <div class="pmeta" id="pmeta"></div>
+        <div class="score-context" id="p-framing"></div>
         <div id="p-traj-rel"></div>
         <div id="p-ai-type"></div>
+        <div id="p-impact" style="display:none;margin:4px 0 12px"></div>
+        <div id="p-seniority" style="display:none;margin:10px 0 6px"></div>
         <div class="psum" id="psum"></div>
         <div id="p-friction-note" style="display:none;font-size:10.5px;color:var(--tx3);line-height:1.5;margin:6px 0 4px;padding:6px 10px;background:var(--bg2);border-radius:6px;border-left:3px solid var(--br);font-family:'Inter',sans-serif"></div>
-    <div id="p-seniority" style="display:none;margin:10px 0 6px"></div>
-    <div id="p-impact" style="display:none;margin:4px 0 12px"></div>
-    <div class="psec" data-i18n="reinvention_title">Pistes de réinvention</div>
-        <div data-i18n-html="reinvention_skills_note" style="font-size:10.5px;color:var(--tx2);line-height:1.6;margin:2px 0 10px;padding:8px 10px;background:var(--sf);border-radius:8px;border-left:2px solid var(--acc2)">Selon l'analyse ClickFinder 2026 (O*NET, 84 occupations), les pistes de réinvention les plus durables s'appuient sur des compétences à forte prévalence cross-job et faible risque d'automatisation : relation client/patient (49% des métiers), désescalade & résolution de conflits (38%), engagement des parties prenantes (35%), intervention de crise (risque 9.8%, le plus bas). En Suisse, la formation duale (CFC/AFP) confère un avantage sur les compétences de conformité sécurité et de jugement de risque sur le terrain. <strong>Ces compétences-boucliers se travaillent par cas d'usage métier concret : selon Qualinsight × SwissTranscript 2026, les formations partant d'une douleur opérationnelle réelle ont un taux de complétion 3× supérieur aux modules généralistes, et les formés utilisent l'IA 2× plus que les non formés.</strong> <strong>Cadre Adaptive Precision (Yin/Vu/Persico NBER WP 35110, avril 2026) : les pistes de réinvention doivent être recalibrées en continu sur l'adoption observée (pas sur des scores LLM hypothétiques qui varient 3.6× selon le modèle interrogé). C'est l'architecture multi-source du dashboard.</strong> <strong>Le jeu de données complet ClickFinder 2026 (84 occupations × 42 compétences × 9 catégories) précise : les compétences créatives seules ne protègent pas (Creative 50-58% de risque) et doivent être combinées avec de l'interpersonnel ou du clinique ; les métiers manuels qualifiés surperforment (électriciens 14%, CVC 20%, plombiers 21%).</strong> <strong>La conférence de restitution de l'observatoire Data & IA (ASH · HEG-Genève · 30 juin 2026) rappelle : «plus d'expérimentation naïve» — la productivité individuelle ne suffit pas à transformer l'organisation ; la question devient qu'est-on prêt à déléguer à l'IA, et où placer la validation humaine.</strong> <strong>The Economist «apocalypse reportée, boom IA» (4 septembre 2026) identifie trois viviers d'emplois créés par l'IA aux US (~1 M nets) : infrastructure/data centres (métiers manuels qualifiés, salaires +40%), cols blancs IA (heads of AI, forward-deployed), et effet productivité (paralegals +11%) ; à l'inverse service client −10% et admin −15% reculent. Magnitudes américaines, à transposer avec prudence à la Suisse.</strong> <strong>Le cadre de scénarios de l'Anthropic Institute (Korinek et al., septembre 2026) quantifie la friction de réallocation : «un ingénieur logiciel peut avoir du mal à devenir électricien», réemploi médian ~8 mois. D'où l'importance de viser des passerelles réalistes (compétences transférables, ICT-Berufsbildung/HES) ; les occupations non-cognitives (construction, électriciens, CVC) absorbent la main-d'œuvre et voient leurs salaires monter.</strong> <strong>Google ATLAS v1.0 (usage réel, juillet 2026) confirme que l'usage de l'IA reste peu profond (≈21% des tâches, <10% d'automatisation de bout en bout) et surtout qu'elle augmente aussi les métiers manuels (usage multimodal >2× chez techniciens/mécaniciens pour diagnostics et dépannage) : se réinventer, c'est piloter l'IA comme outil de terrain, pas fuir vers le cognitif.</strong></div>
+        <div class="psec" data-i18n="reinvention_title">Pistes de réinvention</div>
+        <details class="reinv-note"><summary id="reinv-note-sum">Sur quoi reposent ces pistes</summary><div data-i18n-html="reinvention_skills_note">Selon l'analyse ClickFinder 2026 (O*NET, 84 occupations), les pistes de réinvention les plus durables s'appuient sur des compétences à forte prévalence cross-job et faible risque d'automatisation : relation client/patient (49% des métiers), désescalade & résolution de conflits (38%), engagement des parties prenantes (35%), intervention de crise (risque 9.8%, le plus bas). En Suisse, la formation duale (CFC/AFP) confère un avantage sur les compétences de conformité sécurité et de jugement de risque sur le terrain. <strong>Ces compétences-boucliers se travaillent par cas d'usage métier concret : selon Qualinsight × SwissTranscript 2026, les formations partant d'une douleur opérationnelle réelle ont un taux de complétion 3× supérieur aux modules généralistes, et les formés utilisent l'IA 2× plus que les non formés.</strong> <strong>Cadre Adaptive Precision (Yin/Vu/Persico NBER WP 35110, avril 2026) : les pistes de réinvention doivent être recalibrées en continu sur l'adoption observée (pas sur des scores LLM hypothétiques qui varient 3.6× selon le modèle interrogé). C'est l'architecture multi-source du dashboard.</strong> <strong>Le jeu de données complet ClickFinder 2026 (84 occupations × 42 compétences × 9 catégories) précise : les compétences créatives seules ne protègent pas (Creative 50-58% de risque) et doivent être combinées avec de l'interpersonnel ou du clinique ; les métiers manuels qualifiés surperforment (électriciens 14%, CVC 20%, plombiers 21%).</strong> <strong>La conférence de restitution de l'observatoire Data & IA (ASH · HEG-Genève · 30 juin 2026) rappelle : «plus d'expérimentation naïve» — la productivité individuelle ne suffit pas à transformer l'organisation ; la question devient qu'est-on prêt à déléguer à l'IA, et où placer la validation humaine.</strong> <strong>The Economist «apocalypse reportée, boom IA» (4 septembre 2026) identifie trois viviers d'emplois créés par l'IA aux US (~1 M nets) : infrastructure/data centres (métiers manuels qualifiés, salaires +40%), cols blancs IA (heads of AI, forward-deployed), et effet productivité (paralegals +11%) ; à l'inverse service client −10% et admin −15% reculent. Magnitudes américaines, à transposer avec prudence à la Suisse.</strong> <strong>Le cadre de scénarios de l'Anthropic Institute (Korinek et al., septembre 2026) quantifie la friction de réallocation : «un ingénieur logiciel peut avoir du mal à devenir électricien», réemploi médian ~8 mois. D'où l'importance de viser des passerelles réalistes (compétences transférables, ICT-Berufsbildung/HES) ; les occupations non-cognitives (construction, électriciens, CVC) absorbent la main-d'œuvre et voient leurs salaires monter.</strong> <strong>Google ATLAS v1.0 (usage réel, juillet 2026) confirme que l'usage de l'IA reste peu profond (≈21% des tâches, <10% d'automatisation de bout en bout) et surtout qu'elle augmente aussi les métiers manuels (usage multimodal >2× chez techniciens/mécaniciens pour diagnostics et dépannage) : se réinventer, c'est piloter l'IA comme outil de terrain, pas fuir vers le cognitif.</strong></div></details>
         <div class="reinv-list" id="preinv"></div>
       </div>
     </div>
@@ -1602,13 +1868,13 @@ body:has(#tab-form.on) footer {
 
   <div id="lview">
     <table class="lt">
-      <thead><tr><th data-i18n="th_metier">Métier</th><th data-i18n="th_domaine">Domaine</th><th data-i18n="th_score">Score pondéré</th><th data-i18n="th_salaire">Salaire</th><th data-i18n="th_effectifs">Effectifs</th><th data-i18n="th_reinvention">Réinvention</th><th data-i18n="th_reg">Régulation</th></tr></thead>
+      <thead><tr><th data-i18n="th_metier">Métier</th><th data-i18n="th_domaine">Domaine</th><th data-i18n="th_score">Score pondéré</th><th data-i18n="th_salaire">Salaire</th><th data-i18n="th_effectifs">Effectifs</th><th data-i18n="th_reinvention">Réinvention</th></tr></thead>
       <tbody id="lbody"></tbody>
     </table>
   </div>
 
   <div class="lgd">
-    <div style="font-size:11px;font-family:'Inter',sans-serif;color:var(--tx3);font-weight:500" data-i18n="lgd_title">Exposition des tâches à l'IA</div>
+    <div class="lgd-title" data-i18n="lgd_title">Exposition des tâches à l'IA</div>
     <div class="lgq">
       <span class="qb" style="background:#4ECDC4;color:#fff" data-i18n="scl_0">0–2 Minimale</span>
       <span class="qb" style="background:#62BFA3;color:#fff" data-i18n="scl_1">3–4 Faible</span>
@@ -2857,7 +3123,7 @@ function fmt(n){if(!n)return"";if(n>=1e6)return(n/1e6).toFixed(1)+"M";if(n>=1e3)
 const T18N={
   fr:{
     tab_home:"↩ Accueil observatoire",
-    tab_intro:"À propos",tab_matrix:"Exposition des tâches",tab_disp:"Exposition → Emploi",tab_pred:"Prédictions",tab_prod:"Productivité & IA",tab_usage:"Usage IA Suisse",tab_meth:"Méthodologie",tab_changelog:"🔄 Mises à jour",tab_form:"📚 Formations",tab_diag:"📋 Mon Bilan Métier",
+    tab_intro:"À propos",tab_matrix:"Exposition des tâches",tab_disp:"Exposition → Emploi",tab_pred:"Prédictions",tab_prod:"Productivité & IA",tab_usage:"Usage IA Suisse",tab_meth:"Méthodologie",tab_changelog:"Mises à jour",tab_form:"Formations",tab_diag:"Mon Bilan Métier",
     tmb_pred_why_title:"Pourquoi 9 indicateurs et comment ils sont construits",
     tmb_pred_why_body:"Ces 9 indicateurs ont été sélectionnés pour couvrir les trois canaux d'impact de l'IA sur le marché du travail suisse&nbsp;: <b>le déplacement d'emploi</b> (qui perd son travail et quand), <b>la productivité</b> (gains macro et micro), et <b>l'adoption</b> (à quelle vitesse les entreprises et les travailleurs intègrent l'IA). Ensemble, ils donnent une lecture cohérente de la transition&nbsp;: ni catastrophiste, ni naïvement optimiste ,  adaptée à la réalité suisse (formation duale, CCT, FINMA, LaMal).",
     tmb_pred_formula_title:"Formule de pondération des sources",
@@ -2889,7 +3155,7 @@ const T18N={
     prod_tmb_intro:"<b>Ce que les économistes attendent de la productivité IA.</b> Estimations de probabilité pour la croissance de la <b>productivité totale des facteurs (PTF)</b> en Suisse entre 2025 et 2035 ,  5 scénarios probabilisés, croisés avec BNS, OCDE et KOF/EPFZ. <span style=\"color:var(--tx3);font-size:12px\">Mis à jour&nbsp;: <a href=\"https://www.mckinsey.com/mgi/our-research/agents-robots-and-us-skill-partnerships-in-the-age-of-ai\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">McKinsey MGI (nov. 2025)</a> estime que 57% des heures travaillées US sont techniquement automatisables aujourd'hui ,  signal haussier sur les scénarios d'accélération, mais l'adoption réelle reste contrainte par les rigidités suisses (formation duale, CCT, prudence FINMA).</span>",
     pred_tmb_intro:"<b>9 indicateurs clés</b> sur le déplacement d'emploi, les salaires et l'adoption de l'IA en Suisse. Cliquez sur une tuile pour dérouler les sources et la méthodologie. Les chiffres sont des <b>moyennes pondérées recalculées en temps réel</b> à partir de sources académiques et institutionnelles. <span style=\"color:var(--tx3);font-size:12px\">Mis à jour avec <a href=\"https://aleximas.substack.com/p/what-will-be-scarce\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">Imas · U. Chicago (avr. 2026, T2)</a> · <a href=\"https://www.bcg.com/publications/2026/ai-will-reshape-more-jobs-than-it-replaces\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">BCG (avr. 2026, T2)</a> · <a href=\"https://www.coface.com/news-economy-and-insights\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">Coface/OEM (avr. 2026, T1)</a> · <a href=\"https://aiindex.stanford.edu\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">HAI Stanford (2026, T1)</a> · <a href=\"https://www.anthropic.com/research/labor-market-impacts\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">Massenkoff &amp; McCrory · Anthropic (mars 2026, T1)</a></span>",
     tab_pred:"Prédictions",tab_prod:"Productivité & IA",
-    tab_carte:"Carte IA",carte_legend:"Échelle d'exposition",carte_top8:"Cantons ,  Top 8",carte_dist:"Distribution",carte_filter:"Filtrer",tab_usage:"Usage IA Suisse",tab_meth:"Méthodologie",tab_diag:"📋 Mon Bilan Métier",
+    tab_carte:"Carte IA",carte_legend:"Échelle d'exposition",carte_top8:"Cantons ,  Top 8",carte_dist:"Distribution",carte_filter:"Filtrer",tab_usage:"Usage IA Suisse",tab_meth:"Méthodologie",tab_diag:"Mon Bilan Métier",
     lbl_domain:"Domaine",lbl_expo:"Expo",all:"Tous",liste:"Liste",
     lgd_title:"Exposition des tâches à l'IA",
     lgd_note:"Score = exposition des tâches · non = probabilité de suppression d'emploi · surface = effectifs ESPA 2024",
@@ -2899,11 +3165,11 @@ const T18N={
     btn_reinvention:"Pistes de réinvention →",fermer:"Fermer",srch_ph:"Rechercher…",
     avg_short:"moy.",
     score_avg_short:"score moy.",
-    impact_label:"Impact",
+    impact_label:"Impact IA",
     impact_all:"Tous",
-    impact_compression:"📉 Compression de volume",
+    impact_compression:"Compression de volume",
     impact_polarisation:"↔ Polarisation de valeur",
-    impact_resistance:"🛡 Résistance structurelle",
+    impact_resistance:"Résistance structurelle",
     traj_up_label:"Demande en hausse",
     traj_up_tip:"L'IA génère un effet-revenu structurel qui augmente la demande pour ce métier.",
     traj_stable_label:"Demande stable",
@@ -3143,7 +3409,7 @@ const T18N={
     mk_h:"% fortement exposés (≥7)",
     mk_s:"Score moyen pondéré",
     score_moyen:"score moyen",
-    tab_diag:"📋 Mon Bilan Métier",
+    tab_diag:"Mon Bilan Métier",
     tab_disp:"Exposition → Emploi",
     tab_matrix:"Exposition des tâches",
     tab_meth:"Méthodologie",
@@ -3173,7 +3439,7 @@ const T18N={
   ,
     btn_back_domain:"Tous les domaines"
   ,
-    tab_changelog:"🔄 Mises à jour",
+    tab_changelog:"Mises à jour",
     changelog_eyebrow:"Journal des modifications",
     changelog_title:"Historique du dashboard",
     changelog_sub:"Suivi des sources ajoutées, des modifications méthodologiques et des nouvelles fonctionnalités.",
@@ -3212,7 +3478,7 @@ const T18N={
   ,
     meth_study_bcg:"165M emplois US / 1 500 rôles. 50–55% refaçonnés 2–3 ans · 10–15% supprimés 5 ans · 43% ont 40%+ tâches auto. Correction Suisse x0,8 → 40–44% CH refaçonnés · 8–12% supprimés."
   ,
-    tab_form:"📚 Formations",form_eyebrow:"Se former à l'IA",form_title:"Formations Disponibles",
+    tab_form:"Formations",form_eyebrow:"Se former à l'IA",form_title:"Formations Disponibles",
     form_sub:"Panorama de l'offre en Suisse romande · Prix vérifiés avril 2026",
     form_subv_txt:"<strong>Subvention SEFRI :</strong> 50% des frais de formation remboursés après l'examen fédéral · Titre SEFRI requis",
     form_score_lbl:"Pertinence marché (score 1–5)",form_meth_title:"Méthodologie du score de pertinence"
@@ -3223,7 +3489,7 @@ const T18N={
   },
   de:{
     tab_home:"↩ Startseite Observatorium",
-    tab_intro:"Über uns",tab_matrix:"Aufgabenexposition",tab_disp:"Exposition → Beschäftigung",tab_pred:"Prognosen",tab_prod:"Produktivität & KI",tab_usage:"KI-Nutzung in der Schweiz",tab_meth:"Methodik",tab_changelog:"🔄 Aktualisierungen",tab_form:"📚 Ausbildungen",tab_diag:"📋 Meine Berufsbilanz",
+    tab_intro:"Über uns",tab_matrix:"Aufgabenexposition",tab_disp:"Exposition → Beschäftigung",tab_pred:"Prognosen",tab_prod:"Produktivität & KI",tab_usage:"KI-Nutzung in der Schweiz",tab_meth:"Methodik",tab_changelog:"Aktualisierungen",tab_form:"Ausbildungen",tab_diag:"Meine Berufsbilanz",
     tmb_pred_why_title:"Warum 9 Indikatoren und wie sie aufgebaut sind",
     tmb_pred_why_body:"Diese 9 Indikatoren decken die drei Wirkungskanäle der KI auf den Schweizer Arbeitsmarkt ab&nbsp;: <b>Arbeitsplatzverlagerung</b> (wer verliert seinen Arbeitsplatz und wann), <b>Produktivität</b> (Makro- und Mikrogewinne) und <b>Einführung</b> (wie schnell Unternehmen und Arbeitnehmende KI integrieren). Zusammen ergeben sie ein kohärentes Bild der Transition&nbsp;: weder katastrophistisch noch naiv optimistisch ,  angepasst an die Schweizer Realität (Duale Ausbildung, GAV, FINMA, KVG).",
     tmb_pred_formula_title:"Gewichtungsformel der Quellen",
@@ -3255,7 +3521,7 @@ const T18N={
     prod_tmb_intro:"<b>Was Ökonomen von der KI-Produktivität erwarten.</b> Wahrscheinlichkeitsschätzungen für das Wachstum der <b>totalen Faktorproduktivität (TFP)</b> in der Schweiz zwischen 2025 und 2035 ,  5 probabilistische Szenarien, abgeglichen mit SNB, OECD und KOF/ETHZ. <span style=\"color:var(--tx3);font-size:12px\">Aktualisiert&nbsp;: <a href=\"https://www.mckinsey.com/mgi/our-research/agents-robots-and-us-skill-partnerships-in-the-age-of-ai\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">McKinsey MGI (Nov. 2025)</a> schätzt, dass 57% der US-Arbeitsstunden heute technisch automatisierbar sind ,  bullishes Signal für Beschleunigungsszenarien, aber die tatsächliche Einführung bleibt durch Schweizer Rigiditäten begrenzt (Duale Ausbildung, GAV, FINMA-Vorsicht).</span>",
     pred_tmb_intro:"<b>9 Schlüsselindikatoren</b> zu Arbeitsplatzverlagerung, Löhnen und KI-Einführung in der Schweiz. Klicken Sie auf eine Kachel für Quellen und Methodik. Die Zahlen sind <b>gewichtete Durchschnitte</b>, in Echtzeit berechnet aus akademischen und institutionellen Quellen. <span style=\"color:var(--tx3);font-size:12px\">Aktualisiert mit <a href=\"https://aleximas.substack.com/p/what-will-be-scarce\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">Imas · U. Chicago (Apr. 2026, T2)</a> · <a href=\"https://www.bcg.com/publications/2026/ai-will-reshape-more-jobs-than-it-replaces\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">BCG (Apr. 2026, T2)</a> · <a href=\"https://www.coface.com/news-economy-and-insights\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">Coface/OEM (Apr. 2026, T1)</a> · <a href=\"https://aiindex.stanford.edu\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">HAI Stanford (2026, T1)</a> · <a href=\"https://www.anthropic.com/research/labor-market-impacts\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">Massenkoff &amp; McCrory · Anthropic (März 2026, T1)</a></span>",
     tab_pred:"Prognosen",tab_prod:"Produktivität & KI",
-    tab_carte:"Karte KI",carte_legend:"Expositionsskala",carte_top8:"Kantone ,  Top 8",carte_dist:"Verteilung",carte_filter:"Filtern",tab_usage:"KI-Nutzung Schweiz",tab_meth:"Methodik",tab_diag:"📋 Mein Berufs-Bilanz",
+    tab_carte:"Karte KI",carte_legend:"Expositionsskala",carte_top8:"Kantone ,  Top 8",carte_dist:"Verteilung",carte_filter:"Filtern",tab_usage:"KI-Nutzung Schweiz",tab_meth:"Methodik",tab_diag:"Mein Berufs-Bilanz",
     lbl_domain:"Bereich",lbl_expo:"Expo",all:"Alle",liste:"Liste",
     lgd_title:"Aufgabenexposition gegenüber KI",
     lgd_note:"Score = Aufgabenexposition · nicht = Stellenabbau-Wahrscheinlichkeit · Fläche = Beschäftigte SAKE 2024",
@@ -3267,9 +3533,9 @@ const T18N={
     score_avg_short:"Score Ø",
     impact_label:"Auswirkung",
     impact_all:"Alle",
-    impact_compression:"📉 Volumenkompression",
+    impact_compression:"Volumenkompression",
     impact_polarisation:"↔ Wertpolarisierung",
-    impact_resistance:"🛡 Strukturelle Resistenz",
+    impact_resistance:"Strukturelle Resistenz",
     traj_up_label:"Wachsende Nachfrage",
     traj_up_tip:"KI erzeugt einen strukturellen Einkommenseffekt, der die Nachfrage nach diesem Beruf erhöht.",
     traj_stable_label:"Stabile Nachfrage",
@@ -3508,7 +3774,7 @@ const T18N={
     mk_h:"% stark exponiert (≥7)",
     mk_s:"Gewichteter Durchschnittsscore",
     score_moyen:"Ø Score",
-    tab_diag:"📋 Mein Berufs-Bilanz",
+    tab_diag:"Mein Berufs-Bilanz",
     tab_disp:"Exposition → Beschäftigung",
     tab_matrix:"Aufgabenexposition",
     tab_meth:"Methodik",
@@ -3540,7 +3806,7 @@ const T18N={
   ,
     btn_back_domain:"Alle Bereiche"
   ,
-    tab_changelog:"🔄 Aktualisierungen",
+    tab_changelog:"Aktualisierungen",
     changelog_eyebrow:"Änderungsprotokoll",
     changelog_title:"Dashboard-Verlauf",
     changelog_sub:"Neue Quellen, methodische Änderungen und Funktionen.",
@@ -3650,7 +3916,7 @@ const T18N={
   ,
     meth_study_bcg:"165 Mio US-Jobs / 1.500 Rollen. 50–55% umgestaltet 2–3 Jahre · 10–15% gestrichen 5 Jahre. CH-Korrektur x0,8 → 40–44% umgestaltet · 8–12% gestrichen."
   ,
-    tab_form:"📚 Ausbildungen",form_eyebrow:"KI-Ausbildung",form_title:"Verfügbare Ausbildungen",
+    tab_form:"Ausbildungen",form_eyebrow:"KI-Ausbildung",form_title:"Verfügbare Ausbildungen",
     form_sub:"Überblick über das Angebot in der Westschweiz · Preise geprüft April 2026",
     form_subv_txt:"<strong>SBFI-Subvention:</strong> bis zu 50% rückerstattet für Ausbildungen mit eidgenössischem Titel",
     form_score_lbl:"Marktrelevanz (Score 1–5)",form_meth_title:"Methodik des Relevanzscore"
@@ -3661,7 +3927,7 @@ const T18N={
   },
   it:{
     tab_home:"↩ Home osservatorio",
-    tab_intro:"Informazioni",tab_matrix:"Esposizione dei compiti",tab_disp:"Esposizione → Occupazione",tab_pred:"Previsioni",tab_prod:"Produttività & IA",tab_usage:"Uso dell'IA in Svizzera",tab_meth:"Metodologia",tab_changelog:"🔄 Aggiornamenti",tab_form:"📚 Formazioni",tab_diag:"📋 Mio Bilancio Professionale",
+    tab_intro:"Informazioni",tab_matrix:"Esposizione dei compiti",tab_disp:"Esposizione → Occupazione",tab_pred:"Previsioni",tab_prod:"Produttività & IA",tab_usage:"Uso dell'IA in Svizzera",tab_meth:"Metodologia",tab_changelog:"Aggiornamenti",tab_form:"Formazioni",tab_diag:"Mio Bilancio Professionale",
     tmb_pred_why_title:"Perché 9 indicatori e come sono costruiti",
     tmb_pred_why_body:"Questi 9 indicatori sono stati selezionati per coprire i tre canali d'impatto dell'IA sul mercato del lavoro svizzero&nbsp;: <b>spostamento occupazionale</b> (chi perde il lavoro e quando), <b>produttività</b> (guadagni macro e micro) e <b>adozione</b> (quanto velocemente aziende e lavoratori integrano l'IA). Insieme offrono una lettura coerente della transizione&nbsp;: né catastrofica né ingenuamente ottimista ,  adattata alla realtà svizzera (formazione duale, CCL, FINMA, LAMal).",
     tmb_pred_formula_title:"Formula di ponderazione delle fonti",
@@ -3693,7 +3959,7 @@ const T18N={
     prod_tmb_intro:"<b>Quello che gli economisti si aspettano dalla produttività IA.</b> Stime di probabilità per la crescita della <b>produttività totale dei fattori (PTF)</b> in Svizzera tra 2025 e 2035 ,  5 scenari probabilistici, incrociati con BNS, OCSE e KOF/ETHZ. <span style=\"color:var(--tx3);font-size:12px\">Aggiornato&nbsp;: <a href=\"https://www.mckinsey.com/mgi/our-research/agents-robots-and-us-skill-partnerships-in-the-age-of-ai\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">McKinsey MGI (nov. 2025)</a> stima che il 57% delle ore lavorate US sia tecnicamente automatizzabile oggi ,  segnale rialzista sugli scenari di accelerazione, ma l'adozione reale rimane vincolata dalle rigidità svizzere (formazione duale, CCL, prudenza FINMA).</span>",
     pred_tmb_intro:"<b>9 indicatori chiave</b> sullo spostamento occupazionale, le retribuzioni e l'adozione dell'IA in Svizzera. Cliccate su una tessera per scoprire fonti e metodologia. I dati sono <b>medie ponderate</b> ricalcolate in tempo reale da fonti accademiche e istituzionali. <span style=\"color:var(--tx3);font-size:12px\">Aggiornato con <a href=\"https://aleximas.substack.com/p/what-will-be-scarce\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">Imas · U. Chicago (apr. 2026, T2)</a> · <a href=\"https://www.bcg.com/publications/2026/ai-will-reshape-more-jobs-than-it-replaces\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">BCG (apr. 2026, T2)</a> · <a href=\"https://www.coface.com/news-economy-and-insights\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">Coface/OEM (apr. 2026, T1)</a> · <a href=\"https://aiindex.stanford.edu\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">HAI Stanford (2026, T1)</a> · <a href=\"https://www.anthropic.com/research/labor-market-impacts\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">Massenkoff &amp; McCrory · Anthropic (mar. 2026, T1)</a></span>",
     tab_pred:"Previsioni",tab_prod:"Produttività & IA",
-    tab_carte:"Mappa IA",carte_legend:"Scala di esposizione",carte_top8:"Cantoni ,  Top 8",carte_dist:"Distribuzione",carte_filter:"Filtrare",tab_usage:"Uso IA Svizzera",tab_meth:"Metodologia",tab_diag:"📋 Il Mio Bilancio",
+    tab_carte:"Mappa IA",carte_legend:"Scala di esposizione",carte_top8:"Cantoni ,  Top 8",carte_dist:"Distribuzione",carte_filter:"Filtrare",tab_usage:"Uso IA Svizzera",tab_meth:"Metodologia",tab_diag:"Il Mio Bilancio",
     lbl_domain:"Settore",lbl_expo:"Expo",all:"Tutti",liste:"Lista",
     lgd_title:"Esposizione dei compiti all'IA",
     lgd_note:"Score = esposizione dei compiti · non = probabilità di perdita del lavoro · superficie = occupati RIFOS 2024",
@@ -3705,9 +3971,9 @@ const T18N={
     score_avg_short:"punteggio medio",
     impact_label:"Impatto",
     impact_all:"Tutti",
-    impact_compression:"📉 Compressione di volume",
+    impact_compression:"Compressione di volume",
     impact_polarisation:"↔ Polarizzazione di valore",
-    impact_resistance:"🛡 Resistenza strutturale",
+    impact_resistance:"Resistenza strutturale",
     traj_up_label:"Domanda in crescita",
     traj_up_tip:"L'IA genera un effetto-reddito strutturale che aumenta la domanda per questa professione.",
     traj_stable_label:"Domanda stabile",
@@ -3946,7 +4212,7 @@ const T18N={
     mk_h:"% fortemente esposti (≥7)",
     mk_s:"Punteggio medio ponderato",
     score_moyen:"Score medio",
-    tab_diag:"📋 Il Mio Bilancio",
+    tab_diag:"Il Mio Bilancio",
     tab_disp:"Esposizione → Occupazione",
     tab_matrix:"Esposizione dei compiti",
     tab_meth:"Metodologia",
@@ -3978,7 +4244,7 @@ const T18N={
   ,
     btn_back_domain:"Tutti i settori"
   ,
-    tab_changelog:"🔄 Aggiornamenti",
+    tab_changelog:"Aggiornamenti",
     changelog_eyebrow:"Registro delle modifiche",
     changelog_title:"Storico del dashboard",
     changelog_sub:"Nuove fonti, modifiche metodologiche e nuove funzionalità.",
@@ -4088,7 +4354,7 @@ const T18N={
   ,
     meth_study_bcg:"165 Mio lavori USA / 1.500 ruoli. 50–55% riformati 2–3 anni · 10–15% eliminati 5 anni. Correzione CH x0,8 → 40–44% riformati · 8–12% eliminati."
   ,
-    tab_form:"📚 Formazione",form_eyebrow:"Formarsi in IA",form_title:"Formazione Disponibile",
+    tab_form:"Formazione",form_eyebrow:"Formarsi in IA",form_title:"Formazione Disponibile",
     form_sub:"Panoramica dell'offerta nella Svizzera romanda · Prezzi verificati aprile 2026",
     form_subv_txt:"<strong>Sovvenzione SEFRI:</strong> fino al 50% rimborsato per le formazioni con titolo federale",
     form_score_lbl:"Rilevanza di mercato (punteggio 1–5)",form_meth_title:"Metodologia del punteggio"
@@ -4099,7 +4365,7 @@ const T18N={
   },
   en:{
     tab_home:"↩ Observatory home",
-    tab_intro:"About",tab_matrix:"Task exposure",tab_disp:"Exposure → Employment",tab_pred:"Predictions",tab_prod:"Productivity & AI",tab_usage:"AI use in Switzerland",tab_meth:"Methodology",tab_changelog:"🔄 Updates",tab_form:"📚 Training",tab_diag:"📋 My Job Diagnostic",
+    tab_intro:"About",tab_matrix:"Task exposure",tab_disp:"Exposure → Employment",tab_pred:"Predictions",tab_prod:"Productivity & AI",tab_usage:"AI use in Switzerland",tab_meth:"Methodology",tab_changelog:"Updates",tab_form:"Training",tab_diag:"My Job Diagnostic",
     tmb_pred_why_title:"Why 9 indicators and how they are built",
     tmb_pred_why_body:"These 9 indicators were selected to cover the three channels through which AI impacts the Swiss labour market&nbsp;: <b>job displacement</b> (who loses their job and when), <b>productivity</b> (macro and micro gains), and <b>adoption</b> (how fast firms and workers integrate AI). Together they offer a coherent reading of the transition&nbsp;: neither catastrophist nor naively optimistic ,  tailored to Swiss realities (dual-track education, collective agreements, FINMA, LaMal).",
     tmb_pred_formula_title:"Source weighting formula",
@@ -4131,7 +4397,7 @@ const T18N={
     prod_tmb_intro:"<b>What economists expect from AI productivity.</b> Probability estimates for Swiss <b>total factor productivity (TFP)</b> growth between 2025 and 2035 ,  5 probabilistic scenarios cross-checked with SNB, OECD and KOF/ETHZ. <span style=\"color:var(--tx3);font-size:12px\">Last update&nbsp;: <a href=\"https://www.mckinsey.com/mgi/our-research/agents-robots-and-us-skill-partnerships-in-the-age-of-ai\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">McKinsey MGI (Nov. 2025)</a> estimates that 57% of US hours worked are technically automatable today ,  bullish signal on acceleration scenarios, but actual adoption remains constrained by Swiss rigidities (dual-track education, collective agreements, FINMA prudence).</span>",
     pred_tmb_intro:"<b>9 key indicators</b> on job displacement, wages and AI adoption in Switzerland. Click a tile to reveal sources and methodology. Figures are <b>weighted averages recomputed in real time</b> from academic and institutional sources. <span style=\"color:var(--tx3);font-size:12px\">Last update with <a href=\"https://aleximas.substack.com/p/what-will-be-scarce\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">Imas · U. Chicago (Apr. 2026, T2)</a> · <a href=\"https://www.bcg.com/publications/2026/ai-will-reshape-more-jobs-than-it-replaces\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">BCG (Apr. 2026, T2)</a> · <a href=\"https://www.coface.com/news-economy-and-insights\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">Coface/OEM (Apr. 2026, T1)</a> · <a href=\"https://aiindex.stanford.edu\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">HAI Stanford (2026, T1)</a> · <a href=\"https://www.anthropic.com/research/labor-market-impacts\" target=\"_blank\" style=\"color:var(--acc2);text-decoration:none;border-bottom:1px solid rgba(30,92,184,0.3);\">Massenkoff &amp; McCrory · Anthropic (Mar. 2026, T1)</a></span>",
     tab_pred:"Predictions",tab_prod:"Productivity & AI",
-    tab_carte:"AI Map",carte_legend:"Exposure Scale",carte_top8:"Cantons ,  Top 8",carte_dist:"Distribution",carte_filter:"Filter",tab_usage:"AI Usage Switzerland",tab_meth:"Methodology",tab_diag:"📋 My Career Check",
+    tab_carte:"AI Map",carte_legend:"Exposure Scale",carte_top8:"Cantons ,  Top 8",carte_dist:"Distribution",carte_filter:"Filter",tab_usage:"AI Usage Switzerland",tab_meth:"Methodology",tab_diag:"My Career Check",
     lbl_domain:"Domain",lbl_expo:"Expo",all:"All",liste:"List",
     lgd_title:"Task Exposure to AI",
     lgd_note:"Score = task exposure · not = probability of job loss · area = ESPA 2024 workforce",
@@ -4141,11 +4407,11 @@ const T18N={
     btn_reinvention:"Reinvention Pathways →",fermer:"Close",srch_ph:"Search…",
     avg_short:"avg",
     score_avg_short:"avg score",
-    impact_label:"Impact",
+    impact_label:"AI impact",
     impact_all:"All",
-    impact_compression:"📉 Volume compression",
+    impact_compression:"Volume compression",
     impact_polarisation:"↔ Value polarisation",
-    impact_resistance:"🛡 Structural resistance",
+    impact_resistance:"Structural resistance",
     traj_up_label:"Rising demand",
     traj_up_tip:"AI generates a structural income effect that increases demand for this occupation.",
     traj_stable_label:"Stable demand",
@@ -4509,7 +4775,7 @@ const T18N={
     diag_gauge_2_4:"2 to 4 years",diag_gauge_8_12:"8 to 12 years",
     ten_lbl_short:"Tension",
     btn_back_domain:"← Back to domains",
-    tab_changelog:"🔄 Updates",
+    tab_changelog:"Updates",
     changelog_eyebrow:"Version history",
     changelog_title:"Dashboard Updates",
     changelog_sub:"Changes, new sources and improvements",
@@ -4519,7 +4785,7 @@ const T18N={
     footer_sources:"Sources: ILO WP140 · OIT/NASK 2025 · ESPA 2024 · OFS · ESS 2022 · NP 2010 · SECO 2024 · KPMG Swiss AI Survey 2024 · OFS ICT 2024 · BIS WP 1239 (2025)",
     footer_author:"transitions-ia.ch · v72 · September 2026 · <a href='https://naullynicolas.ch' target='_blank' style='color:inherit'>naullynicolas.ch</a>",
     srch_ph:"Search…",
-    tab_form:"📚 Training",
+    tab_form:"Training",
     form_eyebrow:"AI Training in Switzerland",
     form_title:"Available AI Training Programmes",
     form_sub:"Overview of offerings in French-speaking Switzerland ,  federal certificates, CAS/HES, microcredentials, MOOCs and continuing education. Prices verified on official websites · April 2026.",
@@ -4568,7 +4834,7 @@ const T18N={
     scl_3:"7–8 High",
     scl_4:"9–10 Very high",
     score_moyen:"avg score",
-    tab_diag:"📋 My Job Diagnostic",
+    tab_diag:"My Job Diagnostic",
     tab_disp:"Exposure → Employment",
     tab_matrix:"Task exposure",
     tab_meth:"Methodology",
@@ -9294,5 +9560,256 @@ var CARTE_STOPS = [
 
 </script>
 
+<script id="chPlusMenu">
+/* Menu « Plus » (Suisse) : même navigation que la France. Les boutons
+   d'onglet À propos et Formations restent dans la barre, masqués, pour
+   que les scripts existants (formations, pied de page) fonctionnent. */
+(function(){
+  var btn=document.getElementById('tab-plus-btn'),menu=document.getElementById('tab-plus-menu');
+  if(!btn||!menu)return;
+  var MORE={fr:'Plus',de:'Mehr',it:'Altro',en:'More'},NOTE={fr:'Sur quoi reposent ces pistes',de:'Worauf diese Wege beruhen',it:'Su cosa si basano queste piste',en:'What these paths are based on'};
+  function lang(){return (typeof CUR_LANG!=='undefined'&&MORE[CUR_LANG])?CUR_LANG:'fr';}
+  function labels(){var l=document.getElementById('tab-plus-lbl');if(l)l.textContent=MORE[lang()];var n=document.getElementById('reinv-note-sum');if(n)n.textContent=NOTE[lang()];}
+  labels();document.querySelectorAll('.lang-btn').forEach(function(b){b.addEventListener('click',function(){setTimeout(labels,0);});});
+  function closeMenu(){menu.hidden=true;btn.setAttribute('aria-expanded','false');}
+  btn.addEventListener('click',function(e){e.stopPropagation();var open=menu.hidden;menu.hidden=!open;btn.setAttribute('aria-expanded',String(open));});
+  document.addEventListener('click',function(e){if(!menu.hidden&&!menu.contains(e.target))closeMenu();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu();});
+  menu.querySelectorAll('.tab-plus-item').forEach(function(it){
+    it.addEventListener('click',function(){
+      var real=document.querySelector('nav.tabs .tab[data-tab="'+it.dataset.plus+'"]');
+      if(real)real.click();
+      closeMenu();
+      document.querySelectorAll('.tab-plus-item').forEach(function(x){x.classList.toggle('on',x===it);});
+    });
+  });
+  document.querySelectorAll('nav.tabs .tab[data-tab]').forEach(function(t){
+    t.addEventListener('click',function(){
+      document.querySelectorAll('nav.tabs .tab[data-tab]').forEach(function(x){x.setAttribute('aria-selected',String(x===t));});
+      if(!t.hidden)document.querySelectorAll('.tab-plus-item').forEach(function(x){x.classList.remove('on');});
+    });
+  });
+})();
+</script>
+<script id="cmTableauxJs">/* CMT:BEGIN */
+/* ====================================================================
+   CIEL & MARINE · treemap commun /ch/ et /fr/ · v1.0 · 9 décembre 2026
+   Source canonique : assets/ciel-marine-tableaux.js
+   Injecté tel quel en fin de <body> de ch/index.html et fr/index.html
+   par tools/inject_tableaux.py, entre marqueurs.
+
+   Remplace le dessin du treemap des deux pages par une seule fonction,
+   pour que les deux pays affichent exactement le même niveau de détail :
+     niveau 1 · domaines : nom, score moyen, nombre de métiers, « détail »
+     niveau 2 · métiers  : nom, score pondéré
+   Couleur : échelle orange d'exposition Ciel & Marine (--exp-1 à 5),
+   alignée sur les cinq classes de la légende (0-2, 3-4, 5-6, 7-8, 9-10).
+   Ne lit que les variables globales déjà présentes dans les deux pages
+   (fil, tmMode, tmDomain, sel, getWScore, tmDrillInto, showPopup, DN).
+   Aucune donnée n'est modifiée.
+   ==================================================================== */
+(function(){
+  "use strict";
+  if(typeof d3==="undefined"||typeof getWScore!=="function")return;
+
+  /* Couleur des tuiles de domaine : "exp" (score moyen, orange) ou
+     "domain" (couleurs historiques DC). Choix de charte, voir la PR. */
+  var DOMAIN_FILL="exp";
+
+  var EXP=["#FFF1DD","#FFD49A","#FFAE4D","#E67E00","#8F4A00"];
+  var INK_LIGHT=["#8C7A5B","#B26B00","#C25400","#A33F00","#7A2E00"]; /* texte sur fond clair */
+  var INK_DARK =["#C9B690","#FFC266","#FFAE4D","#FF8A3D","#FF6A2A"];  /* texte sur fond sombre */
+  var NAVY="#103454";
+
+  function step(s){s=+s||0;return s<2.5?0:s<4.5?1:s<6.5?2:s<8.5?3:4;}
+  function isDark(){return document.documentElement.getAttribute("data-theme")==="dark";}
+  function fill(s){return EXP[step(s)];}
+  function inkOn(s){return step(s)<4?"#1A1D21":"#FFFFFF";}
+
+  /* scCol sert au texte, aux pastilles et aux barres posés sur la surface :
+     on lui donne une rampe orange lisible (contraste 4.5:1 en clair). */
+  window.scCol=function(s){return (isDark()?INK_DARK:INK_LIGHT)[step(s)];};
+  window.scFill=fill;
+
+  var LANG={
+    fr:{jobs:"métiers",avg:"moy.",detail:"détail",back:"Tous les domaines"},
+    de:{jobs:"Berufe",avg:"Ø",detail:"Details",back:"Alle Bereiche"},
+    it:{jobs:"professioni",avg:"media",detail:"dettaglio",back:"Tutti i settori"},
+    en:{jobs:"occupations",avg:"avg.",detail:"detail",back:"All sectors"}
+  };
+  function L(k){var l=(typeof CUR_LANG!=="undefined"&&LANG[CUR_LANG])?CUR_LANG:"fr";return LANG[l][k];}
+  function domName(c){
+    if(typeof getDN==="function")return getDN(c);
+    return (typeof DN!=="undefined"&&DN[c])||c;
+  }
+
+  function wrapText(text,maxCh,maxLines){
+    var words=String(text).split(" "),lines=[],cur="";
+    words.forEach(function(w){
+      var t=cur?cur+" "+w:w;
+      if(t.length<=maxCh){cur=t;}
+      else{if(cur)lines.push(cur);cur=w.length>maxCh?w.substring(0,maxCh-1)+"…":w;}
+    });
+    if(cur)lines.push(cur);
+    if(lines.length>maxLines){lines=lines.slice(0,maxLines);var last=lines[maxLines-1];lines[maxLines-1]=(last.length>=maxCh?last.substring(0,maxCh-1):last)+"…";}
+    return lines;
+  }
+
+  function cmTreemap(){
+    var wrap=document.getElementById("cwrap"),svg=document.getElementById("ssvg");
+    if(!wrap||!svg)return;
+    svg.innerHTML="";
+    var data=(typeof fil!=="undefined"&&fil)||[];
+    if(!data.length){svg.setAttribute("viewBox","0 0 200 120");svg.style.height="120px";return;}
+
+    var W=Math.max(200,wrap.clientWidth||wrap.getBoundingClientRect().width||window.innerWidth||360);
+    var hc=wrap.clientHeight,hb=wrap.getBoundingClientRect().height,hv=window.innerHeight-wrap.getBoundingClientRect().top;
+    var H=Math.max(260,hc>60?hc:(hb>60?hb:(hv>60?hv:480)));
+    svg.setAttribute("viewBox","0 0 "+W+" "+H);
+    svg.setAttribute("preserveAspectRatio","none");
+    svg.setAttribute("width",W);svg.setAttribute("height",H);
+    svg.style.cssText="width:100%;height:100%;display:block;";
+    svg.setAttribute("role","img");
+
+    var g=d3.select(svg),n=0;
+    function clip(x,y,w,h){
+      var id="cmclip-"+(n++);
+      g.append("clipPath").attr("id",id).append("rect").attr("x",x+1).attr("y",y+1).attr("width",Math.max(0,w-2)).attr("height",Math.max(0,h-2));
+      return g.append("g").attr("clip-path","url(#"+id+")");
+    }
+    function hit(x,y,w,h,label,act){
+      g.append("rect").attr("x",x).attr("y",y).attr("width",w).attr("height",h).attr("rx",4)
+        .attr("fill","transparent").style("cursor","pointer")
+        .attr("tabindex",0).attr("role","button").attr("aria-label",label)
+        .on("mouseenter focus",function(){d3.select(this).attr("fill","rgba(16,52,84,0.12)");})
+        .on("mouseleave blur",function(){d3.select(this).attr("fill","transparent");})
+        .on("click",act)
+        .on("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();act(e);}});
+    }
+    function text(tg,x,y,str,size,weight,color,opacity){
+      tg.append("text").attr("x",x).attr("y",y).attr("text-anchor","middle").attr("dominant-baseline","middle")
+        .style("font-size",size+"px").style("font-weight",weight).attr("fill",color)
+        .attr("fill-opacity",opacity==null?1:opacity).attr("pointer-events","none").text(str);
+    }
+
+    if(typeof tmMode==="undefined"||tmMode==="domain"){
+      /* ── Niveau 1 · domaines ── */
+      var groups=d3.groups(data,function(j){return j.d;}).map(function(e){
+        var jobs=e[1];
+        return {code:e[0],jobs:jobs,count:jobs.length,
+          eff:jobs.reduce(function(s,j){return s+(j.eff||1000);},0),
+          avg:jobs.reduce(function(s,j){return s+getWScore(j);},0)/jobs.length};
+      });
+      var root=d3.hierarchy({children:groups}).sum(function(d){return d.eff||0;}).sort(function(a,b){return b.value-a.value;});
+      d3.treemap().size([W,H]).paddingOuter(3).paddingInner(3).round(true)(root);
+      svg.setAttribute("aria-label","Treemap des domaines, surface proportionnelle aux effectifs, couleur selon le score moyen d'exposition");
+
+      root.leaves().forEach(function(node){
+        var d=node.data,x=node.x0,y=node.y0,w=Math.max(0,node.x1-node.x0),h=Math.max(0,node.y1-node.y0);
+        if(w<6||h<6)return;
+        var bg,ink;
+        if(DOMAIN_FILL==="domain"&&typeof DC!=="undefined"){bg=DC[d.code]||"#647092";ink="#FFFFFF";}
+        else{bg=fill(d.avg);ink=inkOn(d.avg);}
+        g.append("rect").attr("x",x).attr("y",y).attr("width",w).attr("height",h).attr("rx",4).attr("fill",bg);
+        var name=domName(d.code),label=name+" · "+L("avg")+" "+d.avg.toFixed(1)+"/10 · "+d.count+" "+L("jobs");
+        if(w>=30&&h>=22){
+          var pad=8,avail=w-pad*2,fs=avail>150?14:avail>90?13:avail>55?12:11;
+          var maxCh=Math.max(3,Math.floor(avail/(fs*0.56))),lh=Math.round(fs*1.3);
+          var showAvg=h>52&&w>56,showCount=h>72&&w>56;
+          var extra=(showAvg?17:0)+(showCount?16:0);
+          var lines=wrapText(name,maxCh,3);
+          while(lines.length>1&&lines.length*lh+extra+pad*2>h)lines.pop();
+          if(showCount&&lines.length*lh+extra+pad*2>h){showCount=false;extra-=16;}
+          if(showAvg&&lines.length*lh+extra+pad*2>h){showAvg=false;extra-=17;}
+          var block=lines.length*lh+extra,y0=y+Math.max(pad+fs/2,Math.round((h-block)/2)+lh/2);
+          var tg=clip(x,y,w,h);
+          lines.forEach(function(line,i){text(tg,x+w/2,y0+i*lh,line,fs,700,ink);});
+          var yy=y0+lines.length*lh-lh/2+10;
+          if(showAvg){text(tg,x+w/2,yy,L("avg")+" "+d.avg.toFixed(1)+"/10",13,600,ink,.9);yy+=16;}
+          if(showCount){text(tg,x+w/2,yy,d.count+" "+L("jobs"),12.5,500,ink,.78);}
+          if(w>110&&h>96){
+            tg.append("text").attr("x",x+w-8).attr("y",y+h-8).attr("text-anchor","end")
+              .style("font-size","11px").style("font-weight","600").attr("fill",ink).attr("fill-opacity",.6)
+              .attr("pointer-events","none").text(L("detail")+" ›");
+          }
+        }
+        hit(x,y,w,h,label,function(){tmDrillInto(d.code);});
+      });
+    } else {
+      /* ── Niveau 2 · métiers du domaine ── */
+      var jobs=data.filter(function(j){return j.d===tmDomain;});
+      if(!jobs.length){if(typeof tmBack==="function")tmBack();return;}
+      var r2=d3.hierarchy({children:jobs}).sum(function(d){return d.eff||1000;}).sort(function(a,b){return b.value-a.value;});
+      d3.treemap().size([W,H]).paddingOuter(3).paddingInner(2).round(true)(r2);
+      svg.setAttribute("aria-label","Treemap des métiers du domaine "+domName(tmDomain)+", couleur selon le score pondéré");
+
+      r2.leaves().forEach(function(node){
+        var job=node.data,x=node.x0,y=node.y0,w=Math.max(0,node.x1-node.x0),h=Math.max(0,node.y1-node.y0);
+        if(w<4||h<4)return;
+        var ws=getWScore(job),selected=(typeof sel!=="undefined"&&job===sel);
+        var bg=selected?NAVY:fill(ws),ink=selected?"#FFFFFF":inkOn(ws);
+        g.append("rect").attr("x",x).attr("y",y).attr("width",w).attr("height",h).attr("rx",3).attr("fill",bg)
+          .attr("stroke",selected?"#43A5E4":"none").attr("stroke-width",selected?2:0);
+        if(w>=30&&h>=20){
+          var pad=6,avail=w-pad*2,fs=avail>160?14:avail>95?13:avail>55?12:11;
+          var maxCh=Math.max(3,Math.floor(avail/(fs*0.56))),lh=Math.round(fs*1.3);
+          var showScore=h>42&&w>40,extra=showScore?17:0;
+          var lines=wrapText(job.l,maxCh,3);
+          while(lines.length>1&&lines.length*lh+extra+pad*2>h)lines.pop();
+          if(showScore&&lines.length*lh+extra+pad*2>h){showScore=false;extra=0;}
+          var block=lines.length*lh+extra,y0=y+Math.max(pad+fs/2,Math.round((h-block)/2)+lh/2);
+          var tg=clip(x,y,w,h);
+          lines.forEach(function(line,i){text(tg,x+w/2,y0+i*lh,line,fs,fs>=13?700:600,ink);});
+          if(showScore)text(tg,x+w/2,y0+lines.length*lh-lh/2+10,ws.toFixed(1)+"/10",13,600,ink,.85);
+        }
+        hit(x,y,w,h,job.l+" · "+ws.toFixed(1)+"/10",function(e){showPopup(job,e);});
+      });
+    }
+  }
+
+
+  /* Même ligne de contexte dans la barre de retour des deux pays */
+  if(typeof tmDrillInto==="function"){
+    var _drill=tmDrillInto;
+    window.tmDrillInto=function(code){
+      _drill(code);
+      var jobs=((typeof fil!=="undefined"&&fil)||[]).filter(function(j){return j.d===code;});
+      var avg=jobs.length?jobs.reduce(function(s,j){return s+getWScore(j);},0)/jobs.length:0;
+      var st=document.getElementById("tm-domain-stats");
+      if(st)st.textContent=jobs.length+" "+L("jobs")+" · "+L("avg")+" "+avg.toFixed(1)+"/10";
+    };
+  }
+
+  /* Synthèse absente (valeur 0 dans les données) : on masque le bloc au
+     lieu d'afficher « 0 ». Les données ne sont pas modifiées. */
+  function hideZero(id){var el=document.getElementById(id);if(!el)return;var t=(el.textContent||"").trim();el.style.display=(t===""||t==="0")?"none":"";}
+  ["showPopup","openP"].forEach(function(fn){
+    if(typeof window[fn]!=="function")return;
+    var orig=window[fn];
+    window[fn]=function(){var r=orig.apply(this,arguments);hideZero("pop-summary");hideZero("psum");return r;};
+  });
+
+  window.cmTreemap=cmTreemap;
+  window.btreemap=function(){requestAnimationFrame(cmTreemap);};
+  /* Suisse : certains scripts appellent directement les deux anciens
+     dessinateurs (ouverture et fermeture du panneau) : ils passent aussi
+     par le treemap commun. */
+  if(typeof renderDomainMap==="function")window.renderDomainMap=function(){cmTreemap();};
+  if(typeof renderJobMap==="function")window.renderJobMap=function(){cmTreemap();};
+
+  /* Rangées de filtres : on part du début (libellé visible) */
+  setTimeout(function(){document.querySelectorAll(".tb-domain-row,.tb-impact-row,.tb-reg-row,#reg-bar,#rchips").forEach(function(r){r.scrollLeft=0;});},400);
+
+  /* Barre de retour : même libellé et même comportement dans les deux pays */
+  var bb=document.getElementById("tm-back-btn");
+  if(bb){bb.innerHTML='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span class="cm-back-lbl"></span>';
+    var setBack=function(){var s=bb.querySelector(".cm-back-lbl");if(s)s.textContent=L("back");};
+    setBack();document.querySelectorAll(".lang-btn").forEach(function(b){b.addEventListener("click",function(){setTimeout(setBack,0);});});
+  }
+
+  var tm=document.getElementById("tab-matrix");
+  if(tm&&tm.classList.contains("on"))window.btreemap();
+})();
+/* CMT:END */</script>
 </body>
 </html>
