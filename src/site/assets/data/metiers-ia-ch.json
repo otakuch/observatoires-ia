@@ -1,7 +1,7 @@
 {
   "$schema": "https://github.com/otakuch/observatoires-ia/blob/main/schemas/metiers-ia-ch.schema.json",
   "version": "0.3.0",
-  "compiled_at": "2026-04-26",
+  "compiled_at": "2026-12-05",
   "country": "CH",
   "nomenclature": "NP 2010 (OFS · 394 groupes de professions)",
   "scope": "Métiers suisses · exposition à l'IA · 2026",
@@ -252,7 +252,18 @@
           "ai_type": "unspecified"
         }
       ],
-      "_origin_set": "D"
+      "_origin_set": "D",
+      "wef_fojr_2027": {
+        "role_wef": "Mathematicians, actuaries and statisticians",
+        "net_growth_pct": 33,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Analyste risques",
@@ -402,7 +413,19 @@
           "ai_type": "unspecified"
         }
       ],
-      "_origin_set": "D"
+      "_origin_set": "D",
+      "wef_fojr_2027": {
+        "role_wef": "Sales, account, and relationship managers",
+        "net_growth_pct": 20,
+        "scope": "CH",
+        "global_net_growth_pct": 14,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie Suisse, p. 213",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "E-commerce manager",
@@ -1337,7 +1360,18 @@
           "ai_type": "unspecified"
         }
       ],
-      "_origin_set": "D"
+      "_origin_set": "D",
+      "wef_fojr_2027": {
+        "role_wef": "Nurses",
+        "net_growth_pct": 33,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Radiologue",
@@ -1758,7 +1792,19 @@
           "ai_type": "generative"
         }
       ],
-      "_origin_set": "D"
+      "_origin_set": "D",
+      "wef_fojr_2027": {
+        "role_wef": "Accounting, bookkeeping and payroll clerks",
+        "net_growth_pct": -15,
+        "scope": "CH",
+        "global_net_growth_pct": -21,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie Suisse, p. 213",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Juriste droit social",
@@ -3140,7 +3186,19 @@
           "ai_type": "generative"
         }
       ],
-      "_origin_set": "D"
+      "_origin_set": "D",
+      "wef_fojr_2027": {
+        "role_wef": "Administrative assistants",
+        "net_growth_pct": -21,
+        "scope": "CH",
+        "global_net_growth_pct": -22,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie Suisse, p. 213",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Employé·e de commerce CFC · assistant·e administratif·ve",
@@ -3190,7 +3248,19 @@
           "ai_type": "generative"
         }
       ],
-      "_origin_set": "D"
+      "_origin_set": "D",
+      "wef_fojr_2027": {
+        "role_wef": "Administrative assistants",
+        "net_growth_pct": -21,
+        "scope": "CH",
+        "global_net_growth_pct": -22,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie Suisse, p. 213",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Secrétaire médical·e · assistant·e médical·e CFC",
@@ -4235,7 +4305,18 @@
         }
       ],
       "sources": [],
-      "_origin_set": "D"
+      "_origin_set": "D",
+      "wef_fojr_2027": {
+        "role_wef": "Data analysts and scientists",
+        "net_growth_pct": 25,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Designer d'interaction · UX specialist",
@@ -8914,7 +8995,19 @@
           "ai_type": "generative"
         }
       ],
-      "_origin_set": "D_EXT2"
+      "_origin_set": "D_EXT2",
+      "wef_fojr_2027": {
+        "role_wef": "Accountants and auditors",
+        "net_growth_pct": -15,
+        "scope": "CH",
+        "global_net_growth_pct": -10,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie Suisse, p. 213",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Responsable supply chain",
@@ -10028,7 +10121,19 @@
           "ai_type": "generative"
         }
       ],
-      "_origin_set": "D_EXT2"
+      "_origin_set": "D_EXT2",
+      "wef_fojr_2027": {
+        "role_wef": "Accountants and auditors",
+        "net_growth_pct": -15,
+        "scope": "CH",
+        "global_net_growth_pct": -10,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie Suisse, p. 213",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Consultant RH",
@@ -10678,7 +10783,18 @@
           "ai_type": "unspecified"
         }
       ],
-      "_origin_set": "D_EXT2"
+      "_origin_set": "D_EXT2",
+      "wef_fojr_2027": {
+        "role_wef": "Security management specialists",
+        "net_growth_pct": 44,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Data engineer",
@@ -10728,7 +10844,18 @@
           "ai_type": "unspecified"
         }
       ],
-      "_origin_set": "D_EXT2"
+      "_origin_set": "D_EXT2",
+      "wef_fojr_2027": {
+        "role_wef": "Big data specialists",
+        "net_growth_pct": 31,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Product manager tech",
@@ -10828,7 +10955,18 @@
           "ai_type": "unspecified"
         }
       ],
-      "_origin_set": "D_EXT2"
+      "_origin_set": "D_EXT2",
+      "wef_fojr_2027": {
+        "role_wef": "Information security analysts",
+        "net_growth_pct": 34,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Consultant en transformation digitale",
@@ -10878,7 +11016,19 @@
           "ai_type": "generative"
         }
       ],
-      "_origin_set": "D_EXT2"
+      "_origin_set": "D_EXT2",
+      "wef_fojr_2027": {
+        "role_wef": "Digital transformation specialists",
+        "net_growth_pct": 32,
+        "scope": "CH",
+        "global_net_growth_pct": 25,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie Suisse, p. 213",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Technicien agricole",
@@ -11928,7 +12078,18 @@
           "ai_type": "unspecified"
         }
       ],
-      "_origin_set": "D_EXT2"
+      "_origin_set": "D_EXT2",
+      "wef_fojr_2027": {
+        "role_wef": "Mathematicians, actuaries and statisticians",
+        "net_growth_pct": 33,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Directeur commercial",
@@ -11978,7 +12139,19 @@
           "ai_type": "unspecified"
         }
       ],
-      "_origin_set": "D_EXT2"
+      "_origin_set": "D_EXT2",
+      "wef_fojr_2027": {
+        "role_wef": "Sales, account, and relationship managers",
+        "net_growth_pct": 20,
+        "scope": "CH",
+        "global_net_growth_pct": 14,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie Suisse, p. 213",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Responsable logistique retail",
@@ -12278,7 +12451,19 @@
           "ai_type": "unspecified"
         }
       ],
-      "_origin_set": "D_EXT2"
+      "_origin_set": "D_EXT2",
+      "wef_fojr_2027": {
+        "role_wef": "Sales, account, and relationship managers",
+        "net_growth_pct": 20,
+        "scope": "CH",
+        "global_net_growth_pct": 14,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie Suisse, p. 213",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Chargé clientèle B2B",
@@ -14728,7 +14913,18 @@
           "ai_type": "unspecified"
         }
       ],
-      "_origin_set": "D_EXT2"
+      "_origin_set": "D_EXT2",
+      "wef_fojr_2027": {
+        "role_wef": "Managing directors and chief executives",
+        "net_growth_pct": 3,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · valeur mondiale reportée sur la fiche économie France, p. 145",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Directeur administratif financier",
@@ -15578,7 +15774,19 @@
           "ai_type": "unspecified"
         }
       ],
-      "_origin_set": "D_EXT2"
+      "_origin_set": "D_EXT2",
+      "wef_fojr_2027": {
+        "role_wef": "AI and machine learning specialists",
+        "net_growth_pct": 19,
+        "scope": "CH",
+        "global_net_growth_pct": 38,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie Suisse, p. 213",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Auditeur RSE",
@@ -16028,7 +16236,18 @@
           "ai_type": "unspecified"
         }
       ],
-      "_origin_set": "D_EXT2"
+      "_origin_set": "D_EXT2",
+      "wef_fojr_2027": {
+        "role_wef": "Data analysts and scientists",
+        "net_growth_pct": 25,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Testeur QA",
@@ -16078,7 +16297,18 @@
           "ai_type": "unspecified"
         }
       ],
-      "_origin_set": "D_EXT2"
+      "_origin_set": "D_EXT2",
+      "wef_fojr_2027": {
+        "role_wef": "Software testers",
+        "net_growth_pct": -16,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Chef de projet informatique",

@@ -1,7 +1,7 @@
 {
   "$schema": "https://github.com/otakuch/observatoires-ia/blob/main/schemas/metiers-ia-fr.schema.json",
   "version": "0.3.0",
-  "compiled_at": "2026-04-26",
+  "compiled_at": "2026-12-05",
   "country": "FR",
   "nomenclature": "ROME 4.0 (France Travail)",
   "scope": "Métiers français · exposition à l'IA · 2026",
@@ -275,7 +275,18 @@
           "citation": "NBER · modélisation ML & assurance",
           "ai_type": "unspecified"
         }
-      ]
+      ],
+      "wef_fojr_2027": {
+        "role_wef": "Mathematicians, actuaries and statisticians",
+        "net_growth_pct": 33,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Analyste risques",
@@ -455,7 +466,19 @@
           "citation": "Autor et al. · tâches vs emplois",
           "ai_type": "automation_broad"
         }
-      ]
+      ],
+      "wef_fojr_2027": {
+        "role_wef": "Sales, account, and relationship managers",
+        "net_growth_pct": 13,
+        "scope": "FR",
+        "global_net_growth_pct": 14,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie France, p. 145",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Gestionnaire de copropriété (syndic)",
@@ -2187,7 +2210,18 @@
           "citation": "The Lancet · nursing & AI",
           "ai_type": "unspecified"
         }
-      ]
+      ],
+      "wef_fojr_2027": {
+        "role_wef": "Nurses",
+        "net_growth_pct": 33,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Radiologue",
@@ -3116,7 +3150,18 @@
           "citation": "Noy & Zhang · analytical tasks",
           "ai_type": "generative"
         }
-      ]
+      ],
+      "wef_fojr_2027": {
+        "role_wef": "Data analysts and scientists",
+        "net_growth_pct": 25,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Comptable",
@@ -3228,7 +3273,19 @@
           "citation": "Eloundou · financial tasks LLMs",
           "ai_type": "generative"
         }
-      ]
+      ],
+      "wef_fojr_2027": {
+        "role_wef": "Accounting, bookkeeping and payroll clerks",
+        "net_growth_pct": -14,
+        "scope": "FR",
+        "global_net_growth_pct": -21,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie France, p. 145",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Juriste droit social",
@@ -6183,7 +6240,19 @@
           "citation": "Eloundou et al. · payroll processing LLM exposure",
           "ai_type": "generative"
         }
-      ]
+      ],
+      "wef_fojr_2027": {
+        "role_wef": "Accounting, bookkeeping and payroll clerks",
+        "net_growth_pct": -14,
+        "scope": "FR",
+        "global_net_growth_pct": -21,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie France, p. 145",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Directeur artistique (DA) / créatif",
@@ -7817,7 +7886,19 @@
           "citation": "Autor et al. · management & non-routine tasks",
           "ai_type": "automation_broad"
         }
-      ]
+      ],
+      "wef_fojr_2027": {
+        "role_wef": "Sales, account, and relationship managers",
+        "net_growth_pct": 13,
+        "scope": "FR",
+        "global_net_growth_pct": 14,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie France, p. 145",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Chef de rayon / responsable d'univers GMS",
@@ -8015,7 +8096,18 @@
           "citation": "Brynjolfsson, Chandar & Chen · Stanford/NBER nov. 2025 · −16% emploi 22-25 ans",
           "ai_type": "generative"
         }
-      ]
+      ],
+      "wef_fojr_2027": {
+        "role_wef": "Telemarketers",
+        "net_growth_pct": -14,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Merchandiseur / animateur des ventes",
@@ -8264,7 +8356,18 @@
           "citation": "INSEE NDC mars 2026 · −7.4% emploi IT 15-29 ans T4 2025",
           "ai_type": "unspecified"
         }
-      ]
+      ],
+      "wef_fojr_2027": {
+        "role_wef": "Web developers",
+        "net_growth_pct": -22,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Brand manager / responsable marketing produit",
@@ -10264,7 +10367,19 @@
           "citation": "Autor · direction opérationnelle & leadership",
           "ai_type": "automation_broad"
         }
-      ]
+      ],
+      "wef_fojr_2027": {
+        "role_wef": "General and operations managers",
+        "net_growth_pct": 3,
+        "scope": "FR",
+        "global_net_growth_pct": 3,
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C3",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · fiche économie France, p. 145",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Responsable innovation / intrapreneuriat",
@@ -11397,7 +11512,18 @@
           "citation": "Eloundou et al. · cybersecurity analysis & threat intelligence",
           "ai_type": "generative"
         }
-      ]
+      ],
+      "wef_fojr_2027": {
+        "role_wef": "Information security analysts",
+        "net_growth_pct": 34,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Administrateur systèmes & réseaux",
@@ -11541,7 +11667,18 @@
           "citation": "ILO WP140 · ISCO 2514 Applications Programmers · Gradient 3 (mean 0.57)",
           "ai_type": "automation_broad"
         }
-      ]
+      ],
+      "wef_fojr_2027": {
+        "role_wef": "Big data specialists",
+        "net_growth_pct": 31,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     },
     {
       "label": "Consultant ERP / intégrateur SAP",
@@ -11823,7 +11960,18 @@
           "citation": "ANSSI · panorama menaces 2024 · pénurie RSSI France",
           "ai_type": "unspecified"
         }
-      ]
+      ],
+      "wef_fojr_2027": {
+        "role_wef": "Security management specialists",
+        "net_growth_pct": 44,
+        "scope": "GLOBAL",
+        "horizon": "2027-2032",
+        "tier": 2,
+        "confidence": "C2",
+        "citation": "WEF · Future of Jobs Report 2027 · Insight Report · décembre 2026 · chapitre 2.1 et figure 2.1, p. 22-23 (valeur mondiale)",
+        "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "nature": "anticipation déclarée par les employeurs (croissance nette des effectifs en % du rôle), pas un score d'exposition"
+      }
     }
   ]
 }

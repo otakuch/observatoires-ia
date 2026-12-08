@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-01",
+    "source": "World Economic Forum · Future of Jobs Report 2027 · Insight Report · fiche économie Suisse",
+    "country": "CH",
+    "title": {
+      "fr": "WEF Future of Jobs 2027 · Suisse · 16 % des rôles en changement structurel d'ici 2032 contre 23 % dans le monde · 76 % des employeurs jugent les contraintes de capital humain fortes · spécialistes de la transformation digitale +32 %, assistants administratifs −21 %",
+      "en": "WEF Future of Jobs 2027 · Switzerland · 16% of roles set to shift structurally by 2032 against 23% globally · 76% of employers rate human-capital constraints as high · digital transformation specialists +32%, administrative assistants −21%"
+    },
+    "excerpt": {
+      "fr": "Le Forum économique mondial publie en décembre 2026 la cinquième édition de son rapport, fondée sur la Future of Jobs Survey menée de mai à septembre 2026 auprès de 1 568 entreprises de 500 salariés et plus, représentant 24 millions de salariés dans 55 économies, horizon 2027-2032. La fiche Suisse donne un churn de 16 % des rôles d'ici 2032, nettement sous la moyenne mondiale de 23 %, et 39 % des compétences clés perturbées (monde 40 %). Seuls 42 % des employeurs anticipent une hausse de leurs effectifs (monde 49 %), mais 76 % jugent les contraintes de capital humain fortes ou très fortes (monde 71 %). L'IA générative et agentique est la première tendance de transformation, citée par 64 % des employeurs, avec un solde net positif de +92 (monde +86). Les technologies de santé sont citées par 26 % des employeurs, deux fois la moyenne mondiale de 12 %. L'AI literacy est la compétence clé n°1 aujourd'hui, citée par 65 % des employeurs contre 53 % dans le monde. Rôles clés, croissance nette 2027-2032 : spécialistes de la transformation digitale +32 % (monde +25 %), responsables commerciaux et grands comptes +20 % (+14 %), spécialistes IA et machine learning +19 % (+38 %), comptables et auditeurs −15 % (−10 %), employés de comptabilité et de paie −15 % (−21 %), assistants administratifs −21 % (−22 %). Les employeurs opérant en Suisse sont ceux qui citent le plus souvent une réforme des lois sur l'immigration comme levier de disponibilité des talents. Première stratégie pour tirer de la productivité de l'IA : automatiser les tâches existantes. Réserves : anticipations déclarées par de grands employeurs, pas des mesures d'emploi observées ; le nombre de répondants suisses n'est pas publié, le seuil minimal étant de 20 réponses par économie ; aucun score d'exposition par métier n'est fourni.",
+      "en": "The World Economic Forum released the fifth edition of its report in December 2026, based on the Future of Jobs Survey run from May to September 2026 among 1,568 companies with 500 or more employees, covering 24 million workers in 55 economies, with a 2027-2032 horizon. The Switzerland profile shows a churn of 16% of roles by 2032, well below the 23% global average, and 39% of core skills disrupted (global 40%). Only 42% of employers expect their workforce to grow (global 49%), yet 76% rate human-capital constraints as high or very high (global 71%). Generative and agentic AI is the leading transformation trend, cited by 64% of employers, with a net positive balance of +92 (global +86). Health technologies are cited by 26% of employers, twice the 12% global average. AI literacy is the top core skill today, cited by 65% of employers against 53% globally. Key roles, net growth 2027-2032: digital transformation specialists +32% (global +25%), sales, account and relationship managers +20% (+14%), AI and machine learning specialists +19% (+38%), accountants and auditors −15% (−10%), accounting, bookkeeping and payroll clerks −15% (−21%), administrative assistants −21% (−22%). Employers operating in Switzerland most frequently cite immigration law reform as a lever for talent availability. Leading strategy to turn AI into productivity: automating existing tasks. Caveats: stated expectations of large employers, not observed employment data; the number of Swiss respondents is not published, the minimum being 20 responses per economy; no per-occupation exposure score is provided."
+    },
+    "summary": {
+      "fr": "La Suisse change moins vite que le monde (churn 16 % contre 23 %) mais manque davantage de talents (76 % contre 71 %) · la transformation digitale et la vente gagnent, les fonctions administratives et comptables reculent · T2, C3 : enquête employeurs, échantillon national non publié.",
+      "en": "Switzerland changes more slowly than the world (16% churn against 23%) but is shorter on talent (76% against 71%) · digital transformation and sales grow, administrative and accounting roles decline · T2, C3: employer survey, national sample size not published."
+    },
+    "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+    "ai_type": "generative_and_agentic",
+    "tier": 2,
+    "tags": [
+      "WEF",
+      "Future of Jobs",
+      "enquête employeurs",
+      "Suisse",
+      "compétences"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "source": "World Economic Forum · Future of Jobs Report 2027 · Insight Report · fiche économie France",
+    "country": "FR",
+    "title": {
+      "fr": "WEF Future of Jobs 2027 · France · 59 % des employeurs anticipent une hausse des effectifs contre 49 % dans le monde · 20 % des rôles en changement structurel d'ici 2032 · spécialistes IA +22 %, assistants administratifs −22 %",
+      "en": "WEF Future of Jobs 2027 · France · 59% of employers expect workforce growth against 49% globally · 20% of roles set to shift structurally by 2032 · AI specialists +22%, administrative assistants −22%"
+    },
+    "excerpt": {
+      "fr": "Le Forum économique mondial publie en décembre 2026 la cinquième édition de son rapport, fondée sur la Future of Jobs Survey menée de mai à septembre 2026 auprès de 1 568 entreprises de 500 salariés et plus, représentant 24 millions de salariés dans 55 économies, horizon 2027-2032. La fiche France donne un churn de 20 % des rôles d'ici 2032 (monde 23 %) et 40 % des compétences clés perturbées, au niveau mondial. 59 % des employeurs anticipent une hausse de leurs effectifs, dix points au-dessus de la moyenne mondiale de 49 %, et 68 % jugent les contraintes de capital humain fortes ou très fortes (monde 71 %). L'IA générative et agentique est la première tendance de transformation, citée par 68 % des employeurs, devant la cybersécurité et les tensions géopolitiques, chacune à 41 %. L'AI literacy est la compétence clé n°1 aujourd'hui. Rôles clés, croissance nette 2027-2032 : spécialistes IA et machine learning +22 % (monde +38 %), responsables commerciaux et grands comptes +13 % (+14 %), dirigeants +7 % (+3 %), directeurs généraux et des opérations +3 % (+3 %), employés de comptabilité et de paie −14 % (−21 %), assistants administratifs −22 % (−22 %). Première stratégie pour tirer de la productivité de l'IA : développer les compétences pour l'appliquer au quotidien, choisie par 46 % des employeurs, devant l'amélioration de la qualité des produits à 33 %. La France figure parmi les économies où les employeurs sont environ 50 points plus nombreux que les salariés à anticiper des gains de productivité liés à l'IA (données ADP). Les taux d'embauche y reculent depuis 2022, comme dans les sept économies suivies par LinkedIn. Réserves : anticipations déclarées par de grands employeurs, pas des mesures d'emploi observées ; le nombre de répondants français n'est pas publié, le seuil minimal étant de 20 réponses par économie ; aucun score d'exposition par métier n'est fourni.",
+      "en": "The World Economic Forum released the fifth edition of its report in December 2026, based on the Future of Jobs Survey run from May to September 2026 among 1,568 companies with 500 or more employees, covering 24 million workers in 55 economies, with a 2027-2032 horizon. The France profile shows a churn of 20% of roles by 2032 (global 23%) and 40% of core skills disrupted, in line with the global figure. 59% of employers expect their workforce to grow, ten points above the 49% global average, and 68% rate human-capital constraints as high or very high (global 71%). Generative and agentic AI is the leading transformation trend, cited by 68% of employers, ahead of cybersecurity and geopolitical tensions at 41% each. AI literacy is the top core skill today. Key roles, net growth 2027-2032: AI and machine learning specialists +22% (global +38%), sales, account and relationship managers +13% (+14%), managing directors and chief executives +7% (+3%), general and operations managers +3% (+3%), accounting, bookkeeping and payroll clerks −14% (−21%), administrative assistants −22% (−22%). Leading strategy to turn AI into productivity: building workforce skills to apply AI in daily work, chosen by 46% of employers, ahead of product quality improvement at 33%. France is among the economies where employers are around 50 points more likely than employees to expect AI productivity gains (ADP data). Hiring rates have been falling since 2022, as in the seven economies tracked by LinkedIn. Caveats: stated expectations of large employers, not observed employment data; the number of French respondents is not published, the minimum being 20 responses per economy; no per-occupation exposure score is provided."
+    },
+    "summary": {
+      "fr": "Les employeurs en France sont plus optimistes sur les effectifs que la moyenne mondiale (59 % contre 49 %) et misent d'abord sur la montée en compétences IA (46 %) · les fonctions administratives et de paie reculent · T2, C3 : enquête employeurs, échantillon national non publié.",
+      "en": "Employers in France are more upbeat on headcount than the global average (59% against 49%) and bet first on AI upskilling (46%) · administrative and payroll roles decline · T2, C3: employer survey, national sample size not published."
+    },
+    "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+    "ai_type": "generative_and_agentic",
+    "tier": 2,
+    "tags": [
+      "WEF",
+      "Future of Jobs",
+      "enquête employeurs",
+      "France",
+      "compétences"
+    ]
+  },
+  {
     "date": "2026-10-01",
     "source": "LIFT · HEC Paris · Policy Paper 2026-02 · Bergeaud, Bertheau, Bunel, Degos & Palladino",
     "country": "FR",
