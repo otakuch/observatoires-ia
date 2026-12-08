@@ -1493,7 +1493,8 @@ nav.tabs .tab-diag.on{ color:var(--signal) !important; }
 .tb{ background:var(--surface) !important; border-bottom:1px solid var(--rule) !important; padding:0 !important; }
 .tb-top-row{ display:flex !important; align-items:center; gap:10px !important; padding:10px 20px 6px !important; flex-wrap:wrap; }
 .tb-domain-row,.tb-impact-row,.tb-reg-row,#reg-bar{ display:flex !important; align-items:center; gap:6px !important;
-  padding:6px 20px !important; border:0 !important; background:transparent !important; overflow-x:auto; scrollbar-width:thin; flex-wrap:nowrap !important; }
+  padding:6px 20px !important; border:0 !important; background:transparent !important; overflow-x:auto; scrollbar-width:thin; flex-wrap:nowrap !important; scroll-snap-type:none !important; }
+.tb-domain-row > *,.tb-impact-row > *,.tb-reg-row *,#reg-bar *{ scroll-snap-align:none !important; }
 .tb-reg-row,#reg-bar{ padding-bottom:10px !important; }
 .tb .tbl,.tb-impact-row > span:first-child,.tb-reg-row .tbl{ font-size:12px !important; font-weight:600 !important; color:var(--muted) !important;
   text-transform:none !important; letter-spacing:0 !important; white-space:nowrap; margin-right:4px; }
