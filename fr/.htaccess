@@ -1,0 +1,31 @@
+## /fr/.htaccess — observatoire.naullynicolas.ch/fr
+## SPA fallback : toute URL sous /fr → index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /fr/
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /fr/index.html [L]
+</IfModule>
+
+# Cache court sur index.html (contenu mis à jour régulièrement)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  <Files "index.html">
+    ExpiresDefault "access plus 2 hours"
+  </Files>
+</IfModule>
+
+<IfModule mod_headers.c>
+  <Files "index.html">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </Files>
+</IfModule>
+
+# ── data/ JSON files ───────────────────────────────────────────────
+<FilesMatch "\.json$">
+  Header set Content-Type "application/json; charset=utf-8"
+  Header set Access-Control-Allow-Origin "*"
+  Header set Cache-Control "public, max-age=3600"
+</FilesMatch>
