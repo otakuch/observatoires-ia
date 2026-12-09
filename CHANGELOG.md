@@ -21,6 +21,10 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   fond blanc, texte sombre, navigation et contrôles masqués, seuls les
   repères de couleur utiles imprimés, sauts de page propres (A4)
 - Bouton « Imprimer / PDF » sur la fiche trajectoire et les trois exemples
+- Fiche trajectoire : bouton « Partager en image » qui génère dans le
+  navigateur une carte PNG 1200 × 1500 (métier, exposition, tendance, IA la
+  plus en concurrence, 3 pistes, lien vers l'outil), à télécharger ou
+  partager (partage natif sur mobile), avec copie du lien de la fiche
 
 ## [Unreleased] · treemap dashboards `/ch/` and `/fr/`
 
