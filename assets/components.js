@@ -31,6 +31,7 @@ const I18N = {
     "nav.france": "France",
     "nav.pays": "Pays",
     "nav.comparer": "Comparatifs",
+    "nav.trajectoires": "Trajectoires",
     "nav.europe": "Europe",
     "nav.memos": "Le Dispatch·iA",
     "nav.veille": "Veille",
@@ -71,6 +72,7 @@ const I18N = {
     "nav.france": "France",
     "nav.pays": "Countries",
     "nav.comparer": "Comparatives",
+    "nav.trajectoires": "Trajectories",
     "nav.europe": "Europe",
     "nav.memos": "The Dispatch·iA",
     "nav.veille": "Field Report",
@@ -202,6 +204,7 @@ function renderNav(currentPage) {
           </div>
         </div>
         ${link("observatoires/comparer.html", "comparer", "comparer")}
+        ${link("trajectoires/index.html", "trajectoires", "trajectoires")}
         ${link("briefings.html", "memos", "briefings")}
         ${link("veille.html", "veille", "veille")}
         ${link("donnees.html", "data", "donnees")}
@@ -232,6 +235,7 @@ function renderNav(currentPage) {
         <a href="${root}observatoires/europe.html" class="mobile-sub" data-i18n="nav.europe">${t("nav.europe")}</a>
       </div>
       <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>
+      <a href="${root}trajectoires/index.html" data-i18n="nav.trajectoires">${t("nav.trajectoires")}</a>
       <a href="${root}briefings.html" data-i18n="nav.memos">${t("nav.memos")}</a>
       <a href="${root}veille.html" data-i18n="nav.veille">${t("nav.veille")}</a>
       <a href="${root}donnees.html" data-i18n="nav.data">${t("nav.data")}</a>
@@ -259,6 +263,7 @@ function renderFooter() {
         <a href="${root}observatoires/france.html" data-i18n="nav.france">${t("nav.france")}</a>
         <a href="${root}observatoires/europe.html" data-i18n="nav.europe">${t("nav.europe")}</a>
         <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>
+        <a href="${root}trajectoires/index.html" data-i18n="nav.trajectoires">${t("nav.trajectoires")}</a>
         <a href="${root}briefings.html" data-i18n="nav.memos">${t("nav.memos")}</a>
       </div>
       <div class="foot-col foot-col-links">
@@ -274,7 +279,7 @@ function renderFooter() {
           <strong>18 octobre 2026</strong>
         </div>
         <div class="foot-license mono" data-i18n="foot.license">${t("foot.license")}</div>
-        <div class="foot-version mono">v0.6.2 · build 2026.12.03</div>
+        <div class="foot-version mono">v0.6.3 · build 2026.12.07</div>
       </div>
     </div>
     <div class="foot-bottom">

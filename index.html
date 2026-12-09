@@ -327,11 +327,11 @@ a { color: inherit; text-decoration: none; }
 .logo .dot { color: var(--muted); margin: 0 0.15em; }
 
 .nav-links {
-  display: flex; gap: 22px; align-items: center;
+  display: flex; gap: 18px; align-items: center;
   font-size: 13.5px; font-weight: 500;
 }
 .nav-links a {
-  color: var(--ink-2); position: relative; padding: 4px 0;
+  color: var(--ink-2); position: relative; padding: 4px 0; white-space: nowrap;
   transition: color 0.2s;
 }
 .nav-links a:hover, .nav-links a.current { color: var(--signal); }
@@ -2564,8 +2564,8 @@ html, body { overflow-x: hidden; max-width: 100vw; }
   .brief-disclosure-body { font-size: 12px; }
 }
 
-/* Nav avec 10 items : passer en mobile menu plus tôt */
-@media (max-width: 1100px) {
+/* Nav avec 11 items : passer en mobile menu plus tôt */
+@media (max-width: 1240px) {
   .nav-links { display: none; }
   .menu-btn { display: flex; }
 }
@@ -6425,6 +6425,19 @@ p,li,dd,dt,blockquote,figcaption,h1,h2,h3,h4,h5,h6,
   </div>
 </section>
 
+<!-- TRAJECTOIRES·IA -->
+<section class="frame-section" id="trajectoires">
+  <div class="frame-head">
+    <div class="frame-eyebrow mono" data-i18n="home.traj.eyebrow"></div>
+    <h2 class="frame-title" data-i18n="home.traj.title" data-i18n-html="true"></h2>
+    <p class="frame-lede" data-i18n="home.traj.lede"></p>
+  </div>
+  <div class="cta-row">
+    <a href="trajectoires/situer.html" class="btn btn-primary"><span data-i18n="home.traj.cta"></span><span class="arrow">→</span></a>
+    <a href="trajectoires/index.html" class="btn btn-secondary"><span data-i18n="home.traj.more"></span><span class="arrow">→</span></a>
+  </div>
+</section>
+
 <!-- MANIFESTO -->
 <section class="manifesto">
   <div class="manifesto-tag mono" data-i18n="home.manifesto.tag"></div>
@@ -6641,6 +6654,7 @@ const I18N = {
     "nav.france": "France",
     "nav.pays": "Pays",
     "nav.comparer": "Comparatifs",
+    "nav.trajectoires": "Trajectoires",
     "nav.europe": "Europe",
     "nav.memos": "Le Dispatch·iA",
     "nav.veille": "Veille",
@@ -6681,6 +6695,7 @@ const I18N = {
     "nav.france": "France",
     "nav.pays": "Countries",
     "nav.comparer": "Comparatives",
+    "nav.trajectoires": "Trajectories",
     "nav.europe": "Europe",
     "nav.memos": "The Dispatch·iA",
     "nav.veille": "Field Report",
@@ -6834,6 +6849,7 @@ function renderNav(currentPage) {
           </div>
         </div>
         ${link("observatoires/comparer.html", "comparer", "comparer")}
+        ${link("trajectoires/index.html", "trajectoires", "trajectoires")}
         ${link("briefings.html", "memos", "briefings")}
         ${link("veille.html", "veille", "veille")}
         ${link("donnees.html", "data", "donnees")}
@@ -6865,6 +6881,7 @@ function renderNav(currentPage) {
         <a href="${root}observatoires/europe.html" class="mobile-sub" data-i18n="nav.europe">${t("nav.europe")}</a>
       </div>
       <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>
+      <a href="${root}trajectoires/index.html" data-i18n="nav.trajectoires">${t("nav.trajectoires")}</a>
       <a href="${root}briefings.html" data-i18n="nav.memos">${t("nav.memos")}</a>
       <a href="${root}veille.html" data-i18n="nav.veille">${t("nav.veille")}</a>
       <a href="${root}donnees.html" data-i18n="nav.data">${t("nav.data")}</a>
@@ -6892,6 +6909,7 @@ function renderFooter() {
         <a href="${root}observatoires/france.html" data-i18n="nav.france">${t("nav.france")}</a>
         <a href="${root}observatoires/europe.html" data-i18n="nav.europe">${t("nav.europe")}</a>
         <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>
+        <a href="${root}trajectoires/index.html" data-i18n="nav.trajectoires">${t("nav.trajectoires")}</a>
         <a href="${root}briefings.html" data-i18n="nav.memos">${t("nav.memos")}</a>
       </div>
       <div class="foot-col foot-col-links">
@@ -6907,7 +6925,7 @@ function renderFooter() {
           <strong>18 octobre 2026</strong>
         </div>
         <div class="foot-license mono" data-i18n="foot.license">${t("foot.license")}</div>
-        <div class="foot-version mono">v0.6.2 · build 2026.12.03</div>
+        <div class="foot-version mono">v0.6.3 · build 2026.12.07</div>
       </div>
     </div>
     <div class="foot-bottom">
@@ -7240,6 +7258,11 @@ window.setupBriefActions = setupBriefActions;
 window.PAGE_I18N = {
   fr: {
     "home.cta.cmp": "Comparer",
+    "home.traj.eyebrow": "Nouveau · Trajectoires·ia · gratuit",
+    "home.traj.title": "Votre métier face à l'IA. <em>Et surtout, la suite.</em>",
+    "home.traj.lede": "Pour chacun des 524 métiers suivis en Suisse et en France : ce que disent les études, les IA qui entrent en concurrence avec le métier, les frictions qui freinent leur diffusion et trois pistes de réinvention, avec un plan adapté à votre expérience.",
+    "home.traj.cta": "Situer mon métier",
+    "home.traj.more": "Découvrir l'outil",
     "home.cta.eu": "Europe",
     "home.close.eyebrow": "Pour votre organisation",
     "home.close.title": "Mettre ces données au service de vos décisions.",
@@ -7355,6 +7378,11 @@ window.PAGE_I18N = {
   },
   en: {
     "home.cta.cmp": "Compare",
+    "home.traj.eyebrow": "New · Trajectoires·ia · free",
+    "home.traj.title": "Your job and AI. <em>And above all, what comes next.</em>",
+    "home.traj.lede": "For each of the 524 occupations tracked in Switzerland and France: what the studies say, which kinds of AI compete with the job, the frictions slowing their spread, and three reinvention paths with a plan suited to your experience. The tool itself is in French.",
+    "home.traj.cta": "Find my job",
+    "home.traj.more": "About the tool",
     "home.cta.eu": "Europe",
     "home.close.eyebrow": "For your organization",
     "home.close.title": "Put this data to work for your decisions.",

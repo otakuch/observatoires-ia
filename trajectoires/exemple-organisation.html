@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exemple · interface Organisation · Trajectoires·ia</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+.obs-bar{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:10px 48px;background:#050F1A;border-bottom:1px solid #1C3F60;font:14px Figtree,Arial,sans-serif}
+.obs-bar a{color:#B7C6D6;text-decoration:none}.obs-bar a:hover{color:#FFFFFF}
+.obs-logo{font-weight:700;color:#FFFFFF !important;font-size:15px}
+.obs-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+@media (max-width:720px){.obs-bar{padding:10px 16px}.obs-links{font-size:13px}}
+
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+body{margin:0;background:#081726;color:#B7C6D6;font-family:Figtree,'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:23px}
+a{color:#6EB7E5}a:hover{color:#B7DDF5}
+:focus-visible{outline:2px solid #6EB7E5;outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.card{background:#0F2A44;border:1px solid #1C3F60;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.sub{background:#0B1E31;border:1px solid #1C3F60;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tag{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6EB7E5}
+.lbl{font-size:13px;line-height:19px;color:#93A6C0}
+h1{margin:0;font-size:40px;line-height:48px;font-weight:600;color:#FFFFFF}
+h2{margin:0;font-size:22px;line-height:29px;font-weight:600;color:#EEF4FA}
+h3{margin:0;font-size:16px;line-height:22px;font-weight:600;color:#EEF4FA}
+p{margin:0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.chip{display:inline-block;font-size:12px;line-height:18px;border-radius:999px;padding:3px 10px;background:#133556;color:#D9E4F2;margin:0 6px 6px 0}
+.chip.w{background:#3A2F1A;color:#FFB04D}.chip.g{background:#173A27;color:#6BD77A}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;min-height:44px;border-radius:999px;padding:0 20px;font:inherit;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;border:1px solid #6EB7E5;background:transparent;color:#6EB7E5}
+.btn.p{background:#43A5E4;border-color:#43A5E4;color:#0E2D49}
+.banner{background:#3A2F1A;color:#FFD9A0;border-radius:12px;padding:12px 16px;font-size:14px;line-height:21px}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:20px}
+th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#93A6C0;text-align:left;padding:8px 10px;border-bottom:1px solid #1C3F60;vertical-align:bottom}
+td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
+.tw{overflow-x:auto}
+.bar{height:8px;border-radius:4px;background:#1C3F60;position:relative;min-width:90px}
+.bar span{position:absolute;top:0;bottom:0;border-radius:4px;background:#FF9400}
+.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.step{display:flex;gap:12px;align-items:flex-start}
+.step b{flex:0 0 28px;height:28px;border-radius:50%;background:#133556;color:#6EB7E5;display:flex;align-items:center;justify-content:center;font-size:13px}
+.tabs{display:inline-flex;border:1px solid #1C3F60;border-radius:999px;overflow:hidden}
+.tabs button{background:transparent;color:#B7C6D6;border:0;font:inherit;font-size:14px;padding:10px 20px;min-height:44px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:#43A5E4;color:#0E2D49;font-weight:600}
+.print-only{display:none}
+@media (max-width:720px){.wrap{padding:0 16px}h1{font-size:30px;line-height:38px}.card{padding:18px}}
+@media print{
+ @page{size:A4;margin:12mm}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body{font-size:12px;line-height:18px}
+ .no-print,.obs-bar{display:none !important}
+ .print-only{display:block}
+ .card,.sub,tr{break-inside:avoid}
+ h1{font-size:28px;line-height:34px}
+ .wrap{max-width:none;padding:0}
+ [role="tabpanel"][hidden]{display:none !important}
+}
+</style>
+<meta name="description" content="Exemple d'interface de la formule Organisation : postes rattachés ROME / FAP, exposition par direction, mobilités internes et obligations.">
+<link rel="canonical" href="https://observatoire.naullynicolas.ch/trajectoires/exemple-organisation.html">
+<meta property="og:site_name" content="observatoire[s]·ia">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://observatoire.naullynicolas.ch/trajectoires/exemple-organisation.html">
+<meta property="og:title" content="Exemple · interface Organisation · Trajectoires·ia">
+<meta property="og:description" content="Exemple d'interface de la formule Organisation : postes rattachés ROME / FAP, exposition par direction, mobilités internes et obligations.">
+<meta property="og:locale" content="fr_FR">
+<meta name="theme-color" content="#103454">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q52TZ7QT84"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Q52TZ7QT84');
+</script>
+</head>
+<body>
+<nav class="obs-bar" aria-label="observatoire[s]·ia">
+<a href="../index.html" class="obs-logo">observatoire<span style="color:#43A5E4">[s]</span>·ia</a>
+<span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../observatoires/france.html">France</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a></span>
+</nav>
+
+<header style="background:#103454;padding:16px 32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<span style="font-size:18px;font-weight:700;color:#FFFFFF">Trajectoires·ia <a href="../index.html" style="font-weight:400;color:#D9E4F2;font-size:14px;text-decoration:none">par observatoire[s]·ia</a></span>
+<nav aria-label="Exemples" class="no-print" style="display:flex;flex-wrap:wrap;gap:20px;font-size:15px"><a href="index.html" style="color:#D9E4F2;text-decoration:none">Accueil</a><a href="exemple-personnelle.html" style="color:#D9E4F2;text-decoration:none">Exemple personnel</a><a href="exemple-equipe.html" style="color:#D9E4F2;text-decoration:none">Exemple équipe</a><a href="exemple-organisation.html" style="color:#D9E4F2;text-decoration:none">Exemple organisation</a><a href="situer.html" style="color:#D9E4F2;text-decoration:none">Essayer gratuitement</a></nav>
+</header>
+<main class="wrap" style="display:flex;flex-direction:column;gap:20px;padding-top:32px">
+<div style="display:flex;flex-direction:column;gap:10px">
+<span class="tag" style="color:#5BB1E8">Exemple d’interface · formule Organisation · bientôt disponible</span>
+<h1>Diagnostic d’organisation · entreprise de services · France</h1>
+<p style="font-size:17px;line-height:27px;color:#D9E4F2;max-width:860px">Pour la DRH et le COMEX : chaque poste est rattaché à la nomenclature ROME / FAP, l’exposition est pondérée par les effectifs et les mobilités internes sont repérées avant les recrutements externes.</p>
+</div>
+<p class="banner"><strong>Exemple illustratif.</strong> L’entreprise, ses effectifs et ses postes ouverts sont fictifs. Les scores, tendances, frictions et pistes viennent de l’observatoire. Les directions regroupent des métiers à titre d’illustration.</p>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))">
+<div class="card"><span class="lbl">Effectif analysé</span><span style="font-size:32px;font-weight:600;color:#EEF4FA">687</span></div>
+<div class="card"><span class="lbl">Métiers rattachés ROME / FAP</span><span style="font-size:32px;font-weight:600;color:#EEF4FA">12</span></div>
+<div class="card"><span class="lbl">Exposition pondérée</span><span style="font-size:32px;font-weight:600;color:#FFB04D">6,9 / 10</span></div>
+<div class="card"><span class="lbl">Effectif en contraction possible</span><span style="font-size:32px;font-weight:600;color:#FF7A59">47 %</span></div>
+</div>
+<div class="card">
+<span class="tag">Exposition par direction</span>
+<div class="tw"><table><thead><tr><th>Direction et métiers</th><th>Effectif</th><th>Exposition pondérée / 10</th><th>Tendance dominante</th><th>Frictions principales</th></tr></thead><tbody><tr><td><strong style="color:#EEF4FA">Finance</strong><div class="lbl">Comptable · 38</div><div class="lbl">Contrôleur de gestion · 14</div></td><td class="n">52</td>
+<td class="n"><span style="color:#FFB04D;font-weight:600">6,5</span><div style="margin-top:6px"><div class="bar"><span style="left:0;width:65.11538461538461%;background:#FFB04D"></span></div></div></td>
+<td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#FF7A59;border:1px solid #FF7A59">Contraction possible</span></td><td><span class=chip>Protection des données</span><span class=chip>Coût d&#x27;erreur élevé</span></td></tr><tr><td><strong style="color:#EEF4FA">Ressources humaines</strong><div class="lbl">Gestionnaire paie &amp; administration RH · 16</div><div class="lbl">Juriste droit social · 4</div></td><td class="n">20</td>
+<td class="n"><span style="color:#FF7A59;font-weight:600">8,3</span><div style="margin-top:6px"><div class="bar"><span style="left:0;width:83.0%;background:#FF7A59"></span></div></div></td>
+<td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#FF7A59;border:1px solid #FF7A59">Contraction possible</span></td><td><span class=chip>Protection des données</span><span class=chip>Coût d&#x27;erreur élevé</span><span class=chip>IA RH à haut risque</span></td></tr><tr><td><strong style="color:#EEF4FA">Relation client</strong><div class="lbl">Chargé de clientèle / téléconseiller · 260</div></td><td class="n">260</td>
+<td class="n"><span style="color:#FF7A59;font-weight:600">8,5</span><div style="margin-top:6px"><div class="bar"><span style="left:0;width:85.0%;background:#FF7A59"></span></div></div></td>
+<td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#FF7A59;border:1px solid #FF7A59">Contraction possible</span></td><td><span class=chip>Protection des données</span><span class=chip>Relation et confiance</span></td></tr><tr><td><strong style="color:#EEF4FA">Commercial</strong><div class="lbl">Commercial B2B · 120</div><div class="lbl">Directeur commercial / responsable des ventes · 9</div></td><td class="n">129</td>
+<td class="n"><span style="color:#6BD77A;font-weight:600">4,5</span><div style="margin-top:6px"><div class="bar"><span style="left:0;width:45.348837209302324%;background:#6BD77A"></span></div></div></td>
+<td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#FFB04D;border:1px solid #FFB04D">Transformation</span></td><td><span class=chip>Dialogue social</span><span class=chip>Relation et confiance</span></td></tr><tr><td><strong style="color:#EEF4FA">Achats et logistique</strong><div class="lbl">Responsable achats / acheteur · 18</div><div class="lbl">Logisticien · 140</div></td><td class="n">158</td>
+<td class="n"><span style="color:#FFB04D;font-weight:600">6</span><div style="margin-top:6px"><div class="bar"><span style="left:0;width:60.0%;background:#FFB04D"></span></div></div></td>
+<td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#5BB1E8;border:1px solid #5BB1E8">Recomposition</span></td><td><span class=chip>Équipements existants</span><span class=chip>Coût d&#x27;erreur élevé</span><span class=chip>Relation et confiance</span></td></tr><tr><td><strong style="color:#EEF4FA">Communication</strong><div class="lbl">Chargé de communication / responsable com interne · 11</div></td><td class="n">11</td>
+<td class="n"><span style="color:#FFB04D;font-weight:600">7</span><div style="margin-top:6px"><div class="bar"><span style="left:0;width:70.0%;background:#FFB04D"></span></div></div></td>
+<td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#FF7A59;border:1px solid #FF7A59">Contraction possible</span></td><td><span class=chip>Relation et confiance</span></td></tr><tr><td><strong style="color:#EEF4FA">Systèmes d’information</strong><div class="lbl">Développeur logiciel · 45</div><div class="lbl">Data engineer / ingénieur données · 12</div></td><td class="n">57</td>
+<td class="n"><span style="color:#FFB04D;font-weight:600">6,9</span><div style="margin-top:6px"><div class="bar"><span style="left:0;width:68.81578947368422%;background:#FFB04D"></span></div></div></td>
+<td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#5BB1E8;border:1px solid #5BB1E8">Recomposition</span></td><td><span class=chip>Protection des données</span><span class=chip>Coût d&#x27;erreur élevé</span></td></tr></tbody></table></div>
+<p class="lbl">Exposition : milieu de la fourchette des sources T1 de l’observatoire, pondéré par l’effectif. Tendances et frictions : lecture qualitative de l’observatoire.</p>
+</div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr))">
+<div class="card"><span class="tag">Carte des mobilités internes</span><h2>Des postes exposés vers les postes en tension</h2><div class="sub" style="flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px 14px"><div style="flex:1 1 200px"><span class="lbl">Relation client · poste exposé</span><h3>Chargé de clientèle / téléconseiller</h3></div><span aria-hidden="true" style="color:#6BD77A;font-size:22px">→</span><div style="flex:1 1 200px"><span class="lbl">Poste en tension (exemple)</span><h3>Superviseur IA service client &amp; quality lead</h3></div><span class="chip g n">12 postes ouverts</span></div><div class="sub" style="flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px 14px"><div style="flex:1 1 200px"><span class="lbl">Ressources humaines · poste exposé</span><h3>Gestionnaire paie &amp; administration RH</h3></div><span aria-hidden="true" style="color:#6BD77A;font-size:22px">→</span><div style="flex:1 1 200px"><span class="lbl">Poste en tension (exemple)</span><h3>Responsable SIRH &amp; digitalisation RH</h3></div><span class="chip g n">2 postes ouverts</span></div><div class="sub" style="flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px 14px"><div style="flex:1 1 200px"><span class="lbl">Finance · poste exposé</span><h3>Comptable</h3></div><span aria-hidden="true" style="color:#6BD77A;font-size:22px">→</span><div style="flex:1 1 200px"><span class="lbl">Poste en tension (exemple)</span><h3>Contrôleur de gestion ESG &amp; CSRD</h3></div><span class="chip g n">3 postes ouverts</span></div><div class="sub" style="flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px 14px"><div style="flex:1 1 200px"><span class="lbl">Communication · poste exposé</span><h3>Chargé de communication / responsable com interne</h3></div><span aria-hidden="true" style="color:#6BD77A;font-size:22px">→</span><div style="flex:1 1 200px"><span class="lbl">Poste en tension (exemple)</span><h3>Expert communication de crise &amp; réputation</h3></div><span class="chip g n">1 poste ouvert</span></div><p class="lbl">Chaque passerelle est une piste de l’observatoire pour le métier de départ.</p></div>
+<div class="card"><span class="tag">Obligations et dialogue social</span><h2>À anticiper avant tout déploiement</h2>
+<div class="sub"><h3>AI Act</h3><p style="font-size:14px;line-height:21px">Les systèmes d’IA de recrutement et de gestion du personnel sont classés à haut risque. Le calendrier des obligations est en cours de révision au niveau européen : à vérifier au moment du projet.</p></div>
+<div class="sub"><h3>Consultation du CSE</h3><p style="font-size:14px;line-height:21px">L’introduction de nouvelles technologies qui modifient les conditions de travail relève de la consultation du comité social et économique.</p></div>
+<div class="sub"><h3>RGPD</h3><p style="font-size:14px;line-height:21px">Analyse d’impact pour les traitements de données des salariés et des clients à risque élevé.</p></div>
+</div>
+</div>
+<div class="card" style="background:#133556;border:0">
+<span class="tag">Atelier CODIR et rapport sourcé</span>
+<div class="step"><b>1</b><p>Restitution de la carte d’exposition et des écarts entre études, direction par direction.</p></div>
+<div class="step"><b>2</b><p>Choix de 3 à 5 passerelles prioritaires et de leur financement (plan de développement des compétences, CPF co-construit, projets de transition).</p></div>
+<div class="step"><b>3</b><p>Feuille de route sur 12 mois, avec le calendrier de consultation du CSE et des indicateurs de suivi.</p></div>
+</div>
+<div class="card no-print" style="flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<div><h2>Un diagnostic pour votre organisation ?</h2><p>La formule Organisation arrive bientôt. Écrivez-nous pour en parler.</p></div>
+<a class="btn p" href="../contact.html">En savoir plus, nous contacter</a>
+</div>
+</main>
+<footer style="border-top:1px solid #1C3F60;margin-top:48px;padding:24px 32px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:13px;color:#93A6C0"><span>Trajectoires·ia · Observatoire[s]·ia · Naully Nicolas</span><span><a href="index.html#formules">Formules</a> · <a href="../contact.html">Contact</a></span></footer>
+</body>
+</html>

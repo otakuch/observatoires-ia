@@ -4,6 +4,28 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.3] · 2026-12-07
+
+### Added · Trajectoires·ia (free version)
+
+- New folder `trajectoires/`: `index.html` (presentation), `situer.html`
+  (job, country, sector, experience, tasks) and `trajectoire.html` (job
+  sheet: outlook summary, frictions, competing AI categories, exposure
+  range from the sources, three reinvention paths, 3-step plan). Data
+  embedded from `metiers-ia-ch.json` and `metiers-ia-fr.json`
+- Paid formulas shown as « Bientôt disponible », linked to `contact.html`
+- Tasks, employer sectors, trends, frictions and AI categories per job
+  are editorial (to validate); the average exposure is recomputed from
+  sources normalised to 0-10
+- Nav: « Trajectoires » entry (desktop, mobile, footer), FR and EN keys
+  `nav.trajectoires`; home page section `#trajectoires`; sitemap entries
+- Examples (fictional profiles, observatory data): `exemple-personnelle.html`
+  (Trajectoire personnelle report, chef de communication, Switzerland and
+  France), `exemple-equipe.html` (team interface, Switzerland) and
+  `exemple-organisation.html` (organisation interface, France), presented
+  in a new `#exemples` section of the Trajectoires home page
+- « Exporter en PDF » button on the free job sheet (browser print, A4)
+
 ## [0.6.2] · 2026-12-03
 
 ### Added · catalogue entry for the economiesuisse special debrief

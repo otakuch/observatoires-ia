@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trajectoires·ia · votre métier face à l'IA</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+.obs-bar{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:10px 48px;background:#050F1A;border-bottom:1px solid #1C3F60;font:14px Figtree,Arial,sans-serif}
+.obs-bar a{color:#B7C6D6;text-decoration:none}.obs-bar a:hover{color:#FFFFFF}
+.obs-logo{font-weight:700;color:#FFFFFF !important;font-size:15px}
+.obs-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+@media (max-width:720px){.obs-bar{padding:10px 16px}.obs-links{font-size:13px}}
+
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+.cur-btn{background:transparent;color:#B7C6D6;border:0;font:inherit;font-size:14px;padding:10px 20px;min-height:44px;cursor:pointer}
+.cur-btn[aria-pressed="true"]{background:#43A5E4;color:#0E2D49;font-weight:600}
+:focus-visible{outline:2px solid #6EB7E5;outline-offset:2px}
+.mq{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:8px 16px;background:#050F1A;border-bottom:1px solid #1C3F60;font:13px Figtree,Arial,sans-serif;color:#93A6C0}
+.mq a{color:#B7C6D6;text-decoration:none}.mq a[aria-current]{color:#FFFFFF;font-weight:600}
+@media (max-width:720px){nav[aria-label="Navigation"]{flex:1 1 100% !important;flex-direction:row !important;flex-wrap:wrap;padding:10px 16px !important;border-right:0 !important;border-bottom:1px solid #1C3F60}
+nav[aria-label="Navigation"]>div{margin-bottom:0 !important}
+main{padding:16px !important}
+h1{font-size:30px !important;line-height:38px !important}}
+body{margin:0;background:#081726}
+a{color:#6EB7E5}a:hover{color:#B7DDF5}
+.card{background:#0F2A44;border:1px solid #1C3F60;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.tag{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.li{font-size:14px;line-height:21px;display:flex;gap:8px}
+.li span:first-child{color:#6BD77A;flex:0 0 auto}
+.btn{display:inline-flex;justify-content:center;align-items:center;text-align:center;min-height:44px;border-radius:999px;padding:10px 20px;line-height:20px;font-weight:600;font-size:15px;text-decoration:none}
+</style>
+<meta name="description" content="Outil gratuit et sourcé : pour 524 métiers en Suisse et en France, ce que disent les études, les IA en concurrence, les frictions et trois pistes de réinvention.">
+<link rel="canonical" href="https://observatoire.naullynicolas.ch/trajectoires/">
+<meta property="og:site_name" content="observatoire[s]·ia">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://observatoire.naullynicolas.ch/trajectoires/">
+<meta property="og:title" content="Trajectoires·ia · votre métier face à l'IA">
+<meta property="og:description" content="Outil gratuit et sourcé : pour 524 métiers en Suisse et en France, ce que disent les études, les IA en concurrence, les frictions et trois pistes de réinvention.">
+<meta property="og:locale" content="fr_FR">
+<meta name="theme-color" content="#103454">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q52TZ7QT84"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Q52TZ7QT84');
+</script>
+</head>
+<body>
+<nav class="obs-bar" aria-label="observatoire[s]·ia">
+<a href="../index.html" class="obs-logo">observatoire<span style="color:#43A5E4">[s]</span>·ia</a>
+<span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../observatoires/france.html">France</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a></span>
+</nav>
+
+
+<div style="font-family:Figtree,'Helvetica Neue',Arial,sans-serif;color:#B7C6D6;background:#081726">
+<header style="background:#103454;padding:16px 48px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<span style="font-size:18px;font-weight:700;color:#FFFFFF">Trajectoires·ia <a href="../index.html" style="font-weight:400;color:#D9E4F2;font-size:14px;text-decoration:none">par observatoire[s]·ia</a></span>
+<nav aria-label="Principale" style="display:flex;flex-wrap:wrap;gap:24px;font-size:15px"><a href="#pourquoi" style="color:#D9E4F2;text-decoration:none">Pourquoi</a><a href="#comment" style="color:#D9E4F2;text-decoration:none">Comment ça marche</a><a href="#exemples" style="color:#D9E4F2;text-decoration:none">Exemples</a><a href="#formules" style="color:#D9E4F2;text-decoration:none">Formules</a><a href="#methode" style="color:#D9E4F2;text-decoration:none">Méthode</a><a href="../contact.html" style="color:#D9E4F2;text-decoration:none">Entreprises</a></nav>
+</header>
+
+<section style="background:#103454;padding:72px 48px 88px">
+<div style="max-width:1100px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:20px">
+<span class="chip" style="font-size:13px;color:#D9E4F2;border:1px solid #30709C;border-radius:999px;padding:6px 14px">524 métiers · Suisse et France · sources vérifiables</span>
+<h1 style="margin:0;font-size:56px;line-height:64px;font-weight:600;color:#FFFFFF;letter-spacing:-0.01em">Votre métier face à l'IA.<br>Et surtout, la suite.</h1>
+<p style="margin:0;font-size:19px;line-height:30px;color:#D9E4F2;max-width:760px">Un score ne dit pas quoi faire. Trajectoires·ia montre ce que l'IA change dans vos tâches, puis trois pistes concrètes pour évoluer, avec les compétences à acquérir et un plan d'action.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
+<a href="situer.html" class="btn" style="background:#43A5E4;color:#0E2D49;box-shadow:0 6px 16px rgba(0,0,0,.4)">Découvrir ma trajectoire, gratuitement</a>
+<a href="#pourquoi" class="btn" style="border:1px solid #D9E4F2;color:#FFFFFF">Pourquoi cet outil</a>
+</div>
+<span style="font-size:13px;color:#D9E4F2">Gratuit · sans compte · résultat immédiat · aucune donnée revendue</span>
+</div>
+</section>
+
+<div style="max-width:1280px;margin:0 auto;padding:64px 48px;display:flex;flex-direction:column;gap:72px;box-sizing:border-box">
+
+<section id="pourquoi" style="display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:880px">
+<span class="tag" style="color:#6EB7E5">Pourquoi cet outil</span>
+<h2 style="margin:0;font-size:32px;line-height:40px;color:#EEF4FA">L'avenir des métiers se discute partout. Il manquait un outil factuel.</h2>
+<p style="margin:0;font-size:17px;line-height:28px;color:#D9E4F2">Depuis l'arrivée des IA génératives, la question de l'avenir du travail occupe les directions générales, les ressources humaines, les partenaires sociaux, les écoles et les familles. Les réponses partent souvent dans deux directions opposées : la disparition annoncée de millions d'emplois, ou l'idée que rien ne changera vraiment. Les deux posent mal la question.</p>
+<p style="margin:0;font-size:17px;line-height:28px;color:#D9E4F2">Trajectoires·ia part des faits. Pour chacun des 524 métiers suivis en Suisse et en France, l'outil rassemble ce que disent les études publiées, montre où elles divergent, explique ce qui accélère ou freine l'arrivée de l'IA dans votre travail, puis propose trois pistes pour évoluer. Quand une donnée manque, il l'écrit.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px">
+<div class="card" style="gap:16px">
+<span class="tag" style="color:#FFB04D">Pourquoi cette révolution touche les métiers</span>
+<div style="display:flex;flex-direction:column;gap:6px"><strong style="color:#EEF4FA;font-size:16px">Une technologie générale</strong><span style="font-size:15px;line-height:23px">Comme l'électricité ou l'informatique avant elle, l'IA ne vise pas un secteur. Elle touche toutes les activités qui reposent sur l'information, le langage, l'image ou la décision.</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><strong style="color:#EEF4FA;font-size:16px">Le coût des tâches cognitives baisse</strong><span style="font-size:15px;line-height:23px">Rédiger, résumer, classer, prévoir, traduire, contrôler : ces tâches existent dans presque tous les métiers, y compris les métiers manuels. Quand leur coût baisse, l'organisation du travail se recompose autour.</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><strong style="color:#EEF4FA;font-size:16px">Il n'y a pas une IA, mais des IA</strong><span style="font-size:15px;line-height:23px">Générative, prédictive, agentique, vision par ordinateur, robotique, IA spécialisée : chacune touche des tâches différentes. C'est pourquoi deux métiers voisins ne sont pas exposés de la même façon, et pourquoi l'outil indique quelles IA entrent en concurrence avec le vôtre.</span></div>
+</div>
+<div class="card" style="gap:16px">
+<span class="tag" style="color:#6BD77A">Comment elle transforme les métiers</span>
+<div style="display:flex;flex-direction:column;gap:6px"><strong style="color:#EEF4FA;font-size:16px">Par les tâches, pas d'un bloc</strong><span style="font-size:15px;line-height:23px">Un métier disparaît rarement d'un coup. Certaines tâches sont automatisées, d'autres assistées, d'autres restent humaines. Dans la plupart des cas, l'IA et le travail humain se complètent plus qu'ils ne se remplacent.</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><strong style="color:#EEF4FA;font-size:16px">D'abord par les embauches</strong><span style="font-size:15px;line-height:23px">Aux États-Unis, l'emploi des 22 à 25 ans dans les métiers les plus exposés est 19 % en dessous de celui de leurs pairs moins exposés, surtout parce qu'on les embauche moins (Stanford, août 2026). Donnée américaine, non transposable telle quelle à la Suisse ou à la France.</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><strong style="color:#EEF4FA;font-size:16px">À un rythme freiné par le réel</strong><span style="font-size:15px;line-height:23px">Réglementation, responsabilité légale, coût d'une erreur, conventions collectives, équipements existants, taille des entreprises : ces frictions expliquent pourquoi la diffusion est plus lente que les annonces, et différente d'un pays à l'autre à tâches égales.</span></div>
+</div>
+</div>
+<p style="margin:0;font-size:15px;line-height:24px;color:#93A6C0;max-width:880px">Ce que l'outil ne fait pas : il ne prédit pas votre avenir individuel et ne remplace pas un conseil en orientation. Il vous donne une lecture sourcée pour en discuter avec votre employeur, un conseiller ou vos proches, et des pistes concrètes pour avancer.</p>
+</section>
+
+<section id="comment" style="display:flex;flex-direction:column;gap:24px">
+<div style="text-align:center;display:flex;flex-direction:column;gap:8px"><span class="tag" style="color:#6EB7E5">Comment ça marche</span><h2 style="margin:0;font-size:32px;color:#EEF4FA">Quatre étapes, cinq minutes, gratuitement</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px">
+<div class="card"><span style="font-size:36px;font-weight:600;color:#5BB1E8">1</span><strong style="color:#EEF4FA;font-size:18px">Situer</strong><span style="font-size:14px;line-height:21px">Votre métier, votre pays, vos tâches réelles si vous le souhaitez.</span></div>
+<div class="card"><span style="font-size:36px;font-weight:600;color:#5BB1E8">2</span><strong style="color:#EEF4FA;font-size:18px">Comprendre</strong><span style="font-size:14px;line-height:21px">Une fourchette d'exposition, son niveau de confiance et vos tâches une par une.</span></div>
+<div class="card"><span style="font-size:36px;font-weight:600;color:#5BB1E8">3</span><strong style="color:#EEF4FA;font-size:18px">Explorer</strong><span style="font-size:14px;line-height:21px">Renforcer votre métier, évoluer vers un métier voisin ou vous reconvertir.</span></div>
+<div class="card"><span style="font-size:36px;font-weight:600;color:#5BB1E8">4</span><strong style="color:#EEF4FA;font-size:18px">Agir</strong><span style="font-size:14px;line-height:21px">Un plan en trois étapes, avec compétences, formations et ressources.</span></div>
+</div>
+</section>
+
+<section id="exemples" style="display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:8px"><span class="tag" style="color:#6EB7E5">Exemples</span><h2 style="margin:0;font-size:32px;color:#EEF4FA">Voir ce que contiendront les formules</h2><span style="font-size:15px;line-height:23px;max-width:760px">Trois exemples construits sur les données de l'observatoire. Les profils, équipes et entreprises sont fictifs.</span></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px;align-items:stretch">
+<div class="card" style="border-top:3px solid #6BD77A">
+<span class="tag" style="color:#6BD77A">Trajectoire personnelle</span>
+<strong style="color:#EEF4FA;font-size:20px;line-height:26px">Rapport d'exemple · chef de communication</strong>
+<span style="font-size:14px;line-height:21px">Tâches une à une, compétences à acquérir pour chaque piste, plan à 90 jours, formations et financements du pays.</span>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+<div style="background:#0B1E31;border-radius:10px;padding:10px 12px"><div style="font-size:12px;color:#93A6C0">Suisse</div><div style="font-size:20px;font-weight:600;color:#FFB04D">5 / 10</div><div style="font-size:12px">Transformation</div></div>
+<div style="background:#0B1E31;border-radius:10px;padding:10px 12px"><div style="font-size:12px;color:#93A6C0">France</div><div style="font-size:20px;font-weight:600;color:#FFB04D">7 / 10</div><div style="font-size:12px">Contraction possible</div></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:auto"><a href="exemple-personnelle.html" class="btn" style="background:#43A5E4;color:#0E2D49">Exemple Suisse</a><a href="exemple-personnelle.html#france" class="btn" style="border:1px solid #6EB7E5;color:#6EB7E5">Exemple France</a></div>
+</div>
+<div class="card" style="border-top:3px solid #FFB04D">
+<span class="tag" style="color:#FFB04D">Équipe</span>
+<strong style="color:#EEF4FA;font-size:20px;line-height:26px">Interface d'exemple · service communication, Suisse</strong>
+<span style="font-size:14px;line-height:21px">La trajectoire de chaque membre, les compétences à développer ensemble et les passerelles vers les postes ouverts du groupe.</span>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+<div style="background:#0B1E31;border-radius:10px;padding:10px 12px"><div style="font-size:12px;color:#93A6C0">Membres</div><div style="font-size:20px;font-weight:600;color:#EEF4FA">8</div><div style="font-size:12px">exposition médiane 8 / 10</div></div>
+<div style="background:#0B1E31;border-radius:10px;padding:10px 12px"><div style="font-size:12px;color:#93A6C0">Contraction possible</div><div style="font-size:20px;font-weight:600;color:#FF7A59">6 sur 8</div><div style="font-size:12px">métiers concernés</div></div>
+</div>
+<a href="exemple-equipe.html" class="btn" style="margin-top:auto;border:1px solid #6EB7E5;color:#6EB7E5">Voir l'interface Équipe</a>
+</div>
+<div class="card" style="border-top:3px solid #5BB1E8">
+<span class="tag" style="color:#5BB1E8">Organisation</span>
+<strong style="color:#EEF4FA;font-size:20px;line-height:26px">Interface d'exemple · entreprise de services, France</strong>
+<span style="font-size:14px;line-height:21px">Postes rattachés ROME / FAP, exposition pondérée par direction, mobilités internes, obligations AI Act et CSE.</span>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+<div style="background:#0B1E31;border-radius:10px;padding:10px 12px"><div style="font-size:12px;color:#93A6C0">Effectif analysé</div><div style="font-size:20px;font-weight:600;color:#EEF4FA">687</div><div style="font-size:12px">7 directions, 12 métiers</div></div>
+<div style="background:#0B1E31;border-radius:10px;padding:10px 12px"><div style="font-size:12px;color:#93A6C0">Exposition pondérée</div><div style="font-size:20px;font-weight:600;color:#FFB04D">6,9 / 10</div><div style="font-size:12px">4 mobilités internes</div></div>
+</div>
+<a href="exemple-organisation.html" class="btn" style="margin-top:auto;border:1px solid #6EB7E5;color:#6EB7E5">Voir l'interface Organisation</a>
+</div>
+</div>
+</section>
+
+<section id="formules" style="display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:8px"><span class="tag" style="color:#6EB7E5">Formules</span><h2 style="margin:0;font-size:32px;color:#EEF4FA">La version gratuite est ouverte à tous</h2><span style="font-size:15px;line-height:23px;max-width:760px">Les formules pour aller plus loin, seul, en équipe ou à l'échelle d'une organisation, arrivent bientôt. Écrivez-nous pour en savoir plus ou être prévenu.</span></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;align-items:stretch">
+<div class="card" style="border:2px solid #43A5E4;background:#133556">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="tag" style="color:#6BD77A">Découverte</span><span style="font-size:12px;background:#43A5E4;color:#0E2D49;border-radius:999px;padding:3px 10px;font-weight:600">Disponible</span></div>
+<span style="font-size:36px;font-weight:600;color:#EEF4FA">Gratuit</span>
+<span style="font-size:14px">Sans compte, pour comprendre et commencer à agir.</span>
+<div style="display:flex;flex-direction:column;gap:8px;border-top:1px solid #1C3F60;padding-top:14px">
+<div class="li"><span>✓</span><span>524 métiers, Suisse et France</span></div>
+<div class="li"><span>✓</span><span>Synthèse sur l'avenir de votre métier</span></div>
+<div class="li"><span>✓</span><span>Fourchette d'exposition et sources consultables</span></div>
+<div class="li"><span>✓</span><span>Les IA en concurrence avec votre métier</span></div>
+<div class="li"><span>✓</span><span>Frictions réglementaires, structurelles et technologiques</span></div>
+<div class="li"><span>✓</span><span>Vos tâches et votre secteur</span></div>
+<div class="li"><span>✓</span><span>3 pistes de réinvention détaillées</span></div>
+<div class="li"><span>✓</span><span>Un plan en 3 étapes adapté à votre expérience</span></div>
+<div class="li"><span>✓</span><span>Export PDF de votre fiche</span></div>
+</div>
+<a href="situer.html" class="btn" style="margin-top:auto;background:#43A5E4;color:#0E2D49">Commencer</a>
+</div>
+<div class="card" style="opacity:.92">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="tag" style="color:#6BD77A">Trajectoire personnelle</span><span style="font-size:12px;background:#3A2F1A;color:#FFB04D;border-radius:999px;padding:3px 10px;font-weight:600">Bientôt disponible</span></div>
+<span style="font-size:22px;font-weight:600;color:#EEF4FA">Pour passer à l’action</span>
+<span style="font-size:14px">Un accompagnement individuel, au-delà de la fiche.</span>
+<div style="display:flex;flex-direction:column;gap:8px;border-top:1px solid #1C3F60;padding-top:14px;color:#93A6C0">
+<div class="li"><span>○</span><span>Compétences partagées et à acquérir par piste</span></div><div class="li"><span>○</span><span>Formations et financements dans votre pays</span></div><div class="li"><span>○</span><span>Rapport PDF sourcé</span></div><div class="li"><span>○</span><span>Mise à jour pendant 12 mois</span></div>
+</div>
+<a href="exemple-personnelle.html" style="font-weight:600;text-decoration:none;font-size:14px">Voir un exemple →</a>
+<a href="../contact.html" class="btn" style="margin-top:auto;border:1px solid #6EB7E5;color:#6EB7E5">En savoir plus, nous contacter</a>
+</div>
+<div class="card" style="opacity:.92">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="tag" style="color:#FFB04D">Équipe</span><span style="font-size:12px;background:#3A2F1A;color:#FFB04D;border-radius:999px;padding:3px 10px;font-weight:600">Bientôt disponible</span></div>
+<span style="font-size:22px;font-weight:600;color:#EEF4FA">Pour un manager ou un service</span>
+<span style="font-size:14px">Les trajectoires de toute une équipe.</span>
+<div style="display:flex;flex-direction:column;gap:8px;border-top:1px solid #1C3F60;padding-top:14px;color:#93A6C0">
+<div class="li"><span>○</span><span>Trajectoires de chaque membre</span></div><div class="li"><span>○</span><span>Carte des passerelles de l’équipe</span></div><div class="li"><span>○</span><span>Restitution avec Naully Nicolas</span></div>
+</div>
+<a href="exemple-equipe.html" style="font-weight:600;text-decoration:none;font-size:14px">Voir un exemple →</a>
+<a href="../contact.html" class="btn" style="margin-top:auto;border:1px solid #6EB7E5;color:#6EB7E5">En savoir plus, nous contacter</a>
+</div>
+<div class="card" style="opacity:.92">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="tag" style="color:#5BB1E8">Organisation</span><span style="font-size:12px;background:#3A2F1A;color:#FFB04D;border-radius:999px;padding:3px 10px;font-weight:600">Bientôt disponible</span></div>
+<span style="font-size:22px;font-weight:600;color:#EEF4FA">Pour DRH et COMEX</span>
+<span style="font-size:14px">Diagnostic complet de l’organisation.</span>
+<div style="display:flex;flex-direction:column;gap:8px;border-top:1px solid #1C3F60;padding-top:14px;color:#93A6C0">
+<div class="li"><span>○</span><span>Postes rattachés NP 2010 ou ROME</span></div><div class="li"><span>○</span><span>Carte des mobilités internes</span></div><div class="li"><span>○</span><span>Atelier CODIR et rapport sourcé</span></div>
+</div>
+<a href="exemple-organisation.html" style="font-weight:600;text-decoration:none;font-size:14px">Voir un exemple →</a>
+<a href="../contact.html" class="btn" style="margin-top:auto;border:1px solid #6EB7E5;color:#6EB7E5">En savoir plus, nous contacter</a>
+</div>
+</div>
+<span style="font-size:13px;color:#93A6C0;text-align:center">Fédérations, OPCO, cantons et médias : <a href="../contact.html">écrivez-nous</a> pour une lecture collective de vos métiers.</span>
+</section>
+
+<section id="inedit" style="display:flex;flex-direction:column;gap:24px">
+<div style="text-align:center;display:flex;flex-direction:column;gap:8px;align-items:center"><span class="tag" style="color:#FFB04D">Ce que les autres outils ne montrent pas</span><h2 style="margin:0;font-size:32px;color:#EEF4FA;max-width:820px">Les outils de score disent si l'IA peut faire vos tâches. Nous montrons aussi ce qui freine, et ce qui peut suivre</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px">
+<div class="card" style="border-top:3px solid #FF9400"><strong style="color:#EEF4FA;font-size:18px">Les frictions, pas seulement l'exposition</strong><span style="font-size:14px;line-height:21px">Pour chaque métier, l'outil liste ce qui ralentit l'IA : réglementation et responsabilité légale, conventions collectives, taille des entreprises, coût d'une erreur, équipements existants.</span></div>
+<div class="card" style="border-top:3px solid #43A5E4"><strong style="color:#EEF4FA;font-size:18px">Le désaccord des études, visible</strong><span style="font-size:14px;line-height:21px">Les études d'exposition divergent fortement. Plutôt que d'en choisir une, nous montrons où chacune place votre métier. La fourchette vient de là.</span></div>
+<div class="card" style="border-top:3px solid #4CC266"><strong style="color:#EEF4FA;font-size:18px">Des pistes finançables chez vous <span style="font-size:12px;color:#FFB04D;font-weight:600">bientôt</span></strong><span style="font-size:14px;line-height:21px">Chaque étape renvoie aux dispositifs de votre pays : CPF, VAE et bilan de compétences en France ; brevet fédéral, CFC pour adultes et aides cantonales en Suisse.</span></div>
+<div class="card" style="border-top:3px solid #B79BFA"><strong style="color:#EEF4FA;font-size:18px">Des passerelles collectives <span style="font-size:12px;color:#FFB04D;font-weight:600">bientôt</span></strong><span style="font-size:14px;line-height:21px">Votre plan peut devenir celui de votre équipe : l'employeur voit quels postes exposés peuvent rejoindre ses postes en tension, en interne.</span></div>
+</div>
+</section>
+
+<section id="methode" style="display:flex;flex-wrap:wrap;gap:24px">
+<div class="card" style="flex:1 1 360px"><span class="tag" style="color:#6EB7E5">Une fourchette, pas un verdict</span><span style="font-size:15px;line-height:23px">Chaque résultat affiche une fourchette et un niveau de confiance de C1 à C4. Quand la donnée manque, nous écrivons « n.d. » plutôt que d'estimer.</span></div>
+<div class="card" style="flex:1 1 360px"><span class="tag" style="color:#6EB7E5">Des sources que vous pouvez lire</span><span style="font-size:15px;line-height:23px">Études académiques, statistiques publiques, enquêtes : hiérarchisées de T1 à T4 et citées sur chaque fiche. Méthodologie publique, données ouvertes CC BY 4.0.</span></div>
+<div class="card" style="flex:1 1 360px"><span class="tag" style="color:#6EB7E5">Votre pays, pas une moyenne</span><span style="font-size:15px;line-height:23px">La Suisse et la France n'ont pas le même marché du travail. Les pistes tiennent compte des nomenclatures et des écarts entre les deux.</span></div>
+</section>
+
+<section style="background:#133556;border-radius:20px;padding:40px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+<div style="display:flex;flex-direction:column;gap:8px;max-width:720px"><h2 style="margin:0;font-size:28px;color:#EEF4FA">Commencez par votre métier</h2><span style="font-size:15px;line-height:23px">Gratuit, sans compte, en cinq minutes. Une lecture sourcée de votre métier et trois pistes pour la suite.</span></div>
+<a href="situer.html" class="btn" style="background:#43A5E4;color:#0E2D49">Découvrir ma trajectoire</a>
+</section>
+</div>
+<footer style="border-top:1px solid #1C3F60;padding:24px 48px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:13px;color:#93A6C0"><span>Trajectoires·ia · Observatoire[s]·ia · Naully Nicolas</span><span>Méthodologie · Mentions légales · <a href="../contact.html">Contact</a></span></footer>
+</div>
+
+</body>
+</html>
