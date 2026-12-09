@@ -264,6 +264,13 @@ footer *,#dash-footer *{ color:inherit; }
   nav.tabs .tab,.vbtn,.chip,.chip-d,.chip-impact,.impact-btn,.reg-chip,.th-btn,.lang-btn,.cs-opt,#tm-back-btn{ min-height:40px; }
 }
 
+/* --- 13 bis · Hauteur du treemap -------------------------------------
+   Le treemap prend presque toute la hauteur de la fenêtre ; l'onglet défile
+   pour atteindre la légende et les chiffres. Le SVG n'est jamais déformé. */
+#tab-matrix.on{ overflow-y:auto !important; }
+#tab-matrix .main-wrap,#mwrap{ flex:0 0 auto !important; height:clamp(520px,calc(100dvh - 150px),960px) !important; min-height:0 !important; }
+#tab-matrix .cwrap,.cwrap{ height:100% !important; min-height:0 !important; }
+
 /* --- 14 · Tablette et téléphone : mêmes paliers des deux côtés --------- */
 @media (max-width:900px){
   .hd{ padding:8px 14px !important; }
@@ -272,8 +279,8 @@ footer *,#dash-footer *{ color:inherit; }
 }
 @media (max-width:780px){
   #tab-matrix.on{ overflow-y:auto !important; }
-  #tab-matrix .main-wrap,#mwrap{ flex:0 0 auto !important; min-height:clamp(340px,52dvh,560px) !important; }
-  .cwrap{ min-height:clamp(340px,52dvh,560px) !important; }
+  #tab-matrix .main-wrap,#mwrap{ height:auto !important; }
+  #tab-matrix .cwrap,.cwrap{ height:clamp(380px,62dvh,640px) !important; flex:0 0 auto !important; }
   .tb-reg-row .chips,#rchips{ flex-wrap:nowrap !important; }
   body:has(#tab-matrix.on) footer,body:has(#tab-matrix.on) #dash-footer{ display:none !important; }
 }
