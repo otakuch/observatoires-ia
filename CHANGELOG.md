@@ -6,6 +6,14 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased] · treemap dashboards `/ch/` and `/fr/`
 
+### Fixed · treemap height (2026-12-09)
+
+- The treemap was squeezed to about 160 px on short screens and its SVG was
+  stretched (`preserveAspectRatio="none"`), which distorted the labels. It now
+  takes most of the window height (520 to 960 px, 62 % of the screen on
+  mobile), the matrix tab scrolls to reach the legend, and the SVG keeps its
+  proportions
+
 ### Changed · one Ciel & Marine interface for both countries
 
 - `ch/` and `fr/` now hold the live dashboards (first commit: files as
