@@ -4,6 +4,62 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · treemap dashboards `/ch/` and `/fr/`
+
+### Changed · one Ciel & Marine interface for both countries
+
+- `ch/` and `fr/` now hold the live dashboards (first commit: files as
+  deployed, unchanged), so the repository matches the server
+- `assets/ciel-marine-tableaux.css` and `assets/ciel-marine-tableaux.js`:
+  one style layer and one treemap renderer, injected identically into both
+  pages by `tools/inject_tableaux.py` (between `CMT:BEGIN` / `CMT:END`)
+- Charter: navy header, blue for interaction only, orange exposure scale
+  (`--exp-1` to `--exp-5`) on tiles and legend, Figtree throughout
+- Same level of detail: domain tiles show name, average score, number of
+  jobs and a « détail » hint; job tiles show name and weighted score;
+  same back bar, legend, summary bar and detail panel order
+- Switzerland: skip link, ARIA tabs, FR/CH switch, « Plus » menu (À propos,
+  Formations), same tab order as France; empty « Régulation » list column
+  removed; long reinvention note folded into a disclosure
+- France: header subtitle and legend title aligned on Switzerland
+### Added · the dashboards are part of the main site
+
+- Main navigation (« Pays » menu, mobile menu, footer) lists « Métiers en
+  Suisse » (`ch/`) and « Métiers en France » (`fr/`), in every page that
+  inlines `components.js` and in `assets/components.js`
+- Home page: « Tableaux de bord des métiers » section with one card per
+  country
+- Country pages and comparer: links to the dashboards open in the same
+  tab, as site pages (relative `../ch/`, `../fr/`), no longer as external
+- Both dashboards show the site's navy navigation bar (same links, current
+  entry highlighted), which replaces their « Accueil observatoire » tab
+- `sitemap.xml`: `/ch/` and `/fr/`
+
+- No data, score, source, job or domain label changed (checked by comparing
+  the inline data arrays before and after)
+
+## [0.6.3] · 2026-12-07
+
+### Added · Trajectoires·ia (free version)
+
+- New folder `trajectoires/`: `index.html` (presentation), `situer.html`
+  (job, country, sector, experience, tasks) and `trajectoire.html` (job
+  sheet: outlook summary, frictions, competing AI categories, exposure
+  range from the sources, three reinvention paths, 3-step plan). Data
+  embedded from `metiers-ia-ch.json` and `metiers-ia-fr.json`
+- Paid formulas shown as « Bientôt disponible », linked to `contact.html`
+- Tasks, employer sectors, trends, frictions and AI categories per job
+  are editorial (to validate); the average exposure is recomputed from
+  sources normalised to 0-10
+- Nav: « Trajectoires » entry (desktop, mobile, footer), FR and EN keys
+  `nav.trajectoires`; home page section `#trajectoires`; sitemap entries
+- Examples (fictional profiles, observatory data): `exemple-personnelle.html`
+  (Trajectoire personnelle report, chef de communication, Switzerland and
+  France), `exemple-equipe.html` (team interface, Switzerland) and
+  `exemple-organisation.html` (organisation interface, France), presented
+  in a new `#exemples` section of the Trajectoires home page
+- « Exporter en PDF » button on the free job sheet (browser print, A4)
+
 ## [0.6.2] · 2026-12-03
 
 ### Added · catalogue entry for the economiesuisse special debrief

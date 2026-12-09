@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap');
+/* ==================================================================== */
+/* CIEL & MARINE · tableaux de bord treemap /ch/ et /fr/ · v1.0          */
+/* 9 décembre 2026                                                       */
+/* Source canonique : assets/ciel-marine-tableaux.css                    */
+/* Injectée telle quelle dans ch/index.html et fr/index.html par         */
+/* tools/inject_tableaux.py, entre marqueurs, juste avant <body>.        */
+/* Une seule feuille pour les deux pays : toute règle vaut pour les deux.*/
+/*                                                                      */
+/* Une couleur, un sens (charte du site principal) :                    */
+/*   marine  = structure (en-tête, barre de retour, sélection)          */
+/*   bleu    = interactif, et rien d'autre (--signal)                   */
+/*   orange  = exposition à l'IA, réservé à l'analyse (--exp-1 à 5)     */
+/* Aucune donnée modifiée : jetons, mise en forme et ordre de source.   */
+/* ==================================================================== */
+
+/* --- 0 · Figtree servie par le site (assets/fonts), Google en secours -- */
+@font-face{font-family:"Figtree";font-style:normal;font-weight:300;font-display:swap;src:url(../assets/fonts/figtree-latin-300-normal.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/figtree-latin-400-normal.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:italic;font-weight:400;font-display:swap;src:url(../assets/fonts/figtree-latin-400-italic.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:500;font-display:swap;src:url(../assets/fonts/figtree-latin-500-normal.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:600;font-display:swap;src:url(../assets/fonts/figtree-latin-600-normal.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:700 900;font-display:swap;src:url(../assets/fonts/figtree-latin-700-normal.woff2) format("woff2");}
+
+/* --- 1 · Jetons Ciel & Marine · thème clair --------------------------- */
+:root{
+  --cm-navy:#103454; --cm-navy-soft:#184864; --cm-band:#30709C;
+  --cm-sky:#43A5E4; --cm-on-sky:#0E2D49; --cm-sky-light:#89C4E9;
+  --cm-on-navy:#FFFFFF; --cm-on-navy-muted:#D9E4F2;
+  --cm-sans:"Figtree","Instrument Sans","Helvetica Neue",Arial,sans-serif;
+  --cm-mono:"IBM Plex Mono",ui-monospace,monospace;
+
+  --paper:#FFFFFF; --paper-2:#F4FAFD; --surface:#FFFFFF;
+  --rule:#E3EEF6; --rule-strong:#103454;
+  --ink:#1A1D21; --ink-sec:#5F6368; --muted:#647092;
+  --signal:#1C77BA; --signal-hover:#155E94; --on-signal:#FFFFFF;
+  --accent:#30709C;
+  --exp-1:#FFF1DD; --exp-2:#FFD49A; --exp-3:#FFAE4D; --exp-4:#E67E00; --exp-5:#8F4A00;
+  --on-exp:#1A1D21; --on-exp-5:#FFFFFF;
+  --r-1:4px; --r-2:8px;
+  --shadow-1:0 8px 24px rgba(16,52,84,.08);
+  --font-sans:var(--cm-sans);
+
+  /* Alias des deux pages vers les jetons (mêmes noms courts en FR et CH) */
+  --bg:var(--paper-2); --bg2:var(--paper-2); --sf:var(--surface); --sf2:var(--paper-2); --sf3:var(--paper-2);
+  --br:var(--rule); --br2:color-mix(in srgb,var(--rule) 55%,transparent); --br3:#B9D3E6;
+  --tx:var(--ink); --tx2:var(--ink-sec); --tx3:var(--muted); --tx4:var(--rule);
+  --acc:var(--signal); --shadow:var(--shadow-1);
+  --interactive:var(--signal); --interactive-hover:var(--signal-hover);
+}
+
+/* --- 2 · Thème sombre (dérivé du marine, comme le site principal) ----- */
+html[data-theme="dark"],[data-theme="dark"]{
+  --cm-navy:#0F2A44; --cm-navy-soft:#133556;
+  --paper:#0B1E31; --paper-2:#0F2A44; --surface:#102B45;
+  --rule:#1C3F60; --rule-strong:#EEF4FA;
+  --ink:#EEF4FA; --ink-sec:#B7C6D6; --muted:#93A6C0;
+  --signal:#6EB7E5; --signal-hover:#9DCDEF; --on-signal:#0B1E31;
+  --accent:#89C4E9;
+  --shadow-1:0 8px 24px rgba(0,0,0,.35);
+  --bg:var(--paper); --bg2:var(--paper-2); --sf:var(--surface); --sf2:var(--paper-2); --sf3:var(--paper-2);
+  --br:var(--rule); --br3:#2B5578;
+  --tx:var(--ink); --tx2:var(--ink-sec); --tx3:var(--muted);
+  --acc:var(--signal);
+}
+
+/* --- 3 · Typographie : une famille sans, chasse fixe pour les sources -- */
+body,body *:not(code):not(pre):not(kbd){ font-family:var(--cm-sans) !important; }
+.reg-chip,.src-tag,.meth-src,.pcode{ font-family:var(--cm-mono) !important; }
+.sv,.psn,.badge b,#ssvg text{ font-variant-numeric:tabular-nums; }
+::selection{ background:var(--cm-sky); color:var(--cm-on-sky); }
+
+/* --- 4 · En-tête marine ------------------------------------------------ */
+.hd{ background:var(--cm-navy) !important; border-bottom:0 !important; padding:10px 20px !important; min-height:60px; }
+.hd-t h1{ color:var(--cm-on-navy) !important; font-size:clamp(14px,1.6vw,18px) !important; font-weight:700 !important;
+  letter-spacing:.02em !important; text-transform:none !important; }
+.hd-t .sub{ display:block !important; }
+.hd-t .sub,.hd-sub,.hd-sub-link{ color:var(--cm-on-navy-muted) !important; font-size:12px !important; margin-top:2px; }
+.hd-sub-link:hover{ color:var(--cm-sky-light) !important; }
+.hd-r{ gap:8px !important; }
+.hd .badge{ background:rgba(255,255,255,.08) !important; border:1px solid rgba(255,255,255,.22) !important;
+  color:var(--cm-on-navy-muted) !important; font-size:12px !important; border-radius:999px !important; padding:4px 12px !important; }
+.hd .badge b{ color:var(--cm-on-navy) !important; }
+.hd .th-btn{ background:transparent !important; border:1px solid rgba(255,255,255,.28) !important; border-radius:999px !important; }
+.hd .th-btn svg{ stroke:var(--cm-on-navy) !important; }
+.hd .th-btn:hover{ border-color:var(--cm-sky) !important; }
+.lang-sw{ display:inline-flex; gap:2px; border:1px solid rgba(255,255,255,.28); border-radius:999px; padding:2px; }
+.lang-btn{ background:transparent !important; border:0 !important; color:var(--cm-on-navy-muted) !important;
+  font-size:12px !important; font-weight:600 !important; padding:3px 9px !important; border-radius:999px !important; min-height:0; }
+.lang-btn.on{ background:var(--cm-sky) !important; color:var(--cm-on-sky) !important; }
+.lang-btn:not(.on):hover{ color:var(--cm-on-navy) !important; }
+.hd :focus-visible{ outline:2px solid var(--cm-sky) !important; outline-offset:2px; }
+
+/* --- 4 bis · Barre du site principal (même navigation que les autres pages) */
+.cms-nav{ background:var(--cm-navy); flex-shrink:0; position:relative; z-index:40; border-bottom:1px solid rgba(255,255,255,.12); }
+.cms-inner{ display:flex; align-items:center; justify-content:space-between; gap:24px; padding:12px 20px; }
+.cms-logo{ color:var(--cm-on-navy) !important; font-weight:700; font-size:18px; text-decoration:none; white-space:nowrap; letter-spacing:-.01em; }
+.cms-logo .cms-bracket{ color:var(--cm-sky); }
+.cms-logo .cms-dot{ color:var(--cm-sky-light); margin:0 .15em; }
+.cms-logo:hover{ opacity:.85; }
+.cms-links{ display:flex; align-items:center; gap:20px; font-size:13.5px; font-weight:500; }
+.cms-links > a,.cms-dd-btn{ color:var(--cm-on-navy-muted) !important; text-decoration:none; padding:4px 0; position:relative; background:transparent; border:0; cursor:pointer; font:inherit; white-space:nowrap; }
+.cms-links > a:hover,.cms-dd-btn:hover,.cms-dd.current > .cms-dd-btn{ color:var(--cm-on-navy) !important; }
+.cms-dd.current > .cms-dd-btn::after{ content:""; position:absolute; left:0; right:0; bottom:-2px; height:2px; background:var(--cm-sky); }
+.cms-dd{ position:relative; }
+.cms-dd-menu{ position:absolute; top:calc(100% + 10px); left:-12px; min-width:220px; background:var(--surface); border:1px solid var(--rule);
+  border-radius:var(--r-2); box-shadow:var(--shadow-1); padding:6px; display:flex; flex-direction:column; z-index:80; }
+.cms-dd-menu[hidden]{ display:none !important; }
+.cms-dd-menu a{ color:var(--ink-sec) !important; text-decoration:none; padding:8px 12px; border-radius:var(--r-1); font-size:13.5px; }
+.cms-dd-menu a:hover,.cms-dd-menu a.current{ color:var(--signal) !important; background:var(--paper-2); }
+.cms-menu-btn{ display:none; width:40px; height:40px; border:1px solid rgba(255,255,255,.28); border-radius:999px; background:transparent; cursor:pointer; align-items:center; justify-content:center; }
+.cms-menu-btn span,.cms-menu-btn span::before,.cms-menu-btn span::after{ display:block; width:16px; height:2px; background:var(--cm-on-navy); position:relative; content:""; }
+.cms-menu-btn span::before{ position:absolute; top:-5px; } .cms-menu-btn span::after{ position:absolute; top:5px; }
+.cms-mobile{ background:var(--cm-navy); padding:8px 20px 16px; display:flex; flex-direction:column; gap:2px; max-height:70vh; overflow-y:auto; }
+.cms-mobile[hidden]{ display:none !important; }
+.cms-mobile a{ color:var(--cm-on-navy) !important; text-decoration:none; padding:10px 0; font-size:15px; border-bottom:1px solid rgba(255,255,255,.08); }
+.cms-mobile a.cms-msub{ padding-left:14px; color:var(--cm-on-navy-muted) !important; }
+.cms-mobile a.current{ color:var(--cm-sky-light) !important; }
+.cms-mlabel{ color:var(--cm-sky-light); font-size:12px; text-transform:uppercase; letter-spacing:.08em; padding:10px 0 4px; }
+.cms-nav :focus-visible{ outline:2px solid var(--cm-sky) !important; outline-offset:3px; border-radius:4px; }
+html[data-theme="dark"] .cms-nav,html[data-theme="dark"] .cms-mobile{ background:#081828; }
+/* Le lien « Accueil observatoire » de la barre d'onglets fait doublon avec le logo */
+nav.tabs .tab-home{ display:none !important; }
+.hd{ border-top:0 !important; }
+@media (max-width:1180px){ .cms-links{ gap:14px; font-size:13px; } }
+@media (max-width:1040px){ .cms-links{ display:none; } .cms-menu-btn{ display:inline-flex; } .cms-inner{ padding:10px 14px; } }
+
+/* --- 5 · Onglets : même barre, même ordre, même menu « Plus » --------- */
+nav.tabs{ background:var(--surface) !important; border-bottom:1px solid var(--rule) !important;
+  position:sticky; top:0; z-index:20; align-items:stretch; scroll-snap-type:x proximity; }
+nav.tabs .tab{ font-size:13px !important; font-weight:600 !important; padding:12px 16px !important; color:var(--ink-sec) !important;
+  background:transparent !important; border-radius:0 !important; scroll-snap-align:start; }
+nav.tabs .tab:hover{ color:var(--ink) !important; }
+nav.tabs .tab.on,nav.tabs .tab-plus-toggle[aria-expanded="true"]{ color:var(--signal) !important; }
+nav.tabs .tab::after{ background:var(--signal) !important; height:2px; }
+nav.tabs .tab-home{ color:var(--ink-sec) !important; border-right:1px solid var(--rule) !important; text-decoration:none !important; align-items:center; }
+nav.tabs .tab-home:hover{ color:var(--signal) !important; background:var(--paper-2) !important; }
+/* L'ancienne pastille « Mon Bilan Métier » (CH) devient un onglet ordinaire */
+nav.tabs .tab-diag{ background:transparent !important; color:var(--ink-sec) !important; border-radius:0 !important; box-shadow:none !important; }
+nav.tabs .tab-diag.on{ color:var(--signal) !important; }
+.tab-plus{ position:relative; display:inline-flex; }
+.tab-plus-menu{ position:absolute; top:100%; left:0; z-index:60; min-width:200px; background:var(--surface);
+  border:1px solid var(--rule); border-radius:var(--r-2); box-shadow:var(--shadow-1); padding:6px; display:flex; flex-direction:column; }
+.tab-plus-menu[hidden]{ display:none !important; }
+.tab-plus-item{ font-size:13px; font-weight:600; text-align:left; padding:9px 12px; border:0; background:transparent;
+  color:var(--ink-sec); border-radius:var(--r-1); cursor:pointer; white-space:nowrap; }
+.tab-plus-item:hover{ background:var(--paper-2); color:var(--ink); }
+.tab-plus-item.on{ color:var(--signal); }
+.country-switch{ display:inline-flex !important; align-items:center; margin:0 12px 0 auto !important; gap:2px; padding:2px !important; flex-shrink:0;
+  border:1px solid var(--rule) !important; border-radius:999px !important; background:var(--surface) !important; align-self:center; }
+.country-switch .cs-opt{ font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; text-decoration:none;
+  color:var(--ink-sec); border:0; line-height:1.4; }
+.country-switch .cs-opt.on{ background:var(--signal); border-color:var(--signal); color:var(--on-signal); }
+.country-switch .cs-opt:not(.on):hover{ color:var(--signal); background:var(--paper-2); }
+.skip-link{ position:absolute; left:-9999px; top:0; z-index:999; background:var(--signal); color:var(--on-signal);
+  padding:8px 16px; border-radius:var(--r-1); font-size:14px; font-weight:600; text-decoration:none; }
+.skip-link:focus{ left:8px; top:8px; }
+
+/* --- 6 · Barre d'outils : trois rangées identiques, puis Réglementation (FR) */
+.tb{ background:var(--surface) !important; border-bottom:1px solid var(--rule) !important; padding:0 !important; }
+.tb-top-row{ display:flex !important; align-items:center; gap:10px !important; padding:10px 20px 6px !important; flex-wrap:wrap; }
+.tb-domain-row,.tb-impact-row,.tb-reg-row,#reg-bar{ display:flex !important; align-items:center; gap:6px !important;
+  padding:6px 20px !important; border:0 !important; background:transparent !important; overflow-x:auto; scrollbar-width:thin; flex-wrap:nowrap !important; scroll-snap-type:none !important; }
+.tb-domain-row > *,.tb-impact-row > *,.tb-reg-row *,#reg-bar *{ scroll-snap-align:none !important; }
+.tb-reg-row,#reg-bar{ padding-bottom:10px !important; }
+.tb .tbl,.tb-impact-row > span:first-child,.tb-reg-row .tbl{ font-size:12px !important; font-weight:600 !important; color:var(--muted) !important;
+  text-transform:none !important; letter-spacing:0 !important; white-space:nowrap; margin-right:4px; flex-shrink:0 !important; }
+.tb-reg-row > *,#reg-bar > *{ flex-shrink:0; }
+.tb-impact-row > span:last-child:not(:first-child){ display:none !important; } /* note d'aide FR, redondante avec le libellé */
+.chip,.chip-d,.chip-impact,.impact-btn,.reg-chip{
+  font-size:12.5px !important; font-weight:500 !important; padding:4px 12px !important; border-radius:999px !important;
+  border:1px solid var(--rule) !important; background:var(--surface) !important; color:var(--ink-sec) !important;
+  cursor:pointer; white-space:nowrap; line-height:1.4; box-shadow:none !important; flex-shrink:0; }
+.reg-chip{ font-size:11.5px !important; }
+.chip:hover,.chip-d:hover,.chip-impact:hover,.impact-btn:hover,.reg-chip:hover{ border-color:var(--signal) !important; color:var(--signal) !important; }
+.chip.on,.chip-d.on,.chip-impact.on,.impact-btn.on,.reg-chip.on,
+.tb [data-impact].on,.tb [data-impact][data-impact].on{
+  background:var(--signal) !important; border-color:var(--signal) !important; color:var(--on-signal) !important; }
+.chip-d::before{ display:none !important; }
+.srch{ font-size:14px !important; padding:6px 12px !important; border-radius:999px !important; border:1px solid var(--rule) !important;
+  background:var(--paper-2) !important; color:var(--ink) !important; flex:1 1 180px !important; min-width:150px !important; max-width:280px !important; width:auto !important; }
+.srch:focus{ border-color:var(--signal) !important; outline:none; }
+.vbtns{ margin-left:auto; display:inline-flex !important; border:1px solid var(--rule); border-radius:999px; padding:2px; gap:2px !important; }
+.vbtn{ border:0 !important; background:transparent !important; color:var(--ink-sec) !important; font-size:12.5px !important; font-weight:600 !important;
+  padding:4px 12px !important; border-radius:999px !important; }
+.vbtn.on{ background:var(--cm-navy) !important; color:var(--cm-on-navy) !important; }
+html[data-theme="dark"] .vbtn.on{ background:var(--signal) !important; color:var(--on-signal) !important; }
+
+/* --- 7 · Barre de retour du treemap : bande marine claire, même place --- */
+#tm-back-bar{ align-items:center; gap:12px; flex-wrap:wrap; padding:8px 20px !important; background:var(--paper-2) !important;
+  border-top:0 !important; border-bottom:1px solid var(--rule) !important; margin:0 !important; }
+#tm-back-bar.visible{ display:flex !important; }
+#tm-back-btn{ display:inline-flex; align-items:center; gap:6px; font-size:13px !important; font-weight:600 !important; padding:5px 14px !important;
+  border-radius:999px !important; border:1px solid var(--signal) !important; background:var(--surface) !important; color:var(--signal) !important; cursor:pointer; }
+#tm-back-btn:hover{ background:var(--signal) !important; color:var(--on-signal) !important; }
+#tm-back-btn svg{ stroke:currentColor; }
+#tm-domain-label{ font-size:15px !important; font-weight:700 !important; color:var(--ink) !important; }
+#tm-domain-stats{ font-size:13px !important; color:var(--muted) !important; }
+
+/* --- 8 · Treemap ----------------------------------------------------- */
+.cwrap{ background:var(--paper-2) !important; }
+#ssvg text{ font-family:var(--cm-sans) !important; }
+
+/* --- 9 · Légende et barre de synthèse : mêmes éléments des deux côtés -- */
+.lgd{ display:flex !important; align-items:center; gap:10px !important; flex-wrap:wrap; padding:8px 20px !important;
+  background:var(--surface) !important; border-top:1px solid var(--rule) !important; border-bottom:0 !important; font-size:12px; }
+.lgd-title{ font-size:12px; font-weight:600; color:var(--ink); white-space:nowrap; }
+.lgq{ display:flex; gap:4px !important; flex-wrap:wrap; }
+.qb{ font-size:11.5px !important; font-weight:600 !important; padding:3px 10px !important; border-radius:var(--r-1) !important; }
+.lgq .qb:nth-child(1){ background:var(--exp-1) !important; color:var(--on-exp) !important; box-shadow:inset 0 0 0 1px #F2DDBE; }
+.lgq .qb:nth-child(2){ background:var(--exp-2) !important; color:var(--on-exp) !important; }
+.lgq .qb:nth-child(3){ background:var(--exp-3) !important; color:var(--on-exp) !important; }
+.lgq .qb:nth-child(4){ background:var(--exp-4) !important; color:var(--on-exp) !important; }
+.lgq .qb:nth-child(5){ background:var(--exp-5) !important; color:var(--on-exp-5) !important; }
+.anote{ margin-left:auto; color:var(--muted) !important; font-size:12px !important; }
+.anote strong{ color:var(--ink-sec) !important; font-weight:600; }
+#tab-matrix .sbar,.sbar{ display:flex !important; gap:28px !important; padding:8px 20px !important; background:var(--surface) !important;
+  border-top:1px solid var(--rule) !important; border-bottom:0 !important; flex-wrap:wrap; }
+.sbar > div{ display:flex !important; flex-direction:column !important; align-items:flex-start !important; gap:0 !important; }
+.sv{ font-size:18px !important; font-weight:700 !important; color:var(--cm-navy) !important; line-height:1.2; }
+html[data-theme="dark"] .sv{ color:var(--ink) !important; }
+.sk{ font-size:12px !important; color:var(--muted) !important; }
+
+/* --- 10 · Panneau de détail et fenêtre de synthèse -------------------- */
+.panel{ background:var(--surface) !important; }
+.panel.open{ border-left:1px solid var(--rule) !important; box-shadow:-8px 0 24px rgba(16,52,84,.06); }
+.pcode{ color:var(--muted) !important; font-size:11px !important; }
+.ptitle{ font-size:17px !important; font-weight:700 !important; color:var(--ink) !important; line-height:1.3; }
+.pdom{ font-size:13px !important; color:var(--accent) !important; font-weight:600; }
+.psn{ font-size:28px !important; font-weight:700 !important; }
+.pbar{ background:var(--paper-2) !important; border-radius:999px !important; }
+.pbf{ border-radius:999px !important; }
+.psec{ font-size:12px !important; font-weight:700 !important; color:var(--cm-navy) !important; text-transform:uppercase; letter-spacing:.06em; }
+html[data-theme="dark"] .psec{ color:var(--cm-sky-light) !important; }
+.psum{ font-size:14px !important; line-height:1.6 !important; color:var(--ink-sec) !important; }
+.reinv-note{ margin:4px 0 10px; font-size:12.5px; color:var(--ink-sec); }
+.reinv-note summary{ cursor:pointer; color:var(--signal); font-weight:600; font-size:12.5px; }
+.reinv-note > div{ margin-top:6px; line-height:1.55; }
+.popup{ border-radius:var(--r-2) !important; border:1px solid var(--rule) !important; box-shadow:0 16px 40px rgba(16,52,84,.18) !important; background:var(--surface) !important; }
+.popup-header{ background:var(--cm-navy) !important; border-bottom:0 !important; }
+.popup-header .popup-title{ color:var(--cm-on-navy) !important; }
+.popup-header .popup-domain{ color:var(--cm-sky-light) !important; }
+.popup-close{ color:var(--cm-on-navy) !important; }
+.popup-btn{ background:var(--signal) !important; color:var(--on-signal) !important; border:0 !important; border-radius:999px !important; font-weight:600 !important; }
+.popup-btn:hover{ background:var(--signal-hover) !important; }
+.popup-score-bar{ background:var(--paper-2) !important; border-radius:999px !important; }
+
+/* --- 11 · Vue liste ---------------------------------------------------- */
+.lt th{ background:var(--paper-2) !important; color:var(--cm-navy) !important; font-size:12px !important; font-weight:700 !important; }
+html[data-theme="dark"] .lt th{ color:var(--cm-sky-light) !important; }
+.lt td{ border-bottom:1px solid var(--rule) !important; }
+.lt tr:hover td{ background:var(--paper-2) !important; }
+.rpill{ background:var(--paper-2) !important; color:var(--signal) !important; border-radius:999px !important; }
+
+/* --- 12 · Pied de page ------------------------------------------------ */
+footer,#dash-footer{ background:var(--cm-navy) !important; color:var(--cm-on-navy-muted) !important; border-top:0 !important; }
+footer a,#dash-footer a{ color:var(--cm-on-navy) !important; }
+footer *,#dash-footer *{ color:inherit; }
+
+/* --- 13 · Accessibilité commune ---------------------------------------- */
+:where(button,a,input,select,textarea,[tabindex],.chip,.chip-d,.chip-impact,.reg-chip):focus-visible{ outline:2px solid var(--signal); outline-offset:2px; }
+@media (prefers-reduced-motion:reduce){ *,*::before,*::after{ animation-duration:.01ms !important; transition-duration:.01ms !important; } }
+@media (pointer:coarse){
+  nav.tabs .tab,.vbtn,.chip,.chip-d,.chip-impact,.impact-btn,.reg-chip,.th-btn,.lang-btn,.cs-opt,#tm-back-btn{ min-height:40px; }
+}
+
+/* --- 14 · Tablette et téléphone : mêmes paliers des deux côtés --------- */
+@media (max-width:900px){
+  .hd{ padding:8px 14px !important; }
+  .tb-top-row,.tb-domain-row,.tb-impact-row,.tb-reg-row,#reg-bar,#tm-back-bar,.lgd,.sbar{ padding-left:14px !important; padding-right:14px !important; }
+  .anote{ margin-left:0; flex-basis:100%; }
+}
+@media (max-width:780px){
+  #tab-matrix.on{ overflow-y:auto !important; }
+  #tab-matrix .main-wrap,#mwrap{ flex:0 0 auto !important; min-height:clamp(340px,52dvh,560px) !important; }
+  .cwrap{ min-height:clamp(340px,52dvh,560px) !important; }
+  .tb-reg-row .chips,#rchips{ flex-wrap:nowrap !important; }
+  body:has(#tab-matrix.on) footer,body:has(#tab-matrix.on) #dash-footer{ display:none !important; }
+}
+@media (max-width:640px){
+  .hd .hd-badge-count{ display:inline-block !important; }
+  .hd-t .sub,.hd-sub{ display:none !important; }
+  .country-switch{ margin-right:8px !important; }
+  .hd .badge:not(.hd-badge-count){ display:none !important; }
+  .tb .tbl,.tb-impact-row > span:first-child,.tb-reg-row .tbl{ min-width:0; }
+  .srch{ font-size:16px !important; flex-basis:100% !important; max-width:none !important; order:3; }
+  .vbtns{ margin-left:auto; }
+  #tab-matrix .sbar,.sbar{ display:none !important; }
+  .lgd .lgd-title{ flex-basis:100%; }
+}

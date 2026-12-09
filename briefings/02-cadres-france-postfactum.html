@@ -67,11 +67,11 @@ a { color: inherit; text-decoration: none; }
 .logo .dot { color: var(--muted); margin: 0 0.15em; }
 
 .nav-links {
-  display: flex; gap: 22px; align-items: center;
+  display: flex; gap: 18px; align-items: center;
   font-size: 13.5px; font-weight: 500;
 }
 .nav-links a {
-  color: var(--ink-2); position: relative; padding: 4px 0;
+  color: var(--ink-2); position: relative; padding: 4px 0; white-space: nowrap;
   transition: color 0.2s;
 }
 .nav-links a:hover, .nav-links a.current { color: var(--signal); }
@@ -2304,8 +2304,8 @@ html, body { overflow-x: hidden; max-width: 100vw; }
   .brief-disclosure-body { font-size: 12px; }
 }
 
-/* Nav avec 10 items : passer en mobile menu plus tôt */
-@media (max-width: 1100px) {
+/* Nav avec 11 items : passer en mobile menu plus tôt */
+@media (max-width: 1240px) {
   .nav-links { display: none; }
   .menu-btn { display: flex; }
 }
@@ -8351,8 +8351,11 @@ const I18N = {
     "nav.accueil": "Accueil",
     "nav.suisse": "Suisse",
     "nav.france": "France",
+    "nav.metiers_ch": "Métiers en Suisse",
+    "nav.metiers_fr": "Métiers en France",
     "nav.pays": "Pays",
     "nav.comparer": "Comparatifs",
+    "nav.trajectoires": "Trajectoires",
     "nav.europe": "Europe",
     "nav.memos": "Le Dispatch·iA",
     "nav.veille": "Veille",
@@ -8391,8 +8394,11 @@ const I18N = {
     "nav.accueil": "Home",
     "nav.suisse": "Switzerland",
     "nav.france": "France",
+    "nav.metiers_ch": "Jobs in Switzerland",
+    "nav.metiers_fr": "Jobs in France",
     "nav.pays": "Countries",
     "nav.comparer": "Comparatives",
+    "nav.trajectoires": "Trajectories",
     "nav.europe": "Europe",
     "nav.memos": "The Dispatch·iA",
     "nav.veille": "Field Report",
@@ -8519,11 +8525,14 @@ function renderNav(currentPage) {
           <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.pays">${t("nav.pays")}</span><span class="nav-caret" aria-hidden="true">▾</span></button>
           <div class="nav-dropdown-menu">
             ${link("observatoires/suisse.html", "suisse", "suisse")}
+            ${link("ch/", "metiers_ch", "metiers_ch")}
             ${link("observatoires/france.html", "france", "france")}
+            ${link("fr/", "metiers_fr", "metiers_fr")}
             ${link("observatoires/europe.html", "europe", "europe")}
           </div>
         </div>
         ${link("observatoires/comparer.html", "comparer", "comparer")}
+        ${link("trajectoires/index.html", "trajectoires", "trajectoires")}
         ${link("briefings.html", "memos", "briefings")}
         ${link("veille.html", "veille", "veille")}
         ${link("donnees.html", "data", "donnees")}
@@ -8550,10 +8559,13 @@ function renderNav(currentPage) {
       <div class="mobile-group">
         <div class="mobile-group-label" data-i18n="nav.pays">${t("nav.pays")}</div>
         <a href="${root}observatoires/suisse.html" class="mobile-sub" data-i18n="nav.suisse">${t("nav.suisse")}</a>
+        <a href="${root}ch/" class="mobile-sub" data-i18n="nav.metiers_ch">${t("nav.metiers_ch")}</a>
         <a href="${root}observatoires/france.html" class="mobile-sub" data-i18n="nav.france">${t("nav.france")}</a>
+        <a href="${root}fr/" class="mobile-sub" data-i18n="nav.metiers_fr">${t("nav.metiers_fr")}</a>
         <a href="${root}observatoires/europe.html" class="mobile-sub" data-i18n="nav.europe">${t("nav.europe")}</a>
       </div>
       <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>
+      <a href="${root}trajectoires/index.html" data-i18n="nav.trajectoires">${t("nav.trajectoires")}</a>
       <a href="${root}briefings.html" data-i18n="nav.memos">${t("nav.memos")}</a>
       <a href="${root}veille.html" data-i18n="nav.veille">${t("nav.veille")}</a>
       <a href="${root}donnees.html" data-i18n="nav.data">${t("nav.data")}</a>
@@ -8578,9 +8590,12 @@ function renderFooter() {
       <div class="foot-col foot-col-links">
         <div class="foot-col-label mono" data-i18n="foot.explore">${t("foot.explore")}</div>
         <a href="${root}observatoires/suisse.html" data-i18n="nav.suisse">${t("nav.suisse")}</a>
+        <a href="${root}ch/" data-i18n="nav.metiers_ch">${t("nav.metiers_ch")}</a>
         <a href="${root}observatoires/france.html" data-i18n="nav.france">${t("nav.france")}</a>
+        <a href="${root}fr/" data-i18n="nav.metiers_fr">${t("nav.metiers_fr")}</a>
         <a href="${root}observatoires/europe.html" data-i18n="nav.europe">${t("nav.europe")}</a>
         <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>
+        <a href="${root}trajectoires/index.html" data-i18n="nav.trajectoires">${t("nav.trajectoires")}</a>
         <a href="${root}briefings.html" data-i18n="nav.memos">${t("nav.memos")}</a>
       </div>
       <div class="foot-col foot-col-links">
@@ -8596,7 +8611,7 @@ function renderFooter() {
           <strong>18 octobre 2026</strong>
         </div>
         <div class="foot-license mono" data-i18n="foot.license">${t("foot.license")}</div>
-        <div class="foot-version mono">v0.6.2 · build 2026.12.03</div>
+        <div class="foot-version mono">v0.6.3 · build 2026.12.07</div>
       </div>
     </div>
     <div class="foot-bottom">

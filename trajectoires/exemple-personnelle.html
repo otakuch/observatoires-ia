@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exemple · Trajectoire personnelle · chef de communication · Trajectoires·ia</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+.obs-bar{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:10px 48px;background:#050F1A;border-bottom:1px solid #1C3F60;font:14px Figtree,Arial,sans-serif}
+.obs-bar a{color:#B7C6D6;text-decoration:none}.obs-bar a:hover{color:#FFFFFF}
+.obs-logo{font-weight:700;color:#FFFFFF !important;font-size:15px}
+.obs-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+@media (max-width:720px){.obs-bar{padding:10px 16px}.obs-links{font-size:13px}}
+
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+body{margin:0;background:#081726;color:#B7C6D6;font-family:Figtree,'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:23px}
+a{color:#6EB7E5}a:hover{color:#B7DDF5}
+:focus-visible{outline:2px solid #6EB7E5;outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.card{background:#0F2A44;border:1px solid #1C3F60;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.sub{background:#0B1E31;border:1px solid #1C3F60;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tag{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6EB7E5}
+.lbl{font-size:13px;line-height:19px;color:#93A6C0}
+h1{margin:0;font-size:40px;line-height:48px;font-weight:600;color:#FFFFFF}
+h2{margin:0;font-size:22px;line-height:29px;font-weight:600;color:#EEF4FA}
+h3{margin:0;font-size:16px;line-height:22px;font-weight:600;color:#EEF4FA}
+p{margin:0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.chip{display:inline-block;font-size:12px;line-height:18px;border-radius:999px;padding:3px 10px;background:#133556;color:#D9E4F2;margin:0 6px 6px 0}
+.chip.w{background:#3A2F1A;color:#FFB04D}.chip.g{background:#173A27;color:#6BD77A}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;min-height:44px;border-radius:999px;padding:0 20px;font:inherit;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;border:1px solid #6EB7E5;background:transparent;color:#6EB7E5}
+.btn.p{background:#43A5E4;border-color:#43A5E4;color:#0E2D49}
+.banner{background:#3A2F1A;color:#FFD9A0;border-radius:12px;padding:12px 16px;font-size:14px;line-height:21px}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:20px}
+th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#93A6C0;text-align:left;padding:8px 10px;border-bottom:1px solid #1C3F60;vertical-align:bottom}
+td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
+.tw{overflow-x:auto}
+.bar{height:8px;border-radius:4px;background:#1C3F60;position:relative;min-width:90px}
+.bar span{position:absolute;top:0;bottom:0;border-radius:4px;background:#FF9400}
+.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.step{display:flex;gap:12px;align-items:flex-start}
+.step b{flex:0 0 28px;height:28px;border-radius:50%;background:#133556;color:#6EB7E5;display:flex;align-items:center;justify-content:center;font-size:13px}
+.tabs{display:inline-flex;border:1px solid #1C3F60;border-radius:999px;overflow:hidden}
+.tabs button{background:transparent;color:#B7C6D6;border:0;font:inherit;font-size:14px;padding:10px 20px;min-height:44px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:#43A5E4;color:#0E2D49;font-weight:600}
+.print-only{display:none}
+@media (max-width:720px){.wrap{padding:0 16px}h1{font-size:30px;line-height:38px}.card{padding:18px}}
+@media print{
+ @page{size:A4;margin:12mm}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body{font-size:12px;line-height:18px}
+ .no-print,.obs-bar{display:none !important}
+ .print-only{display:block}
+ .card,.sub,tr{break-inside:avoid}
+ h1{font-size:28px;line-height:34px}
+ .wrap{max-width:none;padding:0}
+ [role="tabpanel"][hidden]{display:none !important}
+}
+</style>
+<meta name="description" content="Exemple de rapport Trajectoire personnelle pour un chef de communication, en Suisse et en France : exposition sourcée, tâches, trois pistes, plan à 90 jours et financements.">
+<link rel="canonical" href="https://observatoire.naullynicolas.ch/trajectoires/exemple-personnelle.html">
+<meta property="og:site_name" content="observatoire[s]·ia">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://observatoire.naullynicolas.ch/trajectoires/exemple-personnelle.html">
+<meta property="og:title" content="Exemple · Trajectoire personnelle · chef de communication · Trajectoires·ia">
+<meta property="og:description" content="Exemple de rapport Trajectoire personnelle pour un chef de communication, en Suisse et en France : exposition sourcée, tâches, trois pistes, plan à 90 jours et financements.">
+<meta property="og:locale" content="fr_FR">
+<meta name="theme-color" content="#103454">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q52TZ7QT84"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Q52TZ7QT84');
+</script>
+</head>
+<body>
+<nav class="obs-bar" aria-label="observatoire[s]·ia">
+<a href="../index.html" class="obs-logo">observatoire<span style="color:#43A5E4">[s]</span>·ia</a>
+<span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../observatoires/france.html">France</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a></span>
+</nav>
+
+<header style="background:#103454;padding:16px 32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<span style="font-size:18px;font-weight:700;color:#FFFFFF">Trajectoires·ia <a href="../index.html" style="font-weight:400;color:#D9E4F2;font-size:14px;text-decoration:none">par observatoire[s]·ia</a></span>
+<nav aria-label="Exemples" class="no-print" style="display:flex;flex-wrap:wrap;gap:20px;font-size:15px"><a href="index.html" style="color:#D9E4F2;text-decoration:none">Accueil</a><a href="exemple-personnelle.html" style="color:#D9E4F2;text-decoration:none">Exemple personnel</a><a href="exemple-equipe.html" style="color:#D9E4F2;text-decoration:none">Exemple équipe</a><a href="exemple-organisation.html" style="color:#D9E4F2;text-decoration:none">Exemple organisation</a><a href="situer.html" style="color:#D9E4F2;text-decoration:none">Essayer gratuitement</a></nav>
+</header>
+<main class="wrap" style="display:flex;flex-direction:column;gap:20px;padding-top:32px">
+<div style="display:flex;flex-direction:column;gap:10px">
+<span class="tag" style="color:#6BD77A">Exemple de rapport · formule Trajectoire personnelle · bientôt disponible</span>
+<h1>Chef de communication : votre trajectoire face à l’IA</h1>
+<p style="font-size:17px;line-height:27px;color:#D9E4F2;max-width:860px">Ce que contiendra le rapport personnel, au-delà de la fiche gratuite : vos tâches une à une, les compétences à acquérir pour chaque piste, un plan à 90 jours et les financements de votre pays.</p>
+<p class="print-only lbl">Rapport d’exemple exporté le <span data-stamp></span> · observatoire.naullynicolas.ch/trajectoires</p>
+</div>
+<p class="banner"><strong>Exemple illustratif.</strong> Le profil est fictif. Les scores, tendances, frictions et pistes viennent de l’observatoire. Les tâches, compétences et dispositifs sont proposés par l’observatoire et restent à valider.</p>
+<div class="no-print" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+<div class="tabs" role="tablist" aria-label="Pays"><button role="tab" id="t-CH" aria-controls="p-CH" aria-selected="true">Suisse</button><button role="tab" id="t-FR" aria-controls="p-FR" aria-selected="false" tabindex="-1">France</button></div>
+<button type="button" class="btn" data-print="Trajectoires-ia_exemple_chef-de-communication">Exporter en PDF</button>
+</div>
+<section role="tabpanel" id="p-CH" aria-labelledby="t-CH"  style="display:flex;flex-direction:column;gap:20px">
+<div class="card" style="background:#133556;border:0">
+<span class="tag">Profil d’exemple · Suisse</span>
+<h2>Chef de projet communication</h2>
+<span class="lbl">Communication, média, traduction · FAP E3Z10 · NP 2010 · métier de l’observatoire le plus proche de « chef de communication »</span>
+<p style="color:#EEF4FA">Chef de projet communication, 7 ans d’expérience, en entreprise (industrie, Suisse romande). Objectif : rester dans la communication en prenant un rôle que l’IA renforce plutôt qu’elle ne remplace.</p>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr))">
+<div class="sub"><span class="lbl">Exposition (sources T1)</span><span style="font-size:24px;font-weight:600;color:#FFB04D">5 / 10</span></div>
+<div class="sub"><span class="lbl">Tendance</span><span><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#FFB04D;border:1px solid #FFB04D">Transformation</span></span></div>
+<div class="sub"><span class="lbl">Emplois (2024)</span><span style="font-size:20px;font-weight:600;color:#EEF4FA">8 000</span></div>
+<div class="sub"><span class="lbl">Salaire médian</span><span style="font-size:20px;font-weight:600;color:#EEF4FA">9 500 CHF / mois</span></div>
+</div>
+</div>
+
+<div class="card">
+<span class="tag">1 · Ce que disent les études</span>
+<h2>Exposition 5 sur 10, moyenne de toutes les sources 5</h2>
+<div class="bar" role="img" aria-label="exposition 5 à 5 sur 10"><span style="left:50%;width:3%"></span></div>
+<p>Les sources convergent (3 sources, dont 1 de niveau T1). Une base aussi étroite appelle la prudence : le rapport sera mis à jour dès qu’une nouvelle étude couvre ce métier.</p>
+<ul style="margin:0;padding-left:18px;font-size:14px;line-height:21px"><li><strong style="color:#EEF4FA">T2 · 5/10</strong> · McKinsey · automatisation tâches cognitives (2024)</li><li><strong style="color:#EEF4FA">T1 · 5/10</strong> · Eloundou et al. · GPTs are GPTs · exposition tâches (2023)</li><li><strong style="color:#EEF4FA">T3 · 5/10</strong> · NZZ · Digitalisierung und Berufe (2025)</li></ul>
+<div class="grid">
+<div style="display:flex;flex-direction:column;gap:10px"><h3>Quelles IA entrent en concurrence</h3><div class="sub"><span class="tag" style="color:#FFB04D">Concurrence la plus directe</span><h3>IA générative</h3><span class="lbl">rédige, résume, traduit, produit images et code</span></div><div class="sub"><span class="tag" style="color:#93A6C0">Concurrence partielle</span><h3>IA agentique</h3><span class="lbl">enchaîne seule des tâches dans les logiciels : dossiers, saisies, relances</span></div></div>
+<div style="display:flex;flex-direction:column;gap:10px"><h3>Ce qui freine la diffusion</h3><ul style="margin:0;padding-left:18px;font-size:14px;line-height:21px"><li><span class="chip">Structurelle</span>Relation humaine et confiance au cœur de la valeur rendue</li></ul><p class="lbl">En Suisse, l’AI Act ne s’applique pas directement, mais il concerne les entreprises suisses qui diffusent des contenus ou des systèmes dans l’Union européenne.</p></div>
+</div>
+</div>
+
+<div class="card">
+<span class="tag">2 · Vos tâches face à l’IA</span>
+<h2>Ce qui change dans votre semaine</h2>
+<div class="tw"><table><thead><tr><th>Tâche</th><th>IA concernée</th><th>Effet attendu</th><th>Lecture</th></tr></thead><tbody><tr><td><strong style="color:#EEF4FA">Planification des actions</strong></td><td>IA agentique</td><td><span class="chip ">Assistée</span></td><td>Rétroplannings, relances et suivi peuvent être préparés par des agents. Les arbitrages restent à vous.</td></tr><tr><td><strong style="color:#EEF4FA">Coordination des prestataires</strong></td><td>Aucune IA en concurrence directe</td><td><span class="chip g">Cœur humain</span></td><td>Négociation, brief et qualité de la relation : peu concurrencés.</td></tr><tr><td><strong style="color:#EEF4FA">Suivi du budget</strong></td><td>IA agentique</td><td><span class="chip ">Assistée</span></td><td>Consolidation et alertes automatisables. La décision d’allocation reste humaine.</td></tr><tr><td><strong style="color:#EEF4FA">Mesure des résultats</strong></td><td>IA générative</td><td><span class="chip w">Automatisable en partie</span></td><td>Tableaux de bord et premières synthèses produits par l’IA. L’interprétation et la recommandation restent à valoriser.</td></tr></tbody></table></div>
+<p class="lbl">Lecture qualitative de l’observatoire, à confirmer avec les référentiels ROME 4.0 et ESCO.</p>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:12px">
+<span class="tag">3 · Trois pistes comparées</span>
+<h2>Ce que vous avez déjà, ce qu’il vous manque</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))"><div class="card" style="">
+<span class="tag" style="color:#6BD77A">Piste 1</span>
+<h3 style="font-size:19px;line-height:25px">Directeur conseil en agence</h3>
+<p class="lbl">Pilotage multi-clients, P&amp;L agence.</p>
+<div><span class="lbl">Compétences que vous avez déjà</span><div><span class="chip g">Gestion de projet multi-acteurs</span><span class="chip g">Pilotage budgétaire</span><span class="chip g">Relation prestataires et clients</span></div></div>
+<div><span class="lbl">Compétences à acquérir</span><div><span class="chip w">Responsabilité d’un compte de résultat (P&amp;L)</span><span class="chip w">Développement commercial</span><span class="chip w">Management d’une équipe créative</span></div></div>
+<div><span class="lbl">Formation repère</span><p style="font-size:14px;line-height:21px">Responsable de communication avec diplôme fédéral (DF), ou formation continue en gestion d’agence.</p></div>
+</div><div class="card" style="">
+<span class="tag" style="color:#5BB1E8">Piste 2</span>
+<h3 style="font-size:19px;line-height:25px">Consultant communication intégrée</h3>
+<p class="lbl">360°, omnicanal, campagnes globales.</p>
+<div><span class="lbl">Compétences que vous avez déjà</span><div><span class="chip g">Planification des actions</span><span class="chip g">Stratégie de messages</span><span class="chip g">Mesure des résultats</span></div></div>
+<div><span class="lbl">Compétences à acquérir</span><div><span class="chip w">Posture de conseil et vente de mandats</span><span class="chip w">Pilotage omnicanal fondé sur les données d’audience</span><span class="chip w">Statut d’indépendant ou de consultant salarié</span></div></div>
+<div><span class="lbl">Formation repère</span><p style="font-size:14px;line-height:21px">Spécialiste en communication avec brevet fédéral (BF), complété par un module en communication numérique.</p></div>
+</div><div class="card" style="border:2px solid #43A5E4">
+<span class="tag" style="color:#FFB04D">Piste 3</span><span class="chip g">Piste recommandée pour ce profil</span>
+<h3 style="font-size:19px;line-height:25px">Expert transformation communication</h3>
+<p class="lbl">IA marketing, automatisation, outils.</p>
+<div><span class="lbl">Compétences que vous avez déjà</span><div><span class="chip g">Connaissance des outils de production</span><span class="chip g">Gestion de projet</span><span class="chip g">Mesure des résultats</span></div></div>
+<div><span class="lbl">Compétences à acquérir</span><div><span class="chip w">Gouvernance des contenus générés : vérification, droit d’auteur, transparence, nLPD</span><span class="chip w">Automatisation des flux de production et de diffusion</span><span class="chip w">Conduite du changement et formation des équipes</span></div></div>
+<div><span class="lbl">Formation repère</span><p style="font-size:14px;line-height:21px">CAS en communication numérique ou en transformation digitale (HES ou université), en général un an en cours d’emploi.</p></div>
+</div></div>
+<p class="lbl">Les compétences sont décrites qualitativement. Le taux de recouvrement chiffré viendra de la correspondance avec ESCO (n.d. à ce jour).</p>
+</div>
+
+<div class="card">
+<span class="tag">4 · Plan d’action 30 / 60 / 90 jours</span>
+<h2>Vers « Expert transformation communication »</h2>
+<div class="step"><b>1</b><div><strong style="color:#EEF4FA">30 jours</strong><p style="font-size:14px;line-height:21px">Inventorier les tâches de l’équipe et les outils d’IA déjà utilisés. Tester l’IA sur deux tâches (synthèse de veille, premières versions) avec une règle de vérification humaine, et noter gains et erreurs.</p></div></div><div class="step"><b>2</b><div><strong style="color:#EEF4FA">60 jours</strong><p style="font-size:14px;line-height:21px">Proposer une charte d’usage (sources, droits d’auteur, transparence, nLPD) et la faire valider. S’inscrire à un CAS ou à un module court.</p></div></div><div class="step"><b>3</b><div><strong style="color:#EEF4FA">90 jours</strong><p style="font-size:14px;line-height:21px">Piloter un projet pilote mesuré, présenter les résultats à la direction et faire inscrire le rôle dans votre prochain entretien annuel.</p></div></div>
+</div>
+
+<div class="card">
+<span class="tag">5 · Formations et financements · Suisse</span>
+<h2>Les dispositifs à mobiliser</h2>
+<div class="grid"><div class="sub"><h3>Subventions fédérales (SEFRI)</h3><p style="font-size:14px;line-height:21px">Jusqu’à 50 % des frais des cours préparatoires aux examens fédéraux (brevet, diplôme), versés après l’examen.</p><a href="https://www.sbfi.admin.ch/fps-financement" rel="noopener" style="font-size:13px">www.sbfi.admin.ch</a></div><div class="sub"><h3>Orientation et métiers</h3><p style="font-size:14px;line-height:21px">Fiches officielles des titres Spécialiste en communication BF, Spécialiste en relations publiques BF et Responsable de communication DF.</p><a href="https://www.orientation.ch/fr/professions/specialiste-en-communication-bf" rel="noopener" style="font-size:13px">www.orientation.ch</a></div><div class="sub"><h3>viamia</h3><p style="font-size:14px;line-height:21px">Bilan professionnel gratuit dès 40 ans, proposé par les offices cantonaux d’orientation.</p><a href="https://www.viamia.ch" rel="noopener" style="font-size:13px">www.viamia.ch</a></div><div class="sub"><h3>Employeur et canton</h3><p style="font-size:14px;line-height:21px">Participation de l’employeur (convention de formation) et aides cantonales, par exemple le chèque annuel de formation à Genève.</p></div></div>
+<p class="lbl">Conditions et montants à vérifier auprès de chaque organisme au moment de la demande.</p>
+</div>
+
+<div class="card" style="background:#133556;border:0">
+<span class="tag">6 · Suivi pendant 12 mois</span>
+<p>Alerte à chaque nouvelle étude sur ce métier, mise à jour de la fourchette et des pistes, et rappel de votre plan à 30, 60 et 90 jours.</p>
+</div>
+</section>
+<section role="tabpanel" id="p-FR" aria-labelledby="t-FR" hidden style="display:flex;flex-direction:column;gap:20px">
+<div class="card" style="background:#133556;border:0">
+<span class="tag">Profil d’exemple · France</span>
+<h2>Chargé de communication / responsable com interne</h2>
+<span class="lbl">Communication · FAP E5Z20 · ROME / FAP · métier de l’observatoire le plus proche de « chef de communication »</span>
+<p style="color:#EEF4FA">Chargé de communication interne, 7 ans d’expérience, dans une entreprise de services (Île-de-France). Objectif : sécuriser son parcours face à la production automatisée de contenus.</p>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr))">
+<div class="sub"><span class="lbl">Exposition (sources T1)</span><span style="font-size:24px;font-weight:600;color:#FFB04D">7 / 10</span></div>
+<div class="sub"><span class="lbl">Tendance</span><span><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#FF7A59;border:1px solid #FF7A59">Contraction possible</span></span></div>
+<div class="sub"><span class="lbl">Emplois (2024)</span><span style="font-size:20px;font-weight:600;color:#EEF4FA">85 000</span></div>
+<div class="sub"><span class="lbl">Salaire médian</span><span style="font-size:20px;font-weight:600;color:#EEF4FA">2 900 € / mois</span></div>
+</div>
+</div>
+
+<div class="card">
+<span class="tag">1 · Ce que disent les études</span>
+<h2>Exposition 7 sur 10, moyenne de toutes les sources 6,5</h2>
+<div class="bar" role="img" aria-label="exposition 7 à 7 sur 10"><span style="left:70%;width:3%"></span></div>
+<p>Les sources convergent (2 sources, dont 1 de niveau T1). Une base aussi étroite appelle la prudence : le rapport sera mis à jour dès qu’une nouvelle étude couvre ce métier.</p>
+<ul style="margin:0;padding-left:18px;font-size:14px;line-height:21px"><li><strong style="color:#EEF4FA">T2 · 6/10</strong> · UJJEF · Union des communicants (2024)</li><li><strong style="color:#EEF4FA">T1 · 7/10</strong> · Eloundou et al. · communication tasks LLM exposure (2024)</li></ul>
+<div class="grid">
+<div style="display:flex;flex-direction:column;gap:10px"><h3>Quelles IA entrent en concurrence</h3><div class="sub"><span class="tag" style="color:#FFB04D">Concurrence la plus directe</span><h3>IA générative</h3><span class="lbl">rédige, résume, traduit, produit images et code</span></div></div>
+<div style="display:flex;flex-direction:column;gap:10px"><h3>Ce qui freine la diffusion</h3><ul style="margin:0;padding-left:18px;font-size:14px;line-height:21px"><li><span class="chip">Structurelle</span>Relation humaine et confiance au cœur de la valeur rendue</li></ul><p class="lbl">En France, les contenus générés diffusés au public sont soumis aux obligations de transparence de l’AI Act, en plus du RGPD.</p></div>
+</div>
+</div>
+
+<div class="card">
+<span class="tag">2 · Vos tâches face à l’IA</span>
+<h2>Ce qui change dans votre semaine</h2>
+<div class="tw"><table><thead><tr><th>Tâche</th><th>IA concernée</th><th>Effet attendu</th><th>Lecture</th></tr></thead><tbody><tr><td><strong style="color:#EEF4FA">Supports de communication</strong></td><td>IA générative</td><td><span class="chip w">Automatisable en partie</span></td><td>Premières versions, déclinaisons et visuels produits par l’IA générative. La ligne éditoriale et la validation restent humaines.</td></tr><tr><td><strong style="color:#EEF4FA">Intranet et newsletters</strong></td><td>IA générative</td><td><span class="chip w">Automatisable en partie</span></td><td>Rédaction et mise en forme largement assistées. Valeur à déplacer vers le choix des sujets et l’écoute des équipes.</td></tr><tr><td><strong style="color:#EEF4FA">Événements internes</strong></td><td>Aucune IA en concurrence directe</td><td><span class="chip g">Cœur humain</span></td><td>Présence, animation et lien avec les managers : peu concurrencés.</td></tr><tr><td><strong style="color:#EEF4FA">Relations presse</strong></td><td>Aucune IA en concurrence directe</td><td><span class="chip g">Cœur humain</span></td><td>Confiance avec les journalistes et arbitrage des messages : peu concurrencés.</td></tr></tbody></table></div>
+<p class="lbl">Lecture qualitative de l’observatoire, à confirmer avec les référentiels ROME 4.0 et ESCO.</p>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:12px">
+<span class="tag">3 · Trois pistes comparées</span>
+<h2>Ce que vous avez déjà, ce qu’il vous manque</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))"><div class="card" style="">
+<span class="tag" style="color:#6BD77A">Piste 1</span>
+<h3 style="font-size:19px;line-height:25px">Directeur communication RSE &amp; impact</h3>
+<p class="lbl">Reporting extra-financier, communication CSRD, management narratif.</p>
+<div><span class="lbl">Compétences que vous avez déjà</span><div><span class="chip g">Rédaction institutionnelle</span><span class="chip g">Relation avec les parties prenantes</span><span class="chip g">Communication interne</span></div></div>
+<div><span class="lbl">Compétences à acquérir</span><div><span class="chip w">Reporting de durabilité (CSRD et normes ESRS, périmètre révisé en 2025-2026)</span><span class="chip w">Règles sur les allégations environnementales</span><span class="chip w">Dialogue avec la direction financière</span></div></div>
+<div><span class="lbl">Formation repère</span><p style="font-size:14px;line-height:21px">Formations courtes au reporting de durabilité, éligibles au CPF selon l’organisme.</p></div>
+</div><div class="card" style="border:2px solid #43A5E4">
+<span class="tag" style="color:#5BB1E8">Piste 2</span><span class="chip g">Piste recommandée pour ce profil</span>
+<h3 style="font-size:19px;line-height:25px">Expert communication de crise &amp; réputation</h3>
+<p class="lbl">Dark social, deepfakes, bad buzz · réactivité humaine critique.</p>
+<div><span class="lbl">Compétences que vous avez déjà</span><div><span class="chip g">Relations presse</span><span class="chip g">Cohérence de marque</span><span class="chip g">Communication interne en situation sensible</span></div></div>
+<div><span class="lbl">Compétences à acquérir</span><div><span class="chip w">Veille et détection, y compris des contenus synthétiques (deepfakes)</span><span class="chip w">Organisation d’une cellule de crise et media training</span><span class="chip w">Droit de la presse et e-réputation</span></div></div>
+<div><span class="lbl">Formation repère</span><p style="font-size:14px;line-height:21px">Certificat en communication de crise (université ou école), finançable par CPF ou plan de développement des compétences.</p></div>
+</div><div class="card" style="">
+<span class="tag" style="color:#FFB04D">Piste 3</span>
+<h3 style="font-size:19px;line-height:25px">Responsable relations presse &amp; influence éditoriale</h3>
+<p class="lbl">Relations journalistes &amp; créateurs · confiance non automatisable.</p>
+<div><span class="lbl">Compétences que vous avez déjà</span><div><span class="chip g">Relations presse</span><span class="chip g">Rédaction</span><span class="chip g">Réseau</span></div></div>
+<div><span class="lbl">Compétences à acquérir</span><div><span class="chip w">Relations avec les créateurs de contenu, dans le cadre de la loi du 9 juin 2023 sur l’influence commerciale</span><span class="chip w">Mesure d’audience et d’impact</span><span class="chip w">Animation d’un réseau de journalistes</span></div></div>
+<div><span class="lbl">Formation repère</span><p style="font-size:14px;line-height:21px">Titre RNCP de niveau 7 en communication, à vérifier sur le répertoire de France compétences.</p></div>
+</div></div>
+<p class="lbl">Les compétences sont décrites qualitativement. Le taux de recouvrement chiffré viendra de la correspondance avec ESCO (n.d. à ce jour).</p>
+</div>
+
+<div class="card">
+<span class="tag">4 · Plan d’action 30 / 60 / 90 jours</span>
+<h2>Vers « Expert communication de crise &amp; réputation »</h2>
+<div class="step"><b>1</b><div><strong style="color:#EEF4FA">30 jours</strong><p style="font-size:14px;line-height:21px">Cartographier les risques de réputation de l’entreprise et les canaux où ils naîtraient. Faire le point gratuitement avec un conseiller en évolution professionnelle.</p></div></div><div class="step"><b>2</b><div><strong style="color:#EEF4FA">60 jours</strong><p style="font-size:14px;line-height:21px">Proposer un protocole de crise qui inclut les contenus synthétiques et les fausses citations. Mobiliser le CPF sur un certificat en communication de crise.</p></div></div><div class="step"><b>3</b><div><strong style="color:#EEF4FA">90 jours</strong><p style="font-size:14px;line-height:21px">Organiser un exercice de simulation avec la direction, en tirer un retour d’expérience et demander l’inscription du rôle dans l’entretien professionnel.</p></div></div>
+</div>
+
+<div class="card">
+<span class="tag">5 · Formations et financements · France</span>
+<h2>Les dispositifs à mobiliser</h2>
+<div class="grid"><div class="sub"><h3>Mon compte formation (CPF)</h3><p style="font-size:14px;line-height:21px">Formations certifiantes, bilan de compétences et VAE. Un reste à charge forfaitaire s’applique selon les règles en vigueur.</p><a href="https://www.moncompteformation.gouv.fr" rel="noopener" style="font-size:13px">www.moncompteformation.gouv.fr</a></div><div class="sub"><h3>Conseil en évolution professionnelle</h3><p style="font-size:14px;line-height:21px">Accompagnement gratuit et confidentiel pour construire le projet.</p><a href="https://mon-cep.org" rel="noopener" style="font-size:13px">mon-cep.org</a></div><div class="sub"><h3>France VAE</h3><p style="font-size:14px;line-height:21px">Faire reconnaître 7 ans d’expérience par un diplôme ou un titre.</p><a href="https://vae.gouv.fr" rel="noopener" style="font-size:13px">vae.gouv.fr</a></div><div class="sub"><h3>Projet de transition professionnelle</h3><p style="font-size:14px;line-height:21px">Formation longue avec maintien de la rémunération, instruite par Transitions Pro dans votre région.</p></div></div>
+<p class="lbl">Conditions et montants à vérifier auprès de chaque organisme au moment de la demande.</p>
+</div>
+
+<div class="card" style="background:#133556;border:0">
+<span class="tag">6 · Suivi pendant 12 mois</span>
+<p>Alerte à chaque nouvelle étude sur ce métier, mise à jour de la fourchette et des pistes, et rappel de votre plan à 30, 60 et 90 jours.</p>
+</div>
+</section>
+
+<div class="card no-print" style="flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<div><h2>Envie de ce rapport pour votre métier ?</h2><p>La formule Trajectoire personnelle arrive bientôt. La fiche gratuite est déjà disponible.</p></div>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn p" href="situer.html">Faire ma fiche gratuite</a><a class="btn" href="../contact.html">Être prévenu</a></div>
+</div>
+</main>
+<footer style="border-top:1px solid #1C3F60;margin-top:48px;padding:24px 32px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:13px;color:#93A6C0"><span>Trajectoires·ia · Observatoire[s]·ia · Naully Nicolas</span><span><a href="index.html#formules">Formules</a> · <a href="../contact.html">Contact</a></span></footer>
+<script>
+(function(){
+  document.querySelectorAll('[data-print]').forEach(function(b){ b.addEventListener('click',function(){
+    var t=document.title; document.title=b.getAttribute('data-print')||t;
+    document.querySelectorAll('details').forEach(function(d){ d.setAttribute('data-was',d.open?'1':'0'); d.open=true; });
+    var stamp=document.querySelectorAll('[data-stamp]'); var d=new Date().toLocaleDateString('fr-CH',{day:'numeric',month:'long',year:'numeric'});
+    stamp.forEach(function(s){ s.textContent=d; });
+    window.print();
+    setTimeout(function(){ document.title=t; document.querySelectorAll('details').forEach(function(x){ x.open=x.getAttribute('data-was')==='1'; }); },400);
+  }); });
+})();
+</script>
+<script>
+(function(){
+  var tabs=document.querySelectorAll('[role=tab]');
+  function show(id){ tabs.forEach(function(t){ var on=t.id===id; t.setAttribute('aria-selected',on?'true':'false'); t.tabIndex=on?0:-1; document.getElementById(t.getAttribute('aria-controls')).hidden=!on; }); }
+  tabs.forEach(function(t,i){ t.addEventListener('click',function(){ show(t.id); });
+    t.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length]; show(n.id); n.focus(); } }); });
+  if(location.hash==='#france') show('t-FR');
+})();
+</script>
+</body>
+</html>
