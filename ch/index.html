@@ -1458,6 +1458,40 @@ body,body *:not(code):not(pre):not(kbd){ font-family:var(--cm-sans) !important; 
 .lang-btn:not(.on):hover{ color:var(--cm-on-navy) !important; }
 .hd :focus-visible{ outline:2px solid var(--cm-sky) !important; outline-offset:2px; }
 
+/* --- 4 bis · Barre du site principal (même navigation que les autres pages) */
+.cms-nav{ background:var(--cm-navy); flex-shrink:0; position:relative; z-index:40; border-bottom:1px solid rgba(255,255,255,.12); }
+.cms-inner{ display:flex; align-items:center; justify-content:space-between; gap:24px; padding:12px 20px; }
+.cms-logo{ color:var(--cm-on-navy) !important; font-weight:700; font-size:18px; text-decoration:none; white-space:nowrap; letter-spacing:-.01em; }
+.cms-logo .cms-bracket{ color:var(--cm-sky); }
+.cms-logo .cms-dot{ color:var(--cm-sky-light); margin:0 .15em; }
+.cms-logo:hover{ opacity:.85; }
+.cms-links{ display:flex; align-items:center; gap:20px; font-size:13.5px; font-weight:500; }
+.cms-links > a,.cms-dd-btn{ color:var(--cm-on-navy-muted) !important; text-decoration:none; padding:4px 0; position:relative; background:transparent; border:0; cursor:pointer; font:inherit; white-space:nowrap; }
+.cms-links > a:hover,.cms-dd-btn:hover,.cms-dd.current > .cms-dd-btn{ color:var(--cm-on-navy) !important; }
+.cms-dd.current > .cms-dd-btn::after{ content:""; position:absolute; left:0; right:0; bottom:-2px; height:2px; background:var(--cm-sky); }
+.cms-dd{ position:relative; }
+.cms-dd-menu{ position:absolute; top:calc(100% + 10px); left:-12px; min-width:220px; background:var(--surface); border:1px solid var(--rule);
+  border-radius:var(--r-2); box-shadow:var(--shadow-1); padding:6px; display:flex; flex-direction:column; z-index:80; }
+.cms-dd-menu[hidden]{ display:none !important; }
+.cms-dd-menu a{ color:var(--ink-sec) !important; text-decoration:none; padding:8px 12px; border-radius:var(--r-1); font-size:13.5px; }
+.cms-dd-menu a:hover,.cms-dd-menu a.current{ color:var(--signal) !important; background:var(--paper-2); }
+.cms-menu-btn{ display:none; width:40px; height:40px; border:1px solid rgba(255,255,255,.28); border-radius:999px; background:transparent; cursor:pointer; align-items:center; justify-content:center; }
+.cms-menu-btn span,.cms-menu-btn span::before,.cms-menu-btn span::after{ display:block; width:16px; height:2px; background:var(--cm-on-navy); position:relative; content:""; }
+.cms-menu-btn span::before{ position:absolute; top:-5px; } .cms-menu-btn span::after{ position:absolute; top:5px; }
+.cms-mobile{ background:var(--cm-navy); padding:8px 20px 16px; display:flex; flex-direction:column; gap:2px; max-height:70vh; overflow-y:auto; }
+.cms-mobile[hidden]{ display:none !important; }
+.cms-mobile a{ color:var(--cm-on-navy) !important; text-decoration:none; padding:10px 0; font-size:15px; border-bottom:1px solid rgba(255,255,255,.08); }
+.cms-mobile a.cms-msub{ padding-left:14px; color:var(--cm-on-navy-muted) !important; }
+.cms-mobile a.current{ color:var(--cm-sky-light) !important; }
+.cms-mlabel{ color:var(--cm-sky-light); font-size:12px; text-transform:uppercase; letter-spacing:.08em; padding:10px 0 4px; }
+.cms-nav :focus-visible{ outline:2px solid var(--cm-sky) !important; outline-offset:3px; border-radius:4px; }
+html[data-theme="dark"] .cms-nav,html[data-theme="dark"] .cms-mobile{ background:#081828; }
+/* Le lien « Accueil observatoire » de la barre d'onglets fait doublon avec le logo */
+nav.tabs .tab-home{ display:none !important; }
+.hd{ border-top:0 !important; }
+@media (max-width:1180px){ .cms-links{ gap:14px; font-size:13px; } }
+@media (max-width:1040px){ .cms-links{ display:none; } .cms-menu-btn{ display:inline-flex; } .cms-inner{ padding:10px 14px; } }
+
 /* --- 5 · Onglets : même barre, même ordre, même menu « Plus » --------- */
 nav.tabs{ background:var(--surface) !important; border-bottom:1px solid var(--rule) !important;
   position:sticky; top:0; z-index:20; align-items:stretch; scroll-snap-type:x proximity; }
@@ -1466,7 +1500,7 @@ nav.tabs .tab{ font-size:13px !important; font-weight:600 !important; padding:12
 nav.tabs .tab:hover{ color:var(--ink) !important; }
 nav.tabs .tab.on,nav.tabs .tab-plus-toggle[aria-expanded="true"]{ color:var(--signal) !important; }
 nav.tabs .tab::after{ background:var(--signal) !important; height:2px; }
-nav.tabs .tab-home{ color:var(--ink-sec) !important; border-right:1px solid var(--rule) !important; text-decoration:none !important; display:inline-flex !important; align-items:center; }
+nav.tabs .tab-home{ color:var(--ink-sec) !important; border-right:1px solid var(--rule) !important; text-decoration:none !important; align-items:center; }
 nav.tabs .tab-home:hover{ color:var(--signal) !important; background:var(--paper-2) !important; }
 /* L'ancienne pastille « Mon Bilan Métier » (CH) devient un onglet ordinaire */
 nav.tabs .tab-diag{ background:transparent !important; color:var(--ink-sec) !important; border-radius:0 !important; box-shadow:none !important; }
@@ -1497,7 +1531,8 @@ nav.tabs .tab-diag.on{ color:var(--signal) !important; }
 .tb-domain-row > *,.tb-impact-row > *,.tb-reg-row *,#reg-bar *{ scroll-snap-align:none !important; }
 .tb-reg-row,#reg-bar{ padding-bottom:10px !important; }
 .tb .tbl,.tb-impact-row > span:first-child,.tb-reg-row .tbl{ font-size:12px !important; font-weight:600 !important; color:var(--muted) !important;
-  text-transform:none !important; letter-spacing:0 !important; white-space:nowrap; margin-right:4px; }
+  text-transform:none !important; letter-spacing:0 !important; white-space:nowrap; margin-right:4px; flex-shrink:0 !important; }
+.tb-reg-row > *,#reg-bar > *{ flex-shrink:0; }
 .tb-impact-row > span:last-child:not(:first-child){ display:none !important; } /* note d'aide FR, redondante avec le libellé */
 .chip,.chip-d,.chip-impact,.impact-btn,.reg-chip{
   font-size:12.5px !important; font-weight:500 !important; padding:4px 12px !important; border-radius:999px !important;
@@ -9789,6 +9824,52 @@ var CARTE_STOPS = [
     var orig=window[fn];
     window[fn]=function(){var r=orig.apply(this,arguments);hideZero("pop-summary");hideZero("psum");return r;};
   });
+
+
+  /* ── Barre du site principal : les deux tableaux de bord font partie du
+     site observatoire[s]·ia, avec la même navigation que les autres pages
+     (libellés et liens repris de assets/components.js). ── */
+  (function siteNav(){
+    if(document.getElementById("cmSiteNav"))return;
+    var here=/\/fr\/?(index\.html)?$/.test(location.pathname)?"fr":"ch";
+    var NAV={
+      fr:{home:"Retour à l'accueil",accueil:"Accueil",pays:"Pays",suisse:"Suisse",metiers_ch:"Métiers en Suisse",france:"France",metiers_fr:"Métiers en France",europe:"Europe",comparer:"Comparatifs",memos:"Le Dispatch·iA",veille:"Veille",data:"Données",method:"Méthodologie",about:"À propos",partner:"Partenariats",contact:"Contact",menu:"Ouvrir le menu",close:"Fermer le menu"},
+      en:{home:"Back to home",accueil:"Home",pays:"Countries",suisse:"Switzerland",metiers_ch:"Jobs in Switzerland",france:"France",metiers_fr:"Jobs in France",europe:"Europe",comparer:"Comparatives",memos:"The Dispatch·iA",veille:"Field Report",data:"Open Data",method:"Methodology",about:"About",partner:"Partnerships",contact:"Contact",menu:"Open menu",close:"Close menu"}
+    };
+    function lg(){return (typeof CUR_LANG!=="undefined"&&CUR_LANG==="en")?"en":"fr";}
+    var R="../";
+    var PAYS=[["observatoires/suisse.html","suisse"],["ch/","metiers_ch"],["observatoires/france.html","france"],["fr/","metiers_fr"],["observatoires/europe.html","europe"]];
+    var MAIN=[["observatoires/comparer.html","comparer"],["briefings.html","memos"],["veille.html","veille"],["donnees.html","data"],["methodologie.html","method"],["a-propos.html","about"],["partenariats.html","partner"],["contact.html","contact"]];
+    function a(h,k,cls){var cur=(k==="metiers_"+here);return '<a href="'+R+h+'" data-cms="'+k+'"'+(cls||cur?' class="'+(cls||"")+(cur?" current":"")+'"':"")+(cur?' aria-current="page"':"")+'></a>';}
+    var nav=document.createElement("nav");
+    nav.id="cmSiteNav";nav.className="cms-nav";nav.setAttribute("aria-label","observatoire[s]·ia");
+    nav.innerHTML='<div class="cms-inner">'
+      +'<a class="cms-logo" href="'+R+'index.html" data-cms-title="home">observatoire<span class="cms-bracket">[s]</span><span class="cms-dot">·</span>ia</a>'
+      +'<div class="cms-links">'+a("index.html","accueil")
+      +'<div class="cms-dd current"><button type="button" class="cms-dd-btn" aria-haspopup="true" aria-expanded="false"><span data-cms="pays"></span> ▾</button><div class="cms-dd-menu" hidden>'
+      +PAYS.map(function(p){return a(p[0],p[1]);}).join("")+'</div></div>'
+      +MAIN.map(function(p){return a(p[0],p[1]);}).join("")+'</div>'
+      +'<button type="button" class="cms-menu-btn" aria-expanded="false" aria-controls="cmSiteMenu"><span></span></button>'
+      +'</div>'
+      +'<div class="cms-mobile" id="cmSiteMenu" hidden>'+a("index.html","accueil")
+      +'<div class="cms-mgroup"><div class="cms-mlabel" data-cms="pays"></div>'+PAYS.map(function(p){return a(p[0],p[1],"cms-msub");}).join("")+'</div>'
+      +MAIN.map(function(p){return a(p[0],p[1]);}).join("")+'</div>';
+    document.body.insertBefore(nav,document.body.firstChild);
+    var sk=document.querySelector(".skip-link");if(sk)document.body.insertBefore(sk,nav);
+    function label(){var d=NAV[lg()];
+      nav.querySelectorAll("[data-cms]").forEach(function(e){e.textContent=d[e.getAttribute("data-cms")];});
+      var lo=nav.querySelector(".cms-logo");lo.title=d.home;lo.setAttribute("aria-label",d.home);
+      var mb=nav.querySelector(".cms-menu-btn");mb.setAttribute("aria-label",mb.getAttribute("aria-expanded")==="true"?d.close:d.menu);}
+    label();
+    document.querySelectorAll(".lang-btn").forEach(function(b){b.addEventListener("click",function(){setTimeout(label,0);});});
+    var ddb=nav.querySelector(".cms-dd-btn"),ddm=nav.querySelector(".cms-dd-menu");
+    function ddClose(){ddm.hidden=true;ddb.setAttribute("aria-expanded","false");}
+    ddb.addEventListener("click",function(e){e.stopPropagation();var o=ddm.hidden;ddm.hidden=!o;ddb.setAttribute("aria-expanded",String(o));});
+    document.addEventListener("click",function(e){if(!ddm.hidden&&!ddm.contains(e.target))ddClose();});
+    var mb=nav.querySelector(".cms-menu-btn"),mm=document.getElementById("cmSiteMenu");
+    mb.addEventListener("click",function(){var o=mm.hidden;mm.hidden=!o;mb.setAttribute("aria-expanded",String(o));label();});
+    document.addEventListener("keydown",function(e){if(e.key==="Escape"){ddClose();if(!mm.hidden){mm.hidden=true;mb.setAttribute("aria-expanded","false");label();}}});
+  })();
 
   window.cmTreemap=cmTreemap;
   window.btreemap=function(){requestAnimationFrame(cmTreemap);};

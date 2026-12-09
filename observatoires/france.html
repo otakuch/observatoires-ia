@@ -6595,9 +6595,9 @@ p,li,dd,dt,blockquote,figcaption,h1,h2,h3,h4,h5,h6,
   <h1 class="dash-title" data-i18n="fr.title" data-i18n-html="true"></h1>
   <p class="dash-lede" data-i18n="fr.lede"></p>
   <div class="cta-row" style="margin-top: 28px;">
-    <a href="https://observatoire.naullynicolas.ch/fr/" class="btn btn-primary" target="_blank" rel="noopener">
+    <a href="../fr/" class="btn btn-primary">
       <span data-i18n="fr.cta.full"></span>
-      <span class="arrow">↗</span>
+      <span class="arrow">→</span>
     </a>
     <a href="suisse.html" class="btn btn-secondary">
       <span data-i18n="fr.cta.compare"></span>
@@ -7248,9 +7248,9 @@ html[data-theme="dark"] .fp-fact.is-accent .fp-v{color:var(--cm-orange);}
       <span data-i18n="fr.cross.cta"></span>
       <span class="arrow">→</span>
     </a>
-    <a href="https://observatoire.naullynicolas.ch/fr/" class="btn btn-secondary" target="_blank" rel="noopener">
+    <a href="../fr/" class="btn btn-secondary">
       <span data-i18n="fr.cross.full"></span>
-      <span class="arrow">↗</span>
+      <span class="arrow">→</span>
     </a>
   </div>
 </section>
@@ -7441,6 +7441,8 @@ const I18N = {
     "nav.accueil": "Accueil",
     "nav.suisse": "Suisse",
     "nav.france": "France",
+    "nav.metiers_ch": "Métiers en Suisse",
+    "nav.metiers_fr": "Métiers en France",
     "nav.pays": "Pays",
     "nav.comparer": "Comparatifs",
     "nav.europe": "Europe",
@@ -7481,6 +7483,8 @@ const I18N = {
     "nav.accueil": "Home",
     "nav.suisse": "Switzerland",
     "nav.france": "France",
+    "nav.metiers_ch": "Jobs in Switzerland",
+    "nav.metiers_fr": "Jobs in France",
     "nav.pays": "Countries",
     "nav.comparer": "Comparatives",
     "nav.europe": "Europe",
@@ -7631,7 +7635,9 @@ function renderNav(currentPage) {
           <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.pays">${t("nav.pays")}</span><span class="nav-caret" aria-hidden="true">▾</span></button>
           <div class="nav-dropdown-menu">
             ${link("observatoires/suisse.html", "suisse", "suisse")}
+            ${link("ch/", "metiers_ch", "metiers_ch")}
             ${link("observatoires/france.html", "france", "france")}
+            ${link("fr/", "metiers_fr", "metiers_fr")}
             ${link("observatoires/europe.html", "europe", "europe")}
           </div>
         </div>
@@ -7663,7 +7669,9 @@ function renderNav(currentPage) {
       <div class="mobile-group">
         <div class="mobile-group-label" data-i18n="nav.pays">${t("nav.pays")}</div>
         <a href="${root}observatoires/suisse.html" class="mobile-sub" data-i18n="nav.suisse">${t("nav.suisse")}</a>
+        <a href="${root}ch/" class="mobile-sub" data-i18n="nav.metiers_ch">${t("nav.metiers_ch")}</a>
         <a href="${root}observatoires/france.html" class="mobile-sub" data-i18n="nav.france">${t("nav.france")}</a>
+        <a href="${root}fr/" class="mobile-sub" data-i18n="nav.metiers_fr">${t("nav.metiers_fr")}</a>
         <a href="${root}observatoires/europe.html" class="mobile-sub" data-i18n="nav.europe">${t("nav.europe")}</a>
       </div>
       <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>
@@ -7691,7 +7699,9 @@ function renderFooter() {
       <div class="foot-col foot-col-links">
         <div class="foot-col-label mono" data-i18n="foot.explore">${t("foot.explore")}</div>
         <a href="${root}observatoires/suisse.html" data-i18n="nav.suisse">${t("nav.suisse")}</a>
+        <a href="${root}ch/" data-i18n="nav.metiers_ch">${t("nav.metiers_ch")}</a>
         <a href="${root}observatoires/france.html" data-i18n="nav.france">${t("nav.france")}</a>
+        <a href="${root}fr/" data-i18n="nav.metiers_fr">${t("nav.metiers_fr")}</a>
         <a href="${root}observatoires/europe.html" data-i18n="nav.europe">${t("nav.europe")}</a>
         <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>
         <a href="${root}briefings.html" data-i18n="nav.memos">${t("nav.memos")}</a>
@@ -8064,7 +8074,7 @@ window.PAGE_I18N = {
     "fr.flag": "",
     "fr.title": "L'écosystème français, <em>cartographié</em>.",
     "fr.lede": "Huit observatoires entre Matignon, le ministère du Travail, l'Inria et les fédérations professionnelles. Une donnée plus dense, plus institutionnalisée, et parfois plus lente.",
-    "fr.cta.full": "Dashboard détaillé",
+    "fr.cta.full": "Tableau de bord des métiers",
     "fr.cta.compare": "Comparer avec la Suisse",
     "fr.kpi1.tag": "01 · Offres cadres · IA",
     "fr.kpi1.label": "des offres d'emploi cadres mentionnent une compétence IA explicite.",
@@ -8193,7 +8203,7 @@ window.PAGE_I18N = {
     "fr.flag": "",
     "fr.title": "The French ecosystem, <em>mapped</em>.",
     "fr.lede": "Eight observatories between the Prime Minister's Office, the Ministry of Labour, Inria and professional federations. Denser, more institutionalised data, and sometimes slower.",
-    "fr.cta.full": "Detailed dashboard",
+    "fr.cta.full": "Jobs dashboard",
     "fr.cta.compare": "Compare with Switzerland",
     "fr.kpi1.tag": "01 · Executive offers · AI",
     "fr.kpi1.label": "of executive job postings now mention an explicit AI skill.",

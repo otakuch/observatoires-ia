@@ -6640,6 +6640,8 @@ const I18N = {
     "nav.accueil": "Accueil",
     "nav.suisse": "Suisse",
     "nav.france": "France",
+    "nav.metiers_ch": "Métiers en Suisse",
+    "nav.metiers_fr": "Métiers en France",
     "nav.pays": "Pays",
     "nav.comparer": "Comparatifs",
     "nav.europe": "Europe",
@@ -6680,6 +6682,8 @@ const I18N = {
     "nav.accueil": "Home",
     "nav.suisse": "Switzerland",
     "nav.france": "France",
+    "nav.metiers_ch": "Jobs in Switzerland",
+    "nav.metiers_fr": "Jobs in France",
     "nav.pays": "Countries",
     "nav.comparer": "Comparatives",
     "nav.europe": "Europe",
@@ -6830,7 +6834,9 @@ function renderNav(currentPage) {
           <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.pays">${t("nav.pays")}</span><span class="nav-caret" aria-hidden="true">▾</span></button>
           <div class="nav-dropdown-menu">
             ${link("observatoires/suisse.html", "suisse", "suisse")}
+            ${link("ch/", "metiers_ch", "metiers_ch")}
             ${link("observatoires/france.html", "france", "france")}
+            ${link("fr/", "metiers_fr", "metiers_fr")}
             ${link("observatoires/europe.html", "europe", "europe")}
           </div>
         </div>
@@ -6862,7 +6868,9 @@ function renderNav(currentPage) {
       <div class="mobile-group">
         <div class="mobile-group-label" data-i18n="nav.pays">${t("nav.pays")}</div>
         <a href="${root}observatoires/suisse.html" class="mobile-sub" data-i18n="nav.suisse">${t("nav.suisse")}</a>
+        <a href="${root}ch/" class="mobile-sub" data-i18n="nav.metiers_ch">${t("nav.metiers_ch")}</a>
         <a href="${root}observatoires/france.html" class="mobile-sub" data-i18n="nav.france">${t("nav.france")}</a>
+        <a href="${root}fr/" class="mobile-sub" data-i18n="nav.metiers_fr">${t("nav.metiers_fr")}</a>
         <a href="${root}observatoires/europe.html" class="mobile-sub" data-i18n="nav.europe">${t("nav.europe")}</a>
       </div>
       <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>
@@ -6890,7 +6898,9 @@ function renderFooter() {
       <div class="foot-col foot-col-links">
         <div class="foot-col-label mono" data-i18n="foot.explore">${t("foot.explore")}</div>
         <a href="${root}observatoires/suisse.html" data-i18n="nav.suisse">${t("nav.suisse")}</a>
+        <a href="${root}ch/" data-i18n="nav.metiers_ch">${t("nav.metiers_ch")}</a>
         <a href="${root}observatoires/france.html" data-i18n="nav.france">${t("nav.france")}</a>
+        <a href="${root}fr/" data-i18n="nav.metiers_fr">${t("nav.metiers_fr")}</a>
         <a href="${root}observatoires/europe.html" data-i18n="nav.europe">${t("nav.europe")}</a>
         <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>
         <a href="${root}briefings.html" data-i18n="nav.memos">${t("nav.memos")}</a>

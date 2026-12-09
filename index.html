@@ -6425,6 +6425,37 @@ p,li,dd,dt,blockquote,figcaption,h1,h2,h3,h4,h5,h6,
   </div>
 </section>
 
+<!-- TABLEAUX DE BORD DES MÉTIERS · /ch/ et /fr/ -->
+<section class="frame-section jobs-dash-section">
+  <div class="frame-head">
+    <div class="frame-eyebrow mono" data-i18n="home.jobs.eyebrow"></div>
+    <h2 class="frame-title" data-i18n="home.jobs.title" data-i18n-html="true"></h2>
+    <p class="frame-lede" data-i18n="home.jobs.lede"></p>
+  </div>
+  <div class="frame-grid jobs-dash-grid">
+    <a class="frame-card jobs-dash-card" href="ch/">
+      <div class="frame-card-tag mono" data-i18n="home.jobs.ch.tag"></div>
+      <h3 class="frame-card-title" data-i18n="nav.metiers_ch"></h3>
+      <p class="frame-card-body" data-i18n="home.jobs.ch.body"></p>
+      <span class="jobs-dash-cta"><span data-i18n="home.jobs.cta"></span> <span class="arrow">→</span></span>
+    </a>
+    <a class="frame-card jobs-dash-card" href="fr/">
+      <div class="frame-card-tag mono" data-i18n="home.jobs.fr.tag"></div>
+      <h3 class="frame-card-title" data-i18n="nav.metiers_fr"></h3>
+      <p class="frame-card-body" data-i18n="home.jobs.fr.body"></p>
+      <span class="jobs-dash-cta"><span data-i18n="home.jobs.cta"></span> <span class="arrow">→</span></span>
+    </a>
+  </div>
+  <style>
+    .jobs-dash-grid{ grid-template-columns:repeat(2,minmax(0,1fr)) !important; }
+    .jobs-dash-card{ display:flex; flex-direction:column; gap:10px; text-decoration:none; color:inherit; border-top:4px solid var(--exp-3,#FFAE4D); transition:box-shadow .15s, transform .15s; }
+    .jobs-dash-card:hover{ transform:translateY(-2px); box-shadow:0 12px 28px rgba(16,52,84,.14); }
+    .jobs-dash-card:focus-visible{ outline:2px solid var(--signal); outline-offset:3px; }
+    .jobs-dash-cta{ margin-top:auto; color:var(--signal); font-weight:600; }
+    @media (max-width:720px){ .jobs-dash-grid{ grid-template-columns:minmax(0,1fr) !important; } }
+  </style>
+</section>
+
 <!-- MANIFESTO -->
 <section class="manifesto">
   <div class="manifesto-tag mono" data-i18n="home.manifesto.tag"></div>
@@ -6639,6 +6670,8 @@ const I18N = {
     "nav.accueil": "Accueil",
     "nav.suisse": "Suisse",
     "nav.france": "France",
+    "nav.metiers_ch": "Métiers en Suisse",
+    "nav.metiers_fr": "Métiers en France",
     "nav.pays": "Pays",
     "nav.comparer": "Comparatifs",
     "nav.europe": "Europe",
@@ -6679,6 +6712,8 @@ const I18N = {
     "nav.accueil": "Home",
     "nav.suisse": "Switzerland",
     "nav.france": "France",
+    "nav.metiers_ch": "Jobs in Switzerland",
+    "nav.metiers_fr": "Jobs in France",
     "nav.pays": "Countries",
     "nav.comparer": "Comparatives",
     "nav.europe": "Europe",
@@ -6829,7 +6864,9 @@ function renderNav(currentPage) {
           <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.pays">${t("nav.pays")}</span><span class="nav-caret" aria-hidden="true">▾</span></button>
           <div class="nav-dropdown-menu">
             ${link("observatoires/suisse.html", "suisse", "suisse")}
+            ${link("ch/", "metiers_ch", "metiers_ch")}
             ${link("observatoires/france.html", "france", "france")}
+            ${link("fr/", "metiers_fr", "metiers_fr")}
             ${link("observatoires/europe.html", "europe", "europe")}
           </div>
         </div>
@@ -6861,7 +6898,9 @@ function renderNav(currentPage) {
       <div class="mobile-group">
         <div class="mobile-group-label" data-i18n="nav.pays">${t("nav.pays")}</div>
         <a href="${root}observatoires/suisse.html" class="mobile-sub" data-i18n="nav.suisse">${t("nav.suisse")}</a>
+        <a href="${root}ch/" class="mobile-sub" data-i18n="nav.metiers_ch">${t("nav.metiers_ch")}</a>
         <a href="${root}observatoires/france.html" class="mobile-sub" data-i18n="nav.france">${t("nav.france")}</a>
+        <a href="${root}fr/" class="mobile-sub" data-i18n="nav.metiers_fr">${t("nav.metiers_fr")}</a>
         <a href="${root}observatoires/europe.html" class="mobile-sub" data-i18n="nav.europe">${t("nav.europe")}</a>
       </div>
       <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>
@@ -6889,7 +6928,9 @@ function renderFooter() {
       <div class="foot-col foot-col-links">
         <div class="foot-col-label mono" data-i18n="foot.explore">${t("foot.explore")}</div>
         <a href="${root}observatoires/suisse.html" data-i18n="nav.suisse">${t("nav.suisse")}</a>
+        <a href="${root}ch/" data-i18n="nav.metiers_ch">${t("nav.metiers_ch")}</a>
         <a href="${root}observatoires/france.html" data-i18n="nav.france">${t("nav.france")}</a>
+        <a href="${root}fr/" data-i18n="nav.metiers_fr">${t("nav.metiers_fr")}</a>
         <a href="${root}observatoires/europe.html" data-i18n="nav.europe">${t("nav.europe")}</a>
         <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>
         <a href="${root}briefings.html" data-i18n="nav.memos">${t("nav.memos")}</a>
@@ -7252,6 +7293,14 @@ window.PAGE_I18N = {
     "home.lede": "On entend tout et son contraire sur l'impact des IA sur l'emploi. Effondrement annoncé d'un côté, révolution productive de l'autre, et entre les deux les actifs essaient de décider de leur formation et de leur trajectoire. Le problème n'est pas le manque de données : les chiffres existent, dispersés entre une douzaine d'institutions, en plusieurs langues, sous autant de méthodologies. Cet observatoire les rassemble, les traduit, et les croise pour permettre une lecture factuelle plutôt qu'émotionnelle. Et parce que l'IA générative, l'IA discriminative et le machine learning ne produisent pas les mêmes effets sur les mêmes métiers, chaque chiffre est ici tagué par type d'IA.",
     "home.cta.ch": "Observatoire Suisse",
     "home.cta.fr": "Observatoire France",
+    "home.jobs.eyebrow": "Tableaux de bord des métiers",
+    "home.jobs.title": "Explorer les métiers <em>un par un</em>",
+    "home.jobs.lede": "Deux tableaux de bord, une même lecture. La surface d'une tuile suit les effectifs, sa couleur le score d'exposition des tâches. Cliquez sur un domaine pour voir ses métiers, puis sur un métier pour ses pistes de réinvention.",
+    "home.jobs.ch.tag": "Suisse · 325 métiers · NP 2010",
+    "home.jobs.ch.body": "Effectifs ESPA 2024 et salaires ESS 2022 (OFS), facteur réglementaire suisse, en français, allemand, italien et anglais.",
+    "home.jobs.fr.tag": "France · 200 métiers · ROME 4.0",
+    "home.jobs.fr.body": "Effectifs EEC 2024 (INSEE), filtre réglementaire (RGPD, IA Act, AMF, DORA, NIS2) et type d'impact de l'IA.",
+    "home.jobs.cta": "Ouvrir le tableau de bord",
     "home.stat1.label": "des actifs UK+US ont déjà utilisé l'IA au travail. Mais moins d'1/5 quotidiennement.",
     "home.stat2.label": "des grandes entreprises suisses ont introduit l'IA. Contre 9% pour les TPE : l'asymétrie est suisse.",
     "home.stat3.label": "métiers cartographiés (200 ROME France + 324 NP 2010 Suisse). Données ouvertes.",
@@ -7367,6 +7416,14 @@ window.PAGE_I18N = {
     "home.lede": "On the impact of AI on jobs, we hear everything and its opposite. Looming collapse on one side, productive revolution on the other, and in between workers trying to decide on their training and trajectory. The problem is not a lack of data: figures exist, scattered across a dozen institutions, in several languages, under as many methodologies. This observatory gathers, translates, and cross-checks them to enable a factual reading rather than an emotional one. And because generative AI, discriminative AI, and machine learning do not produce the same effects on the same occupations, every figure here is tagged by AI type.",
     "home.cta.ch": "Switzerland observatory",
     "home.cta.fr": "France observatory",
+    "home.jobs.eyebrow": "Jobs dashboards",
+    "home.jobs.title": "Explore occupations <em>one by one</em>",
+    "home.jobs.lede": "Two dashboards, one reading. A tile's area follows employment, its colour the task exposure score. Click a sector to see its occupations, then an occupation for its reinvention paths.",
+    "home.jobs.ch.tag": "Switzerland · 325 occupations · NP 2010",
+    "home.jobs.ch.body": "Employment from SLFS 2024 and wages from SES 2022 (FSO), Swiss regulatory factor, in French, German, Italian and English.",
+    "home.jobs.fr.tag": "France · 200 occupations · ROME 4.0",
+    "home.jobs.fr.body": "Employment from LFS 2024 (INSEE), regulatory filter (GDPR, AI Act, AMF, DORA, NIS2) and type of AI impact.",
+    "home.jobs.cta": "Open the dashboard",
     "home.stat1.label": "of UK+US workers have already used AI at work. But fewer than 1/5 daily.",
     "home.stat2.label": "of large Swiss firms have introduced AI. Against 9% for SMEs: the asymmetry is Swiss.",
     "home.stat3.label": "occupations mapped (200 ROME France + 324 NP 2010 Switzerland). Open data.",

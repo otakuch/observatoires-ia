@@ -195,6 +195,52 @@
     window[fn]=function(){var r=orig.apply(this,arguments);hideZero("pop-summary");hideZero("psum");return r;};
   });
 
+
+  /* ── Barre du site principal : les deux tableaux de bord font partie du
+     site observatoire[s]·ia, avec la même navigation que les autres pages
+     (libellés et liens repris de assets/components.js). ── */
+  (function siteNav(){
+    if(document.getElementById("cmSiteNav"))return;
+    var here=/\/fr\/?(index\.html)?$/.test(location.pathname)?"fr":"ch";
+    var NAV={
+      fr:{home:"Retour à l'accueil",accueil:"Accueil",pays:"Pays",suisse:"Suisse",metiers_ch:"Métiers en Suisse",france:"France",metiers_fr:"Métiers en France",europe:"Europe",comparer:"Comparatifs",memos:"Le Dispatch·iA",veille:"Veille",data:"Données",method:"Méthodologie",about:"À propos",partner:"Partenariats",contact:"Contact",menu:"Ouvrir le menu",close:"Fermer le menu"},
+      en:{home:"Back to home",accueil:"Home",pays:"Countries",suisse:"Switzerland",metiers_ch:"Jobs in Switzerland",france:"France",metiers_fr:"Jobs in France",europe:"Europe",comparer:"Comparatives",memos:"The Dispatch·iA",veille:"Field Report",data:"Open Data",method:"Methodology",about:"About",partner:"Partnerships",contact:"Contact",menu:"Open menu",close:"Close menu"}
+    };
+    function lg(){return (typeof CUR_LANG!=="undefined"&&CUR_LANG==="en")?"en":"fr";}
+    var R="../";
+    var PAYS=[["observatoires/suisse.html","suisse"],["ch/","metiers_ch"],["observatoires/france.html","france"],["fr/","metiers_fr"],["observatoires/europe.html","europe"]];
+    var MAIN=[["observatoires/comparer.html","comparer"],["briefings.html","memos"],["veille.html","veille"],["donnees.html","data"],["methodologie.html","method"],["a-propos.html","about"],["partenariats.html","partner"],["contact.html","contact"]];
+    function a(h,k,cls){var cur=(k==="metiers_"+here);return '<a href="'+R+h+'" data-cms="'+k+'"'+(cls||cur?' class="'+(cls||"")+(cur?" current":"")+'"':"")+(cur?' aria-current="page"':"")+'></a>';}
+    var nav=document.createElement("nav");
+    nav.id="cmSiteNav";nav.className="cms-nav";nav.setAttribute("aria-label","observatoire[s]·ia");
+    nav.innerHTML='<div class="cms-inner">'
+      +'<a class="cms-logo" href="'+R+'index.html" data-cms-title="home">observatoire<span class="cms-bracket">[s]</span><span class="cms-dot">·</span>ia</a>'
+      +'<div class="cms-links">'+a("index.html","accueil")
+      +'<div class="cms-dd current"><button type="button" class="cms-dd-btn" aria-haspopup="true" aria-expanded="false"><span data-cms="pays"></span> ▾</button><div class="cms-dd-menu" hidden>'
+      +PAYS.map(function(p){return a(p[0],p[1]);}).join("")+'</div></div>'
+      +MAIN.map(function(p){return a(p[0],p[1]);}).join("")+'</div>'
+      +'<button type="button" class="cms-menu-btn" aria-expanded="false" aria-controls="cmSiteMenu"><span></span></button>'
+      +'</div>'
+      +'<div class="cms-mobile" id="cmSiteMenu" hidden>'+a("index.html","accueil")
+      +'<div class="cms-mgroup"><div class="cms-mlabel" data-cms="pays"></div>'+PAYS.map(function(p){return a(p[0],p[1],"cms-msub");}).join("")+'</div>'
+      +MAIN.map(function(p){return a(p[0],p[1]);}).join("")+'</div>';
+    document.body.insertBefore(nav,document.body.firstChild);
+    var sk=document.querySelector(".skip-link");if(sk)document.body.insertBefore(sk,nav);
+    function label(){var d=NAV[lg()];
+      nav.querySelectorAll("[data-cms]").forEach(function(e){e.textContent=d[e.getAttribute("data-cms")];});
+      var lo=nav.querySelector(".cms-logo");lo.title=d.home;lo.setAttribute("aria-label",d.home);
+      var mb=nav.querySelector(".cms-menu-btn");mb.setAttribute("aria-label",mb.getAttribute("aria-expanded")==="true"?d.close:d.menu);}
+    label();
+    document.querySelectorAll(".lang-btn").forEach(function(b){b.addEventListener("click",function(){setTimeout(label,0);});});
+    var ddb=nav.querySelector(".cms-dd-btn"),ddm=nav.querySelector(".cms-dd-menu");
+    function ddClose(){ddm.hidden=true;ddb.setAttribute("aria-expanded","false");}
+    ddb.addEventListener("click",function(e){e.stopPropagation();var o=ddm.hidden;ddm.hidden=!o;ddb.setAttribute("aria-expanded",String(o));});
+    document.addEventListener("click",function(e){if(!ddm.hidden&&!ddm.contains(e.target))ddClose();});
+    var mb=nav.querySelector(".cms-menu-btn"),mm=document.getElementById("cmSiteMenu");
+    mb.addEventListener("click",function(){var o=mm.hidden;mm.hidden=!o;mb.setAttribute("aria-expanded",String(o));label();});
+    document.addEventListener("keydown",function(e){if(e.key==="Escape"){ddClose();if(!mm.hidden){mm.hidden=true;mb.setAttribute("aria-expanded","false");label();}}});
+  })();
+
   window.cmTreemap=cmTreemap;
   window.btreemap=function(){requestAnimationFrame(cmTreemap);};
   /* Suisse : certains scripts appellent directement les deux anciens

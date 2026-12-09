@@ -11,6 +11,16 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://observatoire.naullynicolas.ch/ch/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://observatoire.naullynicolas.ch/fr/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://observatoire.naullynicolas.ch/observatoires/suisse.html</loc>
     <lastmod>2026-05-15</lastmod>
     <priority>0.9</priority>
