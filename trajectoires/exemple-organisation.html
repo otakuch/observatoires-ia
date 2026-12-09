@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<script>/* ds-theme-bootstrap */(function(){try{var t=localStorage.getItem("obs-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Exemple · interface Organisation · Trajectoires·ia</title>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -59,6 +60,7 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
 }
 </style>
 <link rel="stylesheet" href="trajectoires-print.css">
+<link rel="stylesheet" href="trajectoires-clair.css">
 <meta name="description" content="Exemple d'interface de la formule Organisation : postes rattachés ROME / FAP, exposition par direction, mobilités internes et obligations.">
 <link rel="canonical" href="https://observatoire.naullynicolas.ch/trajectoires/exemple-organisation.html">
 <meta property="og:site_name" content="observatoire[s]·ia">
@@ -80,8 +82,10 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
 <body>
 <nav class="obs-bar" aria-label="observatoire[s]·ia">
 <a href="../index.html" class="obs-logo">observatoire<span style="color:#43A5E4">[s]</span>·ia</a>
-<span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../ch/index.html">Métiers en Suisse</a><a href="../observatoires/france.html">France</a><a href="../fr/index.html">Métiers en France</a><a href="index.html">Trajectoires·ia</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a></span>
+<span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../ch/index.html">Métiers en Suisse</a><a href="../observatoires/france.html">France</a><a href="../fr/index.html">Métiers en France</a><a href="index.html">Trajectoires·ia</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a><button type="button" class="obs-theme" id="themeToggle" aria-pressed="false" aria-label="Basculer le thème clair/sombre">Sombre</button></span>
 </nav>
+<script>(function(){var b=document.getElementById("themeToggle");if(!b)return;function lab(){var d=document.documentElement.getAttribute("data-theme")==="dark";b.textContent=d?"Clair":"Sombre";b.setAttribute("aria-pressed",d?"true":"false");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d?"#103454":"#F4FAFD");}
+b.addEventListener("click",function(){var d=document.documentElement.getAttribute("data-theme")==="dark";if(d)document.documentElement.removeAttribute("data-theme");else document.documentElement.setAttribute("data-theme","dark");try{localStorage.setItem("obs-theme",d?"light":"dark");}catch(e){}lab();});lab();})();</script>
 
 <header style="background:#103454;padding:16px 32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
 <span style="font-size:18px;font-weight:700;color:#FFFFFF">Trajectoires·ia <a href="../index.html" style="font-weight:400;color:#D9E4F2;font-size:14px;text-decoration:none">par observatoire[s]·ia</a></span>

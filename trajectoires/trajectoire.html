@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<script>/* ds-theme-bootstrap */(function(){try{var t=localStorage.getItem("obs-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fiche trajectoire · Trajectoires·ia</title>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -36,6 +37,7 @@ a{color:#6EB7E5}a:hover{color:#B7DDF5}
 .card,section{break-inside:avoid}}
 </style>
 <link rel="stylesheet" href="trajectoires-print.css">
+<link rel="stylesheet" href="trajectoires-clair.css">
 <meta name="description" content="Avenir du métier, frictions, IA en concurrence et trois pistes de réinvention.">
 <link rel="canonical" href="https://observatoire.naullynicolas.ch/trajectoires/trajectoire.html">
 <meta property="og:site_name" content="observatoire[s]·ia">
@@ -57,8 +59,10 @@ a{color:#6EB7E5}a:hover{color:#B7DDF5}
 <body>
 <nav class="obs-bar" aria-label="observatoire[s]·ia">
 <a href="../index.html" class="obs-logo">observatoire<span style="color:#43A5E4">[s]</span>·ia</a>
-<span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../ch/index.html">Métiers en Suisse</a><a href="../observatoires/france.html">France</a><a href="../fr/index.html">Métiers en France</a><a href="index.html">Trajectoires·ia</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a></span>
+<span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../ch/index.html">Métiers en Suisse</a><a href="../observatoires/france.html">France</a><a href="../fr/index.html">Métiers en France</a><a href="index.html">Trajectoires·ia</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a><button type="button" class="obs-theme" id="themeToggle" aria-pressed="false" aria-label="Basculer le thème clair/sombre">Sombre</button></span>
 </nav>
+<script>(function(){var b=document.getElementById("themeToggle");if(!b)return;function lab(){var d=document.documentElement.getAttribute("data-theme")==="dark";b.textContent=d?"Clair":"Sombre";b.setAttribute("aria-pressed",d?"true":"false");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d?"#103454":"#F4FAFD");}
+b.addEventListener("click",function(){var d=document.documentElement.getAttribute("data-theme")==="dark";if(d)document.documentElement.removeAttribute("data-theme");else document.documentElement.setAttribute("data-theme","dark");try{localStorage.setItem("obs-theme",d?"light":"dark");}catch(e){}lab();});lab();})();</script>
 
 
 <div id="app"></div>
@@ -294,6 +298,7 @@ return r;
 <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:12px">
 <h2 id="share-ttl" style="margin:0;font-size:20px;color:#EEF4FA">Votre profil en une image</h2>
 <p style="margin:0;font-size:14px;line-height:21px">Format portrait 1200 × 1500, adapté à LinkedIn, Instagram et Facebook. L'image ne contient ni votre nom ni vos données personnelles : seulement le métier, la lecture de l'observatoire et vos pistes.</p>
+<div role="group" aria-label="Fond de l’image" style="display:inline-flex;align-self:flex-start;border:1px solid #1C3F60;border-radius:999px;overflow:hidden"><button type="button" class="cur-btn" data-card-theme="sombre" aria-pressed="true">Fond sombre</button><button type="button" class="cur-btn" data-card-theme="clair" aria-pressed="false">Fond clair</button></div>
 <div style="display:flex;flex-wrap:wrap;gap:10px">
 <a id="share-dl" download="Trajectoires-ia_profil.png" style="display:inline-flex;align-items:center;min-height:44px;background:#43A5E4;color:#0E2D49;font-weight:600;text-decoration:none;border-radius:999px;padding:0 20px;font-size:15px">Télécharger l'image</a>
 <button type="button" id="share-native" hidden style="min-height:44px;background:transparent;color:#6EB7E5;border:1px solid #6EB7E5;border-radius:999px;padding:0 20px;font:inherit;font-weight:600;font-size:15px;cursor:pointer">Partager…</button>
@@ -308,20 +313,23 @@ return r;
 <script>
 (function(){
   var W=1200,H=1500,F="Figtree,'Helvetica Neue',Arial,sans-serif", blob=null, lastFocus=null;
-  var C={bg:'#081726',navy:'#103454',card:'#0F2A44',line:'#1C3F60',ink:'#EEF4FA',txt:'#B7C6D6',mut:'#93A6C0',sky:'#6EB7E5',org:'#FFB04D',orgF:'#FF9400'};
+  var CD={bg:'#081726',navy:'#103454',card:'#0F2A44',line:'#1C3F60',ink:'#EEF4FA',txt:'#B7C6D6',mut:'#93A6C0',sky:'#6EB7E5',org:'#FFB04D',orgF:'#FF9400'};
+  var CL={bg:'#F4FAFD',navy:'#103454',card:'#FFFFFF',line:'#D5E3EE',ink:'#1A1D21',txt:'#3B4450',mut:'#5F6368',sky:'#1C77BA',org:'#C26A00',orgF:'#FF9400'};
+  var C=CD, light=document.documentElement.getAttribute('data-theme')!=='dark';
   function font(w,s){ return w+' '+s+'px '+F; }
   function wrap(ctx,t,max){ var words=String(t).split(/\s+/), out=[], cur=''; words.forEach(function(w){ var n=cur?cur+' '+w:w; if(ctx.measureText(n).width>max&&cur){ out.push(cur); cur=w; } else cur=n; }); if(cur) out.push(cur); return out; }
   function text(ctx,t,x,y,max,lh,maxLines){ var ls=wrap(ctx,t,max); if(maxLines&&ls.length>maxLines){ ls=ls.slice(0,maxLines); var l=ls[maxLines-1]; while(ctx.measureText(l+' …').width>max&&l.indexOf(' ')>0) l=l.slice(0,l.lastIndexOf(' ')); ls[maxLines-1]=l+' …'; } ls.forEach(function(l,i){ ctx.fillText(l,x,y+i*lh); }); return y+ls.length*lh; }
   function rr(ctx,x,y,w,h,r){ ctx.beginPath(); ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r); ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath(); }
   function pill(ctx,t,x,y,bg,fg,size){ ctx.font=font(600,size); var w=ctx.measureText(t).width+size*1.4, h=size*1.9; rr(ctx,x,y,w,h,h/2); ctx.fillStyle=bg; ctx.fill(); ctx.fillStyle=fg; ctx.textBaseline='middle'; ctx.fillText(t,x+size*.7,y+h/2+1); ctx.textBaseline='alphabetic'; return w; }
-  function draw(r){
+  function draw(r,lt){
+    C=lt?CL:CD;
     var cv=document.createElement('canvas'); cv.width=W; cv.height=H; var ctx=cv.getContext('2d'), P=80, IW=W-2*P, y;
     var pays=r.isCH?'Suisse':'France';
     ctx.fillStyle=C.bg; ctx.fillRect(0,0,W,H);
     ctx.fillStyle=C.navy; ctx.fillRect(0,0,W,120);
     ctx.textBaseline='middle'; ctx.font=font(700,34); ctx.fillStyle='#FFFFFF'; ctx.fillText('Trajectoires·ia',P,60);
     var tw=ctx.measureText('Trajectoires·ia').width; ctx.font=font(400,24); ctx.fillStyle='#D9E4F2'; ctx.fillText('par observatoire[s]·ia',P+tw+16,62);
-    ctx.textAlign='right'; ctx.font=font(600,24); ctx.fillStyle=C.sky; ctx.fillText(pays,W-P,60); ctx.textAlign='left'; ctx.textBaseline='alphabetic';
+    ctx.textAlign='right'; ctx.font=font(600,24); ctx.fillStyle='#6EB7E5'; ctx.fillText(pays,W-P,60); ctx.textAlign='left'; ctx.textBaseline='alphabetic';
     y=200; ctx.font=font(600,24); ctx.fillStyle=C.sky; ctx.fillText('MON MÉTIER FACE À L’IA',P,y);
     y+=70; ctx.font=font(600,64); ctx.fillStyle=C.ink; y=text(ctx,r.m.label,P,y,IW,74,2);
     ctx.font=font(400,26); ctx.fillStyle=C.mut; y=text(ctx,r.m.domain+' · '+r.xp.title.split(' : ')[0],P,y+4,IW,34,2);
@@ -338,7 +346,7 @@ return r;
     ctx.font=font(400,20); ctx.fillStyle=C.mut; ctx.fillText('0 · pas exposé',bx,by+44); ctx.textAlign='right'; ctx.fillText('10 · très exposé',bx+bw,by+44); ctx.textAlign='left';
     // tendance + concurrence
     y+=350; ctx.font=font(600,22); ctx.fillStyle=C.mut; ctx.fillText('TENDANCE',P,y); ctx.fillText('IA LA PLUS EN CONCURRENCE',P+IW/2+10,y);
-    pill(ctx,r.av.trend,P,y+18,C.org,'#0E2D49',30);
+    pill(ctx,r.av.trend,P,y+18,'#FFB04D','#0E2D49',30);
     ctx.font=font(600,32); ctx.fillStyle=C.ink; text(ctx,r.av.cats.length?r.av.cats[0].name:'n.d.',P+IW/2+10,y+62,IW/2-10,38,2);
     // pistes
     y+=136; ctx.font=font(600,22); ctx.fillStyle=C.mut; ctx.fillText('MES 3 PISTES DE RÉINVENTION',P,y); y+=26;
@@ -361,19 +369,22 @@ return r;
     if(typeof inst==='undefined'&&!window.__trajInst) return;
     var r=(window.__trajInst||inst).renderVals(), dlg=document.getElementById('share-dlg'), fb=document.getElementById('share-fb'); fb.textContent='';
     lastFocus=document.activeElement;
-    var go=function(){ var cv=draw(r), name='Trajectoires-ia_'+r.m.label.replace(/[\/\s]+/g,'-')+'_'+(r.isCH?'Suisse':'France')+'.png';
+    var go=function(){ var cv=draw(r,light), name='Trajectoires-ia_'+r.m.label.replace(/[\/\s]+/g,'-')+'_'+(r.isCH?'Suisse':'France')+(light?'_clair':'')+'.png';
+      document.querySelectorAll('[data-card-theme]').forEach(function(x){ x.setAttribute('aria-pressed',(x.getAttribute('data-card-theme')==='clair')===light?'true':'false'); });
       cv.toBlob(function(b){ blob=b; var url=URL.createObjectURL(b); var img=document.getElementById('share-img'); img.src=url; var a=document.getElementById('share-dl'); a.href=url; a.download=name;
         var file=new File([b],name,{type:'image/png'}), nb=document.getElementById('share-native');
         nb.hidden=!(navigator.canShare&&navigator.canShare({files:[file]}));
         nb.onclick=function(){ navigator.share({files:[file],title:'Mon métier face à l’IA · Trajectoires·ia',text:r.m.label+' face à l’IA : '+link(r)}).catch(function(){}); if(typeof gtag==='function') gtag('event','share_image',{metier:r.m.label,canal:'natif'}); };
         document.getElementById('share-copy').onclick=function(){ var l=link(r); (navigator.clipboard?navigator.clipboard.writeText(l):Promise.reject()).then(function(){ fb.textContent='Lien copié.'; },function(){ fb.textContent=l; }); };
         a.onclick=function(){ if(typeof gtag==='function') gtag('event','share_image',{metier:r.m.label,canal:'telechargement'}); };
-        dlg.hidden=false; document.getElementById('share-dl').focus(); },'image/png'); };
+        if(dlg.hidden){ dlg.hidden=false; document.getElementById('share-dl').focus(); } },'image/png'); };
+    window.__trajShareGo=go;
     (document.fonts&&document.fonts.load?Promise.all([document.fonts.load(font(600,40)),document.fonts.load(font(400,24)),document.fonts.load(font(700,24))]):Promise.resolve()).then(go,go);
   }
   function close(){ document.getElementById('share-dlg').hidden=true; if(lastFocus&&lastFocus.focus) lastFocus.focus(); }
   document.addEventListener('click',function(e){ var t=e.target; if(!t||!t.closest) return;
-    if(t.closest('#share-btn')) open(); else if(t.closest('#share-close')||t.id==='share-dlg') close(); });
+    if(t.closest('#share-btn')){ light=document.documentElement.getAttribute('data-theme')!=='dark'; open(); }
+    else if(t.closest('[data-card-theme]')){ light=t.closest('[data-card-theme]').getAttribute('data-card-theme')==='clair'; if(window.__trajShareGo) window.__trajShareGo(); } else if(t.closest('#share-close')||t.id==='share-dlg') close(); });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!document.getElementById('share-dlg').hidden) close(); });
 })();
 </script>

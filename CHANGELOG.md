@@ -25,6 +25,10 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   navigateur une carte PNG 1200 × 1500 (métier, exposition, tendance, IA la
   plus en concurrence, 3 pistes, lien vers l'outil), à télécharger ou
   partager (partage natif sur mobile), avec copie du lien de la fiche
+- Mode clair pour les pages `trajectoires/` (`trajectoires-clair.css`) : il suit
+  le réglage clair/sombre du site (`obs-theme`, sinon préférence système),
+  bouton Clair/Sombre dans la barre du haut
+- Carte « Partager en image » : choix fond sombre ou fond clair
 
 ## [Unreleased] · treemap dashboards `/ch/` and `/fr/`
 
