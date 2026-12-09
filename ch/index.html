@@ -9833,13 +9833,13 @@ var CARTE_STOPS = [
     if(document.getElementById("cmSiteNav"))return;
     var here=/\/fr\/?(index\.html)?$/.test(location.pathname)?"fr":"ch";
     var NAV={
-      fr:{home:"Retour à l'accueil",accueil:"Accueil",pays:"Pays",suisse:"Suisse",metiers_ch:"Métiers en Suisse",france:"France",metiers_fr:"Métiers en France",europe:"Europe",comparer:"Comparatifs",memos:"Le Dispatch·iA",veille:"Veille",data:"Données",method:"Méthodologie",about:"À propos",partner:"Partenariats",contact:"Contact",menu:"Ouvrir le menu",close:"Fermer le menu"},
-      en:{home:"Back to home",accueil:"Home",pays:"Countries",suisse:"Switzerland",metiers_ch:"Jobs in Switzerland",france:"France",metiers_fr:"Jobs in France",europe:"Europe",comparer:"Comparatives",memos:"The Dispatch·iA",veille:"Field Report",data:"Open Data",method:"Methodology",about:"About",partner:"Partnerships",contact:"Contact",menu:"Open menu",close:"Close menu"}
+      fr:{home:"Retour à l'accueil",accueil:"Accueil",pays:"Pays",suisse:"Suisse",metiers_ch:"Métiers en Suisse",france:"France",metiers_fr:"Métiers en France",europe:"Europe",comparer:"Comparatifs",trajectoires:"Trajectoires",memos:"Le Dispatch·iA",veille:"Veille",data:"Données",method:"Méthodologie",about:"À propos",partner:"Partenariats",contact:"Contact",menu:"Ouvrir le menu",close:"Fermer le menu"},
+      en:{home:"Back to home",accueil:"Home",pays:"Countries",suisse:"Switzerland",metiers_ch:"Jobs in Switzerland",france:"France",metiers_fr:"Jobs in France",europe:"Europe",comparer:"Comparatives",trajectoires:"Trajectories",memos:"The Dispatch·iA",veille:"Field Report",data:"Open Data",method:"Methodology",about:"About",partner:"Partnerships",contact:"Contact",menu:"Open menu",close:"Close menu"}
     };
     function lg(){return (typeof CUR_LANG!=="undefined"&&CUR_LANG==="en")?"en":"fr";}
     var R="../";
     var PAYS=[["observatoires/suisse.html","suisse"],["ch/","metiers_ch"],["observatoires/france.html","france"],["fr/","metiers_fr"],["observatoires/europe.html","europe"]];
-    var MAIN=[["observatoires/comparer.html","comparer"],["briefings.html","memos"],["veille.html","veille"],["donnees.html","data"],["methodologie.html","method"],["a-propos.html","about"],["partenariats.html","partner"],["contact.html","contact"]];
+    var MAIN=[["observatoires/comparer.html","comparer"],["trajectoires/index.html","trajectoires"],["briefings.html","memos"],["veille.html","veille"],["donnees.html","data"],["methodologie.html","method"],["a-propos.html","about"],["partenariats.html","partner"],["contact.html","contact"]];
     function a(h,k,cls){var cur=(k==="metiers_"+here);return '<a href="'+R+h+'" data-cms="'+k+'"'+(cls||cur?' class="'+(cls||"")+(cur?" current":"")+'"':"")+(cur?' aria-current="page"':"")+'></a>';}
     var nav=document.createElement("nav");
     nav.id="cmSiteNav";nav.className="cms-nav";nav.setAttribute("aria-label","observatoire[s]·ia");

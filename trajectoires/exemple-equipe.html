@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exemple · interface Équipe · Trajectoires·ia</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+.obs-bar{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:10px 48px;background:#050F1A;border-bottom:1px solid #1C3F60;font:14px Figtree,Arial,sans-serif}
+.obs-bar a{color:#B7C6D6;text-decoration:none}.obs-bar a:hover{color:#FFFFFF}
+.obs-logo{font-weight:700;color:#FFFFFF !important;font-size:15px}
+.obs-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+@media (max-width:720px){.obs-bar{padding:10px 16px}.obs-links{font-size:13px}}
+
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+body{margin:0;background:#081726;color:#B7C6D6;font-family:Figtree,'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:23px}
+a{color:#6EB7E5}a:hover{color:#B7DDF5}
+:focus-visible{outline:2px solid #6EB7E5;outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.card{background:#0F2A44;border:1px solid #1C3F60;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.sub{background:#0B1E31;border:1px solid #1C3F60;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tag{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6EB7E5}
+.lbl{font-size:13px;line-height:19px;color:#93A6C0}
+h1{margin:0;font-size:40px;line-height:48px;font-weight:600;color:#FFFFFF}
+h2{margin:0;font-size:22px;line-height:29px;font-weight:600;color:#EEF4FA}
+h3{margin:0;font-size:16px;line-height:22px;font-weight:600;color:#EEF4FA}
+p{margin:0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.chip{display:inline-block;font-size:12px;line-height:18px;border-radius:999px;padding:3px 10px;background:#133556;color:#D9E4F2;margin:0 6px 6px 0}
+.chip.w{background:#3A2F1A;color:#FFB04D}.chip.g{background:#173A27;color:#6BD77A}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;min-height:44px;border-radius:999px;padding:0 20px;font:inherit;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;border:1px solid #6EB7E5;background:transparent;color:#6EB7E5}
+.btn.p{background:#43A5E4;border-color:#43A5E4;color:#0E2D49}
+.banner{background:#3A2F1A;color:#FFD9A0;border-radius:12px;padding:12px 16px;font-size:14px;line-height:21px}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:20px}
+th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#93A6C0;text-align:left;padding:8px 10px;border-bottom:1px solid #1C3F60;vertical-align:bottom}
+td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
+.tw{overflow-x:auto}
+.bar{height:8px;border-radius:4px;background:#1C3F60;position:relative;min-width:90px}
+.bar span{position:absolute;top:0;bottom:0;border-radius:4px;background:#FF9400}
+.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.step{display:flex;gap:12px;align-items:flex-start}
+.step b{flex:0 0 28px;height:28px;border-radius:50%;background:#133556;color:#6EB7E5;display:flex;align-items:center;justify-content:center;font-size:13px}
+.tabs{display:inline-flex;border:1px solid #1C3F60;border-radius:999px;overflow:hidden}
+.tabs button{background:transparent;color:#B7C6D6;border:0;font:inherit;font-size:14px;padding:10px 20px;min-height:44px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:#43A5E4;color:#0E2D49;font-weight:600}
+.print-only{display:none}
+@media (max-width:720px){.wrap{padding:0 16px}h1{font-size:30px;line-height:38px}.card{padding:18px}}
+@media print{
+ @page{size:A4;margin:12mm}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body{font-size:12px;line-height:18px}
+ .no-print,.obs-bar{display:none !important}
+ .print-only{display:block}
+ .card,.sub,tr{break-inside:avoid}
+ h1{font-size:28px;line-height:34px}
+ .wrap{max-width:none;padding:0}
+ [role="tabpanel"][hidden]{display:none !important}
+}
+</style>
+<meta name="description" content="Exemple d'interface de la formule Équipe : trajectoires de chaque membre, carte des passerelles internes et compétences à développer.">
+<link rel="canonical" href="https://observatoire.naullynicolas.ch/trajectoires/exemple-equipe.html">
+<meta property="og:site_name" content="observatoire[s]·ia">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://observatoire.naullynicolas.ch/trajectoires/exemple-equipe.html">
+<meta property="og:title" content="Exemple · interface Équipe · Trajectoires·ia">
+<meta property="og:description" content="Exemple d'interface de la formule Équipe : trajectoires de chaque membre, carte des passerelles internes et compétences à développer.">
+<meta property="og:locale" content="fr_FR">
+<meta name="theme-color" content="#103454">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q52TZ7QT84"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Q52TZ7QT84');
+</script>
+</head>
+<body>
+<nav class="obs-bar" aria-label="observatoire[s]·ia">
+<a href="../index.html" class="obs-logo">observatoire<span style="color:#43A5E4">[s]</span>·ia</a>
+<span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../observatoires/france.html">France</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a></span>
+</nav>
+
+<header style="background:#103454;padding:16px 32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<span style="font-size:18px;font-weight:700;color:#FFFFFF">Trajectoires·ia <a href="../index.html" style="font-weight:400;color:#D9E4F2;font-size:14px;text-decoration:none">par observatoire[s]·ia</a></span>
+<nav aria-label="Exemples" class="no-print" style="display:flex;flex-wrap:wrap;gap:20px;font-size:15px"><a href="index.html" style="color:#D9E4F2;text-decoration:none">Accueil</a><a href="exemple-personnelle.html" style="color:#D9E4F2;text-decoration:none">Exemple personnel</a><a href="exemple-equipe.html" style="color:#D9E4F2;text-decoration:none">Exemple équipe</a><a href="exemple-organisation.html" style="color:#D9E4F2;text-decoration:none">Exemple organisation</a><a href="situer.html" style="color:#D9E4F2;text-decoration:none">Essayer gratuitement</a></nav>
+</header>
+<main class="wrap" style="display:flex;flex-direction:column;gap:20px;padding-top:32px">
+<div style="display:flex;flex-direction:column;gap:10px">
+<span class="tag" style="color:#FFB04D">Exemple d’interface · formule Équipe · bientôt disponible</span>
+<h1>Service communication · 8 personnes · Suisse</h1>
+<p style="font-size:17px;line-height:27px;color:#D9E4F2;max-width:860px">Le manager voit la trajectoire de chaque membre, les compétences à développer ensemble et les passerelles vers les postes ouverts du groupe.</p>
+</div>
+<p class="banner"><strong>Exemple illustratif.</strong> Équipe, initiales, expériences, choix de pistes et avancements sont fictifs. Les scores, tendances, frictions et pistes viennent de l’observatoire. Chaque membre garde la main sur ce qu’il partage.</p>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))">
+<div class="card"><span class="lbl">Membres suivis</span><span style="font-size:32px;font-weight:600;color:#EEF4FA">8</span></div>
+<div class="card"><span class="lbl">Exposition médiane (milieu de fourchette)</span><span style="font-size:32px;font-weight:600;color:#FFB04D">8 / 10</span></div>
+<div class="card"><span class="lbl">Métiers en contraction possible</span><span style="font-size:32px;font-weight:600;color:#FF7A59">6 sur 8</span></div>
+<div class="card"><span class="lbl">Plans engagés</span><span style="font-size:32px;font-weight:600;color:#6BD77A">6 sur 8</span></div>
+</div>
+<div class="card">
+<span class="tag">Trajectoires de chaque membre</span>
+<div class="tw"><table><thead><tr><th>Membre</th><th>Métier (NP 2010)</th><th>Exposition</th><th>Tendance</th><th>IA la plus directe</th><th>Piste choisie</th><th>Plan</th></tr></thead><tbody><tr><td class="n"><strong style="color:#EEF4FA">A. B.</strong><div class="lbl">7 ans</div></td><td>Chef de projet communication</td>
+<td class="n">5<div style="margin-top:6px"><div class="bar" role="img" aria-label="exposition 5 à 5 sur 10"><span style="left:50%;width:3%"></span></div></div></td><td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#FFB04D;border:1px solid #FFB04D">Transformation</span></td><td>IA générative</td>
+<td>Expert transformation communication</td><td class="n"><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#6BD77A"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#6BD77A"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#1C3F60"></span><div class="lbl">2 / 3 étapes</div></td></tr><tr><td class="n"><strong style="color:#EEF4FA">C. D.</strong><div class="lbl">3 ans</div></td><td>Rédacteur web</td>
+<td class="n">8,5 à 9<div style="margin-top:6px"><div class="bar" role="img" aria-label="exposition 8,5 à 9 sur 10"><span style="left:85.0%;width:5.0%"></span></div></div></td><td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#FF7A59;border:1px solid #FF7A59">Contraction possible</span></td><td>IA générative</td>
+<td>Stratège contenu &amp; éditeur-superviseur IA</td><td class="n"><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#6BD77A"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#1C3F60"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#1C3F60"></span><div class="lbl">1 / 3 étapes</div></td></tr><tr><td class="n"><strong style="color:#EEF4FA">E. F.</strong><div class="lbl">12 ans</div></td><td>Graphiste</td>
+<td class="n">6<div style="margin-top:6px"><div class="bar" role="img" aria-label="exposition 6 à 6 sur 10"><span style="left:60.0%;width:3%"></span></div></div></td><td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#FF7A59;border:1px solid #FF7A59">Contraction possible</span></td><td>IA générative</td>
+<td>Gardien de l&#x27;identité de marque &amp; brand strategist</td><td class="n"><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#6BD77A"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#1C3F60"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#1C3F60"></span><div class="lbl">1 / 3 étapes</div></td></tr><tr><td class="n"><strong style="color:#EEF4FA">G. H.</strong><div class="lbl">4 ans</div></td><td>Community manager</td>
+<td class="n">8 à 9<div style="margin-top:6px"><div class="bar" role="img" aria-label="exposition 8 à 9 sur 10"><span style="left:80.0%;width:10.0%"></span></div></div></td><td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#FF7A59;border:1px solid #FF7A59">Contraction possible</span></td><td>IA générative</td>
+<td>Expert influence &amp; social commerce</td><td class="n"><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#6BD77A"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#6BD77A"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#1C3F60"></span><div class="lbl">2 / 3 étapes</div></td></tr><tr><td class="n"><strong style="color:#EEF4FA">I. J.</strong><div class="lbl">15 ans</div></td><td>Attaché de presse</td>
+<td class="n">7<div style="margin-top:6px"><div class="bar" role="img" aria-label="exposition 7 à 7 sur 10"><span style="left:70%;width:3%"></span></div></div></td><td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#FF7A59;border:1px solid #FF7A59">Contraction possible</span></td><td>IA générative</td>
+<td>Consultant réputation &amp; e-reputation</td><td class="n"><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#1C3F60"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#1C3F60"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#1C3F60"></span><div class="lbl">0 / 3 étapes</div></td></tr><tr><td class="n"><strong style="color:#EEF4FA">K. L.</strong><div class="lbl">9 ans</div></td><td>Responsable marketing digital</td>
+<td class="n">7<div style="margin-top:6px"><div class="bar" role="img" aria-label="exposition 7 à 7 sur 10"><span style="left:70%;width:3%"></span></div></div></td><td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#5BB1E8;border:1px solid #5BB1E8">Recomposition</span></td><td>IA générative</td>
+<td>Consultant MarTech &amp; IA marketing</td><td class="n"><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#6BD77A"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#6BD77A"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#6BD77A"></span><div class="lbl">3 / 3 étapes</div></td></tr><tr><td class="n"><strong style="color:#EEF4FA">M. N.</strong><div class="lbl">18 ans</div></td><td>Traducteur</td>
+<td class="n">8 à 9<div style="margin-top:6px"><div class="bar" role="img" aria-label="exposition 8 à 9 sur 10"><span style="left:80.0%;width:10.0%"></span></div></div></td><td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#FF7A59;border:1px solid #FF7A59">Contraction possible</span></td><td>IA générative</td>
+<td>Réviseur post-édition IA (MTPE)</td><td class="n"><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#6BD77A"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#1C3F60"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#1C3F60"></span><div class="lbl">1 / 3 étapes</div></td></tr><tr><td class="n"><strong style="color:#EEF4FA">O. P.</strong><div class="lbl">2 ans</div></td><td>Monteur·euse vidéo / motion designer</td>
+<td class="n">8<div style="margin-top:6px"><div class="bar" role="img" aria-label="exposition 8 à 8 sur 10"><span style="left:80.0%;width:3%"></span></div></div></td><td><span class="chip" style="white-space:nowrap;background:#0B1E31;color:#FF7A59;border:1px solid #FF7A59">Contraction possible</span></td><td>IA générative</td>
+<td>Spécialiste motion design IA &amp; branding</td><td class="n"><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#1C3F60"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#1C3F60"></span><span style="display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:3px;background:#1C3F60"></span><div class="lbl">0 / 3 étapes</div></td></tr></tbody></table></div>
+<p class="lbl">Exposition : fourchette des sources T1 de l’observatoire, sur 10. Tendance et IA : lecture qualitative de l’observatoire.</p>
+</div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr))">
+<div class="card"><span class="tag">Carte des passerelles</span><h2>Postes ouverts et membres concernés</h2><div class="sub"><span class="tag" style="color:#6BD77A">Poste à pourvoir dans le groupe</span><h3>Responsable réputation &amp; gestion de crise digitale</h3><span class="lbl">Membres pour qui c’est une piste de l’observatoire</span><div><span class=chip>G. H. · Community manager</span></div></div><div class="sub"><span class="tag" style="color:#6BD77A">Poste à pourvoir dans le groupe</span><h3>Stratège contenu &amp; éditeur-superviseur IA</h3><span class="lbl">Membres pour qui c’est une piste de l’observatoire</span><div><span class=chip>C. D. · Rédacteur web</span></div></div><div class="sub"><span class="tag" style="color:#6BD77A">Poste à pourvoir dans le groupe</span><h3>Réviseur post-édition IA (MTPE)</h3><span class="lbl">Membres pour qui c’est une piste de l’observatoire</span><div><span class=chip>M. N. · Traducteur</span></div></div></div>
+<div class="card"><span class="tag">Compétences à développer en équipe</span><h2>Besoins partagés</h2><div style="display:flex;flex-direction:column;gap:4px"><div style="display:flex;justify-content:space-between;gap:12px;font-size:14px"><span>Gouvernance des contenus générés (droit d’auteur, transparence, nLPD)</span><span class="n">6 / 8</span></div><div class="bar"><span style="left:0;width:75.0%;background:#43A5E4"></span></div></div><div style="display:flex;flex-direction:column;gap:4px"><div style="display:flex;justify-content:space-between;gap:12px;font-size:14px"><span>Vérification et correction des sorties d’IA</span><span class="n">5 / 8</span></div><div class="bar"><span style="left:0;width:62.5%;background:#43A5E4"></span></div></div><div style="display:flex;flex-direction:column;gap:4px"><div style="display:flex;justify-content:space-between;gap:12px;font-size:14px"><span>Données d’audience et automatisation</span><span class="n">4 / 8</span></div><div class="bar"><span style="left:0;width:50.0%;background:#43A5E4"></span></div></div><div style="display:flex;flex-direction:column;gap:4px"><div style="display:flex;justify-content:space-between;gap:12px;font-size:14px"><span>Relations médias et gestion de crise</span><span class="n">2 / 8</span></div><div class="bar"><span style="left:0;width:25.0%;background:#43A5E4"></span></div></div><p class="lbl">Nombre de membres dont la piste choisie demande cette compétence (exemple).</p></div>
+</div>
+<div class="card" style="background:#133556;border:0">
+<span class="tag">Restitution avec Naully Nicolas</span>
+<div class="step"><b>1</b><p>Lecture commune de la carte : où l’IA change le travail de l’équipe, et où elle ne le change pas.</p></div>
+<div class="step"><b>2</b><p>Arbitrage des passerelles internes avec les RH, et du budget de formation (subventions fédérales comprises).</p></div>
+<div class="step"><b>3</b><p>Charte d’usage de l’IA pour l’équipe et calendrier de suivi sur 12 mois.</p></div>
+</div>
+<div class="card no-print" style="flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<div><h2>Un projet pour votre équipe ?</h2><p>La formule Équipe arrive bientôt. Écrivez-nous pour en parler.</p></div>
+<a class="btn p" href="../contact.html">En savoir plus, nous contacter</a>
+</div>
+</main>
+<footer style="border-top:1px solid #1C3F60;margin-top:48px;padding:24px 32px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:13px;color:#93A6C0"><span>Trajectoires·ia · Observatoire[s]·ia · Naully Nicolas</span><span><a href="index.html#formules">Formules</a> · <a href="../contact.html">Contact</a></span></footer>
+</body>
+</html>
