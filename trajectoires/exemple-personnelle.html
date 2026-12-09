@@ -17,7 +17,7 @@
 body{margin:0;background:#081726;color:#B7C6D6;font-family:Figtree,'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:23px}
 a{color:#6EB7E5}a:hover{color:#B7DDF5}
 :focus-visible{outline:2px solid #6EB7E5;outline-offset:2px}
-.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.wrap{max-width:none;margin:0;padding:0 clamp(16px,3vw,48px)}
 .card{background:#0F2A44;border:1px solid #1C3F60;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .sub{background:#0B1E31;border:1px solid #1C3F60;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
 .tag{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6EB7E5}
@@ -48,7 +48,7 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
 @media (max-width:720px){.wrap{padding:0 16px}h1{font-size:30px;line-height:38px}.card{padding:18px}}
 @media print{
  @page{size:A4;margin:12mm}
- *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ 
  body{font-size:12px;line-height:18px}
  .no-print,.obs-bar{display:none !important}
  .print-only{display:block}
@@ -58,6 +58,7 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
  [role="tabpanel"][hidden]{display:none !important}
 }
 </style>
+<link rel="stylesheet" href="trajectoires-print.css">
 <meta name="description" content="Exemple de rapport Trajectoire personnelle pour un chef de communication, en Suisse et en France : exposition sourcée, tâches, trois pistes, plan à 90 jours et financements.">
 <link rel="canonical" href="https://observatoire.naullynicolas.ch/trajectoires/exemple-personnelle.html">
 <meta property="og:site_name" content="observatoire[s]·ia">
@@ -79,7 +80,7 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
 <body>
 <nav class="obs-bar" aria-label="observatoire[s]·ia">
 <a href="../index.html" class="obs-logo">observatoire<span style="color:#43A5E4">[s]</span>·ia</a>
-<span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../observatoires/france.html">France</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a></span>
+<span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../ch/index.html">Métiers en Suisse</a><a href="../observatoires/france.html">France</a><a href="../fr/index.html">Métiers en France</a><a href="index.html">Trajectoires·ia</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a></span>
 </nav>
 
 <header style="background:#103454;padding:16px 32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
@@ -96,7 +97,7 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
 <p class="banner"><strong>Exemple illustratif.</strong> Le profil est fictif. Les scores, tendances, frictions et pistes viennent de l’observatoire. Les tâches, compétences et dispositifs sont proposés par l’observatoire et restent à valider.</p>
 <div class="no-print" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
 <div class="tabs" role="tablist" aria-label="Pays"><button role="tab" id="t-CH" aria-controls="p-CH" aria-selected="true">Suisse</button><button role="tab" id="t-FR" aria-controls="p-FR" aria-selected="false" tabindex="-1">France</button></div>
-<button type="button" class="btn" data-print="Trajectoires-ia_exemple_chef-de-communication">Exporter en PDF</button>
+<button type="button" class="btn" data-print="Trajectoires-ia_exemple_chef-de-communication">Imprimer / PDF</button>
 </div>
 <section role="tabpanel" id="p-CH" aria-labelledby="t-CH"  style="display:flex;flex-direction:column;gap:20px">
 <div class="card" style="background:#133556;border:0">
