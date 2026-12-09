@@ -1,0 +1,54 @@
+/* Trajectoires·ia · thème clair (Ciel & Marine) · suit le réglage du site (localStorage obs-theme) */
+@media screen {
+html:not([data-theme="dark"]) body{background:#F4FAFD !important;color:#3B4450 !important}
+html:not([data-theme="dark"]) a{color:#1C77BA} html:not([data-theme="dark"]) a:hover{color:#155E94}
+html:not([data-theme="dark"]) :focus-visible{outline-color:#1C77BA}
+html:not([data-theme="dark"]) .card{background:#FFFFFF;border-color:#D5E3EE;box-shadow:0 8px 24px rgba(16,52,84,.06)}
+html:not([data-theme="dark"]) .sub,html:not([data-theme="dark"]) .li,html:not([data-theme="dark"]) .in,html:not([data-theme="dark"]) .ck{background:#F4FAFD;border-color:#D5E3EE}
+html:not([data-theme="dark"]) .in{color:#1A1D21} html:not([data-theme="dark"]) .f{color:#1A1D21}
+html:not([data-theme="dark"]) .lbl{color:#5F6368} html:not([data-theme="dark"]) .tag{color:#1C77BA}
+html:not([data-theme="dark"]) .h,html:not([data-theme="dark"]) h2,html:not([data-theme="dark"]) h3{color:#1A1D21} html:not([data-theme="dark"]) h1:not(header h1){color:#103454}
+html:not([data-theme="dark"]) .chip{background:#E8F2FA;color:#3B4450} html:not([data-theme="dark"]) .chip.w{background:#FFF3D6;color:#A85A00} html:not([data-theme="dark"]) .chip.g{background:#E3F4E6;color:#1F7A30}
+html:not([data-theme="dark"]) .banner{background:#FFF3D6;color:#7A4A00}
+html:not([data-theme="dark"]) th{color:#5F6368;border-color:#D5E3EE} html:not([data-theme="dark"]) td{border-color:#E3EEF6}
+html:not([data-theme="dark"]) .bar{background:#D5E3EE}
+html:not([data-theme="dark"]) .step b{background:#E8F2FA;color:#1C77BA}
+html:not([data-theme="dark"]) .tabs{border-color:#D5E3EE} html:not([data-theme="dark"]) .tabs button{color:#3B4450}
+html:not([data-theme="dark"]) .btn{border-color:#1C77BA;color:#1C77BA} html:not([data-theme="dark"]) .btn.p{background:#1C77BA;border-color:#1C77BA;color:#FFFFFF}
+html:not([data-theme="dark"]) .cur-btn{color:#3B4450}
+html:not([data-theme="dark"]) footer{border-color:#D5E3EE !important;color:#5F6368 !important}
+html:not([data-theme="dark"]) summary{color:#1C77BA !important}
+html:not([data-theme="dark"]) [role="listbox"]{box-shadow:0 8px 24px rgba(16,52,84,.15) !important}
+html:not([data-theme="dark"]) [style*="background:#081726"]{background:#F4FAFD !important}
+html:not([data-theme="dark"]) [style*="background:#0F2A44"]{background:#FFFFFF !important}
+html:not([data-theme="dark"]) [style*="background:#0B1E31"]{background:#F4FAFD !important}
+html:not([data-theme="dark"]) [style*="background:#133556"]{background:#E8F2FA !important}
+html:not([data-theme="dark"]) [style*="background:#050F1A"]{background:#103454 !important}
+html:not([data-theme="dark"]) [style*="background:#1C3F60"]{background:#D5E3EE !important}
+html:not([data-theme="dark"]) [style*="background:#3A2F1A"]{background:#FFF3D6 !important}
+html:not([data-theme="dark"]) [style*="background:#173A27"]{background:#E3F4E6 !important}
+html:not([data-theme="dark"]) [style*="solid #1C3F60"]:not([style*="background:#103454"] *):not(.obs-bar *):not(header[style*="#103454"] *){border-color:#D5E3EE !important}
+html:not([data-theme="dark"]) [style*="solid #16324E"]:not([style*="background:#103454"] *):not(.obs-bar *):not(header[style*="#103454"] *){border-color:#D5E3EE !important}
+html:not([data-theme="dark"]) [style*="solid #30709C"]:not([style*="background:#103454"] *):not(.obs-bar *):not(header[style*="#103454"] *){border-color:#D5E3EE !important}
+html:not([data-theme="dark"]) [style*="solid #081726"]{border-color:#FFFFFF !important}
+html:not([data-theme="dark"]) [style*="border-top:1px solid #1C3F60"]{border-top-color:#D5E3EE !important}
+html:not([data-theme="dark"]) [style*="color:#EEF4FA"]:not([style*="background:#103454"] *):not(.obs-bar *):not(header[style*="#103454"] *){color:#1A1D21 !important}
+html:not([data-theme="dark"]) [style*="color:#FFFFFF"]:not([style*="background:#103454"] *):not(.obs-bar *):not(header[style*="#103454"] *){color:#103454 !important}
+html:not([data-theme="dark"]) [style*="color:#D9E4F2"]:not([style*="background:#103454"] *):not(.obs-bar *):not(header[style*="#103454"] *){color:#3B4450 !important}
+html:not([data-theme="dark"]) [style*="color:#B7C6D6"]:not([style*="background:#103454"] *):not(.obs-bar *):not(header[style*="#103454"] *){color:#3B4450 !important}
+html:not([data-theme="dark"]) [style*="color:#93A6C0"]:not([style*="background:#103454"] *):not(.obs-bar *):not(header[style*="#103454"] *){color:#5F6368 !important}
+html:not([data-theme="dark"]) [style*="color:#6EB7E5"]:not([style*="background:#103454"] *):not(.obs-bar *):not(header[style*="#103454"] *){color:#1C77BA !important}
+html:not([data-theme="dark"]) [style*="color:#FFB04D"]:not([style*="background:#103454"] *):not(.obs-bar *):not(header[style*="#103454"] *){color:#A85A00 !important}
+html:not([data-theme="dark"]) [style*="color:#FF7A59"]:not([style*="background:#103454"] *):not(.obs-bar *):not(header[style*="#103454"] *){color:#C2410C !important}
+html:not([data-theme="dark"]) [style*="color:#6BD77A"]:not([style*="background:#103454"] *):not(.obs-bar *):not(header[style*="#103454"] *){color:#1F7A30 !important}
+html:not([data-theme="dark"]) [style*="color:#FFD9A0"]:not([style*="background:#103454"] *):not(.obs-bar *):not(header[style*="#103454"] *){color:#7A4A00 !important}
+html:not([data-theme="dark"]) [style*="background:#FFB04D"], html:not([data-theme="dark"]) [style*="background:#43A5E4"], html:not([data-theme="dark"]) [style*="background:#6BD77A"], html:not([data-theme="dark"]) [style*="background:#5BB1E8"]{color:#0E2D49 !important}
+html:not([data-theme="dark"]) [style*="background:#43A5E4"] *, html:not([data-theme="dark"]) [style*="background:#FFB04D"] *{color:#0E2D49 !important}
+}
+.obs-theme{background:transparent;border:1px solid #30709C;color:#D9E4F2;border-radius:999px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer;min-height:32px}
+.obs-theme:hover{border-color:#89C4E9;color:#FFFFFF}
+@media print{.obs-theme{display:none !important}}
+@media screen{html:not([data-theme="dark"]) .obs-bar{background:#103454;border-bottom-color:#103454}}
+.obs-links{align-items:center}
+@media screen{html:not([data-theme="dark"]) .obs-bar a{color:#D9E4F2}html:not([data-theme="dark"]) .obs-bar a:hover{color:#FFFFFF}html:not([data-theme="dark"]) .obs-bar .obs-logo{color:#FFFFFF !important}}
+@media screen{html:not([data-theme="dark"]) [style*="background:#103454"] .chip{background:#133556;color:#D9E4F2}}

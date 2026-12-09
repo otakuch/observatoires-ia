@@ -4,6 +4,32 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Trajectoires·ia : pleine largeur et impression légère
+
+### Changed
+
+- Pages `trajectoires/` : les blocs occupent toute la largeur de l'écran sur
+  desktop (plus de colonne centrée à 1120-1376 px), marges latérales fluides
+- Accueil Trajectoires·ia : l'introduction « Pourquoi cet outil » passe sur
+  deux colonnes
+- Barre de navigation des pages Trajectoires·ia : ajout de « Métiers en
+  Suisse », « Métiers en France » et « Trajectoires·ia »
+
+### Added
+
+- `trajectoires/trajectoires-print.css` : feuille d'impression partagée,
+  fond blanc, texte sombre, navigation et contrôles masqués, seuls les
+  repères de couleur utiles imprimés, sauts de page propres (A4)
+- Bouton « Imprimer / PDF » sur la fiche trajectoire et les trois exemples
+- Fiche trajectoire : bouton « Partager en image » qui génère dans le
+  navigateur une carte PNG 1200 × 1500 (métier, exposition, tendance, IA la
+  plus en concurrence, 3 pistes, lien vers l'outil), à télécharger ou
+  partager (partage natif sur mobile), avec copie du lien de la fiche
+- Mode clair pour les pages `trajectoires/` (`trajectoires-clair.css`) : il suit
+  le réglage clair/sombre du site (`obs-theme`, sinon préférence système),
+  bouton Clair/Sombre dans la barre du haut
+- Carte « Partager en image » : choix fond sombre ou fond clair
+
 ## [Unreleased] · treemap dashboards `/ch/` and `/fr/`
 
 ### Changed · one Ciel & Marine interface for both countries

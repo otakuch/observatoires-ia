@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<script>/* ds-theme-bootstrap */(function(){try{var t=localStorage.getItem("obs-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trajectoires·ia · votre métier face à l'IA</title>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -31,6 +32,8 @@ a{color:#6EB7E5}a:hover{color:#B7DDF5}
 .li span:first-child{color:#6BD77A;flex:0 0 auto}
 .btn{display:inline-flex;justify-content:center;align-items:center;text-align:center;min-height:44px;border-radius:999px;padding:10px 20px;line-height:20px;font-weight:600;font-size:15px;text-decoration:none}
 </style>
+<link rel="stylesheet" href="trajectoires-print.css">
+<link rel="stylesheet" href="trajectoires-clair.css">
 <meta name="description" content="Outil gratuit et sourcé : pour 524 métiers en Suisse et en France, ce que disent les études, les IA en concurrence, les frictions et trois pistes de réinvention.">
 <link rel="canonical" href="https://observatoire.naullynicolas.ch/trajectoires/">
 <meta property="og:site_name" content="observatoire[s]·ia">
@@ -52,8 +55,10 @@ a{color:#6EB7E5}a:hover{color:#B7DDF5}
 <body>
 <nav class="obs-bar" aria-label="observatoire[s]·ia">
 <a href="../index.html" class="obs-logo">observatoire<span style="color:#43A5E4">[s]</span>·ia</a>
-<span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../observatoires/france.html">France</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a></span>
+<span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../ch/index.html">Métiers en Suisse</a><a href="../observatoires/france.html">France</a><a href="../fr/index.html">Métiers en France</a><a href="index.html">Trajectoires·ia</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a><button type="button" class="obs-theme" id="themeToggle" aria-pressed="false" aria-label="Basculer le thème clair/sombre">Sombre</button></span>
 </nav>
+<script>(function(){var b=document.getElementById("themeToggle");if(!b)return;function lab(){var d=document.documentElement.getAttribute("data-theme")==="dark";b.textContent=d?"Clair":"Sombre";b.setAttribute("aria-pressed",d?"true":"false");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d?"#103454":"#F4FAFD");}
+b.addEventListener("click",function(){var d=document.documentElement.getAttribute("data-theme")==="dark";if(d)document.documentElement.removeAttribute("data-theme");else document.documentElement.setAttribute("data-theme","dark");try{localStorage.setItem("obs-theme",d?"light":"dark");}catch(e){}lab();});lab();})();</script>
 
 
 <div style="font-family:Figtree,'Helvetica Neue',Arial,sans-serif;color:#B7C6D6;background:#081726">
@@ -75,14 +80,16 @@ a{color:#6EB7E5}a:hover{color:#B7DDF5}
 </div>
 </section>
 
-<div style="max-width:1280px;margin:0 auto;padding:64px 48px;display:flex;flex-direction:column;gap:72px;box-sizing:border-box">
+<div style="max-width:none;margin:0;padding:64px clamp(16px,3vw,48px);display:flex;flex-direction:column;gap:72px;box-sizing:border-box">
 
 <section id="pourquoi" style="display:flex;flex-direction:column;gap:28px">
-<div style="display:flex;flex-direction:column;gap:12px;max-width:880px">
+<div style="display:flex;flex-direction:column;gap:12px">
 <span class="tag" style="color:#6EB7E5">Pourquoi cet outil</span>
 <h2 style="margin:0;font-size:32px;line-height:40px;color:#EEF4FA">L'avenir des métiers se discute partout. Il manquait un outil factuel.</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:12px 40px">
 <p style="margin:0;font-size:17px;line-height:28px;color:#D9E4F2">Depuis l'arrivée des IA génératives, la question de l'avenir du travail occupe les directions générales, les ressources humaines, les partenaires sociaux, les écoles et les familles. Les réponses partent souvent dans deux directions opposées : la disparition annoncée de millions d'emplois, ou l'idée que rien ne changera vraiment. Les deux posent mal la question.</p>
 <p style="margin:0;font-size:17px;line-height:28px;color:#D9E4F2">Trajectoires·ia part des faits. Pour chacun des 524 métiers suivis en Suisse et en France, l'outil rassemble ce que disent les études publiées, montre où elles divergent, explique ce qui accélère ou freine l'arrivée de l'IA dans votre travail, puis propose trois pistes pour évoluer. Quand une donnée manque, il l'écrit.</p>
+</div>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px">
 <div class="card" style="gap:16px">
@@ -98,7 +105,7 @@ a{color:#6EB7E5}a:hover{color:#B7DDF5}
 <div style="display:flex;flex-direction:column;gap:6px"><strong style="color:#EEF4FA;font-size:16px">À un rythme freiné par le réel</strong><span style="font-size:15px;line-height:23px">Réglementation, responsabilité légale, coût d'une erreur, conventions collectives, équipements existants, taille des entreprises : ces frictions expliquent pourquoi la diffusion est plus lente que les annonces, et différente d'un pays à l'autre à tâches égales.</span></div>
 </div>
 </div>
-<p style="margin:0;font-size:15px;line-height:24px;color:#93A6C0;max-width:880px">Ce que l'outil ne fait pas : il ne prédit pas votre avenir individuel et ne remplace pas un conseil en orientation. Il vous donne une lecture sourcée pour en discuter avec votre employeur, un conseiller ou vos proches, et des pistes concrètes pour avancer.</p>
+<p style="margin:0;font-size:15px;line-height:24px;color:#93A6C0">Ce que l'outil ne fait pas : il ne prédit pas votre avenir individuel et ne remplace pas un conseil en orientation. Il vous donne une lecture sourcée pour en discuter avec votre employeur, un conseiller ou vos proches, et des pistes concrètes pour avancer.</p>
 </section>
 
 <section id="comment" style="display:flex;flex-direction:column;gap:24px">
