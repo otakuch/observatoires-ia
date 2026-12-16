@@ -1,7 +1,7 @@
 {
   "$schema": "https://github.com/otakuch/observatoires-ia/blob/main/schemas/metiers-ia-ch.schema.json",
   "version": "0.3.0",
-  "compiled_at": "2026-04-26",
+  "compiled_at": "2026-12-16",
   "country": "CH",
   "nomenclature": "NP 2010 (OFS · 394 groupes de professions)",
   "scope": "Métiers suisses · exposition à l'IA · 2026",
@@ -557,6 +557,20 @@
           "year": 2025,
           "citation": "Enquête rédacteurs en chef FR",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 2.3,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · News Analysts, Reporters, and Journalists (SOC 27-3023) : 22,8% des tâches couvertes dans l'usage Claude (mars 2026 : 21,0%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 8,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · auteurs, journalistes, traducteurs parmi les professions les plus exposées (GPT-4 ≈ 0,7-0,8) · classe élevée : chômage +72% contre +18% en classe faible depuis oct. 2022",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D"
@@ -621,6 +635,20 @@
           "year": 2026,
           "citation": "OpenAI · AI Jobs Transition Framework · rédaction = exposition maximale",
           "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 4.0,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Writers and Authors (SOC 27-3043) : 39,6% des tâches couvertes dans l'usage Claude (mars 2026 : 24,6%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 8,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · auteurs, journalistes, traducteurs parmi les professions les plus exposées (GPT-4 ≈ 0,7-0,8) · classe élevée : chômage +72% contre +18% en classe faible depuis oct. 2022",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D"
@@ -671,6 +699,20 @@
           "year": 2024,
           "citation": "Commission EU · traduction IA",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 4.3,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Interpreters and Translators (SOC 27-3091) : 43,0% des tâches couvertes dans l'usage Claude (mars 2026 : 43,0%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 8,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · auteurs, journalistes, traducteurs parmi les professions les plus exposées (GPT-4 ≈ 0,7-0,8) · classe élevée : chômage +72% contre +18% en classe faible depuis oct. 2022",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D"
@@ -721,6 +763,13 @@
           "year": 2025,
           "citation": "Créazine · IA et graphisme",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 3.7,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Graphic Designers (SOC 27-1024) : 36,7% des tâches couvertes dans l'usage Claude (mars 2026 : 36,7%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D"
@@ -771,6 +820,20 @@
           "year": 2024,
           "citation": "Le Bâtiment · robots chantier",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 0.0,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Brickmasons and Blockmasons (SOC 47-2021) : 0,0% des tâches couvertes dans l'usage Claude (mars 2026 : 0,0%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 2,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · métiers de la construction dans la classe d'exposition faible (GPT-4 ≈ 0,3) · chômage +18% depuis oct. 2022 dans la classe faible, hausse plus modérée encore dans les branches qui adoptent l'IA",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D"
@@ -1078,6 +1141,13 @@
           "year": 2024,
           "citation": "Siemens IA report 2024",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 7,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · registre SECO · ingénieurs mécaniciens (ISCO 2144) : chômage multiplié par environ 2,2 depuis oct. 2022 (lecture graphique) · contexte : récession de l'industrie d'exportation",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D"
@@ -1335,6 +1405,13 @@
           "year": 2024,
           "citation": "Revue de l'Infirmière · IA soins",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 0.6,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Registered Nurses (SOC 29-1141) : 5,9% des tâches couvertes dans l'usage Claude (mars 2026 : 5,9%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D"
@@ -1756,6 +1833,20 @@
           "year": 2026,
           "citation": "Massenkoff & McCrory · Accountants top exposed (Anthropic EconIndex 2026)",
           "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 4.9,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Accountants and Auditors (SOC 13-2011) : 48,6% des tâches couvertes dans l'usage Claude (mars 2026 : 34,8%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 7,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · registre SECO · métier de la classe d'exposition élevée (GPT-4 ≥ 0,50) · chômage +72% depuis oct. 2022 dans cette classe contre +18% dans la classe faible · effet net +44% (P90 vs P10), maximal chez les universitaires",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D"
@@ -1877,6 +1968,20 @@
           "year": 2026,
           "citation": "Massenkoff & McCrory · Financial analysts 57.2% observed (Anthropic EconIndex 2026)",
           "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 5.7,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Financial and Investment Analysts (SOC 13-2051) : 57,2% des tâches couvertes dans l'usage Claude (mars 2026 : 57,2%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 7,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · registre SECO · métier de la classe d'exposition élevée (GPT-4 ≥ 0,50) · chômage +72% depuis oct. 2022 dans cette classe contre +18% dans la classe faible · effet net +44% (P90 vs P10), maximal chez les universitaires",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D"
@@ -1933,6 +2038,13 @@
           "exposure_score": 6.8,
           "year": 2026,
           "citation": "Massenkoff & McCrory · Business & finance observed exposure (Anthropic EconIndex 2026)",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 0.4,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Human Resources Managers (SOC 11-3121) : 4,2% des tâches couvertes dans l'usage Claude (mars 2026 : 0,0%) · mesure US, rattachement par intitulé",
           "ai_type": "generative"
         }
       ],
@@ -2162,6 +2274,20 @@
           "year": 2025,
           "citation": "Transportinfo · IA chauffeur",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 0.0,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Heavy and Tractor-Trailer Truck Drivers (SOC 53-3032) : 0,0% des tâches couvertes dans l'usage Claude (mars 2026 : 0,0%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 3,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · conducteurs de camions et bus dans la classe d'exposition faible à moyenne (GPT-4 ≈ 0,4) · pas d'effet IA documenté sur leur chômage",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D"
@@ -3188,6 +3314,20 @@
           "year": 2026,
           "citation": "Massenkoff & McCrory · News anchors 55.2% observed (Anthropic EconIndex 2026)",
           "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 4.5,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Secretaries and Administrative Assistants, Except Legal, Medical, and Executive (SOC 43-6014) : 45,3% des tâches couvertes dans l'usage Claude (mars 2026 : 45,3%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 7,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · employés de bureau (classe d'exposition élevée, GPT-4 ≈ 0,7) · chômage +72% en classe élevée contre +18% en classe faible · formation professionnelle : effet net +22%, contre +86% chez les universitaires",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D"
@@ -3237,6 +3377,13 @@
           "exposure_score": 6.0,
           "year": 2026,
           "citation": "Massenkoff & McCrory · News anchors 55.2% observed (Anthropic EconIndex 2026)",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 3.6,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Medical Secretaries and Administrative Assistants (SOC 43-6013) : 36,2% des tâches couvertes dans l'usage Claude (mars 2026 : 36,2%) · mesure US, rattachement par intitulé",
           "ai_type": "generative"
         }
       ],
@@ -3983,6 +4130,13 @@
           "year": 2026,
           "citation": "Massenkoff & McCrory · Primary teachers 44.8% observed",
           "ai_type": "automation_broad"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 1.0,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Elementary School Teachers, Except Special Education (SOC 25-2021) : 10,3% des tâches couvertes dans l'usage Claude (mars 2026 : 10,3%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D"
@@ -4026,6 +4180,13 @@
           "year": 2026,
           "citation": "Massenkoff & McCrory · Secondary teachers 47.2% observed",
           "ai_type": "automation_broad"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 2.9,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Secondary School Teachers, Except Special and Career/Technical Education (SOC 25-2031) : 29,0% des tâches couvertes dans l'usage Claude (mars 2026 : 29,0%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D"
@@ -4205,6 +4366,20 @@
           "year": 2026,
           "citation": "OpenAI · AI Jobs Transition Framework · dev logiciel = top exposition + capability overhang marqué",
           "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 6.9,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Software Developers (SOC 15-1252) : 68,9% des tâches couvertes dans l'usage Claude (mars 2026 : 28,8%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 8,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · registre SECO · développeurs logiciels (ISCO 2512) : chômage multiplié par environ 4 entre oct. 2022 et oct. 2026 (lecture graphique) · effet maximal chez les universitaires et les profils expérimentés",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D"
@@ -4234,7 +4409,22 @@
           "explanation_fr": "ITDF alerte sur les inégalités IA — détecter discriminations et dérives des modèles est un rôle humain de plus en plus réglementé et demandé."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 4.6,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Data Scientists (SOC 15-2051) : 46,1% des tâches couvertes dans l'usage Claude (mars 2026 : 46,1%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 7,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · registre SECO · métier de la classe d'exposition élevée (GPT-4 ≥ 0,50) · chômage +72% depuis oct. 2022 dans cette classe contre +18% dans la classe faible · effet net +44% (P90 vs P10), maximal chez les universitaires",
+          "ai_type": "generative"
+        }
+      ],
       "_origin_set": "D"
     },
     {
@@ -5270,6 +5460,13 @@
           "year": 2026,
           "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
           "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 1.7,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Credit Analysts (SOC 13-2041) : 16,9% des tâches couvertes dans l'usage Claude (mars 2026 : 16,9%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D_EXT2"
@@ -6126,6 +6323,20 @@
           "exposure_score": 7,
           "year": 2026,
           "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 6.5,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Market Research Analysts and Marketing Specialists (SOC 13-1161) : 64,8% des tâches couvertes dans l'usage Claude (mars 2026 : 64,8%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 7,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · registre SECO · spécialistes marketing (ISCO 2431) : chômage environ doublé entre oct. 2022 et oct. 2026 (lecture graphique)",
           "ai_type": "generative"
         }
       ],
@@ -10076,6 +10287,13 @@
           "year": 2025,
           "citation": "NZZ · Digitalisierung und Berufe",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 4.7,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Human Resources Specialists (SOC 13-1071) : 46,5% des tâches couvertes dans l'usage Claude (mars 2026 : 40,3%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D_EXT2"
@@ -11376,6 +11594,20 @@
           "year": 2026,
           "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 4.0,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Writers and Authors (SOC 27-3043) : 39,6% des tâches couvertes dans l'usage Claude (mars 2026 : 24,6%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 8,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · auteurs, journalistes, traducteurs parmi les professions les plus exposées (GPT-4 ≈ 0,7-0,8) · classe élevée : chômage +72% contre +18% en classe faible depuis oct. 2022",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D_EXT2"
@@ -12176,6 +12408,13 @@
           "year": 2025,
           "citation": "WEF Future of Jobs 2025",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 7,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · registre SECO · spécialistes marketing (ISCO 2431) : chômage environ doublé entre oct. 2022 et oct. 2026 (lecture graphique)",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D_EXT2"
@@ -13626,6 +13865,13 @@
           "year": 2025,
           "citation": "WEF Future of Jobs 2025",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 7,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · registre SECO · ingénieurs mécaniciens (ISCO 2144) : chômage multiplié par environ 2,2 depuis oct. 2022 (lecture graphique) · contexte : récession de l'industrie d'exportation",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D_EXT2"
@@ -15326,6 +15572,13 @@
           "year": 2026,
           "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 7,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · registre SECO · spécialistes marketing (ISCO 2431) : chômage environ doublé entre oct. 2022 et oct. 2026 (lecture graphique)",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D_EXT2"
@@ -15976,6 +16229,20 @@
           "year": 2025,
           "citation": "WEF Future of Jobs 2025",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 6.9,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Software Developers (SOC 15-1252) : 68,9% des tâches couvertes dans l'usage Claude (mars 2026 : 28,8%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 8,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · registre SECO · développeurs logiciels (ISCO 2512) : chômage multiplié par environ 4 depuis oct. 2022 (lecture graphique) · l'expérience ne protège pas : effet plus fort chez les plus expérimentés",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D_EXT2"
@@ -16076,6 +16343,13 @@
           "year": 2026,
           "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 5.2,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Software Quality Assurance Analysts and Testers (SOC 15-1253) : 51,9% des tâches couvertes dans l'usage Claude (mars 2026 : 51,9%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
         }
       ],
       "_origin_set": "D_EXT2"

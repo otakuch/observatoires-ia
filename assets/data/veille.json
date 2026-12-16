@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-15",
+    "source": "Anthropic · Economic Index report: Undercurrents · Legate-Yang, Lyubich, Heller, Massenkoff & McCrory",
+    "country": "INT",
+    "title": {
+      "fr": "Anthropic Economic Index · Undercurrents · productivité +20% dans les branches exposées, mais pas d'écart de chômage visible aux États-Unis · l'IA pourrait faire seule 44% des tâches selon les utilisateurs",
+      "en": "Anthropic Economic Index · Undercurrents · productivity +20% in exposed industries, but no visible unemployment gap in the US · users say AI could do 44% of their tasks on its own"
+    },
+    "excerpt": {
+      "fr": "Rapport de l'Anthropic Economic Index publié le 15 décembre 2026 par Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff et Peter McCrory. Il suit trois indicateurs aux États-Unis (productivité, chômage, salaires) en regroupant branches et métiers selon leur exposition observée, c'est-à-dire la fréquence d'usage de Claude pour leurs tâches. Productivité : dans les branches exposées, la production par heure dépasse de plus de 20% son niveau d'avant ChatGPT, contre 3% ailleurs ; depuis 2025, le quart le plus exposé accélère de 6 points par an de plus que les autres ; estimation prudente de l'apport de l'IA : 0,3 à 1 point de productivité par an. Emploi : l'écart de chômage et de salaire entre métiers exposés et peu exposés reste stable depuis la fin de la pandémie ; la part du revenu du travail baisse de nouveau depuis 2025. Enquête auprès des utilisateurs : 84% des actifs en métier exposé jugent le gain de productivité important (73% en avril) ; la part des tâches que l'IA pourrait faire seule passe de 36,3% à 44,2% entre avril et octobre 2026, et est anticipée à 50,8% en avril 2027 ; environ 10% craignent de perdre leur emploi. Inscriptions en informatique dans les universités américaines : −20% depuis 2024. Le rapport s'accompagne de scores d'exposition observée révisés (nouvelle correspondance O*NET 20.1 vers 27.2), nettement relevés pour certains métiers (développeurs logiciels 28,8% → 68,9%). Source de première partie, données américaines.",
+      "en": "Anthropic Economic Index report published December 15, 2026 by Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff and Peter McCrory. It tracks three US indicators (productivity, unemployment, pay) by grouping industries and occupations by observed exposure, i.e. how often Claude is used for their tasks. Productivity: exposed industries produce over 20% more per hour than before ChatGPT, against 3% elsewhere; since 2025 the most exposed quarter grew 6 points a year faster; cautious estimate of AI's contribution: 0.3 to 1 point of productivity growth per year. Employment: unemployment and pay gaps between more and less exposed occupations have held steady since the pandemic; the labour share has been declining again since 2025. User survey: 84% of workers in exposed jobs report large productivity gains (73% in April); the share of tasks AI could do entirely on its own rose from 36.3% to 44.2% between April and October 2026, with 50.8% expected by April 2027; about 10% fear losing their job. US computing enrollment: −20% since 2024. The report comes with revised observed exposure scores (new O*NET 20.1 to 27.2 crosswalk), sharply higher for some occupations (software developers 28.8% → 68.9%). First-party source, US data."
+    },
+    "summary": {
+      "fr": "Aux États-Unis, l'IA accélère la productivité des branches exposées sans effet visible sur le chômage ou les salaires, tandis que les utilisateurs estiment qu'elle pourrait faire seule 44% de leurs tâches. Scores d'exposition observée révisés à la hausse.",
+      "en": "In the US, AI speeds up productivity in exposed industries with no visible effect on unemployment or pay, while users say it could do 44% of their tasks on its own. Observed exposure scores revised upwards."
+    },
+    "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+    "ai_type": "generative"
+  },
+  {
     "date": "2026-12-11",
     "source": "Université de Zurich · KOF ETH Zurich · Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler · Generative AI and Unemployment",
     "country": "CH",

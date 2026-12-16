@@ -8,7 +8,7 @@
  "source_aggregator": "Naully Nicolas · observatoire[s]·ia",
  "documentation_url": "https://observatoire-ia.naullynicolas.ch/methodologie.html",
  "underlying_dashboard": "https://observatoire.naullynicolas.ch/ch/",
- "count": 19,
+ "count": 20,
  "indicators": [
   {
    "title": "% emplois suisses exposés à l'IA d'ici 2030",
@@ -943,6 +943,25 @@
      "value": 44,
      "year": 2026,
      "citation": "Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler · Generative AI and Unemployment · UZH / KOF ETH · 11 décembre 2026",
+     "ai_type": "generative"
+    }
+   ]
+  },
+  {
+   "title": "Part des tâches que l'IA pourrait faire entièrement seule · selon les utilisateurs (Anthropic Economic Index, déc. 2026)",
+   "unit": "%",
+   "n_sources": 1,
+   "value_min": 36.3,
+   "value_max": 44.2,
+   "value_median": 44.2,
+   "summary_fr": "Selon l'enquête de l'Anthropic Economic Index, la part des tâches que l'IA pourrait faire entièrement seule est passée de 36,3% à 44,2% entre avril et octobre 2026. Aux États-Unis, la productivité accélère dans les branches exposées sans écart de chômage visible.",
+   "description_fr": "Enquête mensuelle auprès d'utilisateurs de Claude (panel avril-octobre 2026), données américaines. Productivité horaire +20% dans les branches exposées depuis ChatGPT contre +3% ; apport prudent de l'IA 0,3 à 1 point par an ; écart de chômage et de salaire stable. Les scores révisés sont repris pour 22 métiers suisses. Contraste avec la Suisse, où l'étude DEKMS mesure +44% de chômage dans les métiers les plus exposés. Source de première partie (Anthropic, éditeur de Claude).",
+   "sources": [
+    {
+     "tier": 1,
+     "value": 44.2,
+     "year": 2026,
+     "citation": "Anthropic · Legate-Yang, Lyubich, Heller, Massenkoff & McCrory · Anthropic Economic Index report: Undercurrents · 15 décembre 2026",
      "ai_type": "generative"
     }
    ]
