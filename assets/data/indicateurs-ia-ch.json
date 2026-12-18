@@ -1,14 +1,14 @@
 {
  "$schema": "https://github.com/otakuch/observatoires-ia/blob/main/schemas/indicateurs-ia-ch.schema.json",
  "version": "0.3.0",
- "compiled_at": "2026-12-16",
+ "compiled_at": "2026-12-18",
  "country": "CH",
  "scope": "Indicateurs prospectifs IA & emploi · Suisse",
  "license": "CC BY 4.0",
  "source_aggregator": "Naully Nicolas · observatoire[s]·ia",
  "documentation_url": "https://observatoire-ia.naullynicolas.ch/methodologie.html",
  "underlying_dashboard": "https://observatoire.naullynicolas.ch/ch/",
- "count": 20,
+ "count": 21,
  "indicators": [
   {
    "title": "% emplois suisses exposés à l'IA d'ici 2030",
@@ -964,6 +964,34 @@
      "year": 2026,
      "citation": "Anthropic · Legate-Yang, Lyubich, Heller, Massenkoff & McCrory · Anthropic Economic Index report: Undercurrents · 15 décembre 2026",
      "ai_type": "generative"
+    }
+   ]
+  },
+  {
+   "title": "Chômage des diplômés du supérieur en Suisse · hausse depuis la sortie de ChatGPT",
+   "unit": "%",
+   "n_sources": 1,
+   "value_min": 35,
+   "value_max": 129,
+   "value_median": 129,
+   "summary_fr": "Entre août-octobre 2022 et août-octobre 2026, le nombre de chômeurs inscrits diplômés des hautes écoles a progressé de 129%, contre 41% pour l'ensemble. Le taux de chômage BIT des diplômés du tertiaire a augmenté de 35% depuis 2022, contre 23% au secondaire II.",
+   "description_fr": "Indicateur suivi à part entière depuis décembre 2026, parce que c'est chez les diplômés du supérieur que l'effet de l'IA générative mesuré par Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler est le plus fort. Registre SECO (figure E2) : universités et HES +129%, formation professionnelle supérieure +65%, culture générale +36%, CFC +33%, scolarité obligatoire +20%, total +41%. Taux BIT 25-64 ans (figure E3, Eurostat) : tertiaire +35%, secondaire II +23%, sans diplôme post-obligatoire 0% ; États-Unis +39% pour le tertiaire. Le nombre d'inscrits inclut un effet de composition (plus de diplômés dans la population active), corrigé par le taux BIT.",
+   "sources": [
+    {
+     "tier": 1,
+     "value": 129,
+     "year": 2026,
+     "citation": "Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler · Generative AI and Unemployment · UZH / KOF ETH · 11 décembre 2026 · figure E2 (registre SECO)",
+     "ai_type": "generative",
+     "url": "https://observatoire.naullynicolas.ch/assets/docs/DEKMS_2026_Generative_AI_and_Unemployment.pdf"
+    },
+    {
+     "tier": 1,
+     "value": 35,
+     "year": 2026,
+     "citation": "Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler · Generative AI and Unemployment · UZH / KOF ETH · 11 décembre 2026 · figure E3 (Eurostat EFT, taux BIT 25-64 ans)",
+     "ai_type": "generative",
+     "url": "https://observatoire.naullynicolas.ch/assets/docs/DEKMS_2026_Generative_AI_and_Unemployment.pdf"
     }
    ]
   }

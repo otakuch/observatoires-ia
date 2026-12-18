@@ -1,7 +1,7 @@
 {
   "$schema": "https://github.com/otakuch/observatoires-ia/blob/main/schemas/metiers-ia-ch.schema.json",
   "version": "0.3.0",
-  "compiled_at": "2026-12-16",
+  "compiled_at": "2026-12-18",
   "country": "CH",
   "nomenclature": "NP 2010 (OFS · 394 groupes de professions)",
   "scope": "Métiers suisses · exposition à l'IA · 2026",
@@ -453,9 +453,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8.8,
+          "exposure_score": 3.2,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Customer service reps 70.1% observed (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Marketing Managers (SOC 11-2021) : 31.9% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -1287,9 +1287,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6.0,
+          "exposure_score": 0.0,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Information security analysts 48.6% observed (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Electro-Mechanical and Mechatronics Technologists and Technicians (SOC 17-3024) : 0.0% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -1351,9 +1351,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5.2,
+          "exposure_score": 0.0,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Medical record specialists 66.7% observed (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Family Medicine Physicians (SOC 29-1215) : 0.0% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -1465,9 +1465,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7.8,
+          "exposure_score": 2.0,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Healthcare record automation tasks (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Radiologists (SOC 29-1224) : 19.9% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -1829,9 +1829,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8.8,
+          "exposure_score": 3.5,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Accountants top exposed (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Accountants and Auditors (SOC 13-2011) : 34.8% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         },
         {
@@ -1900,9 +1900,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7.8,
+          "exposure_score": 1.7,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Lawyers highly exposed (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Lawyers (SOC 23-1011) : 16.7% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -1964,9 +1964,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8.0,
+          "exposure_score": 5.7,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Financial analysts 57.2% observed (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Financial and Investment Analysts (SOC 13-2051) : 57.2% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         },
         {
@@ -2035,9 +2035,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6.8,
+          "exposure_score": 0.0,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Business & finance observed exposure (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Human Resources Managers (SOC 11-3121) : 0.0% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         },
         {
@@ -2099,9 +2099,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6.5,
+          "exposure_score": 2.5,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Arts & media observed exposure (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Web and Digital Interface Designers (SOC 15-1255) : 24.9% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -2156,9 +2156,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7.5,
+          "exposure_score": 3.9,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Business & finance category (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Financial Managers (SOC 11-3031) : 39.1% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         },
         {
@@ -2220,9 +2220,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7.2,
+          "exposure_score": 1.6,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Software QA analysts 51.9% observed (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Computer and Information Systems Managers (SOC 11-3021) : 15.6% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -2441,9 +2441,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8.0,
+          "exposure_score": 1.7,
           "year": 2026,
-          "citation": "Massenkoff & McCrory — lawyers highly exposed (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Lawyers (SOC 23-1011) : 16.7% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         },
         {
@@ -3032,9 +3032,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8.0,
+          "exposure_score": 4.5,
           "year": 2026,
-          "citation": "Massenkoff & McCrory — customer service 70.1% observed (Anthropic 2026)",
+          "citation": "Massenkoff & McCrory · Public Relations Specialists (SOC 27-3031) : 45.3% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         },
         {
@@ -3260,9 +3260,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6.0,
+          "exposure_score": 2.3,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · News anchors 55.2% observed (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Executive Secretaries and Executive Administrative Assistants (SOC 43-6011) : 23.4% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -3310,9 +3310,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6.0,
+          "exposure_score": 4.5,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · News anchors 55.2% observed (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Office Clerks, General (SOC 43-9061) : 45.0% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         },
         {
@@ -3374,9 +3374,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6.0,
+          "exposure_score": 3.6,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · News anchors 55.2% observed (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Medical Secretaries and Administrative Assistants (SOC 43-6013) : 36.2% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         },
         {
@@ -3431,9 +3431,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6.0,
+          "exposure_score": 2.1,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · News anchors 55.2% observed (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · News Analysts, Reporters, and Journalists (SOC 27-3023) : 21.0% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -3474,9 +3474,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6.0,
+          "exposure_score": 0.9,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Film directors 52.1% observed",
+          "citation": "Massenkoff & McCrory · Producers and Directors (SOC 27-2012) : 9.2% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -3517,9 +3517,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8.0,
+          "exposure_score": 2.2,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Video editors 68.3% observed",
+          "citation": "Massenkoff & McCrory · Film and Video Editors (SOC 27-4032) : 22.3% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -3560,9 +3560,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 9.0,
+          "exposure_score": 4.5,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Social media 79.4% observed",
+          "citation": "Massenkoff & McCrory · Public Relations Specialists (SOC 27-3031) : 45.3% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -3603,9 +3603,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6.0,
+          "exposure_score": 2.0,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Photographers 56.8% observed",
+          "citation": "Massenkoff & McCrory · Photographers (SOC 27-4021) : 19.5% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -3646,9 +3646,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7.0,
+          "exposure_score": 0.9,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Audio producers 63.5% observed",
+          "citation": "Massenkoff & McCrory · Producers and Directors (SOC 27-2012) : 9.2% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -3689,9 +3689,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6.0,
+          "exposure_score": 2.3,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Marketing directors 58.1% observed",
+          "citation": "Massenkoff & McCrory · Public Relations Managers (SOC 11-2032) : 23.2% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -3732,9 +3732,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 3.0,
+          "exposure_score": 1.7,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Prosecutors 28.4% observed",
+          "citation": "Massenkoff & McCrory · Lawyers (SOC 23-1011) : 16.7% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -3775,9 +3775,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7.0,
+          "exposure_score": 1.0,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Court clerks 64.2% observed",
+          "citation": "Massenkoff & McCrory · Court, Municipal, and License Clerks (SOC 43-4031) : 10.2% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -3818,9 +3818,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6.0,
+          "exposure_score": 0.0,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Forensic scientists 55.3% observed",
+          "citation": "Massenkoff & McCrory · Forensic Science Technicians (SOC 19-4092) : 0.0% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -3861,9 +3861,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7.0,
+          "exposure_score": 1.7,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Criminal lawyers 61.8% observed",
+          "citation": "Massenkoff & McCrory · Lawyers (SOC 23-1011) : 16.7% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -3904,9 +3904,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 3.0,
+          "exposure_score": 0.0,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Probation officers 31.5% observed",
+          "citation": "Massenkoff & McCrory · Probation Officers and Correctional Treatment Specialists (SOC 21-1092) : 0.0% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -3947,9 +3947,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7.0,
+          "exposure_score": 1.7,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Legal advisors 66.1% observed",
+          "citation": "Massenkoff & McCrory · Lawyers (SOC 23-1011) : 16.7% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -3990,9 +3990,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 9.0,
+          "exposure_score": 1.7,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Lawyers 72.8% observed (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Lawyers (SOC 23-1011) : 16.7% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -4033,9 +4033,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 3.0,
+          "exposure_score": 3.1,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Judges 29.1% observed",
+          "citation": "Massenkoff & McCrory · Judges, Magistrate Judges, and Magistrates (SOC 23-1023) : 31.1% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -4076,9 +4076,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8.0,
+          "exposure_score": 1.7,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · In-house counsel 70.5% observed",
+          "citation": "Massenkoff & McCrory · Lawyers (SOC 23-1011) : 16.7% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -4126,9 +4126,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5.0,
+          "exposure_score": 1.0,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Primary teachers 44.8% observed",
+          "citation": "Massenkoff & McCrory · Elementary School Teachers, Except Special Education (SOC 25-2021) : 10.3% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         },
         {
@@ -4176,9 +4176,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5.0,
+          "exposure_score": 2.9,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Secondary teachers 47.2% observed",
+          "citation": "Massenkoff & McCrory · Secondary School Teachers, Except Special and Career/Technical Education (SOC 25-2031) : 29.0% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         },
         {
@@ -4226,9 +4226,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 4.0,
+          "exposure_score": 1.3,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Professors & researchers 41.5% observed",
+          "citation": "Massenkoff & McCrory · Postsecondary Teachers (moyenne de 35 catégories) : 13.3% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -4276,9 +4276,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6.0,
+          "exposure_score": 1.2,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Career counselors 56.8% observed",
+          "citation": "Massenkoff & McCrory · Educational, Guidance, and Career Counselors and Advisors (SOC 21-1012) : 11.8% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -4326,9 +4326,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 4.0,
+          "exposure_score": 2.8,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Vocational trainers 39.2% observed",
+          "citation": "Massenkoff & McCrory · Training and Development Specialists (SOC 13-1151) : 27.9% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         }
       ],
@@ -5456,9 +5456,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 1.7,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Credit Analysts (SOC 13-2041) : 16.9% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         },
         {
@@ -5499,9 +5499,9 @@
       "sources": [
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 4.4,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · tâches hautement automatisables",
+          "citation": "Massenkoff & McCrory · Securities, Commodities, and Financial Services Sales Agents (SOC 41-3031) : 44.1% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         },
         {
@@ -5563,9 +5563,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 5.7,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Financial and Investment Analysts (SOC 13-2051) : 57.2% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         },
         {
@@ -5620,9 +5620,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 5.7,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Financial and Investment Analysts (SOC 13-2051) : 57.2% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -5820,9 +5820,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 3.2,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Marketing Managers (SOC 11-2021) : 31.9% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -6170,9 +6170,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 4.5,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Public Relations Specialists (SOC 27-3031) : 45.3% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -6320,9 +6320,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 3.2,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Marketing Managers (SOC 11-2021) : 31.9% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         },
         {
@@ -6384,9 +6384,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 6.5,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Market Research Analysts and Marketing Specialists (SOC 13-1161) : 64.8% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -7034,9 +7034,9 @@
       "sources": [
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 4.1,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · tâches hautement automatisables",
+          "citation": "Massenkoff & McCrory · Travel Agents (SOC 41-3041) : 40.5% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         },
         {
@@ -7398,9 +7398,9 @@
       "sources": [
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 0.0,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · tâches hautement automatisables",
+          "citation": "Massenkoff & McCrory · Printing Press Operators (SOC 51-5112) : 0.0% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         },
         {
@@ -9019,9 +9019,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 0.6,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Broadcast Announcers and Radio Disc Jockeys (SOC 27-3011) : 6.3% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -9119,9 +9119,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 3.5,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Accountants and Auditors (SOC 13-2011) : 34.8% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -9269,9 +9269,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 1.9,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · First-Line Supervisors of Office and Administrative Support Workers (SOC 43-1011) : 18.6% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         },
         {
@@ -9312,9 +9312,9 @@
       "sources": [
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 0.5,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · tâches hautement automatisables",
+          "citation": "Massenkoff & McCrory · Payroll and Timekeeping Clerks (SOC 43-3051) : 4.9% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "automation_broad"
         },
         {
@@ -9633,9 +9633,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 0.0,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Laborers and Freight, Stock, and Material Movers, Hand (SOC 53-7062) : 0.0% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -9883,9 +9883,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 2.5,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Web and Digital Interface Designers (SOC 15-1255) : 24.9% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -9983,9 +9983,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 1.7,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Lawyers (SOC 23-1011) : 16.7% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -10183,9 +10183,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 1.3,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Tax Preparers (SOC 13-2082) : 12.8% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -10233,9 +10233,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 3.5,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Accountants and Auditors (SOC 13-2011) : 34.8% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -10340,9 +10340,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 2.4,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Management Analysts (SOC 13-1111) : 24.3% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -11090,9 +11090,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 2.4,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · Anthropic Economic Index 2026",
+          "citation": "Massenkoff & McCrory · Management Analysts (SOC 13-1111) : 24.3% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],

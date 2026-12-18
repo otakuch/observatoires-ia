@@ -1,13 +1,13 @@
 {
   "$schema": "https://github.com/otakuch/observatoires-ia/blob/main/schemas/indicateurs-ia-fr.schema.json",
   "version": "0.3.0",
-  "compiled_at": "2026-12-16",
+  "compiled_at": "2026-12-18",
   "country": "FR",
   "scope": "Indicateurs prospectifs IA & emploi · France",
   "license": "CC BY 4.0",
   "source_aggregator": "Naully Nicolas · observatoire[s]·ia",
   "documentation_url": "https://observatoire-ia.naullynicolas.ch/methodologie.html",
-  "count": 25,
+  "count": 26,
   "indicators": [
     {
       "title": "% emplois français automatisables d'ici 2030",
@@ -1347,6 +1347,26 @@
           "citation": "Anthropic · Legate-Yang, Lyubich, Heller, Massenkoff & McCrory · Anthropic Economic Index report: Undercurrents · 15 décembre 2026",
           "ai_type": "generative",
           "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        }
+      ]
+    },
+    {
+      "title": "Taux de chômage des diplômés du supérieur en France",
+      "unit": "%",
+      "n_sources": 1,
+      "value_min": 4.7,
+      "value_max": 5.3,
+      "value_median": 5.0,
+      "summary_fr": "Le taux de chômage des diplômés du supérieur passe de 4,7% en 2022 à 5,3% en 2025 (Insee), une hausse relative d'environ 13%, comparable à celle des moins diplômés (13,2% à 14,7%). La bascule observée en Suisse (+35% pour le tertiaire) n'apparaît pas encore en France.",
+      "description_fr": "Indicateur de veille ajouté en décembre 2026 après l'étude suisse DEKMS, qui situe l'effet le plus fort de l'IA générative chez les diplômés du supérieur. Insee, enquête Emploi, taux de chômage au sens du BIT : 4,7% (2022), 5,0% (2023), 5,0% (2024), 5,3% (2025) ; au plus brevet 13,2%, 13,3%, 13,8%, 14,7% ; ensemble 7,7% en 2025. Valeurs 2022-2024 issues des éditions antérieures de la fiche Inégalités face au chômage. Indicateur descriptif, sans attribution à l'IA.",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 5.3,
+          "year": 2025,
+          "citation": "Insee · Emploi, chômage, revenus du travail · Inégalités face au chômage · enquête Emploi 2025 (éditions 2023 à 2026)",
+          "ai_type": "unspecified",
+          "url": "https://www.insee.fr/fr/statistiques/8733055"
         }
       ]
     }
