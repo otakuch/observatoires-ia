@@ -1,14 +1,14 @@
 {
  "$schema": "https://github.com/otakuch/observatoires-ia/blob/main/schemas/indicateurs-ia-ch.schema.json",
  "version": "0.3.0",
- "compiled_at": "2026-09-17",
+ "compiled_at": "2026-12-16",
  "country": "CH",
  "scope": "Indicateurs prospectifs IA & emploi · Suisse",
  "license": "CC BY 4.0",
  "source_aggregator": "Naully Nicolas · observatoire[s]·ia",
  "documentation_url": "https://observatoire-ia.naullynicolas.ch/methodologie.html",
  "underlying_dashboard": "https://observatoire.naullynicolas.ch/ch/",
- "count": 18,
+ "count": 20,
  "indicators": [
   {
    "title": "% emplois suisses exposés à l'IA d'ici 2030",
@@ -924,6 +924,45 @@
      "name": "Angestellte Schweiz · DemoSCOPE",
      "url": "https://www.angestellte.ch",
      "tier": 1,
+     "ai_type": "generative"
+    }
+   ]
+  },
+  {
+   "title": "Hausse du chômage attribuable à l'IA générative en Suisse · métiers exposés vs peu exposés",
+   "unit": "%",
+   "n_sources": 1,
+   "value_min": 44,
+   "value_max": 44,
+   "value_median": 44,
+   "summary_fr": "Depuis la sortie de ChatGPT, le chômage des professions les plus exposées à l'IA générative a progressé de 44% de plus que celui des moins exposées (registre SECO complet, UZH / KOF ETH, décembre 2026). L'IA expliquerait 0,8 point de chômage, plus de la moitié de la hausse récente.",
+   "description_fr": "Écart de progression du chômage entre les professions au 90e et au 10e centile d'exposition GPT-4 (Eloundou et al., 2024), novembre 2022 à octobre 2026, sur l'univers du registre de l'assurance-chômage (118 professions ISCO-08 × 19 branches NOGA). Deux tiers de l'effet viennent de pertes d'emploi, un tiers d'un retour à l'emploi plus lent. Effet maximal chez les universitaires (+86% pour un demi-point d'exposition), deux fois moindre chez les 50-65 ans. Indemnités versées +57%. Agrégat : 0,8 point de chômage attribué à l'IA, plus de la moitié de la hausse dans les branches privées enquêtées (54% sous l'hypothèse prudente, 72% sinon). Document de travail non évalué par les pairs ; chocs concomitants (industrie, droits de douane américains 2025).",
+   "sources": [
+    {
+     "tier": 1,
+     "value": 44,
+     "year": 2026,
+     "citation": "Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler · Generative AI and Unemployment · UZH / KOF ETH · 11 décembre 2026",
+     "ai_type": "generative",
+     "url": "https://observatoire.naullynicolas.ch/assets/docs/DEKMS_2026_Generative_AI_and_Unemployment.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Part des tâches que l'IA pourrait faire entièrement seule · selon les utilisateurs (Anthropic Economic Index, déc. 2026)",
+   "unit": "%",
+   "n_sources": 1,
+   "value_min": 36.3,
+   "value_max": 44.2,
+   "value_median": 44.2,
+   "summary_fr": "Selon l'enquête de l'Anthropic Economic Index, la part des tâches que l'IA pourrait faire entièrement seule est passée de 36,3% à 44,2% entre avril et octobre 2026. Aux États-Unis, la productivité accélère dans les branches exposées sans écart de chômage visible.",
+   "description_fr": "Enquête mensuelle auprès d'utilisateurs de Claude (panel avril-octobre 2026), données américaines. Productivité horaire +20% dans les branches exposées depuis ChatGPT contre +3% ; apport prudent de l'IA 0,3 à 1 point par an ; écart de chômage et de salaire stable. Les scores révisés sont repris pour 22 métiers suisses. Contraste avec la Suisse, où l'étude DEKMS mesure +44% de chômage dans les métiers les plus exposés. Source de première partie (Anthropic, éditeur de Claude).",
+   "sources": [
+    {
+     "tier": 1,
+     "value": 44.2,
+     "year": 2026,
+     "citation": "Anthropic · Legate-Yang, Lyubich, Heller, Massenkoff & McCrory · Anthropic Economic Index report: Undercurrents · 15 décembre 2026",
      "ai_type": "generative"
     }
    ]

@@ -930,6 +930,7 @@ body footer .foot-update span{ color:var(--cm-on-navy-muted) !important; }
             <tr><td>SEFRI et gfs.bern, Baromètre des transitions 2026, juin 2026</td><td data-i18n="tbl.r9n">Enquête institutionnelle mandatée</td><td>10 800 jeunes · 7 700 entreprises · fév.-avr. 2026 · CH</td><td class="tier">T1/C2</td></tr>
             <tr><td>Adecco Group et Stellenmarkt-Monitor Schweiz, Université de Zurich, Swiss Job Market Index T2 2026, juillet 2026</td><td data-i18n="tbl.r10n">Indice commercial et académique</td><td>Offres d'emploi presse et web · T2 2026 · CH</td><td class="tier">T2/C2</td></tr>
             <tr><td>Jobcloud, jobs.ch KI-Report 2026, juin 2026</td><td data-i18n="tbl.r11n">Rapport commercial mono-source</td><td>7,3 M d'offres · 3 600 salariés · 850 entreprises · 2019-2025 · CH</td><td class="tier">T3/C3</td></tr>
+            <tr><td><a href="https://observatoire.naullynicolas.ch/assets/docs/DEKMS_2026_Generative_AI_and_Unemployment.pdf" target="_blank" rel="noopener">Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler, Université de Zurich et KOF ETH Zurich, Generative AI and Unemployment, 11 décembre 2026</a></td><td data-i18n="tbl.r12n">Working paper académique · registre administratif complet</td><td>Registre SECO de l'assurance-chômage · nov. 2017 - oct. 2026 · 118 professions × 19 branches · CH</td><td class="tier">T1/C2</td></tr>
             <tr><td>OFS ESPA · SECO · emploi des jeunes par exposition IA, Suisse</td><td data-i18n="tbl.r6n">Statistique publique · série non disponible</td><td>n.d.</td><td class="tier">n.d.</td></tr>
           </tbody>
         </table>
@@ -938,6 +939,17 @@ body footer .foot-update span{ color:var(--cm-on-navy-muted) !important; }
         <span class="mono" data-i18n="disc.label">Indépendance éditoriale</span>
         <p data-i18n="disc.body">Ce numéro ne fait l'objet d'aucun partenariat ni financement. Les sources citées n'ont ni relu ni commandité l'analyse.</p>
       </div>
+    </div></div>
+  </section>
+
+  <!-- ═══════════ §06 · MISE À JOUR DÉCEMBRE 2026 ═══════════ -->
+  <section class="sec" id="s06">
+    <div class="wrap"><div class="col">
+      <span class="num" data-i18n="upd.num">§06 · Mise à jour · 16 décembre 2026</span>
+      <h2 data-i18n="upd.title">La série manquante existe : en Suisse, l'IA passe déjà par le chômage</h2>
+      <p data-i18n="upd.p1">En septembre, ce numéro notait qu'aucune série suisse ne croisait chômage, métier et exposition à l'IA. Le 11 décembre, l'Université de Zurich et le KOF de l'ETH Zurich ont publié cette mesure sur l'univers complet du registre de l'assurance-chômage, de novembre 2017 à octobre 2026 <span class="cite">Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler, 2026 · T1/C2</span>. Depuis la sortie de ChatGPT, le chômage des professions les plus exposées a progressé de 44 % de plus que celui des moins exposées, et l'écart se creuse encore.</p>
+      <p data-i18n="upd.p2">Trois enseignements corrigent la lecture de la rentrée. Premièrement, l'effet passe d'abord par des licenciements, pour deux tiers, et pour un tiers par un retour à l'emploi plus lent. Deuxièmement, il ne vise pas d'abord les juniors : les 18-34 et 35-49 ans sont touchés de façon comparable, les profils expérimentés davantage que les débutants, et les universitaires le plus. Troisièmement, il est plus fort dans les branches qui ont le plus adopté l'IA. Sous des hypothèses prudentes, l'IA générative expliquerait 0,8 point de chômage, plus de la moitié de la hausse observée dans les branches privées étudiées.</p>
+      <p data-i18n="upd.p3">Conséquence pour l'agenda du §04 : le ratio juniors sur seniors reste utile, mais ne suffit plus. Les directions gagnent à suivre aussi les départs dans les fonctions exposées et à financer les passerelles avant la fin des contrats. Côté pouvoirs publics, l'indicateur demandé est désormais constructible à partir des données SECO ; reste à savoir quelles mesures du marché du travail aident ce nouveau public, une question que les auteurs laissent ouverte. Limites : document de travail non évalué par les pairs, effets relatifs entre métiers, chocs concomitants dans l'industrie d'exportation.</p>
     </div></div>
   </section>
 
@@ -958,7 +970,7 @@ body footer .foot-update span{ color:var(--cm-on-navy-muted) !important; }
   <div class="wrap">
     <div class="col">
       <p data-i18n="foot.body">Observatoire[s]·ia · publication indépendante.</p>
-      <p class="ver">Dispatch·iA #009 · v1.0 · 2026-09-08</p>
+      <p class="ver">Dispatch·iA #009 · v1.1 · 2026-09-08 · mis à jour le 2026-12-16</p>
     </div>
   </div>
 </footer>
@@ -973,7 +985,7 @@ const DISPATCH_CONFIG = {
   number: '009',
   slug: '09-rentree-2026-suisse',
   date: '2026-09-08',
-  version: '1.0',
+  version: '1.1',
   langs: ['fr','en'],
   defaultLang: 'fr'
 };
@@ -1075,6 +1087,12 @@ const PAGE_I18N = {
     "tbl.r9n":"Enquête institutionnelle mandatée",
     "tbl.r10n":"Indice commercial et académique",
     "tbl.r11n":"Rapport commercial mono-source",
+    "upd.num":"§06 · Mise à jour · 16 décembre 2026",
+    "upd.title":"La série manquante existe : en Suisse, l'IA passe déjà par le chômage",
+    "upd.p1":"En septembre, ce numéro notait qu'aucune série suisse ne croisait chômage, métier et exposition à l'IA. Le 11 décembre, l'Université de Zurich et le KOF de l'ETH Zurich ont publié cette mesure sur l'univers complet du registre de l'assurance-chômage, de novembre 2017 à octobre 2026 <span class=\"cite\">Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler, 2026 · T1/C2</span>. Depuis la sortie de ChatGPT, le chômage des professions les plus exposées a progressé de 44 % de plus que celui des moins exposées, et l'écart se creuse encore.",
+    "upd.p2":"Trois enseignements corrigent la lecture de la rentrée. Premièrement, l'effet passe d'abord par des licenciements, pour deux tiers, et pour un tiers par un retour à l'emploi plus lent. Deuxièmement, il ne vise pas d'abord les juniors : les 18-34 et 35-49 ans sont touchés de façon comparable, les profils expérimentés davantage que les débutants, et les universitaires le plus. Troisièmement, il est plus fort dans les branches qui ont le plus adopté l'IA. Sous des hypothèses prudentes, l'IA générative expliquerait 0,8 point de chômage, plus de la moitié de la hausse observée dans les branches privées étudiées.",
+    "upd.p3":"Conséquence pour l'agenda du §04 : le ratio juniors sur seniors reste utile, mais ne suffit plus. Les directions gagnent à suivre aussi les départs dans les fonctions exposées et à financer les passerelles avant la fin des contrats. Côté pouvoirs publics, l'indicateur demandé est désormais constructible à partir des données SECO ; reste à savoir quelles mesures du marché du travail aident ce nouveau public, une question que les auteurs laissent ouverte. Limites : document de travail non évalué par les pairs, effets relatifs entre métiers, chocs concomitants dans l'industrie d'exportation.",
+    "tbl.r12n":"Working paper académique · registre administratif complet",
     "infog1.cap":"Infographie 1 · Le knowing-doing gap suisse, en quatre chiffres · Colombus Consulting, Oracle & HEG-Genève, 2026 · T2/C2",
     "infog2.cap":"Infographie 2 · IA agentique, la Suisse choisit l'autonomie proportionnée · Colombus Consulting, Oracle & HEG-Genève, 2026 · T2/C2",
     "infog3.cap":"Infographie 3 · Trois mesures, trois réponses · Brynjolfsson et al., 2026 · jobs.ch, 2026 · SECO, 2026 · série suisse croisée : n.d."
@@ -1173,6 +1191,12 @@ const PAGE_I18N = {
     "tbl.r9n":"Commissioned institutional survey",
     "tbl.r10n":"Commercial and academic index",
     "tbl.r11n":"Single-source commercial report",
+    "upd.num":"§06 · Update · December 16, 2026",
+    "upd.title":"The missing series exists: in Switzerland, AI already shows up in unemployment",
+    "upd.p1":"In September, this issue noted that no Swiss series crossed unemployment, occupation and AI exposure. On December 11, the University of Zurich and KOF at ETH Zurich published that measure on the full unemployment insurance register, from November 2017 to October 2026 <span class=\"cite\">Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler, 2026 · T1/C2</span>. Since the release of ChatGPT, unemployment in the most exposed occupations has risen 44% more than in the least exposed, and the gap is still widening.",
+    "upd.p2":"Three lessons correct the autumn reading. First, the effect runs mainly through layoffs, for two-thirds, and for one third through slower job finding. Second, it does not target juniors first: ages 18-34 and 35-49 are hit comparably, experienced workers more than entrants, and university graduates most. Third, it is stronger in the industries that adopted AI most widely. Under cautious assumptions, generative AI accounts for 0.8 points of unemployment, more than half of the rise observed in the private industries studied.",
+    "upd.p3":"Consequence for the §04 agenda: the junior to senior ratio remains useful but is no longer enough. Executive teams should also track separations in exposed functions and fund transitions before contracts end. For public authorities, the requested indicator can now be built from SECO data; what remains open, as the authors stress, is which labour market measures help this new group. Limits: working paper not yet peer reviewed, relative effects across occupations, concurrent shocks in export manufacturing.",
+    "tbl.r12n":"Academic working paper · full administrative register",
     "infog1.cap":"Infographic 1 · The Swiss knowing-doing gap in four figures · Colombus Consulting, Oracle & HEG-Genève, 2026 · T2/C2",
     "infog2.cap":"Infographic 2 · Agentic AI, Switzerland opts for proportionate autonomy · Colombus Consulting, Oracle & HEG-Genève, 2026 · T2/C2",
     "infog3.cap":"Infographic 3 · Three measures, three answers · Brynjolfsson et al., 2026 · jobs.ch, 2026 · SECO, 2026 · crossed Swiss series: n.d."

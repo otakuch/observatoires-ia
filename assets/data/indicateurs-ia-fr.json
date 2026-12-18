@@ -1,13 +1,13 @@
 {
   "$schema": "https://github.com/otakuch/observatoires-ia/blob/main/schemas/indicateurs-ia-fr.schema.json",
   "version": "0.3.0",
-  "compiled_at": "2026-09-17",
+  "compiled_at": "2026-12-16",
   "country": "FR",
   "scope": "Indicateurs prospectifs IA & emploi · France",
   "license": "CC BY 4.0",
   "source_aggregator": "Naully Nicolas · observatoire[s]·ia",
   "documentation_url": "https://observatoire-ia.naullynicolas.ch/methodologie.html",
-  "count": 24,
+  "count": 25,
   "indicators": [
     {
       "title": "% emplois français automatisables d'ici 2030",
@@ -1327,6 +1327,26 @@
           "year": 2026,
           "citation": "Bergeaud, Bertheau, Bunel, Degos & Palladino · LIFT Policy Paper 2026-02 · HEC Paris, octobre 2026 · données Dares MMO janvier 2019 à mars 2026 · écart sur les embauches en CDI des 21-29 ans",
           "url": "https://heclift.github.io/website/files/papers/LIFT_PolicyNote_1.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Part des tâches que l'IA pourrait faire entièrement seule · selon les utilisateurs (Anthropic Economic Index, déc. 2026)",
+      "unit": "%",
+      "n_sources": 1,
+      "value_min": 36.3,
+      "value_max": 44.2,
+      "value_median": 44.2,
+      "summary_fr": "Selon l'enquête de l'Anthropic Economic Index, la part des tâches que l'IA pourrait faire entièrement seule est passée de 36,3% à 44,2% entre avril et octobre 2026. Aux États-Unis, la productivité accélère dans les branches exposées sans écart de chômage visible.",
+      "description_fr": "Enquête mensuelle auprès d'utilisateurs de Claude (panel avril-octobre 2026), données américaines. Productivité horaire +20% dans les branches exposées depuis ChatGPT contre +3% ; apport prudent de l'IA 0,3 à 1 point par an ; écart de chômage et de salaire stable. Les scores révisés sont repris pour 26 métiers français. Convergence avec LIFT (2026) : en France, l'ajustement passe par le gel des embauches de jeunes plutôt que par le chômage des actifs en poste. Source de première partie (Anthropic, éditeur de Claude).",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 44.2,
+          "year": 2026,
+          "citation": "Anthropic · Legate-Yang, Lyubich, Heller, Massenkoff & McCrory · Anthropic Economic Index report: Undercurrents · 15 décembre 2026",
+          "ai_type": "generative",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
         }
       ]
     }
