@@ -1,13 +1,13 @@
 {
   "$schema": "https://github.com/otakuch/observatoires-ia/blob/main/schemas/indicateurs-ia-fr.schema.json",
   "version": "0.3.0",
-  "compiled_at": "2026-12-18",
+  "compiled_at": "2026-12-21",
   "country": "FR",
   "scope": "Indicateurs prospectifs IA & emploi · France",
   "license": "CC BY 4.0",
   "source_aggregator": "Naully Nicolas · observatoire[s]·ia",
   "documentation_url": "https://observatoire-ia.naullynicolas.ch/methodologie.html",
-  "count": 26,
+  "count": 27,
   "indicators": [
     {
       "title": "% emplois français automatisables d'ici 2030",
@@ -1367,6 +1367,26 @@
           "citation": "Insee · Emploi, chômage, revenus du travail · Inégalités face au chômage · enquête Emploi 2025 (éditions 2023 à 2026)",
           "ai_type": "unspecified",
           "url": "https://www.insee.fr/fr/statistiques/8733055"
+        }
+      ]
+    },
+    {
+      "title": "Part des actifs qui devront changer de métier d'ici 2035 · référence États-Unis (McKinsey Global Institute, sept. 2026)",
+      "unit": "%",
+      "n_sources": 1,
+      "value_min": 7,
+      "value_max": 7,
+      "value_median": 7,
+      "summary_fr": "Selon le McKinsey Global Institute, 11 millions d'actifs américains, soit 7%, devront changer de métier d'ici 2035 (fourchette 6 à 16 millions selon le rythme d'adoption de l'automatisation). Un sur sept seulement dispose d'une passerelle directe vers un métier en croissance.",
+      "description_fr": "Projection modélisée pour les États-Unis, non transposée. Adoption de l'automatisation : 54% des heures de travail d'ici 2035 ; baisse nette de la demande de travail : 21% des heures (~36 millions d'emplois) contre 41 millions créés ; 25 millions de personnes restent dans un métier qui se transforme, 11 millions doivent en changer. Passerelles : 14% directes, 41% sinueuses, 45% non tracées ; 85% des emplois en croissance exigent un titre. Bas salaires 7,6 fois plus concernés, sans diplôme universitaire 1,8 fois. Lecture France : la surexposition des moins de 25 ans (1,6 fois) rejoint le gel des embauches de jeunes mesuré par LIFT (HEC, 2026). L'étude cite la France pour son taux de remplacement du revenu après six mois de chômage (65% contre 55% aux États-Unis, OCDE) et pour le Compte personnel de formation.",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 7,
+          "year": 2026,
+          "citation": "McKinsey Global Institute · Ramírez, Ellingrud, Catlin, Castresana & Kortis · Workforce in motion: Skills and pathways to future jobs in the United States · 29 septembre 2026",
+          "ai_type": "automation_broad",
+          "url": "https://www.mckinsey.com/mgi/our-research/workforce-in-motion-skills-and-pathways-to-future-jobs-in-the-united-states"
         }
       ]
     }

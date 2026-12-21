@@ -1,14 +1,14 @@
 {
  "$schema": "https://github.com/otakuch/observatoires-ia/blob/main/schemas/indicateurs-ia-ch.schema.json",
  "version": "0.3.0",
- "compiled_at": "2026-12-18",
+ "compiled_at": "2026-12-21",
  "country": "CH",
  "scope": "Indicateurs prospectifs IA & emploi · Suisse",
  "license": "CC BY 4.0",
  "source_aggregator": "Naully Nicolas · observatoire[s]·ia",
  "documentation_url": "https://observatoire-ia.naullynicolas.ch/methodologie.html",
  "underlying_dashboard": "https://observatoire.naullynicolas.ch/ch/",
- "count": 21,
+ "count": 22,
  "indicators": [
   {
    "title": "% emplois suisses exposés à l'IA d'ici 2030",
@@ -992,6 +992,26 @@
      "citation": "Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler · Generative AI and Unemployment · UZH / KOF ETH · 11 décembre 2026 · figure E3 (Eurostat EFT, taux BIT 25-64 ans)",
      "ai_type": "generative",
      "url": "https://observatoire.naullynicolas.ch/assets/docs/DEKMS_2026_Generative_AI_and_Unemployment.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Part des actifs qui devront changer de métier d'ici 2035 · référence États-Unis (McKinsey Global Institute, sept. 2026)",
+   "unit": "%",
+   "n_sources": 1,
+   "value_min": 7,
+   "value_max": 7,
+   "value_median": 7,
+   "summary_fr": "Selon le McKinsey Global Institute, 11 millions d'actifs américains, soit 7%, devront changer de métier d'ici 2035 (fourchette 6 à 16 millions selon le rythme d'adoption de l'automatisation). Un sur sept seulement dispose d'une passerelle directe vers un métier en croissance.",
+   "description_fr": "Projection modélisée pour les États-Unis, non transposée. Adoption de l'automatisation : 54% des heures de travail d'ici 2035 ; baisse nette de la demande de travail : 21% des heures (~36 millions d'emplois) contre 41 millions créés ; 25 millions de personnes restent dans un métier qui se transforme, 11 millions doivent en changer. Passerelles : 14% directes, 41% sinueuses, 45% non tracées ; 85% des emplois en croissance exigent un titre. Bas salaires 7,6 fois plus concernés, sans diplôme universitaire 1,8 fois. Lecture suisse : DEKMS (UZH / KOF ETH, déc. 2026) mesure déjà une hausse du chômage dans les métiers les plus exposés, surtout chez les diplômés du supérieur, alors que McKinsey attend aux États-Unis des reconversions concentrées chez les bas salaires. Les métiers américains en recul correspondent en Suisse à des apprentissages très suivis (employé·e de commerce CFC, commerce de détail, logistique).",
+   "sources": [
+    {
+     "tier": 1,
+     "value": 7,
+     "year": 2026,
+     "citation": "McKinsey Global Institute · Ramírez, Ellingrud, Catlin, Castresana & Kortis · Workforce in motion: Skills and pathways to future jobs in the United States · 29 septembre 2026",
+     "ai_type": "automation_broad",
+     "url": "https://www.mckinsey.com/mgi/our-research/workforce-in-motion-skills-and-pathways-to-future-jobs-in-the-united-states"
     }
    ]
   }

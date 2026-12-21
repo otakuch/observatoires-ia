@@ -57,6 +57,25 @@
     "ai_type": "generative"
   },
   {
+    "date": "2026-09-29",
+    "source": "McKinsey Global Institute · Ramírez, Ellingrud, Catlin, Castresana & Kortis · Workforce in motion: Skills and pathways to future jobs in the United States",
+    "country": "INT",
+    "title": {
+      "fr": "McKinsey Global Institute · Workforce in motion · 11 millions d'Américains devront changer de métier d'ici 2035 · 41 millions d'emplois créés pour 36 millions supprimés · une passerelle directe pour un sur sept",
+      "en": "McKinsey Global Institute · Workforce in motion · 11 million Americans may need to change occupation by 2035 · 41 million jobs created against 36 million lost · one in seven has a direct pathway"
+    },
+    "excerpt": {
+      "fr": "Rapport du McKinsey Global Institute publié le 29 septembre 2026 (82 pages) par María Jesús Ramírez, Kweilin Ellingrud, Tanguy Catlin, Diego Castresana et Anna Kortis. Aux États-Unis, l'automatisation pourrait prendre en charge 54% des heures de travail d'ici 2035, mais quatre mécanismes en compensent environ 60% (moins d'heures supplémentaires, effet Jevons, nouvelles tâches, freins au licenciement) : la demande de travail baisse de 21% des heures, soit environ 36 millions d'emplois, tandis que 41 millions sont créés (santé, construction, management, technologie). 25 millions de personnes restent dans leur métier, qui se transforme ; 11 millions (7% des actifs, fourchette 6 à 16 millions) devront en changer, soit 770 000 changements de groupe professionnel par an, 3,6 fois la moyenne historique. Plus de 75% viennent du bureau et de l'administration (−26%), de la vente (−12%) et du transport et de la logistique. Seuls 14% disposent d'une passerelle directe, 41% d'une passerelle sinueuse et 45% d'une passerelle non tracée ; 85% des emplois en croissance exigent un titre ou une certification. Les bas salaires sont 7,6 fois plus concernés, les personnes sans diplôme universitaire 1,8 fois, les moins de 25 ans et les femmes 1,6 fois. La demande de maîtrise de l'IA a été multipliée par 11 depuis 2022.",
+      "en": "McKinsey Global Institute report published September 29, 2026 (82 pages) by María Jesús Ramírez, Kweilin Ellingrud, Tanguy Catlin, Diego Castresana and Anna Kortis. In the US, automation could take on 54% of work hours by 2035, but four mechanisms offset about 60% of that (less overtime, Jevons effect, new tasks, barriers to displacement): labour demand falls by 21% of hours, about 36 million jobs, while 41 million are created (health, construction, management, technology). 25 million workers stay in a changing occupation; 11 million (7% of workers, range 6 to 16 million) may need to switch, i.e. 770,000 moves between occupational groups a year, 3.6 times the historical average. Over 75% come from office and administrative support (−26%), retail and sales (−12%) and transportation and logistics. Only 14% have a direct pathway, 41% a winding one and 45% an unpaved one; 85% of growing jobs require a credential. Low-wage workers are 7.6 times more likely to be affected, workers without a bachelor's degree 1.8 times, under-25s and women 1.6 times. Demand for AI fluency has grown elevenfold since 2022."
+    },
+    "summary": {
+      "fr": "Aux États-Unis, le défi de la décennie est la mobilité, pas la rareté des emplois : 11 millions d'actifs devront changer de métier, surtout dans le bureau, la vente et la logistique, et un sur sept seulement dispose d'une passerelle directe. Données US non transposées à la France ni à la Suisse.",
+      "en": "In the US, the challenge of the decade is mobility, not job scarcity: 11 million workers may need to change occupation, mostly in office, retail and logistics, and only one in seven has a direct pathway. US data, not transposed to France or Switzerland."
+    },
+    "url": "https://www.mckinsey.com/mgi/our-research/workforce-in-motion-skills-and-pathways-to-future-jobs-in-the-united-states",
+    "ai_type": "automation_broad"
+  },
+  {
     "date": "2026-09-16",
     "source": "Google · AI & Economy ATLAS v1.0 · Mapping Gemini Usage in the Economy",
     "country": "INT",

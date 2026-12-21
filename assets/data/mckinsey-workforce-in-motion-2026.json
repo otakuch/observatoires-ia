@@ -1,0 +1,329 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "version": "1.0",
+  "compiled_at": "2026-12-21",
+  "source_primary": "McKinsey Global Institute · Ramírez, Ellingrud, Catlin, Castresana & Kortis · Workforce in motion: Skills and pathways to future jobs in the United States · 29 septembre 2026 · 82 pages",
+  "source_urls": [
+    "https://www.mckinsey.com/mgi/our-research/workforce-in-motion-skills-and-pathways-to-future-jobs-in-the-united-states",
+    "https://www.mckinsey.com/~/media/mckinsey/mckinsey%20global%20institute/our%20research/workforce%20in%20motion%20skills%20and%20pathways%20to%20future%20jobs%20in%20the%20united%20states/workforce-in-motion-skills-and-pathways-to-future-jobs-in-the-united-states_vf.pdf"
+  ],
+  "country_data": "US",
+  "transposition": "Aucune. Chiffres américains (BLS, Lightcast, modèles MGI). Les exemples de métiers suisses et français sont des correspondances indicatives établies par l'observatoire pour faciliter la lecture, sans valeur chiffrée.",
+  "license": "Chiffres publiés par le McKinsey Global Institute (exhibits 2, 9, 15, 16, 24). Compilation et correspondances : observatoire[s]·ia, CC BY 4.0.",
+  "methodology": "Adoption de l'automatisation estimée au niveau des activités détaillées sur 8 critères (codifiabilité, répétitivité, vérification, réorganisation, réglementation, acceptabilité sociale, criticité, réputation), puis conversion en demande de travail après quatre mécanismes compensateurs. Emplois 2035 calés sur les projections BLS. Passerelles : directe = métier d'arrivée en croissance, forte proximité de compétences, salaire préservé, titre obtenu en moins de six mois ; sinueuse = proximité moyenne, perte de salaire limitée, moins de deux ans de formation ; non tracée = autres cas.",
+  "headline": {
+    "automation_adoption_hours_pct_2035": 54,
+    "labor_demand_reduction_hours_pct_2035": 21,
+    "jobs_reduced_million": 36,
+    "jobs_created_million": 41,
+    "workers_staying_in_occupation_million": 25,
+    "workers_changing_occupation_million": 11,
+    "workers_changing_occupation_range_million": [
+      6,
+      16
+    ],
+    "workers_changing_occupation_pct": 7,
+    "annual_group_switches_projected": 770000,
+    "annual_group_switches_historical": 215000,
+    "new_ai_occupations_jobs_million": [
+      0.5,
+      2
+    ],
+    "pathways_pct": {
+      "direct": 14,
+      "winding": 41,
+      "unpaved": 45
+    },
+    "transitions_with_pay_cut_pct": 3,
+    "growing_jobs_requiring_credential_pct": 85,
+    "growing_jobs_credential_legally_required_pct": 38,
+    "growing_jobs_credential_employer_preferred_only_pct": 47,
+    "growing_jobs_no_credential_pct": 15,
+    "growing_jobs_physical_presence_pct": 76,
+    "growing_occupations_postsecondary_pct": 84,
+    "declining_occupations_postsecondary_pct": 45,
+    "skills_per_posting": {
+      "growing": 68,
+      "declining": 47,
+      "average": 64
+    },
+    "reinvention_pct_of_workforce": {
+      "high_over_30pct_task_time": 25,
+      "medium_15_30pct": 47,
+      "low_under_15pct": 28
+    },
+    "relative_likelihood_of_transition": {
+      "bottom2_vs_top2_wage_quintiles": 7.6,
+      "less_than_bachelor_vs_bachelor_plus": 1.8,
+      "under25_vs_25plus": 1.6,
+      "women_vs_men": 1.6,
+      "black_hispanic_vs_white": 1.2
+    },
+    "direct_pathway_pct_by_wage_quintile": {
+      "bottom": 10,
+      "top": 40
+    },
+    "skill_demand_growth_2022_2026": {
+      "ai_fluency": 11,
+      "adaptability": 5,
+      "willingness_to_learn": 3,
+      "resilience": 3,
+      "curiosity": 3
+    },
+    "automation_adoption_hours_pct_by_group": {
+      "Office and administrative support": 80,
+      "Technology and analytics": 70,
+      "Retail and sales": 68,
+      "Public safety and security": 28,
+      "Healthcare professionals": 26
+    }
+  },
+  "europe_sidebar": {
+    "net_replacement_rate_6_months_pct": {
+      "US": 55,
+      "FR": 65,
+      "HU": 7,
+      "ES": 80,
+      "PT": 80
+    },
+    "eu_working_age_born_in_other_member_state_pct": 4,
+    "note_fr": "Taux de remplacement net après six mois de chômage (OCDE, TaxBEN 2025, personne seule, 67% du salaire moyen). L'étude cite aussi le Compte personnel de formation français comme exemple de financement portable de la formation. Espagne et Portugal : « environ 80% »."
+  },
+  "transition_examples": [
+    {
+      "from": "Dishwasher",
+      "to": "Home health aide",
+      "pathway": "unpaved",
+      "skill_overlap_pct": 20,
+      "workers": 300000
+    },
+    {
+      "from": "Packager",
+      "to": "Production assembler",
+      "pathway": "winding",
+      "skill_overlap_pct": 52,
+      "wage_change_pct": 10,
+      "workers": 170000
+    },
+    {
+      "from": "Office and administrative assistant",
+      "to": "Project manager",
+      "pathway": "winding",
+      "skill_overlap_pct": 58,
+      "wage_change_pct": 154,
+      "workers": 120000
+    }
+  ],
+  "groups": [
+    {
+      "group_en": "Healthcare support",
+      "group_fr": "Soutien aux soins (aides-soignants, aides à domicile)",
+      "fte_2025_million": 7.9,
+      "net_change_2025_2035_million": 2.1,
+      "net_change_pct": 26,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Healthcare professionals",
+      "group_fr": "Professions de santé",
+      "fte_2025_million": 9.8,
+      "net_change_2025_2035_million": 1.4,
+      "net_change_pct": 15,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Construction",
+      "group_fr": "Construction",
+      "fte_2025_million": 6.6,
+      "net_change_2025_2035_million": 1.2,
+      "net_change_pct": 19,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Management",
+      "group_fr": "Management",
+      "fte_2025_million": 11.2,
+      "net_change_2025_2035_million": 1.1,
+      "net_change_pct": 10,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Technology and analytics",
+      "group_fr": "Informatique et données",
+      "fte_2025_million": 5.2,
+      "net_change_2025_2035_million": 0.8,
+      "net_change_pct": 16,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Engineering and architecture",
+      "group_fr": "Ingénierie et architecture",
+      "fte_2025_million": 2.6,
+      "net_change_2025_2035_million": 0.8,
+      "net_change_pct": 29,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Manufacturing and production",
+      "group_fr": "Industrie et production",
+      "fte_2025_million": 8.5,
+      "net_change_2025_2035_million": 0.7,
+      "net_change_pct": 8,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Installation and repair",
+      "group_fr": "Installation et maintenance",
+      "fte_2025_million": 6.1,
+      "net_change_2025_2035_million": 0.7,
+      "net_change_pct": 11,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Business and finance",
+      "group_fr": "Gestion, commerce et finance",
+      "fte_2025_million": 10.5,
+      "net_change_2025_2035_million": 0.6,
+      "net_change_pct": 6,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Education",
+      "group_fr": "Enseignement",
+      "fte_2025_million": 9.0,
+      "net_change_2025_2035_million": 0.5,
+      "net_change_pct": 6,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Social and community services",
+      "group_fr": "Social et services à la collectivité",
+      "fte_2025_million": 2.7,
+      "net_change_2025_2035_million": 0.4,
+      "net_change_pct": 13,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Arts, media, and entertainment",
+      "group_fr": "Arts, médias et spectacle",
+      "fte_2025_million": 1.9,
+      "net_change_2025_2035_million": 0.3,
+      "net_change_pct": 17,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Public safety and security",
+      "group_fr": "Sécurité publique",
+      "fte_2025_million": 3.7,
+      "net_change_2025_2035_million": 0.2,
+      "net_change_pct": 6,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Science and research",
+      "group_fr": "Sciences et recherche",
+      "fte_2025_million": 1.4,
+      "net_change_2025_2035_million": 0.2,
+      "net_change_pct": 17,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Personal care and services",
+      "group_fr": "Services à la personne",
+      "fte_2025_million": 3.3,
+      "net_change_2025_2035_million": 0.2,
+      "net_change_pct": 6,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Legal",
+      "group_fr": "Droit",
+      "fte_2025_million": 1.3,
+      "net_change_2025_2035_million": 0.1,
+      "net_change_pct": 11,
+      "direction": "croissance"
+    },
+    {
+      "group_en": "Cleaning and grounds maintenance",
+      "group_fr": "Nettoyage et entretien",
+      "fte_2025_million": 4.6,
+      "net_change_2025_2035_million": -0.1,
+      "net_change_pct": -2,
+      "direction": "recul"
+    },
+    {
+      "group_en": "Agriculture, fishing, and forestry",
+      "group_fr": "Agriculture, pêche et forêt",
+      "fte_2025_million": 0.4,
+      "net_change_2025_2035_million": -0.1,
+      "net_change_pct": -32,
+      "direction": "recul"
+    },
+    {
+      "group_en": "Transportation and logistics",
+      "group_fr": "Transport et logistique",
+      "fte_2025_million": 13.8,
+      "net_change_2025_2035_million": -0.6,
+      "net_change_pct": -5,
+      "direction": "recul",
+      "exemples_ch": [
+        "Logisticien·ne CFC",
+        "Chauffeur routier"
+      ],
+      "exemples_fr": [
+        "Magasinier / préparateur de commandes",
+        "Chauffeur routier"
+      ]
+    },
+    {
+      "group_en": "Food service",
+      "group_fr": "Restauration",
+      "fte_2025_million": 13.7,
+      "net_change_2025_2035_million": -0.7,
+      "net_change_pct": -5,
+      "direction": "recul",
+      "exemples_ch": [
+        "Cuisinier",
+        "Employé·e de restauration"
+      ],
+      "exemples_fr": [
+        "Employé polyvalent de restauration",
+        "Plongeur"
+      ]
+    },
+    {
+      "group_en": "Retail and sales",
+      "group_fr": "Vente",
+      "fte_2025_million": 13.3,
+      "net_change_2025_2035_million": -1.5,
+      "net_change_pct": -12,
+      "direction": "recul",
+      "exemples_ch": [
+        "Gestionnaire du commerce de détail CFC",
+        "Caissier·ère"
+      ],
+      "exemples_fr": [
+        "Vendeur",
+        "Caissier"
+      ]
+    },
+    {
+      "group_en": "Office and administrative support",
+      "group_fr": "Employés de bureau et administratifs",
+      "fte_2025_million": 18.0,
+      "net_change_2025_2035_million": -4.6,
+      "net_change_pct": -26,
+      "direction": "recul",
+      "exemples_ch": [
+        "Employé·e de commerce CFC · assistant·e administratif·ve",
+        "Secrétaire médical·e"
+      ],
+      "exemples_fr": [
+        "Secrétaire",
+        "Agent administratif",
+        "Téléconseiller / chargé de clientèle"
+      ]
+    }
+  ],
+  "groups_note": "Variation nette = emplois gagnés moins emplois perdus dans le groupe (exhibit 9). ETP 2025 : exhibit 2. Total : −11 millions dans les groupes en recul, +16 millions dans les groupes en croissance, +1 million dans les nouveaux métiers créés par l'IA, +5 millions net."
+}
