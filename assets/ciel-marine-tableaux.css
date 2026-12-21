@@ -264,6 +264,25 @@ footer *,#dash-footer *{ color:inherit; }
   nav.tabs .tab,.vbtn,.chip,.chip-d,.chip-impact,.impact-btn,.reg-chip,.th-btn,.lang-btn,.cs-opt,#tm-back-btn{ min-height:40px; }
 }
 
+/* --- 13 bis · Fiche métier : cœur ou périphérie (Fan & Restrepo) ------- */
+.cm-cp{ margin:12px 0 16px; padding:12px 14px; border:1px solid var(--br); border-radius:10px; background:var(--bg2); }
+.cm-cp-top{ display:flex; flex-wrap:wrap; gap:4px 10px; justify-content:space-between; align-items:baseline; }
+.cm-cp-h{ font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; }
+.cm-cp-us{ font-size:11px; font-weight:600; color:#A33F00; }
+html[data-theme="dark"] .cm-cp-us{ color:#FFAE4D; }
+.cm-cp-v{ margin:8px 0 10px; font-size:14px; font-weight:600; line-height:1.4; padding-left:10px; border-left:4px solid var(--br); }
+.cm-cp-c{ border-left-color:#1C77BA; } .cm-cp-p{ border-left-color:#E67E00; }
+.cm-cp-row{ margin-top:8px; }
+.cm-cp-l{ display:block; font-size:12px; line-height:1.4; margin-bottom:4px; }
+.cm-cp-strip{ display:flex; gap:2px; }
+.cm-cp-strip i{ flex:1 1 0; min-width:0; height:14px; border-radius:2px; box-sizing:border-box; border:1px solid #93A6C0; }
+.cm-cp-strip i.c{ background:#1C77BA; border-color:#1C77BA; } .cm-cp-strip i.p{ background:#E67E00; border-color:#E67E00; }
+.cm-cp-leg{ display:flex; justify-content:space-between; font-size:12px; margin-top:4px; }
+.cm-cp-leg span::before{ content:""; display:inline-block; width:9px; height:9px; border-radius:2px; margin-right:5px; }
+.cm-cp-leg .c::before{ background:#1C77BA; } .cm-cp-leg .p::before{ background:#E67E00; }
+.cm-cp-a{ display:inline-block; margin-top:10px; font-size:13px; font-weight:600; color:var(--acc2,#1C77BA); }
+.cm-cp-src{ margin:8px 0 0; font-size:12px; line-height:1.45; opacity:.8; }
+
 /* --- 14 · Tablette et téléphone : mêmes paliers des deux côtés --------- */
 @media (max-width:900px){
   .hd{ padding:8px 14px !important; }
@@ -288,3 +307,7 @@ footer *,#dash-footer *{ color:inherit; }
   #tab-matrix .sbar,.sbar{ display:none !important; }
   .lgd .lgd-title{ flex-basis:100%; }
 }
+
+/* Tableau Méthodologie : la première colonne passe à la ligne, sinon elle
+   repousse le résumé hors de l'écran. */
+#tab-meth .meth-table td:first-child{ white-space:normal; min-width:180px; max-width:280px; }

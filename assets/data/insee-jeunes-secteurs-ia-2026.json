@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "version": "1.0",
+  "compiled_at": "2026-12-21",
+  "source_primary": "Insee · Raphaële Adjerad & Gaston Vermersch · éclairage de la Note de conjoncture «Inflation ravivée, croissance fragilisée» · 24 mars 2026",
+  "source_urls": [
+    "https://www.insee.fr/fr/statistiques/8907419?sommaire=8907467"
+  ],
+  "scope": "Emploi des 15-29 ans dans les secteurs où l'IA est très utilisée (Insee, mars 2026) · informatique, édition, conseil et sièges sociaux, comparés au secteur marchand, T4 2025.",
+  "country_data": "FR",
+  "license": "Chiffres Insee (réutilisation libre avec mention de la source). Compilation : observatoire[s]·ia, CC BY 4.0.",
+  "methodology": "Emploi salarié privé. Jeunes = 15-29 ans hors alternants. Contributions en points de pourcentage à l'évolution de l'emploi du secteur.",
+  "caveat": "L'Insee précise qu'il est impossible d'attribuer directement cette évolution à la seule arrivée de l'IA générative.",
+  "youth_employment_yoy_2025q4_pct": [
+    {
+      "sector": "Activités informatiques",
+      "value": -7.4
+    },
+    {
+      "sector": "Édition",
+      "value": -5.8
+    },
+    {
+      "sector": "Conseil en gestion et sièges sociaux",
+      "value": -3.7
+    },
+    {
+      "sector": "Ensemble du secteur marchand non agricole",
+      "value": -0.7
+    }
+  ],
+  "employment_2023q4_2025q4": [
+    {
+      "sector": "Activités informatiques et services d'information",
+      "total_pct": -3.0,
+      "contribution_15_29_pts": -3.8,
+      "contribution_30_54_pts": 1.4
+    },
+    {
+      "sector": "Édition",
+      "total_pct": -1.8,
+      "contribution_15_29_pts": -1.7
+    },
+    {
+      "sector": "Conseil en gestion et sièges sociaux",
+      "total_pct": null,
+      "contribution_15_29_pts": -1.0,
+      "note": "Emploi total du secteur toujours en hausse"
+    }
+  ],
+  "ai_adoption_2024_pct": {
+    "fr_info_com": 42,
+    "fr_all": 10,
+    "eu_info_com": 49,
+    "eu_all": 13
+  },
+  "digital_investment_growth_contribution_2025_pts": {
+    "FR": 0.1,
+    "US": 0.7
+  },
+  "us_it_services_employment_pct": {
+    "2024": -1.2,
+    "2025": -1.6
+  },
+  "it_share_private_employment_pct": 3
+}

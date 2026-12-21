@@ -7,7 +7,7 @@
   "license": "CC BY 4.0",
   "source_aggregator": "Naully Nicolas · observatoire[s]·ia",
   "documentation_url": "https://observatoire-ia.naullynicolas.ch/methodologie.html",
-  "count": 28,
+  "count": 32,
   "indicators": [
     {
       "title": "% emplois français automatisables d'ici 2030",
@@ -1407,6 +1407,118 @@
           "citation": "Raymond & Dillon · AI-Assisted Programming and Labor Demand · MIT / Microsoft Research · 6 novembre 2026",
           "ai_type": "generative",
           "url": "https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Part de l'emploi où l'IA automatise surtout le cœur du métier · référence États-Unis (Fan & Restrepo, déc. 2026)",
+      "unit": "%",
+      "n_sources": 2,
+      "value_min": 42,
+      "value_max": 70,
+      "value_median": 56.0,
+      "summary_fr": "Aux États-Unis, l'IA actuelle touche surtout le cœur du métier pour 42% de l'emploi, 70% avec une IA plus fiable. Cœur automatisé : le métier se banalise. Périphérie automatisée : les meilleurs creusent l'écart.",
+      "description_fr": "Sur 923 métiers et 18 796 tâches O*NET, l'IA actuelle peut réaliser 11,5% des tâches, 35% si sa fiabilité progresse. 1980-2017 : l'automatisation du cœur a resserré les écarts de salaire et abaissé le salaire moyen, celle de la périphérie les a creusés. France : sur 200 métiers de l'observatoire, 56 penchent vers la banalisation, 42 vers une prime aux meilleurs, 33 subissent les deux forces, 62 ont trop peu de tâches touchées, 7 ne sont pas rattachés (décompte de métiers, non pondéré par l'emploi). Lecture France : une grille pour les entretiens de GPEC, pas une prévision. Limites : exposition et non prévision, mesure américaine notée par IA, rattachement par intitulé établi par l'observatoire, co-auteur membre du conseil consultatif économique d'Anthropic.",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 42,
+          "year": 2026,
+          "citation": "Fan & Restrepo · A Theory of Partial Automation · NBER WP 36136 · 5 décembre 2026 · IA actuelle",
+          "ai_type": "generative",
+          "url": "https://partialautomation.org/paper.pdf"
+        },
+        {
+          "tier": 1,
+          "value": 70,
+          "year": 2026,
+          "citation": "Fan & Restrepo · A Theory of Partial Automation · NBER WP 36136 · 5 décembre 2026 · IA prospective",
+          "ai_type": "generative",
+          "url": "https://partialautomation.org/paper.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Recul de l'emploi salarié des 15-29 ans dans les secteurs les plus utilisateurs d'IA · France (Insee, T4 2025)",
+      "unit": "%",
+      "n_sources": 3,
+      "value_min": 3.7,
+      "value_max": 7.4,
+      "value_median": 5.8,
+      "summary_fr": "Fin 2025, l'emploi des 15-29 ans (hors alternants) recule sur un an de 7,4% dans l'informatique, 5,8% dans l'édition et 3,7% dans le conseil et les sièges sociaux, contre 0,7% dans l'ensemble du secteur marchand non agricole.",
+      "description_fr": "Entre fin 2023 et fin 2025, l'emploi des activités informatiques et services d'information baisse de 3,0% : les jeunes y contribuent pour −3,8 points, les 30-54 ans pour +1,4 point. Édition : −1,8%, dont −1,7 point dû aux jeunes. Conseil : emploi total en hausse, mais contribution des jeunes de −1,0 point. La valeur ajoutée de l'informatique continue de croître. 42% des entreprises de l'information-communication utilisaient l'IA en 2024, contre 10% en moyenne. L'Insee juge impossible d'attribuer directement cette évolution à la seule IA générative.",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 7.4,
+          "year": 2026,
+          "citation": "Insee · Adjerad & Vermersch · Note de conjoncture, éclairage · 24 mars 2026 · informatique",
+          "ai_type": "generative",
+          "url": "https://www.insee.fr/fr/statistiques/8907419?sommaire=8907467"
+        },
+        {
+          "tier": 1,
+          "value": 5.8,
+          "year": 2026,
+          "citation": "Insee · Adjerad & Vermersch · Note de conjoncture, éclairage · 24 mars 2026 · édition",
+          "ai_type": "generative",
+          "url": "https://www.insee.fr/fr/statistiques/8907419?sommaire=8907467"
+        },
+        {
+          "tier": 1,
+          "value": 3.7,
+          "year": 2026,
+          "citation": "Insee · Adjerad & Vermersch · Note de conjoncture, éclairage · 24 mars 2026 · conseil et sièges sociaux",
+          "ai_type": "generative",
+          "url": "https://www.insee.fr/fr/statistiques/8907419?sommaire=8907467"
+        }
+      ]
+    },
+    {
+      "title": "Hausse du chômage dans les métiers les plus exposés à l'IA · référence États-Unis (Fed de Cleveland, nov. 2026)",
+      "unit": "points",
+      "n_sources": 2,
+      "value_min": 1.0,
+      "value_max": 2.0,
+      "value_median": 1.5,
+      "summary_fr": "Aux États-Unis, le chômage a augmenté d'environ 1 point de plus dans les métiers les plus exposés que dans les moins exposés, et d'environ 2 points chez les 23-30 ans.",
+      "description_fr": "Cline & Kaymak, enquête CPS, mai 2025 à avril 2026 comparé à 2015-2019, actifs de 23 à 54 ans. Le retour à l'emploi est moins probable d'environ 6 points dans les métiers les plus exposés, sans hausse nette des séparations : le canal est l'embauche. Au plus 1 point chez les 45-54 ans. Lecture France : même signal d'entrée que l'Insee et LIFT, sans transposition des chiffres.",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 1.0,
+          "year": 2026,
+          "citation": "Federal Reserve Bank of Cleveland · Cline & Kaymak · Economic Commentary 2026-26 · 9 novembre 2026 · 23-54 ans",
+          "ai_type": "generative",
+          "url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai"
+        },
+        {
+          "tier": 1,
+          "value": 2.0,
+          "year": 2026,
+          "citation": "Federal Reserve Bank of Cleveland · Cline & Kaymak · Economic Commentary 2026-26 · 9 novembre 2026 · 23-30 ans",
+          "ai_type": "generative",
+          "url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai"
+        }
+      ]
+    },
+    {
+      "title": "Perte de salaire à l'entrée pour les diplômés des filières les plus exposées à l'IA · référence États-Unis (Census Bureau, sept. 2026)",
+      "unit": "%",
+      "n_sources": 1,
+      "value_min": 13,
+      "value_max": 13,
+      "value_median": 13,
+      "summary_fr": "Aux États-Unis, les diplômés du décile de filières le plus exposé gagnent environ 13% de moins à l'embauche et ont 5 points de chances en moins d'occuper un premier emploi.",
+      "description_fr": "Orr, Tucker & Warren, document de travail CES-WP-26-56, données administratives. Ampleur comparable à une entrée sur le marché en forte récession. L'étude n'établit pas que l'IA soit seule en cause. Chiffres repris du résumé et de la presse, texte intégral non consulté par l'observatoire. Lecture France : même signal d'entrée que l'Insee et LIFT, sans transposition des chiffres.",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 13,
+          "year": 2026,
+          "citation": "U.S. Census Bureau · Orr, Tucker & Warren · Graduating into Disruption · CES-WP-26-56 · septembre 2026",
+          "ai_type": "generative",
+          "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-56.html"
         }
       ]
     }

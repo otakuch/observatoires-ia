@@ -259,6 +259,51 @@
     setBack();document.querySelectorAll(".lang-btn").forEach(function(b){b.addEventListener("click",function(){setTimeout(setBack,0);});});
   }
 
+  /* Cœur ou périphérie · Fan & Restrepo, NBER WP 36136 (déc. 2026)
+     Bandeau ajouté à la fiche métier. Données : <script id="paData">,
+     jobs[libellé]=[code O*NET, 1 si proche], occ[code]=[intitulé, tâches du
+     cœur vers la périphérie (1 IA actuelle, 2 à terme, 0 non), [n, %, bilan]
+     IA actuelle, [n, %, bilan] à terme]. Mesure américaine, scores inchangés. */
+  (function cmCorePeri(){
+    var tag=document.getElementById("paData"),sum=document.getElementById("psum");
+    if(!tag||!sum||typeof window.openP!=="function")return;
+    var PA;try{PA=JSON.parse(tag.textContent);}catch(e){return;}
+    var W={
+      fr:{h:"Cœur ou périphérie du métier",us:"États-Unis · non transposé",c:"L'IA touche surtout le cœur : le métier risque de se banaliser",p:"L'IA touche surtout la périphérie : les meilleurs peuvent creuser l'écart",m:"L'IA touche le cœur et la périphérie : deux forces s'opposent",x:"Trop peu de tâches touchées pour dégager une tendance",
+        now:"IA actuelle",next:"IA plus fiable",work:"du travail",tasks:"tâches sur",core:"Cœur",peri:"Périphérie",eq:"Équivalent américain",near:"Métier américain le plus proche",link:"Voir le détail par tâche",nd:"Pas d'équivalent américain assez proche : n.d.",src:"Fan & Restrepo, déc. 2026 (T1). Exposition, pas une prévision ; hors score."},
+      de:{h:"Kern oder Peripherie des Berufs",us:"USA · nicht übertragen",c:"KI trifft vor allem den Kern: Der Beruf droht austauschbar zu werden",p:"KI trifft vor allem die Peripherie: Die Besten können davonziehen",m:"KI trifft Kern und Peripherie: Zwei Kräfte wirken gegeneinander",x:"Zu wenige betroffene Aufgaben für eine Tendenz",
+        now:"Heutige KI",next:"Zuverlässigere KI",work:"der Arbeit",tasks:"Aufgaben von",core:"Kern",peri:"Peripherie",eq:"US-Entsprechung",near:"Nächstliegender US-Beruf",link:"Details nach Aufgabe (Französisch)",nd:"Keine ausreichend nahe US-Entsprechung: k. A.",src:"Fan & Restrepo, Dez. 2026 (T1). Exposition, keine Prognose; nicht im Score."},
+      it:{h:"Nucleo o periferia del mestiere",us:"Stati Uniti · non trasposto",c:"L'IA tocca soprattutto il nucleo: il mestiere rischia di banalizzarsi",p:"L'IA tocca soprattutto la periferia: i migliori possono distaccarsi",m:"L'IA tocca nucleo e periferia: due forze si oppongono",x:"Troppo pochi compiti toccati per una tendenza",
+        now:"IA attuale",next:"IA più affidabile",work:"del lavoro",tasks:"compiti su",core:"Nucleo",peri:"Periferia",eq:"Equivalente americano",near:"Professione americana più vicina",link:"Dettaglio per compito (francese)",nd:"Nessun equivalente americano abbastanza vicino: n.d.",src:"Fan & Restrepo, dic. 2026 (T1). Esposizione, non previsione; fuori dal punteggio."},
+      en:{h:"Core or periphery of the job",us:"United States · not transposed",c:"AI mainly reaches the core: the job may be commoditized",p:"AI mainly reaches the periphery: the best may pull ahead",m:"AI reaches both core and periphery: two opposing forces",x:"Too few tasks affected to show a tendency",
+        now:"Current AI",next:"More reliable AI",work:"of the work",tasks:"tasks of",core:"Core",peri:"Periphery",eq:"US equivalent",near:"Closest US occupation",link:"See the task detail (French)",nd:"No close enough US equivalent: n/a",src:"Fan & Restrepo, Dec. 2026 (T1). Exposure, not a forecast; not part of the score."}
+    };
+    var box=document.createElement("div");box.id="p-coreperi";box.className="cm-cp";sum.parentNode.insertBefore(box,sum.nextSibling);
+    var last=null;
+    function el(tagName,cls,txt){var e=document.createElement(tagName);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+    function render(job){
+      if(!job)return;last=job;
+      var w=W[typeof CUR_LANG!=="undefined"&&W[CUR_LANG]?CUR_LANG:"fr"],j=PA.jobs[job.l],o=j&&PA.occ[j[0]];
+      box.textContent="";
+      var top=el("div","cm-cp-top");top.appendChild(el("span","cm-cp-h",w.h));top.appendChild(el("span","cm-cp-us",w.us));box.appendChild(top);
+      if(!o){box.appendChild(el("p","cm-cp-src",w.nd));return;}
+      box.appendChild(el("p","cm-cp-v cm-cp-"+o[2][2],w[o[2][2]]));
+      [[w.now,o[2],"1"],[w.next,o[3],"12"]].forEach(function(r){
+        var note=r[1][0]+" "+w.tasks+" "+o[1].length+" · "+r[1][1]+" % "+w.work,row=el("div","cm-cp-row"),strip=el("div","cm-cp-strip");
+        row.appendChild(el("span","cm-cp-l",r[0]+" · "+note));
+        strip.setAttribute("role","img");strip.setAttribute("aria-label",r[0]+" : "+note+". "+w[r[1][2]]);
+        o[1].split("").forEach(function(c,i){strip.appendChild(el("i",r[2].indexOf(c)<0?"":i<o[1].length/2?"c":"p"));});
+        row.appendChild(strip);box.appendChild(row);
+      });
+      var leg=el("div","cm-cp-leg");leg.appendChild(el("span","c",w.core));leg.appendChild(el("span","p",w.peri));box.appendChild(leg);
+      var a=el("a","cm-cp-a",w.link+" →");a.href="../trajectoires/trajectoire.html?pays="+PA.country+"&metier="+encodeURIComponent(job.l)+"#taches";box.appendChild(a);
+      box.appendChild(el("p","cm-cp-src",(j[1]?w.near:w.eq)+" : "+o[0]+" (O*NET "+j[0]+"). "+w.src));
+    }
+    var base=window.openP;
+    window.openP=function(job){base(job);render(job);};
+    document.querySelectorAll(".lang-btn").forEach(function(b){b.addEventListener("click",function(){setTimeout(function(){render(last);},0);});});
+  })();
+
   var tm=document.getElementById("tab-matrix");
   if(tm&&tm.classList.contains("on"))window.btreemap();
 })();

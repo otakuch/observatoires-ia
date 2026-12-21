@@ -139,6 +139,126 @@
               }
             }
           },
+          "partial_automation": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "Fan & Restrepo (NBER WP 36136, 2026) · cœur ou périphérie automatisés · mesure américaine O*NET rattachée par l'observatoire, jamais mélangée aux scores d'exposition. null = métier non rattaché.",
+            "required": [
+              "source",
+              "country_data",
+              "onet_code",
+              "onet_title",
+              "match",
+              "current_ai",
+              "prospective_ai"
+            ],
+            "properties": {
+              "source": {
+                "type": "string"
+              },
+              "country_data": {
+                "type": "string",
+                "const": "US"
+              },
+              "onet_code": {
+                "type": "string",
+                "pattern": "^\\d{2}-\\d{4}\\.\\d{2}$"
+              },
+              "onet_title": {
+                "type": "string"
+              },
+              "match": {
+                "type": "string",
+                "enum": [
+                  "direct",
+                  "proche"
+                ],
+                "description": "Qualité du rattachement par intitulé (observatoire[s]·ia, non validé par les auteurs)"
+              },
+              "current_ai": {
+                "type": "object",
+                "required": [
+                  "core",
+                  "periphery",
+                  "share_of_work",
+                  "n_tasks_exposed",
+                  "tilt"
+                ],
+                "properties": {
+                  "core": {
+                    "type": "number",
+                    "minimum": 0,
+                    "description": "Exposition du cœur du métier C = 2·Σ(poids × part automatisable × centralité)/Σ poids"
+                  },
+                  "periphery": {
+                    "type": "number",
+                    "minimum": 0,
+                    "description": "Exposition de la périphérie P = 2·Σ(poids × part automatisable × (1 − centralité))/Σ poids"
+                  },
+                  "share_of_work": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "n_tasks_exposed": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "tilt": {
+                    "type": "string",
+                    "enum": [
+                      "commoditization",
+                      "winner_take_all",
+                      "both_forces",
+                      "too_few_tasks"
+                    ]
+                  }
+                }
+              },
+              "prospective_ai": {
+                "type": "object",
+                "required": [
+                  "core",
+                  "periphery",
+                  "share_of_work",
+                  "n_tasks_exposed",
+                  "tilt"
+                ],
+                "properties": {
+                  "core": {
+                    "type": "number",
+                    "minimum": 0,
+                    "description": "Exposition du cœur du métier C = 2·Σ(poids × part automatisable × centralité)/Σ poids"
+                  },
+                  "periphery": {
+                    "type": "number",
+                    "minimum": 0,
+                    "description": "Exposition de la périphérie P = 2·Σ(poids × part automatisable × (1 − centralité))/Σ poids"
+                  },
+                  "share_of_work": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "n_tasks_exposed": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "tilt": {
+                    "type": "string",
+                    "enum": [
+                      "commoditization",
+                      "winner_take_all",
+                      "both_forces",
+                      "too_few_tasks"
+                    ]
+                  }
+                }
+              }
+            }
+          },
           "sources": {
             "type": "array",
             "items": {

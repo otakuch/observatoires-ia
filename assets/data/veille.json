@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-21",
+    "source": "The New York Times · Ben Casselman & Sydney Ember",
+    "country": "US",
+    "title": {
+      "fr": "New York Times · les économistes voient désormais un effet de l'IA sur l'embauche des jeunes · effet modeste et concentré",
+      "en": "New York Times · economists now see an AI effect on hiring of young workers · modest and concentrated"
+    },
+    "excerpt": {
+      "fr": "Article de synthèse du 21 décembre 2026. Des économistes jusqu'ici sceptiques jugent désormais que l'IA pèse sur l'emploi des jeunes, par un ralentissement des embauches plutôt que par des licenciements. L'effet reste modeste à l'échelle du pays (chômage américain à 4%). L'observatoire est remonté aux études citées : Fed de Cleveland (chômage +1 point dans les métiers les plus exposés, +2 points à 23-30 ans), Census Bureau (salaire d'entrée −13% dans les filières les plus exposées), Burning Glass Institute (1,5 million d'emplois de bureau sous la tendance), Raymond & Dillon (embauches techniques −29%). Données américaines, non transposées.",
+      "en": "Overview article of December 21, 2026. Economists who had been skeptical now think AI is weighing on youth employment, through slower hiring rather than layoffs. The effect remains modest nationwide (US unemployment at 4%). The observatory went back to the studies cited: Cleveland Fed (unemployment +1 point in the most exposed occupations, +2 points at ages 23-30), Census Bureau (starting pay −13% in the most exposed majors), Burning Glass Institute (1.5 million white-collar jobs below trend), Raymond & Dillon (technical hiring −29%). US data, not transposed."
+    },
+    "summary": {
+      "fr": "Le débat bascule aux États-Unis : l'IA freine l'embauche des jeunes dans les métiers exposés, sans vague de licenciements. Quatre études convergent, l'ampleur reste modeste.",
+      "en": "The US debate is shifting: AI slows the hiring of young people in exposed occupations, without a wave of layoffs. Four studies converge; the size remains modest."
+    },
+    "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+    "ai_type": "generative"
+  },
+  {
     "date": "2026-12-15",
     "source": "Anthropic · Economic Index report: Undercurrents · Legate-Yang, Lyubich, Heller, Massenkoff & McCrory",
     "country": "INT",
@@ -38,6 +57,44 @@
     "ai_type": "generative"
   },
   {
+    "date": "2026-12-05",
+    "source": "NBER Working Paper 36136 · Tianyu Fan (Princeton) & Pascual Restrepo (Yale)",
+    "country": "US",
+    "title": {
+      "fr": "Fan & Restrepo · automatisation partielle · cœur du métier automatisé : banalisation · périphérie automatisée : prime aux meilleurs",
+      "en": "Fan & Restrepo · partial automation · core automated: commoditization · periphery automated: winner-take-all"
+    },
+    "excerpt": {
+      "fr": "Document de travail du 5 décembre 2026, données et code publics. L'IA automatise rarement un métier entier : la question est de savoir quelles tâches elle prend. Si elle prend le cœur, le métier s'ouvre à davantage de personnes, les écarts se resserrent et la prime de compétence s'érode. Si elle prend la périphérie, les meilleurs se concentrent sur ce qui fait la différence et creusent l'écart. Sur 306 métiers américains de 1980 à 2017, les technologies passées confirment les deux effets. Pour l'IA, sur 923 métiers O*NET : 11,5% des tâches réalisables aujourd'hui, 35% avec une fiabilité accrue ; 42% de l'emploi américain penche vers le cœur, 70% à terme. L'observatoire a rattaché ses métiers : 56 sur 200 en France et 86 sur 324 en Suisse penchent vers la banalisation, 42 et 60 vers une prime aux meilleurs. Limites : exposition et non prévision, notation par IA, rattachement par intitulé. Pascual Restrepo siège au conseil consultatif économique d'Anthropic.",
+      "en": "Working paper of December 5, 2026, with public data and code. AI rarely automates a whole occupation: what matters is which tasks it takes. If it takes the core, the job opens to more people, gaps narrow and the skill premium erodes. If it takes the periphery, top performers focus on what sets them apart and pull ahead. Across 306 US occupations from 1980 to 2017, past technologies confirm both effects. For AI, across 923 O*NET occupations: 11.5% of tasks feasible today, 35% with better reliability; 42% of US employment tilts to the core, 70% prospectively. The observatory matched its own occupations: 56 of 200 in France and 86 of 324 in Switzerland tilt towards commoditization, 42 and 60 towards winner-take-all. Limits: exposure, not a forecast; AI-rated; matching by title. Pascual Restrepo sits on Anthropic's Economic Advisory Council."
+    },
+    "summary": {
+      "fr": "La bonne question n'est pas combien de tâches l'IA prend, mais lesquelles. Cœur automatisé : le métier se banalise. Périphérie automatisée : les meilleurs creusent l'écart.",
+      "en": "The question is not how many tasks AI takes, but which ones. Core automated: the job is commoditized. Periphery automated: top performers pull ahead."
+    },
+    "url": "https://partialautomation.org/index.html",
+    "ai_type": "generative"
+  },
+  {
+    "date": "2026-11-09",
+    "source": "Federal Reserve Bank of Cleveland · Cline & Kaymak · Economic Commentary 2026-26",
+    "country": "US",
+    "title": {
+      "fr": "Fed de Cleveland · chômage +1 point dans les métiers les plus exposés à l'IA · +2 points chez les 23-30 ans",
+      "en": "Cleveland Fed · unemployment +1 point in the occupations most exposed to AI · +2 points at ages 23-30"
+    },
+    "excerpt": {
+      "fr": "Enquête CPS, mai 2025 à avril 2026 comparé à 2015-2019. Le chômage des 23-54 ans a augmenté d'environ 1 point de plus dans les métiers les plus exposés, environ 2 points chez les 23-30 ans et au plus 1 point chez les 45-54 ans. La probabilité de retrouver un emploi y est inférieure d'environ 6 points (moyenne 34%) et la durée du chômage passe de 10,5 à plus de 13 semaines. Pas de hausse nette des séparations. Données américaines, non transposées.",
+      "en": "CPS survey, May 2025 to April 2026 compared with 2015-2019. Unemployment at ages 23-54 rose about 1 point more in the most exposed occupations, about 2 points at ages 23-30 and at most 1 point at 45-54. The job-finding probability is about 6 points lower (mean 34%) and unemployment duration rises from 10.5 to over 13 weeks. No consistent rise in separations. US data, not transposed."
+    },
+    "summary": {
+      "fr": "Aux États-Unis, les actifs des métiers exposés ne perdent pas plus souvent leur emploi : ils mettent plus longtemps à en retrouver un, surtout les plus jeunes.",
+      "en": "In the US, workers in exposed occupations do not lose jobs more often: they take longer to find a new one, especially the youngest."
+    },
+    "url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai",
+    "ai_type": "generative"
+  },
+  {
     "date": "2026-11-06",
     "source": "MIT · Microsoft Research · Lindsey Raymond & Eleanor Dillon · AI-Assisted Programming and Labor Demand",
     "country": "INT",
@@ -54,6 +111,25 @@
       "en": "AI coding tools close the entry door first: firms adopting Copilot hire far fewer junior developers, without layoffs, and become more demanding for experienced roles."
     },
     "url": "https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf",
+    "ai_type": "generative"
+  },
+  {
+    "date": "2026-11-01",
+    "source": "Burning Glass Institute · Carr, Leiden, Restuccia, Sigelman, Mamertino & Ahamide · RAISE US",
+    "country": "US",
+    "title": {
+      "fr": "Burning Glass Institute · Fewer Rungs, New Bridges · 1,5 million d'emplois de bureau sous la tendance · 98 passerelles",
+      "en": "Burning Glass Institute · Fewer Rungs, New Bridges · 1.5 million white-collar jobs below trend · 98 bridges"
+    },
+    "excerpt": {
+      "fr": "Rapport de novembre 2026 (jour exact non précisé). Dans le tiers des métiers les plus exposés, les emplois aidés par l'IA gagnent 1,4 million de postes entre 2023 et 2025, ceux qu'elle peut remplacer en perdent 820 000. L'emploi de bureau se situe environ 1,5 million sous sa tendance. Le rapport identifie 98 passerelles vers des métiers mieux payés, avec un gain type de 35% ; l'IA comblerait près d'un tiers de l'écart de compétences. Les non-diplômés occupent 80% des emplois les plus remplaçables. Données américaines, non transposées.",
+      "en": "November 2026 report (exact day not stated). In the most exposed third of occupations, jobs helped by AI gained 1.4 million positions between 2023 and 2025, while those it can replace lost 820,000. White-collar employment is about 1.5 million below trend. The report identifies 98 bridges to better-paid jobs, with a typical raise of 35%; AI would close nearly a third of the skills gap. Non-graduates hold 80% of the most replaceable jobs. US data, not transposed."
+    },
+    "summary": {
+      "fr": "Moins de premiers barreaux, mais de nouvelles passerelles : l'IA réduit certains emplois d'entrée et raccourcit l'apprentissage vers des métiers mieux payés.",
+      "en": "Fewer rungs but new bridges: AI cuts some entry jobs and shortens the learning path to better-paid ones."
+    },
+    "url": "https://www.burningglassinstitute.org/research/fewer-rungs-new-bridges",
     "ai_type": "generative"
   },
   {
@@ -141,6 +217,25 @@
     "summary": "",
     "url": "https://www.economist.com/finance-and-economics/2026/09/04/the-jobs-apocalypse-is-postponed-an-ai-jobs-boom-is-here",
     "ai_type": "generative_and_agentic"
+  },
+  {
+    "date": "2026-09-01",
+    "source": "U.S. Census Bureau · Orr, Tucker & Warren · CES-WP-26-56",
+    "country": "US",
+    "title": {
+      "fr": "Census Bureau · diplômés des filières les plus exposées à l'IA · premier emploi −5 points · salaire d'entrée −13%",
+      "en": "Census Bureau · graduates of the majors most exposed to AI · initial employment −5 points · starting pay −13%"
+    },
+    "excerpt": {
+      "fr": "Document de travail de septembre 2026 (jour exact non précisé), données administratives. Les diplômés du décile de filières le plus exposé ont 5 points de chances en moins d'avoir un premier emploi et des revenus d'entrée inférieurs d'environ 13%, une ampleur comparable à une entrée sur le marché en forte récession. L'étude n'établit pas que l'IA soit seule en cause. Chiffres repris du résumé et de la presse, texte intégral non consulté par l'observatoire. Données américaines, non transposées.",
+      "en": "Working paper of September 2026 (exact day not stated), administrative data. Graduates of the most exposed decile of majors are 5 points less likely to have an initial job and earn about 13% less at entry, comparable to graduating into a large recession. The study does not establish that AI alone is responsible. Figures taken from the abstract and press coverage; full text not read by the observatory. US data, not transposed."
+    },
+    "summary": {
+      "fr": "Aux États-Unis, sortir d'une filière très exposée à l'IA pénalise l'entrée dans la vie active autant qu'une forte récession.",
+      "en": "In the US, graduating from a highly AI-exposed major hurts labour market entry as much as a large recession."
+    },
+    "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-56.html",
+    "ai_type": "generative"
   },
   {
     "date": "2026-08-06",
@@ -1482,6 +1577,25 @@
       "fr": "Travaux du LaborIA (Ministère du Travail × Inria) sur l'usage des algorithmes dans le recrutement. Biais documentés, équité dans les recommandations d'emploi, hommes vs femmes. Régulation et encadrement des solutions IA en RH. Études de cas sur 250 décideurs RH.",
       "en": "LaborIA (Ministry of Labour × Inria) work on algorithm use in recruitment. Documented biases, fairness in job recommendations, men vs women. Regulation and oversight of HR AI solutions. Case studies on 250 HR decision-makers."
     }
+  },
+  {
+    "date": "2026-03-24",
+    "source": "Insee · Raphaële Adjerad & Gaston Vermersch · Note de conjoncture, éclairage",
+    "country": "FR",
+    "title": {
+      "fr": "Insee · l'emploi des jeunes recule dans les secteurs les plus utilisateurs d'IA · informatique −7,4% en un an",
+      "en": "Insee · youth employment falls in the sectors using AI most · IT −7.4% in one year"
+    },
+    "excerpt": {
+      "fr": "Éclairage de la Note de conjoncture du 24 mars 2026. Au quatrième trimestre 2025, l'emploi salarié des 15-29 ans (hors alternants) baisse sur un an de 7,4% dans les activités informatiques, 5,8% dans l'édition, 3,7% dans le conseil en gestion et les sièges sociaux, contre 0,7% dans l'ensemble du secteur marchand non agricole. De fin 2023 à fin 2025, l'emploi de l'informatique et des services d'information baisse de 3,0% : les jeunes y contribuent pour −3,8 points, les 30-54 ans pour +1,4 point. L'activité, elle, continue de croître. 42% des entreprises de l'information-communication utilisaient l'IA en 2024, contre 10% en moyenne. L'Insee juge impossible d'attribuer directement cette évolution à la seule IA générative.",
+      "en": "Focus from the March 24, 2026 economic outlook. In the fourth quarter of 2025, salaried employment at ages 15-29 (excluding work-study) fell over one year by 7.4% in IT, 5.8% in publishing and 3.7% in management consulting and head offices, against 0.7% in the whole non-farm market sector. From end 2023 to end 2025, IT and information services employment fell 3.0%: young workers contributed −3.8 points, ages 30-54 +1.4 points. Output keeps growing. 42% of information and communication firms used AI in 2024, against 10% on average. Insee considers it impossible to attribute this directly to generative AI alone."
+    },
+    "summary": {
+      "fr": "En France, le recul de l'emploi dans l'informatique passe entièrement par les jeunes, alors que l'activité progresse. L'Insee n'en attribue pas la cause à la seule IA.",
+      "en": "In France, the decline in IT employment comes entirely from young workers while output grows. Insee does not attribute it to AI alone."
+    },
+    "url": "https://www.insee.fr/fr/statistiques/8907419?sommaire=8907467",
+    "ai_type": "generative"
   },
   {
     "date": "2026-03-23",

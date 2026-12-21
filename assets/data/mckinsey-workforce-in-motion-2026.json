@@ -7,6 +7,7 @@
     "https://www.mckinsey.com/mgi/our-research/workforce-in-motion-skills-and-pathways-to-future-jobs-in-the-united-states",
     "https://www.mckinsey.com/~/media/mckinsey/mckinsey%20global%20institute/our%20research/workforce%20in%20motion%20skills%20and%20pathways%20to%20future%20jobs%20in%20the%20united%20states/workforce-in-motion-skills-and-pathways-to-future-jobs-in-the-united-states_vf.pdf"
   ],
+  "scope": "Réallocation du travail aux États-Unis d'ici 2035 (McKinsey Global Institute) · 22 groupes professionnels, passerelles et barrières · données US non transposées.",
   "country_data": "US",
   "transposition": "Aucune. Chiffres américains (BLS, Lightcast, modèles MGI). Les exemples de métiers suisses et français sont des correspondances indicatives établies par l'observatoire pour faciliter la lecture, sans valeur chiffrée.",
   "license": "Chiffres publiés par le McKinsey Global Institute (exhibits 2, 9, 15, 16, 24). Compilation et correspondances : observatoire[s]·ia, CC BY 4.0.",
@@ -89,31 +90,6 @@
     "eu_working_age_born_in_other_member_state_pct": 4,
     "note_fr": "Taux de remplacement net après six mois de chômage (OCDE, TaxBEN 2025, personne seule, 67% du salaire moyen). L'étude cite aussi le Compte personnel de formation français comme exemple de financement portable de la formation. Espagne et Portugal : « environ 80% »."
   },
-  "transition_examples": [
-    {
-      "from": "Dishwasher",
-      "to": "Home health aide",
-      "pathway": "unpaved",
-      "skill_overlap_pct": 20,
-      "workers": 300000
-    },
-    {
-      "from": "Packager",
-      "to": "Production assembler",
-      "pathway": "winding",
-      "skill_overlap_pct": 52,
-      "wage_change_pct": 10,
-      "workers": 170000
-    },
-    {
-      "from": "Office and administrative assistant",
-      "to": "Project manager",
-      "pathway": "winding",
-      "skill_overlap_pct": 58,
-      "wage_change_pct": 154,
-      "workers": 120000
-    }
-  ],
   "groups": [
     {
       "group_en": "Healthcare support",
@@ -325,5 +301,30 @@
       ]
     }
   ],
-  "groups_note": "Variation nette = emplois gagnés moins emplois perdus dans le groupe (exhibit 9). ETP 2025 : exhibit 2. Total : −11 millions dans les groupes en recul, +16 millions dans les groupes en croissance, +1 million dans les nouveaux métiers créés par l'IA, +5 millions net."
+  "groups_note": "Variation nette = emplois gagnés moins emplois perdus dans le groupe (exhibit 9). ETP 2025 : exhibit 2. Total : −11 millions dans les groupes en recul, +16 millions dans les groupes en croissance, +1 million dans les nouveaux métiers créés par l'IA, +5 millions net.",
+  "transition_examples": [
+    {
+      "from": "Dishwasher",
+      "to": "Home health aide",
+      "pathway": "unpaved",
+      "skill_overlap_pct": 20,
+      "workers": 300000
+    },
+    {
+      "from": "Packager",
+      "to": "Production assembler",
+      "pathway": "winding",
+      "skill_overlap_pct": 52,
+      "wage_change_pct": 10,
+      "workers": 170000
+    },
+    {
+      "from": "Office and administrative assistant",
+      "to": "Project manager",
+      "pathway": "winding",
+      "skill_overlap_pct": 58,
+      "wage_change_pct": 154,
+      "workers": 120000
+    }
+  ]
 }
