@@ -38,6 +38,25 @@
     "ai_type": "generative"
   },
   {
+    "date": "2026-11-06",
+    "source": "MIT · Microsoft Research · Lindsey Raymond & Eleanor Dillon · AI-Assisted Programming and Labor Demand",
+    "country": "INT",
+    "title": {
+      "fr": "MIT / Microsoft Research · un an après l'adoption de GitHub Copilot, les embauches techniques reculent de 29% · développeurs juniors −40% · aucun licenciement supplémentaire · 5 414 multinationales d'Amérique et d'Europe",
+      "en": "MIT / Microsoft Research · one year after adopting GitHub Copilot, technical hiring falls 29% · junior developers −40% · no additional separations · 5,414 multinationals in the Americas and Europe"
+    },
+    "excerpt": {
+      "fr": "Document de travail de Lindsey Raymond (MIT) et Eleanor Dillon (Microsoft Research), 6 novembre 2026. Les auteures suivent l'adoption de GitHub Copilot dans 5 414 multinationales d'Amérique et d'Europe (45 millions de salariés, 38% des programmeurs américains) entre janvier 2021 et juin 2025, et isolent l'effet causal grâce au calendrier des révisions de contrat GitHub, fixé avant le lancement de l'outil. Un an après, l'adoption réduit les embauches trimestrielles de profils techniques de 29%, sans hausse des départs ni baisse des effectifs. La baisse se concentre sur les postes juniors les plus centrés sur l'écriture de code : environ −40% pour les développeurs juniors, rien pour les expérimentés et les ingénieurs systèmes. La part des juniors recrutés dans ces postes passe de 72% à 52%. Les entreprises relèvent leurs exigences pour les postes expérimentés (+1,3 an d'expérience, plus de masters et doctorats) et recrutent moins à l'extérieur (−13%). Copilot explique environ la moitié du recul des embauches techniques entre 2022 et 2024.",
+      "en": "Working paper by Lindsey Raymond (MIT) and Eleanor Dillon (Microsoft Research), November 6, 2026. The authors track GitHub Copilot adoption across 5,414 multinationals in the Americas and Europe (45 million employees, 38% of US programmers) from January 2021 to June 2025, and isolate the causal effect using GitHub contract review schedules set before the tool's launch. One year on, adoption cuts quarterly technical hiring by 29%, with no rise in separations or fall in headcount. The drop is concentrated in the most code-intensive junior roles: about −40% for junior software engineers, nothing for experienced engineers or systems engineers. The share of junior hires into those roles falls from 72% to 52%. Firms raise the bar for experienced hires (+1.3 years of experience, more master's and PhD holders) and hire less externally (−13%). Copilot explains about half of the 2022-2024 drop in technical hiring."
+    },
+    "summary": {
+      "fr": "L'IA de programmation ferme d'abord la porte d'entrée : les entreprises qui adoptent Copilot recrutent beaucoup moins de développeurs juniors, sans licencier, et deviennent plus exigeantes pour les postes expérimentés.",
+      "en": "AI coding tools close the entry door first: firms adopting Copilot hire far fewer junior developers, without layoffs, and become more demanding for experienced roles."
+    },
+    "url": "https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf",
+    "ai_type": "generative"
+  },
+  {
     "date": "2026-10-01",
     "source": "LIFT · HEC Paris · Policy Paper 2026-02 · Bergeaud, Bertheau, Bunel, Degos & Palladino",
     "country": "FR",

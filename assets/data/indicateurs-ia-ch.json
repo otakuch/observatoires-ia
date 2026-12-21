@@ -8,7 +8,7 @@
  "source_aggregator": "Naully Nicolas · observatoire[s]·ia",
  "documentation_url": "https://observatoire-ia.naullynicolas.ch/methodologie.html",
  "underlying_dashboard": "https://observatoire.naullynicolas.ch/ch/",
- "count": 22,
+ "count": 23,
  "indicators": [
   {
    "title": "% emplois suisses exposés à l'IA d'ici 2030",
@@ -1012,6 +1012,26 @@
      "citation": "McKinsey Global Institute · Ramírez, Ellingrud, Catlin, Castresana & Kortis · Workforce in motion: Skills and pathways to future jobs in the United States · 29 septembre 2026",
      "ai_type": "automation_broad",
      "url": "https://www.mckinsey.com/mgi/our-research/workforce-in-motion-skills-and-pathways-to-future-jobs-in-the-united-states"
+    }
+   ]
+  },
+  {
+   "title": "Baisse des embauches de développeurs juniors après l'adoption d'un assistant de code (Raymond & Dillon, nov. 2026)",
+   "unit": "%",
+   "n_sources": 1,
+   "value_min": 29,
+   "value_max": 40,
+   "value_median": 40,
+   "summary_fr": "Un an après l'adoption de GitHub Copilot, les multinationales étudiées recrutent 29% de profils techniques en moins et environ 40% de développeurs juniors en moins, sans licencier davantage.",
+   "description_fr": "Estimation causale sur 5 414 multinationales d'Amérique et d'Europe (expérience naturelle sur le calendrier des contrats GitHub, données Revelio 2021-2025). Embauches techniques trimestrielles −29%, développeurs juniors environ −40%, expérimentés inchangés ; pas de hausse des départs ; part des juniors recrutés sur des postes centrés sur le code 72% → 52% ; recrutements externes d'expérimentés −13%. Copilot explique environ la moitié du recul des embauches techniques 2022-2024. Limites : grandes entreprises, première génération d'assistants, co-autrice chez Microsoft. Lecture suisse : l'ajustement par les embauches contraste avec la hausse du chômage mesurée par DEKMS ; l'apprentissage d'informaticien·ne CFC, poste junior centré sur le code, est la porte d'entrée la plus exposée.",
+   "sources": [
+    {
+     "tier": 1,
+     "value": 40,
+     "year": 2026,
+     "citation": "Raymond & Dillon · AI-Assisted Programming and Labor Demand · MIT / Microsoft Research · 6 novembre 2026",
+     "ai_type": "generative",
+     "url": "https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf"
     }
    ]
   }
