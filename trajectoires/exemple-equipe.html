@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<script>/* ds-theme-bootstrap */(function(){try{var t=localStorage.getItem("obs-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Exemple · interface Équipe · Trajectoires·ia</title>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -17,7 +18,7 @@
 body{margin:0;background:#081726;color:#B7C6D6;font-family:Figtree,'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:23px}
 a{color:#6EB7E5}a:hover{color:#B7DDF5}
 :focus-visible{outline:2px solid #6EB7E5;outline-offset:2px}
-.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.wrap{max-width:none;margin:0;padding:0 clamp(16px,3vw,48px)}
 .card{background:#0F2A44;border:1px solid #1C3F60;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .sub{background:#0B1E31;border:1px solid #1C3F60;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
 .tag{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6EB7E5}
@@ -48,7 +49,7 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
 @media (max-width:720px){.wrap{padding:0 16px}h1{font-size:30px;line-height:38px}.card{padding:18px}}
 @media print{
  @page{size:A4;margin:12mm}
- *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ 
  body{font-size:12px;line-height:18px}
  .no-print,.obs-bar{display:none !important}
  .print-only{display:block}
@@ -58,6 +59,8 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
  [role="tabpanel"][hidden]{display:none !important}
 }
 </style>
+<link rel="stylesheet" href="trajectoires-print.css">
+<link rel="stylesheet" href="trajectoires-clair.css">
 <meta name="description" content="Exemple d'interface de la formule Équipe : trajectoires de chaque membre, carte des passerelles internes et compétences à développer.">
 <link rel="canonical" href="https://observatoire.naullynicolas.ch/trajectoires/exemple-equipe.html">
 <meta property="og:site_name" content="observatoire[s]·ia">
@@ -79,8 +82,10 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
 <body>
 <nav class="obs-bar" aria-label="observatoire[s]·ia">
 <a href="../index.html" class="obs-logo">observatoire<span style="color:#43A5E4">[s]</span>·ia</a>
-<span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../observatoires/france.html">France</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a></span>
+<span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../ch/index.html">Métiers en Suisse</a><a href="../observatoires/france.html">France</a><a href="../fr/index.html">Métiers en France</a><a href="index.html">Trajectoires·ia</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a><button type="button" class="obs-theme" id="themeToggle" aria-pressed="false" aria-label="Basculer le thème clair/sombre">Sombre</button></span>
 </nav>
+<script>(function(){var b=document.getElementById("themeToggle");if(!b)return;function lab(){var d=document.documentElement.getAttribute("data-theme")==="dark";b.textContent=d?"Clair":"Sombre";b.setAttribute("aria-pressed",d?"true":"false");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d?"#103454":"#F4FAFD");}
+b.addEventListener("click",function(){var d=document.documentElement.getAttribute("data-theme")==="dark";if(d)document.documentElement.removeAttribute("data-theme");else document.documentElement.setAttribute("data-theme","dark");try{localStorage.setItem("obs-theme",d?"light":"dark");}catch(e){}lab();});lab();})();</script>
 
 <header style="background:#103454;padding:16px 32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
 <span style="font-size:18px;font-weight:700;color:#FFFFFF">Trajectoires·ia <a href="../index.html" style="font-weight:400;color:#D9E4F2;font-size:14px;text-decoration:none">par observatoire[s]·ia</a></span>
@@ -91,6 +96,8 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
 <span class="tag" style="color:#FFB04D">Exemple d’interface · formule Équipe · bientôt disponible</span>
 <h1>Service communication · 8 personnes · Suisse</h1>
 <p style="font-size:17px;line-height:27px;color:#D9E4F2;max-width:860px">Le manager voit la trajectoire de chaque membre, les compétences à développer ensemble et les passerelles vers les postes ouverts du groupe.</p>
+<p class="print-only lbl">Rapport d’exemple exporté le <span data-stamp></span> · observatoire.naullynicolas.ch/trajectoires</p>
+<div class="no-print"><button type="button" class="btn" data-print="Trajectoires-ia_exemple_equipe">Imprimer / PDF</button></div>
 </div>
 <p class="banner"><strong>Exemple illustratif.</strong> Équipe, initiales, expériences, choix de pistes et avancements sont fictifs. Les scores, tendances, frictions et pistes viennent de l’observatoire. Chaque membre garde la main sur ce qu’il partage.</p>
 <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))">
@@ -136,5 +143,17 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
 </div>
 </main>
 <footer style="border-top:1px solid #1C3F60;margin-top:48px;padding:24px 32px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:13px;color:#93A6C0"><span>Trajectoires·ia · Observatoire[s]·ia · Naully Nicolas</span><span><a href="index.html#formules">Formules</a> · <a href="../contact.html">Contact</a></span></footer>
+<script>
+(function(){
+  document.querySelectorAll('[data-print]').forEach(function(b){ b.addEventListener('click',function(){
+    var t=document.title; document.title=b.getAttribute('data-print')||t;
+    document.querySelectorAll('details').forEach(function(d){ d.setAttribute('data-was',d.open?'1':'0'); d.open=true; });
+    var d=new Date().toLocaleDateString('fr-CH',{day:'numeric',month:'long',year:'numeric'});
+    document.querySelectorAll('[data-stamp]').forEach(function(s){ s.textContent=d; });
+    window.print();
+    setTimeout(function(){ document.title=t; document.querySelectorAll('details').forEach(function(x){ x.open=x.getAttribute('data-was')==='1'; }); },400);
+  }); });
+})();
+</script>
 </body>
 </html>
