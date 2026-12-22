@@ -4,6 +4,27 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Trajectoires·ia : barre commune, fiche interactive, mode clair (22 décembre 2026)
+
+### Changed
+
+- Les 6 pages `trajectoires/` partagent la barre du site, les onglets et les
+  marges (`trajectoires-commun.css`, `trajectoires-commun.js`)
+- Mode clair par défaut, sans suivre la préférence système ; le mode sombre
+  reste disponible par le bouton
+- Bouton « Partager en image » renommé « Exporter en image »
+
+### Added
+
+- Fiche métier interactive : choix de la technologie, détail de chaque tâche,
+  retrait des tâches non exercées avec recalcul, filtre des sources par niveau
+  de preuve, adresse de la page synchronisée avec le métier
+- `trajectoires/taches-onet.json` : tâches O*NET en anglais, chargées à la demande
+
+### Fixed
+
+- Réintègre les PR #3 et #4 (9 décembre), absentes des livraisons des 18 et 21 décembre
+
 ## [Unreleased] · Trajectoires·ia : pleine largeur et impression légère
 
 ### Changed

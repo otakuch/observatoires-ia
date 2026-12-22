@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<script>/* ds-theme-bootstrap */(function(){try{var t=localStorage.getItem("obs-theme");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
+<script>/* ds-theme-bootstrap */(function(){try{var t=localStorage.getItem("obs-theme");if(t==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trajectoires·ia · votre métier face à l'IA</title>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -34,6 +34,7 @@ a{color:#6EB7E5}a:hover{color:#B7DDF5}
 </style>
 <link rel="stylesheet" href="trajectoires-print.css">
 <link rel="stylesheet" href="trajectoires-clair.css">
+<link rel="stylesheet" href="trajectoires-commun.css">
 <meta name="description" content="Outil gratuit et sourcé : pour 524 métiers en Suisse et en France, ce que disent les études, les IA en concurrence, les frictions et trois pistes de réinvention.">
 <link rel="canonical" href="https://observatoire.naullynicolas.ch/trajectoires/">
 <meta property="og:site_name" content="observatoire[s]·ia">
@@ -57,16 +58,12 @@ a{color:#6EB7E5}a:hover{color:#B7DDF5}
 <a href="../index.html" class="obs-logo">observatoire<span style="color:#43A5E4">[s]</span>·ia</a>
 <span class="obs-links"><a href="../observatoires/suisse.html">Suisse</a><a href="../ch/index.html">Métiers en Suisse</a><a href="../observatoires/france.html">France</a><a href="../fr/index.html">Métiers en France</a><a href="index.html">Trajectoires·ia</a><a href="../observatoires/comparer.html">Comparatifs</a><a href="../briefings.html">Le Dispatch·iA</a><a href="../methodologie.html">Méthodologie</a><a href="../contact.html">Contact</a><button type="button" class="obs-theme" id="themeToggle" aria-pressed="false" aria-label="Basculer le thème clair/sombre">Sombre</button></span>
 </nav>
-<script>(function(){var b=document.getElementById("themeToggle");if(!b)return;function lab(){var d=document.documentElement.getAttribute("data-theme")==="dark";b.textContent=d?"Clair":"Sombre";b.setAttribute("aria-pressed",d?"true":"false");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d?"#103454":"#F4FAFD");}
-b.addEventListener("click",function(){var d=document.documentElement.getAttribute("data-theme")==="dark";if(d)document.documentElement.removeAttribute("data-theme");else document.documentElement.setAttribute("data-theme","dark");try{localStorage.setItem("obs-theme",d?"light":"dark");}catch(e){}lab();});lab();})();</script>
+<script src="trajectoires-commun.js"></script>
+<div class="tj-bar no-print"><a class="tj-brand" href="index.html">Trajectoires·ia</a><nav class="tj-tabs" aria-label="Trajectoires·ia"><a href="index.html" aria-current="page">Présentation</a><a href="situer.html">Situer mon métier</a><a href="trajectoire.html">Fiche métier</a><a href="exemple-personnelle.html">Exemples</a></nav></div>
+<nav class="tj-toc no-print" aria-label="Sur cette page"><a href="#pourquoi">Pourquoi</a><a href="#comment">Comment ça marche</a><a href="#exemples">Exemples</a><a href="#formules">Formules</a><a href="#methode">Méthode</a><a href="../contact.html">Entreprises</a></nav>
 
 
 <div style="font-family:Figtree,'Helvetica Neue',Arial,sans-serif;color:#B7C6D6;background:#081726">
-<header style="background:#103454;padding:16px 48px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
-<span style="font-size:18px;font-weight:700;color:#FFFFFF">Trajectoires·ia <a href="../index.html" style="font-weight:400;color:#D9E4F2;font-size:14px;text-decoration:none">par observatoire[s]·ia</a></span>
-<nav aria-label="Principale" style="display:flex;flex-wrap:wrap;gap:24px;font-size:15px"><a href="#pourquoi" style="color:#D9E4F2;text-decoration:none">Pourquoi</a><a href="#comment" style="color:#D9E4F2;text-decoration:none">Comment ça marche</a><a href="#exemples" style="color:#D9E4F2;text-decoration:none">Exemples</a><a href="#formules" style="color:#D9E4F2;text-decoration:none">Formules</a><a href="#methode" style="color:#D9E4F2;text-decoration:none">Méthode</a><a href="../contact.html" style="color:#D9E4F2;text-decoration:none">Entreprises</a></nav>
-</header>
-
 <section style="background:#103454;padding:72px 48px 88px">
 <div style="max-width:1100px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:20px">
 <span class="chip" style="font-size:13px;color:#D9E4F2;border:1px solid #30709C;border-radius:999px;padding:6px 14px">524 métiers · Suisse et France · sources vérifiables</span>
@@ -229,7 +226,7 @@ b.addEventListener("click",function(){var d=document.documentElement.getAttribut
 <a href="situer.html" class="btn" style="background:#43A5E4;color:#0E2D49">Découvrir ma trajectoire</a>
 </section>
 </div>
-<footer style="border-top:1px solid #1C3F60;padding:24px 48px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:13px;color:#93A6C0"><span>Trajectoires·ia · Observatoire[s]·ia · Naully Nicolas</span><span>Méthodologie · Mentions légales · <a href="../contact.html">Contact</a></span></footer>
+<footer style="border-top:1px solid #1C3F60;padding:24px clamp(16px,3vw,48px);display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:13px;color:#93A6C0"><span>Trajectoires·ia · Observatoire[s]·ia · Naully Nicolas</span><span>Méthodologie · Mentions légales · <a href="../contact.html">Contact</a></span></footer>
 </div>
 
 </body>
