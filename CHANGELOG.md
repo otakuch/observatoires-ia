@@ -13,6 +13,10 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Mode clair par défaut, sans suivre la préférence système ; le mode sombre
   reste disponible par le bouton
 - Bouton « Partager en image » renommé « Exporter en image »
+- Menu « Pays » : chaque page métiers est rattachée à son pays (pays en gras,
+  métiers en retrait), à l'identique sur tout le site, ordinateur et mobile
+- Menu mobile des tableaux de bord : les liens du groupe « Pays » ne sont plus
+  collés sur une même ligne
 
 ### Added
 

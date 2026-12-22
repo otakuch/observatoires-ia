@@ -5795,10 +5795,14 @@ html, body { overflow-x: hidden; max-width: 100vw; }
 .nav-dropdown-menu a { padding: 8px 12px; border-radius: 6px; white-space: nowrap; font-size: 13.5px; color: var(--ink-2); }
 .nav-dropdown-menu a::after { display: none !important; }
 .nav-dropdown-menu a:hover, .nav-dropdown-menu a.current { color: var(--signal); background: var(--paper-2); }
+.nav-dropdown-menu a:not(.nav-sub) { font-weight: 600; }
+.nav-dropdown-menu a.nav-sub { padding-left: 26px; }
+.nav-dropdown-menu a.nav-sub + a { margin-top: 6px; }
 .mobile-group { display: flex; flex-direction: column; gap: 2px; }
 .mobile-group-label { font-family: "JetBrains Mono", monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); padding: 12px 0 2px; }
 .mobile-menu a.mobile-sub { padding-left: 20px; font-size: 22px; color: var(--ink-2); }
 @media (max-width: 720px) { .mobile-menu a.mobile-sub { font-size: 17px; } }
+.mobile-menu a.mobile-sub-2 { padding-left: 40px; opacity: 0.85; }
 /* ===== end Pays dropdown ===== */
 </style>
 <style>
@@ -6935,8 +6939,9 @@ function renderNav(currentPage) {
   const nav = document.getElementById("siteNav");
   if (!nav) return;
   const root = rootPath();
-  const link = (href, key, current) => {
-    const cls = current === currentPage ? ' class="current"' : "";
+  const link = (href, key, current, sub) => {
+    const names = [sub ? "nav-sub" : "", current === currentPage ? "current" : ""].filter(Boolean).join(" ");
+    const cls = names ? ` class="${names}"` : "";
     return `<a href="${root}${href}"${cls} data-i18n="nav.${key}">${t("nav." + key)}</a>`;
   };
   nav.innerHTML = `
@@ -6950,9 +6955,9 @@ function renderNav(currentPage) {
           <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.pays">${t("nav.pays")}</span><span class="nav-caret" aria-hidden="true">▾</span></button>
           <div class="nav-dropdown-menu">
             ${link("observatoires/suisse.html", "suisse", "suisse")}
-            ${link("ch/", "metiers_ch", "metiers_ch")}
+            ${link("ch/", "metiers_ch", "metiers_ch", true)}
             ${link("observatoires/france.html", "france", "france")}
-            ${link("fr/", "metiers_fr", "metiers_fr")}
+            ${link("fr/", "metiers_fr", "metiers_fr", true)}
             ${link("observatoires/europe.html", "europe", "europe")}
           </div>
         </div>
@@ -6985,9 +6990,9 @@ function renderNav(currentPage) {
       <div class="mobile-group">
         <div class="mobile-group-label" data-i18n="nav.pays">${t("nav.pays")}</div>
         <a href="${root}observatoires/suisse.html" class="mobile-sub" data-i18n="nav.suisse">${t("nav.suisse")}</a>
-        <a href="${root}ch/" class="mobile-sub" data-i18n="nav.metiers_ch">${t("nav.metiers_ch")}</a>
+        <a href="${root}ch/" class="mobile-sub mobile-sub-2" data-i18n="nav.metiers_ch">${t("nav.metiers_ch")}</a>
         <a href="${root}observatoires/france.html" class="mobile-sub" data-i18n="nav.france">${t("nav.france")}</a>
-        <a href="${root}fr/" class="mobile-sub" data-i18n="nav.metiers_fr">${t("nav.metiers_fr")}</a>
+        <a href="${root}fr/" class="mobile-sub mobile-sub-2" data-i18n="nav.metiers_fr">${t("nav.metiers_fr")}</a>
         <a href="${root}observatoires/europe.html" class="mobile-sub" data-i18n="nav.europe">${t("nav.europe")}</a>
       </div>
       <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>

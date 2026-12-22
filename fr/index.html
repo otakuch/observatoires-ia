@@ -1686,6 +1686,9 @@ body,body *:not(code):not(pre):not(kbd){ font-family:var(--cm-sans) !important; 
 .cms-dd-menu[hidden]{ display:none !important; }
 .cms-dd-menu a{ color:var(--ink-sec) !important; text-decoration:none; padding:8px 12px; border-radius:var(--r-1); font-size:13.5px; }
 .cms-dd-menu a:hover,.cms-dd-menu a.current{ color:var(--signal) !important; background:var(--paper-2); }
+.cms-dd-menu a:not(.cms-sub){ font-weight:600; }
+.cms-dd-menu a.cms-sub{ padding-left:26px; }
+.cms-dd-menu a.cms-sub + a{ margin-top:6px; }
 .cms-menu-btn{ display:none; width:40px; height:40px; border:1px solid rgba(255,255,255,.28); border-radius:999px; background:transparent; cursor:pointer; align-items:center; justify-content:center; }
 .cms-menu-btn span,.cms-menu-btn span::before,.cms-menu-btn span::after{ display:block; width:16px; height:2px; background:var(--cm-on-navy); position:relative; content:""; }
 .cms-menu-btn span::before{ position:absolute; top:-5px; } .cms-menu-btn span::after{ position:absolute; top:5px; }
@@ -1693,6 +1696,8 @@ body,body *:not(code):not(pre):not(kbd){ font-family:var(--cm-sans) !important; 
 .cms-mobile[hidden]{ display:none !important; }
 .cms-mobile a{ color:var(--cm-on-navy) !important; text-decoration:none; padding:10px 0; font-size:15px; border-bottom:1px solid rgba(255,255,255,.08); }
 .cms-mobile a.cms-msub{ padding-left:14px; color:var(--cm-on-navy-muted) !important; }
+.cms-mgroup{ display:flex; flex-direction:column; }
+.cms-mobile a.cms-msub.cms-sub{ padding-left:32px; }
 .cms-mobile a.current{ color:var(--cm-sky-light) !important; }
 .cms-mlabel{ color:var(--cm-sky-light); font-size:12px; text-transform:uppercase; letter-spacing:.08em; padding:10px 0 4px; }
 .cms-nav :focus-visible{ outline:2px solid var(--cm-sky) !important; outline-offset:3px; border-radius:4px; }
@@ -4573,7 +4578,7 @@ document.getElementById("panel").addEventListener("transitionend", function(e){
     var R="../";
     var PAYS=[["observatoires/suisse.html","suisse"],["ch/","metiers_ch"],["observatoires/france.html","france"],["fr/","metiers_fr"],["observatoires/europe.html","europe"]];
     var MAIN=[["observatoires/comparer.html","comparer"],["trajectoires/index.html","trajectoires"],["briefings.html","memos"],["veille.html","veille"],["donnees.html","data"],["methodologie.html","method"],["a-propos.html","about"],["partenariats.html","partner"],["contact.html","contact"]];
-    function a(h,k,cls){var cur=(k==="metiers_"+here);return '<a href="'+R+h+'" data-cms="'+k+'"'+(cls||cur?' class="'+(cls||"")+(cur?" current":"")+'"':"")+(cur?' aria-current="page"':"")+'></a>';}
+    function a(h,k,cls){if(k.indexOf("metiers_")===0)cls=(cls?cls+" ":"")+"cms-sub";var cur=(k==="metiers_"+here);return '<a href="'+R+h+'" data-cms="'+k+'"'+(cls||cur?' class="'+(cls||"")+(cur?" current":"")+'"':"")+(cur?' aria-current="page"':"")+'></a>';}
     var nav=document.createElement("nav");
     nav.id="cmSiteNav";nav.className="cms-nav";nav.setAttribute("aria-label","observatoire[s]·ia");
     nav.innerHTML='<div class="cms-inner">'
