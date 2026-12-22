@@ -72,9 +72,9 @@
     var hc=wrap.clientHeight,hb=wrap.getBoundingClientRect().height,hv=window.innerHeight-wrap.getBoundingClientRect().top;
     var H=Math.max(260,hc>60?hc:(hb>60?hb:(hv>60?hv:480)));
     svg.setAttribute("viewBox","0 0 "+W+" "+H);
-    svg.setAttribute("preserveAspectRatio","none");
+    svg.setAttribute("preserveAspectRatio","xMidYMid meet");
     svg.setAttribute("width",W);svg.setAttribute("height",H);
-    svg.style.cssText="width:100%;height:100%;display:block;";
+    svg.style.cssText="width:100%;height:"+H+"px;display:block;";
     svg.setAttribute("role","img");
 
     var g=d3.select(svg),n=0;
