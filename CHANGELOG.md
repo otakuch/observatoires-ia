@@ -19,7 +19,9 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Fiche métier interactive : choix de la technologie, détail de chaque tâche,
   retrait des tâches non exercées avec recalcul, filtre des sources par niveau
   de preuve, adresse de la page synchronisée avec le métier
-- `trajectoires/taches-onet.json` : tâches O*NET en anglais, chargées à la demande
+- `trajectoires/taches-onet.json` : tâches O*NET, chargées à la demande, au format
+  `[original anglais, traduction]` ; 3971 libellés traduits par une IA, non relus,
+  avec une mention et l'original anglais sur la fiche
 
 ### Fixed
 
