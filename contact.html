@@ -7085,6 +7085,8 @@ window.PAGE_I18N = {
     "ct.f.message": "Votre message",
     "ct.f.optin": "Je souhaite aussi recevoir Le Dispatch·iA et les nouveautés de l'observatoire par email. Facultatif, désinscription en un clic.",
     "ct.mc.ok": "Inscription enregistrée. Si vous recevez un email de confirmation, cliquez sur son lien pour la valider.",
+    "ct.mc.captcha": "Il reste une étape pour l'inscription : Mailchimp vérifie que vous êtes une vraie personne.",
+    "ct.mc.lien": "Terminer mon inscription →",
     "ct.mc.deja": "Cette adresse est déjà inscrite.",
     "ct.mc.email": "L'inscription a été refusée : vérifiez votre adresse email.",
     "ct.mc.erreur": "L'inscription n'a pas abouti. Dites-le simplement dans votre message, je vous ajouterai.",
@@ -7138,6 +7140,8 @@ window.PAGE_I18N = {
     "ct.f.message": "Your message",
     "ct.f.optin": "I would also like to receive The Dispatch·iA and observatory news by email. Optional, unsubscribe in one click.",
     "ct.mc.ok": "Subscription recorded. If you receive a confirmation email, click its link to validate it.",
+    "ct.mc.captcha": "One step left for your subscription: Mailchimp checks that you are a real person.",
+    "ct.mc.lien": "Complete my subscription →",
     "ct.mc.deja": "This address is already subscribed.",
     "ct.mc.email": "The subscription was refused: please check your email address.",
     "ct.mc.erreur": "The subscription did not go through. Just say so in your message and I will add you.",
@@ -7237,8 +7241,9 @@ function handleSubmit(e) {
   feedback.style.borderColor = "var(--ink)";
 
   if (form.elements.optin.checked) {
-    window.obsMailchimp.subscribe({ EMAIL: email, FNAME: name, SOURCE: "Contact" }, status => {
-      feedback.textContent += " " + window.t("ct.mc." + status);
+    window.obsMailchimp.subscribe({ EMAIL: email, FNAME: name, SOURCE: "Contact" }, (status, url) => {
+      feedback.append(" " + window.t("ct.mc." + status));
+      if (status === "captcha") window.obsMailchimp.lien(feedback, window.t("ct.mc.lien"), url);
     });
   }
 

@@ -443,15 +443,17 @@ return r;
     var btn=e.target.querySelector('button'); if(btn) btn.disabled=true;
     var sombre=document.documentElement.getAttribute('data-theme')==='dark';
     fb.style.color=sombre?'#D9E4F2':'#3B4450'; fb.textContent='Inscription en cours…';
-    window.obsMailchimp.subscribe({EMAIL:v,SOURCE:'Alerte métier',METIER:r.m.label,PAYS:pays},function(st){
+    window.obsMailchimp.subscribe({EMAIL:v,SOURCE:'Alerte métier',METIER:r.m.label,PAYS:pays},function(st,url){
       // la fiche a pu être redessinée entre-temps : on relit les éléments
       var f=document.getElementById('alert-fb'), b=document.querySelector('#alert-form button'); if(b) b.disabled=false; if(!f) return;
       var ok=st==='ok'||st==='deja';
       f.style.color=ok?(sombre?'#6BD77A':'#1F7A30'):(sombre?'#FFB04D':'#A85A00');
       f.textContent=st==='ok'?'Inscription enregistrée. Si vous recevez un email de confirmation, cliquez sur son lien pour la valider.'
         :st==='deja'?'Cette adresse est déjà inscrite. Pour suivre un autre métier, écrivez à sayhi@naullynicolas.ch.'
+        :st==='captcha'?'Il reste une étape : Mailchimp vérifie que vous êtes une vraie personne.'
         :st==='email'?'Adresse email refusée. Vérifiez-la, par exemple prenom.nom@entreprise.ch.'
         :'L’inscription n’a pas abouti. Réessayez dans un instant ou écrivez à sayhi@naullynicolas.ch.';
+      if(st==='captcha') window.obsMailchimp.lien(f,'Terminer mon inscription →',url);
       if(ok&&typeof gtag==='function') gtag('event','alerte_metier',{metier:r.m.label,pays:pays});
     });
   });

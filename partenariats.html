@@ -7248,6 +7248,8 @@ window.PAGE_I18N = {
     "pt.f.message.help": "Décrivez en quelques lignes votre secteur, vos publics, l'enjeu que vous souhaitez objectiver, et idéalement votre horizon temporel.",
     "pt.f.optin": "Je souhaite aussi recevoir Le Dispatch·iA et les nouveautés de l'observatoire par email. Facultatif, désinscription en un clic.",
     "pt.mc.ok": "Inscription enregistrée. Si vous recevez un email de confirmation, cliquez sur son lien pour la valider.",
+    "pt.mc.captcha": "Il reste une étape pour l'inscription : Mailchimp vérifie que vous êtes une vraie personne.",
+    "pt.mc.lien": "Terminer mon inscription →",
     "pt.mc.deja": "Cette adresse est déjà inscrite.",
     "pt.mc.email": "L'inscription a été refusée : vérifiez votre adresse email.",
     "pt.mc.erreur": "L'inscription n'a pas abouti. Dites-le simplement dans votre message, je vous ajouterai.",
@@ -7333,6 +7335,8 @@ window.PAGE_I18N = {
     "pt.f.message.help": "Briefly describe your sector, your audiences, the issue you want to objectively measure, and ideally your time horizon.",
     "pt.f.optin": "I would also like to receive The Dispatch·iA and observatory news by email. Optional, unsubscribe in one click.",
     "pt.mc.ok": "Subscription recorded. If you receive a confirmation email, click its link to validate it.",
+    "pt.mc.captcha": "One step left for your subscription: Mailchimp checks that you are a real person.",
+    "pt.mc.lien": "Complete my subscription →",
     "pt.mc.deja": "This address is already subscribed.",
     "pt.mc.email": "The subscription was refused: please check your email address.",
     "pt.mc.erreur": "The subscription did not go through. Just say so in your message and I will add you.",
@@ -7406,8 +7410,9 @@ function handleSubmit(e) {
   feedback.classList.add("visible");
   feedback.style.borderColor = "var(--ink)";
   if (form.elements.optin.checked) {
-    window.obsMailchimp.subscribe({ EMAIL: form.elements.email.value.trim(), FNAME: form.elements.name.value.trim(), SOURCE: "Partenariat" }, status => {
-      feedback.textContent += " " + window.t("pt.mc." + status);
+    window.obsMailchimp.subscribe({ EMAIL: form.elements.email.value.trim(), FNAME: form.elements.name.value.trim(), SOURCE: "Partenariat" }, (status, url) => {
+      feedback.append(" " + window.t("pt.mc." + status));
+      if (status === "captcha") window.obsMailchimp.lien(feedback, window.t("pt.mc.lien"), url);
     });
   }
   window.location.href = buildMailto();
