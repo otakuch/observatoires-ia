@@ -20,6 +20,8 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Exemples de tableaux présentés par vignettes cliquables (`trajectoires/vignettes/`,
   produites par `tools/vignettes_tableaux.mjs`) ; tâches en bulles sélectionnables sur
   « Situer mon métier » et la fiche métier
+- Démonstrations animées des trois tableaux (`trajectoires/demos/*.gif`, 1920 × 1080,
+  produites par `tools/demos_tableaux.mjs`), ouvertes en pop-up au clic
 - `trajectoires-responsabilites.js` : dix responsabilités nouvelles, classées par
   règles selon la tendance du métier, les IA en concurrence, les frictions et
   l'expérience

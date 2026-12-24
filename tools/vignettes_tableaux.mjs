@@ -1,25 +1,14 @@
 // Produit les vignettes des tableaux de bord (trajectoires/vignettes/*.webp, claires et sombres).
 // À relancer après un changement d'interface ou de données : node tools/vignettes_tableaux.mjs
 // Dépendances : playwright (Chromium) et ImageMagick (convert). Le site est servi localement le temps du rendu.
-import { createRequire } from 'node:module';
-import { createServer } from 'node:http';
-import { readFile, mkdir, rm } from 'node:fs/promises';
+import { mkdir, rm } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
-import { join, extname, normalize } from 'node:path';
+import { join } from 'node:path';
 import { tmpdir } from 'node:os';
+import { ROOT, chromium, servir } from './serveur_local.mjs';
 
-const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_PATH || 'playwright');
-const ROOT = join(import.meta.dirname, '..'), OUT = join(ROOT, 'trajectoires/vignettes');
-const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.webp': 'image/webp', '.svg': 'image/svg+xml' };
-const server = createServer(async (req, res) => {
-  try {
-    const path = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname));
-    const data = await readFile(join(ROOT, path));
-    res.writeHead(200, { 'content-type': TYPES[extname(path)] || 'application/octet-stream' }).end(data);
-  } catch { res.writeHead(404).end(); }
-});
-await new Promise((ok) => server.listen(0, '127.0.0.1', ok));
-const base = `http://127.0.0.1:${server.address().port}/trajectoires/`;
+const OUT = join(ROOT, 'trajectoires/vignettes');
+const { base, fermer } = await servir();
 await mkdir(OUT, { recursive: true });
 
 const exemples = ['infirmiere', 'developpeur', 'comptable', 'soins', 'administration', 'industrie', 'banque'];
@@ -43,4 +32,4 @@ await Promise.all([false, true].map(async (sombre) => {
   }
 }));
 await browser.close();
-server.close();
+fermer();
