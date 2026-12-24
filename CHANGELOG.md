@@ -13,6 +13,8 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   usage du temps libéré, responsabilités à prendre, plan à 90 jours, texte
   d'entretien. Équipe et Organisation : démonstrations modifiables (données
   fictives), saisies gardées dans l'onglet seulement, export CSV pour Organisation
+- `exemples-tableaux.html` : sept exemples remplis (fictifs) en trois colonnes, avec
+  parcours, roue des compétences, actions et activité
 - `trajectoires-responsabilites.js` : dix responsabilités nouvelles, classées par
   règles selon la tendance du métier, les IA en concurrence, les frictions et
   l'expérience

@@ -1,0 +1,37 @@
+/* Trajectoires·ia · exemples de tableaux de bord en trois colonnes */
+.xp-pick{ display:flex; flex-wrap:wrap; gap:14px 28px; align-items:flex-end; }
+.xp-app{ display:grid; grid-template-columns:290px minmax(0,1fr) 330px; background:var(--tb-card); border:1px solid var(--tb-line); border-radius:16px; overflow:hidden; box-shadow:0 8px 24px rgba(16,52,84,.08); }
+html[data-theme="dark"] .xp-app{ box-shadow:none; }
+.xp-col{ display:flex; flex-direction:column; min-width:0; } .xp-col + .xp-col{ border-left:1px solid var(--tb-line); }
+.xp-s{ padding:20px; display:flex; flex-direction:column; gap:14px; min-width:0; } .xp-s + .xp-s{ border-top:1px solid var(--tb-line); } .xp-s.grow{ flex:1 1 auto; }
+.xp-h{ display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; justify-content:space-between; } .tb .xp-h h2{ font-size:18px; line-height:25px; }
+.xp-who{ display:flex; gap:14px; align-items:center; } .xp-who h2{ line-height:26px; }
+.xp-av{ flex:0 0 auto; width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:600; background:var(--tb-hi); color:var(--tb-ink); } .xp-who .xp-av{ width:56px; height:56px; font-size:19px; background:#1C77BA; color:#FFFFFF; }
+.xp-dl{ margin:0; display:grid; gap:10px; font-size:14px; line-height:20px; } .xp-dl dt{ font-size:13px; line-height:18px; color:var(--tb-mut); } .xp-dl dd{ margin:0; color:var(--tb-ink); font-weight:500; }
+.xp-tabs{ display:flex; flex-wrap:wrap; gap:4px 16px; } .xp-tabs button{ font:inherit; font-size:14px; line-height:20px; color:var(--tb-mut); background:transparent; border:0; border-bottom:2px solid transparent; padding:8px 0; min-height:38px; cursor:pointer; } .xp-tabs button[aria-pressed=true]{ color:var(--tb-ink); font-weight:600; border-color:#43A5E4; }
+.xp-path{ display:flex; gap:4px; } .xp-path i{ flex:1 1 0; height:8px; border-radius:4px; background:var(--tb-track); } .xp-path i.d{ background:var(--tb-now); } .xp-path i.e{ background:linear-gradient(90deg,var(--tb-now) 50%,var(--tb-track) 50%); }
+.xp-ends{ display:flex; gap:16px; justify-content:space-between; font-size:14px; line-height:20px; color:var(--tb-ink); font-weight:600; } .xp-ends span:last-child{ text-align:right; } .xp-ends small{ display:block; font-size:13px; line-height:18px; font-weight:400; color:var(--tb-mut); }
+.xp-wheel{ position:relative; width:100%; max-width:600px; margin:0 auto; } .xp-wheel svg{ display:block; width:100%; height:auto; overflow:visible; font-family:inherit; }
+.xp-ring{ fill:none; stroke:var(--tb-line); } .xp-ring.o{ stroke:var(--tb-c0); } .xp-spoke{ stroke:var(--tb-line); }
+.xp-w .t{ fill:var(--tb-next); } .xp-w .n{ fill:var(--tb-now); } .xp-w .hit{ fill:transparent; } .xp-w path{ stroke:var(--tb-card); stroke-width:2; } .xp-w .hit{ stroke:none; }
+.xp-w{ cursor:pointer; outline:none; } .xp-w:focus-visible .t,.xp-w:focus-visible .n,.xp-w:hover .n{ stroke:var(--tb-ink); }
+.xp-w text{ font-size:13px; font-weight:500; fill:var(--tb-ink); } .xp-w text .v{ fill:var(--tb-mut); font-weight:400; } .xp-ax{ pointer-events:none; font-size:11px; fill:var(--tb-ink); paint-order:stroke; stroke:var(--tb-card); stroke-width:3px; }
+.xp-tip{ min-height:42px; font-size:14px; line-height:21px; text-align:center; }
+.xp-cards{ display:grid; gap:12px; grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr)); }
+.xp-c{ background:var(--tb-soft); border:1px solid var(--tb-line); border-radius:10px; padding:12px 14px; display:flex; flex-direction:column; gap:6px; font-size:14px; line-height:20px; min-width:0; } .xp-c strong{ color:var(--tb-ink); font-weight:600; } .xp-c .top{ display:flex; gap:10px; justify-content:space-between; align-items:flex-start; }
+.xp-st{ flex:0 0 auto; display:inline-flex; gap:6px; align-items:center; font-size:13px; line-height:20px; color:var(--tb-mut); white-space:nowrap; } .xp-st::after{ content:""; width:9px; height:9px; border-radius:50%; border:2px solid var(--tb-acc); } .xp-st.p::after{ border-color:#C96A00; background:linear-gradient(90deg,#C96A00 50%,transparent 50%); } .xp-st.d::after{ border-color:var(--tb-c4); background:var(--tb-c4); }
+.xp-pg{ display:flex; align-items:center; justify-content:space-between; font-size:14px; margin-top:auto; } .xp-pg button{ font:inherit; font-size:18px; line-height:1; width:44px; height:40px; border:1px solid var(--tb-line); border-radius:10px; background:var(--tb-soft); color:var(--tb-ink); cursor:pointer; margin-left:8px; } .xp-pg button:disabled{ opacity:.4; cursor:default; }
+.xp-fb{ display:flex; gap:12px; align-items:flex-start; font-size:14px; line-height:20px; } .xp-fb strong{ color:var(--tb-ink); font-weight:600; }
+.xp-act{ display:flex; flex-direction:column; gap:12px; padding:0; list-style:none; font-size:14px; line-height:20px; } .xp-act li{ display:grid; grid-template-columns:76px minmax(0,1fr); gap:10px; } .xp-act span{ color:var(--tb-mut); font-size:13px; }
+.xp-leg4{ display:grid; gap:6px; font-size:14px; line-height:20px; } .xp-leg4 div{ display:flex; gap:8px; } .xp-leg4 b{ margin-left:auto; font-weight:500; color:var(--tb-ink); font-variant-numeric:tabular-nums; }
+@media (max-width:1240px){ .xp-app{ grid-template-columns:270px minmax(0,1fr); } .xp-col:last-child{ grid-column:1 / -1; border-left:0; border-top:1px solid var(--tb-line); display:grid; grid-template-columns:1fr 1fr; } .xp-col:last-child .xp-s + .xp-s{ border-top:0; border-left:1px solid var(--tb-line); } }
+@media (max-width:820px){ .xp-app,.xp-col:last-child{ grid-template-columns:minmax(0,1fr); } .xp-col + .xp-col,.xp-col:last-child .xp-s + .xp-s{ border-left:0; border-top:1px solid var(--tb-line); } .xp-s{ padding:18px 16px; } .xp-w text{ font-size:15px; } }
+@media print{ .xp-app{ grid-template-columns:1fr; } .xp-path i{ box-shadow:inset 0 0 0 1px #8FA3B5; } .xp-c,.xp-fb{ break-inside:avoid; } html body .tb .xp-path.xp-path i.d{ background-color:#1C77BA !important; print-color-adjust:exact; } }
+/* téléphone : les noms passent dans une liste numérotée, lisible sous la roue */
+.xp-w .num,.xp-wl{ display:none; }
+@media (max-width:560px){
+  .xp-wheel{ overflow:hidden; } .xp-wheel svg{ width:150%; margin-left:-25%; }
+  .xp-w text{ display:none; } .xp-w .num{ display:block; font-size:22px; font-weight:600; } .xp-ax{ font-size:16px; }
+  .xp-wl{ display:block; margin:14px 0 0; padding:0 0 0 24px; font-size:14px; line-height:20px; color:var(--tb-ink); }
+  .xp-wl li{ padding:5px 0; border-top:1px solid var(--tb-line); } .xp-wl li b{ float:right; font-weight:500; }
+}
