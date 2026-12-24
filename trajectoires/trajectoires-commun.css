@@ -64,8 +64,19 @@ html:not([data-theme="dark"]) .tj-seg button[aria-pressed="true"]{ background:#4
 .tj-cell.off{ opacity:.3; }
 @keyframes tjpop{ from{ transform:scaleY(.2); opacity:.2; } to{ transform:none; } }
 .tj-pop .tj-cell{ animation:tjpop .28s ease-out backwards; }
-.tj-item{ display:flex; gap:10px; width:100%; font-size:14px; line-height:20px; padding:6px 8px; margin:0 -8px; border-radius:8px; }
-.tj-item:hover,.tj-item.sel{ background:rgba(67,165,228,.16); }
+/* tâches en bulles sélectionnables : fiche métier (.tj-item) et « Situer mon métier » (.tj-bub) */
+.tj-item{ display:inline-flex; gap:8px; align-items:flex-start; align-self:flex-start; max-width:100%; font-size:14px; line-height:20px; padding:9px 16px 9px 10px; margin:2px 0; border-radius:22px; border:1px solid #30709C; background:#0F2A44; color:#D9E4F2; }
+.tj-num{ flex:0 0 auto; min-width:22px; height:20px; border-radius:10px; padding:0 5px; text-align:center; font-size:12px; font-weight:600; background:rgba(67,165,228,.2); }
+.tj-item:hover{ border-color:#6EB7E5; } .tj-item.sel{ background:#1C77BA; border-color:#1C77BA; color:#FFFFFF; } .tj-item.sel .tj-num{ background:rgba(255,255,255,.22); } .tj-item.off{ border-style:dashed; } .tj-item.off span:last-child{ text-decoration:line-through; }
+html:not([data-theme="dark"]) .tj-item:not(.sel){ background:#FFFFFF; border-color:#A9C9E0; color:#1A1D21; } html:not([data-theme="dark"]) .tj-item:not(.sel):hover{ border-color:#1C77BA; }
+.tj-bubs{ display:flex; flex-wrap:wrap; gap:10px; }
+.tj-bub{ position:relative; display:inline-flex; max-width:100%; cursor:pointer; }
+.tj-bub input{ position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer; }
+.tj-bub span{ display:inline-flex; gap:8px; align-items:center; min-height:44px; padding:10px 18px 10px 14px; border-radius:22px; border:1px dashed #5A7390; background:transparent; color:#B7C6D6; font-size:14px; line-height:20px; }
+.tj-bub span::before{ content:"+"; flex:0 0 16px; text-align:center; font-weight:600; }
+.tj-bub input:checked + span{ background:#1C77BA; border:1px solid #1C77BA; color:#FFFFFF; font-weight:500; } .tj-bub input:checked + span::before{ content:"✓"; }
+.tj-bub:hover span{ border-color:#6EB7E5; } .tj-bub input:focus-visible + span{ outline:2px solid #6EB7E5; outline-offset:2px; }
+html:not([data-theme="dark"]) .tj-bub input:not(:checked) + span{ border-color:#7F93A8; color:#3B4450; background:#FFFFFF; } html:not([data-theme="dark"]) .tj-bub input:focus-visible + span{ outline-color:#103454; }
 .tj-dot{ position:absolute; top:13px; width:18px; height:18px; padding:0; border-radius:50%; border:2px solid #081726; box-sizing:border-box; cursor:pointer; transition:transform .12s; }
 .tj-dot:hover,.tj-dot.sel{ transform:scale(1.35); z-index:2; }
 html:not([data-theme="dark"]) .tj-dot{ border-color:#FFFFFF; }

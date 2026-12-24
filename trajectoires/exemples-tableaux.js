@@ -2,7 +2,7 @@
    Scores, tâches, pistes et responsabilités : calculés à partir des données de l'observatoire.
    Niveaux de compétence, avancements, retours et activité : fictifs, écrits ci-dessous. */
 (function(){
-  var emb=document.getElementById('xp-embed'), host=emb||document.getElementById('tb'), D=window.TJ_METIERS, T=window.TJResp;
+  var body, emb=document.getElementById('xp-embed'), host=emb||document.getElementById('tb'), D=window.TJ_METIERS, T=window.TJResp;
   var SH={ qualite:'Contrôle de l’IA', regles:'Règles d’usage', complexe:'Cas complexes', relation:'Relation, conseil', tutorat:'Tutorat', referent:'Référent IA', processus:'Processus', donnees:'Données', projet:'Projet', securite:'Équipements' };
   var XP={ debut:['moins de 5 ans d’expérience','b1'], confirme:['5 à 20 ans d’expérience','b3'], senior:['plus de 20 ans d’expérience','b5'] };
   var NIV=['aucun','débutant','notions','autonome','confirmé','expert'], ADM='Employé·e de commerce CFC · assistant·e administratif·ve';
@@ -111,13 +111,18 @@
     s+=[1,2,3,4,5].map(function(i){ return '<text class="xp-ax" x="'+cx+'" y="'+(cy-R*i/5+12)+'" text-anchor="middle">'+m.ax(i)+'</text>'; }).join('');
     return '<div class="xp-wheel"><svg viewBox="0 0 600 396" role="group" aria-label="'+esc(m.wt)+'">'+s+'</svg></div><ol class="xp-wl">'+L.map(function(w){ return '<li><span>'+esc(w.n)+'</span><b>'+w.a+' → '+w.b+(m.max===100?' %':'')+'</b></li>'; }).join('')+'</ol>';
   }
-  function draw(){
-    var a=document.activeElement&&document.activeElement.id, e=EX[cur], m=model(e), al=e.al.concat([100-e.al.reduce(function(x,y){ return x+y; },0)]), kinds=[['personnel','Personnel'],['equipe','Équipe'],['organisation','Organisation']];
-    var L=st.t==='a'?m.tasks:m.goals.map(function(g){ return { ph:'Objectifs', n:g[0], d:g[1] }; }), P=Math.ceil(L.length/3), pg=L.slice(st.p*3,st.p*3+3), dn=m.tasks.filter(function(t){ return t.s==='d'; }).length, ph='';
+  /* vignettes : images de chaque exemple, produites par tools/vignettes_tableaux.mjs */
+  function shell(){
+    var KN={ personnel:'Personnel', equipe:'Équipe', organisation:'Organisation' };
     host.innerHTML=(emb?'':'<div class="tb-head"><div><h1>Exemples de tableaux de bord</h1><p class="tb-lead">Sept situations pour voir ce que donne un tableau rempli : une personne, une équipe ou une organisation, avec ses compétences, son plan et l’usage du temps libéré par l’IA.</p></div></div>')+
-    '<div class="xp-pick no-print"><div class="tb-f"><span>Type de tableau</span><div class="tb-seg" role="group" aria-label="Type de tableau">'+kinds.map(function(k){ return '<button type="button" id="k-'+k[0]+'" data-k="kind" data-v="'+k[0]+'" aria-pressed="'+(e.k===k[0])+'">'+k[1]+'</button>'; }).join('')+'</div></div>'+
-    '<div class="tb-f"><span>Exemple fictif</span><div class="tb-seg" role="group" aria-label="Exemple">'+EX.map(function(x,i){ return x.k===e.k?'<button type="button" id="x-'+x.id+'" data-k="ex" data-v="'+i+'" aria-pressed="'+(i===cur)+'">'+x.nom+'</button>':''; }).join('')+'</div></div></div>'+
-    '<div class="xp-app"><div class="xp-col"><section class="xp-s"><div class="xp-who"><span class="xp-av" aria-hidden="true">'+m.av+'</span><div><h2>'+esc(e.n)+'</h2><span class="tb-note">'+esc(m.sub)+'</span></div></div><dl class="xp-dl">'+m.dl.map(function(d){ return '<div><dt>'+d[0]+'</dt><dd>'+esc(d[1])+'</dd></div>'; }).join('')+(m.chips&&m.chips[1].length?'<div><dt>'+m.chips[0]+'</dt><dd style="font-weight:400">'+m.chips[1].map(function(c){ return '<span class="tb-chip">'+esc(c)+'</span>'; }).join('')+'</dd></div>':'')+'</dl></section>'+
+      '<div class="no-print"><p class="tb-note" style="margin-bottom:8px">Sept exemples fictifs. Choisissez une vignette pour l’ouvrir.</p><div class="xp-th'+(emb?' strip':'')+'" role="group" aria-label="Choisir un exemple">'+EX.map(function(x,i){ return '<button type="button" id="x-'+x.id+'" data-k="ex" data-v="'+i+'"><span class="im"><img class="l" src="vignettes/'+x.id+'.webp" width="640" height="480" alt="" loading="lazy"><img class="k" src="vignettes/'+x.id+'-sombre.webp" width="640" height="480" alt="" loading="lazy"></span><span class="tb-note">'+KN[x.k]+'</span><strong>'+x.nom+'</strong></button>'; }).join('')+'</div></div><div id="xp-body"></div>';
+    body=document.getElementById('xp-body');
+  }
+  function show(){ var r=matchMedia('(prefers-reduced-motion: reduce)').matches; body.querySelector('.xp-app').scrollIntoView({ behavior:r?'auto':'smooth', block:'start' }); }
+  function draw(){
+    var a=document.activeElement&&document.activeElement.id, e=EX[cur], m=model(e), al=e.al.concat([100-e.al.reduce(function(x,y){ return x+y; },0)]);
+    var L=st.t==='a'?m.tasks:m.goals.map(function(g){ return { ph:'Objectifs', n:g[0], d:g[1] }; }), P=Math.ceil(L.length/3), pg=L.slice(st.p*3,st.p*3+3), dn=m.tasks.filter(function(t){ return t.s==='d'; }).length, ph='';
+    body.innerHTML='<div class="xp-app"><div class="xp-col"><section class="xp-s"><div class="xp-who"><span class="xp-av" aria-hidden="true">'+m.av+'</span><div><h2>'+esc(e.n)+'</h2><span class="tb-note">'+esc(m.sub)+'</span></div></div><dl class="xp-dl">'+m.dl.map(function(d){ return '<div><dt>'+d[0]+'</dt><dd>'+esc(d[1])+'</dd></div>'; }).join('')+(m.chips&&m.chips[1].length?'<div><dt>'+m.chips[0]+'</dt><dd style="font-weight:400">'+m.chips[1].map(function(c){ return '<span class="tb-chip">'+esc(c)+'</span>'; }).join('')+'</dd></div>':'')+'</dl></section>'+
       (m.people?'<section class="xp-s ppl"><div class="xp-h"><h2>'+(e.k==='equipe'?'Les membres':'Les métiers')+'</h2></div>'+m.people.map(function(p){ return '<div class="xp-fb"><span class="xp-av">'+esc(p[0].replace(/[. ]/g,''))+'</span><div><strong>'+esc(p[1])+'</strong><br><span class="tb-note">'+esc(p[2])+'</span></div></div>'; }).join('')+'</section>':'')+
       '<section class="xp-s"><div class="xp-h"><h2>Usage du temps libéré</h2></div><p style="font-size:14px"><strong style="color:var(--tb-ink)">'+m.u(m.tot)+'</strong> '+m.ut+'</p><div class="tb-split" style="height:14px" role="img" aria-label="Répartition détaillée ci-dessous">'+USE.map(function(u,i){ return al[i]?'<i style="--ac:var('+u[2]+');flex:'+al[i]+' 1 0"></i>':''; }).join('')+'</div><div class="xp-leg4">'+USE.map(function(u,i){ return al[i]?'<div><span class="tb-key" style="--ac:var('+u[2]+')"></span>'+u[1]+'<b>'+al[i]+' %</b></div>':''; }).join('')+'</div></section>'+
       '<section class="xp-s grow"><div class="xp-h"><h2>Retours reçus</h2></div>'+m.fb.map(function(f){ return '<div class="xp-fb"><span class="xp-av" aria-hidden="true">'+esc(f[0].replace(/[. ]/g,''))+'</span><div><strong>'+esc(f[1])+'</strong><br>'+esc(f[2])+'</div></div>'; }).join('')+'</section></div>'+
@@ -130,16 +135,17 @@
     '<div class="tb-acts no-print"><a class="tb-btn p" href="'+esc(m.open)+'" data-open="1">'+m.ot+'</a>'+(emb?'<a class="tb-btn" href="exemples-tableaux.html#'+e.id+'">Voir cet exemple sur sa page</a>':'<button type="button" class="tb-btn" data-k="print">Imprimer / PDF</button>')+'</div>'+
     '<p class="tb-note" style="max-width:900px"><strong>Exemples fictifs.</strong> Personnes, effectifs, niveaux de compétence, avancements, retours et activité sont inventés. L’exposition, la part du travail réalisable par l’IA, les pistes et les responsabilités viennent des données de l’observatoire. Temps libéré : hypothèse de 3 %, plafonnée par ce que l’IA actuelle sait faire dans chaque métier.</p>';
     if(a){ var f=document.getElementById(a); if(f&&!f.disabled) f.focus(); else if(a==='pg-n'||a==='pg-p'){ f=document.getElementById(a==='pg-n'?'pg-p':'pg-n'); if(f) f.focus(); } }
+    host.querySelectorAll('.xp-th button').forEach(function(b,i){ b.setAttribute('aria-pressed',i===cur); });
     host.save=m.save;
   }
   function go(i){ cur=i; reset(); if(!emb) try{ history.replaceState(null,'','#'+EX[i].id); }catch(e){} draw(); }
   host.addEventListener('click',function(ev){ var o=ev.target.closest('[data-open]'); if(o){ if(host.save) try{ sessionStorage.setItem(host.save[0],JSON.stringify(host.save[1])); }catch(e){} return; }
     var b=ev.target.closest('[data-k]'); if(!b) return; var k=b.getAttribute('data-k'), v=b.getAttribute('data-v');
-    if(k==='kind') return go(EX.findIndex(function(x){ return x.k===v; })); if(k==='ex') return go(+v); if(k==='print') return window.print();
+    if(k==='ex'){ go(+v); if(!emb) show(); return; } if(k==='print') return window.print();
     if(k==='p') st.p=+v; else { st[k]=v; if(k==='t') st.p=0; } draw(); });
   function tip(ev){ var g=ev.target.closest&&ev.target.closest('[data-tip]'); if(g) document.getElementById('xp-tip').textContent=g.getAttribute('data-tip')+'.'; }
   ['pointerover','focusin','click'].forEach(function(t){ host.addEventListener(t,tip); });
   function hash(){ var i=EX.findIndex(function(x){ return '#'+x.id===location.hash; }); return i<0?0:i; }
-  if(!emb) window.addEventListener('hashchange',function(){ go(hash()); });
-  cur=hash(); draw();
+  if(!emb) window.addEventListener('hashchange',function(){ go(hash()); show(); });
+  cur=hash(); shell(); draw(); if(!emb&&location.hash==='#'+EX[cur].id) show();
 })();

@@ -17,6 +17,9 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   parcours, roue des compétences, actions et activité
 - `trajectoires/index.html` : page principale reprise dans l'interface des tableaux de
   bord (panneaux à colonnes, aperçu interactif), styles dans `trajectoires-accueil.css`
+- Exemples de tableaux présentés par vignettes cliquables (`trajectoires/vignettes/`,
+  produites par `tools/vignettes_tableaux.mjs`) ; tâches en bulles sélectionnables sur
+  « Situer mon métier » et la fiche métier
 - `trajectoires-responsabilites.js` : dix responsabilités nouvelles, classées par
   règles selon la tendance du métier, les IA en concurrence, les frictions et
   l'expérience
