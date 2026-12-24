@@ -4,6 +4,30 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Trajectoires·ia : tableaux de bord et responsabilités nouvelles (24 décembre 2026)
+
+### Added
+
+- `trajectoires/tableau-personnel.html`, `tableau-equipe.html`,
+  `tableau-organisation.html` : trois tableaux de bord interactifs. Personnel :
+  usage du temps libéré, responsabilités à prendre, plan à 90 jours, texte
+  d'entretien. Équipe et Organisation : démonstrations modifiables (données
+  fictives), saisies gardées dans l'onglet seulement, export CSV pour Organisation
+- `trajectoires-responsabilites.js` : dix responsabilités nouvelles, classées par
+  règles selon la tendance du métier, les IA en concurrence, les frictions et
+  l'expérience
+- Fiche métier : section « Le temps libéré par l'IA, pour faire quoi ? »
+- Présentation : section sur le temps libéré et l'anticipation côté RH
+- `trajectoires/metiers-tableaux.js`, généré par
+  `tools/build_tableaux_trajectoires.mjs` : à relancer après chaque mise à jour
+  des données de la fiche métier
+
+### Changed
+
+- `exemple-equipe.html` et `exemple-organisation.html` redirigent vers les
+  tableaux de bord, qui reprennent leur contenu avec les scores à jour
+- Onglet « Tableaux de bord » dans la barre Trajectoires·ia
+
 ## [Unreleased] · Trajectoires·ia : barre commune, fiche interactive, mode clair (22 décembre 2026)
 
 ### Changed
