@@ -12,8 +12,7 @@ const { base, fermer } = await servir();
 await mkdir(OUT, { recursive: true });
 
 const exemples = ['infirmiere', 'developpeur', 'comptable', 'soins', 'administration', 'industrie', 'banque'];
-const vues = [...exemples.map((id) => [id, `exemples-tableaux.html#${id}`, '.xp-app']),
-  ...['personnel', 'equipe', 'organisation'].map((t) => [`tableau-${t}`, `tableau-${t}.html`, '#tb'])];
+const vues = exemples.map((id) => [id, `exemples-tableaux.html#${id}`, '.xp-app']);
 
 const browser = await chromium.launch();
 await Promise.all([false, true].map(async (sombre) => {
