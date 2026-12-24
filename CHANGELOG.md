@@ -15,6 +15,8 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   fictives), saisies gardées dans l'onglet seulement, export CSV pour Organisation
 - `exemples-tableaux.html` : sept exemples remplis (fictifs) en trois colonnes, avec
   parcours, roue des compétences, actions et activité
+- `trajectoires/index.html` : page principale reprise dans l'interface des tableaux de
+  bord (panneaux à colonnes, aperçu interactif), styles dans `trajectoires-accueil.css`
 - `trajectoires-responsabilites.js` : dix responsabilités nouvelles, classées par
   règles selon la tendance du métier, les IA en concurrence, les frictions et
   l'expérience
