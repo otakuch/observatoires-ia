@@ -6276,6 +6276,11 @@ p,li,dd,dt,blockquote,figcaption,h1,h2,h3,h4,h5,h6,
 .diffusion-section > .section-head,.eumap-section > .section-head{ padding-left:0 !important; padding-right:0 !important; }
 .sg-wrap{ padding-left:var(--cm-gutter) !important; padding-right:var(--cm-gutter) !important; box-sizing:border-box; }
 /* CM:END */</style>
+<style>
+.form-optin { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.5; color: var(--ink-2); cursor: pointer; }
+.form-optin input { width: 20px; height: 20px; margin: 1px 0 0; flex: 0 0 auto; accent-color: var(--signal); }
+</style>
+<script src="assets/mailchimp.js"></script>
 </head>
 <body>
 
@@ -6360,6 +6365,11 @@ p,li,dd,dt,blockquote,figcaption,h1,h2,h3,h4,h5,h6,
       </label>
       <textarea id="ct-message" name="message" class="form-textarea" rows="7" required></textarea>
     </div>
+
+    <label class="form-optin" for="ct-optin">
+      <input type="checkbox" id="ct-optin" name="optin" value="1">
+      <span data-i18n="ct.f.optin"></span>
+    </label>
 
     <div class="form-actions">
       <button type="submit" class="form-submit">
@@ -7059,22 +7069,27 @@ window.PAGE_I18N = {
   fr: {
     "ct.tag": "",
     "ct.title": "Écrivez-moi <em>directement</em>.",
-    "ct.lede": "Une question, une remarque, une commande, une critique méthodologique, une intervention en conférence ou en atelier ? Le formulaire ci-dessous prépare un email structuré qui s'ouvre dans votre client mail. Il n'y a aucune base de données entre vous et moi.",
+    "ct.lede": "Une question, une remarque, une commande, une critique méthodologique, une intervention en conférence ou en atelier ? Le formulaire ci-dessous prépare un email structuré qui s'ouvre dans votre client mail. Votre message ne passe par aucune base de données.",
 
     "ct.why.tag": "Comment ça marche",
-    "ct.why.title": "Un formulaire qui n'enregistre <em>rien</em>.",
-    "ct.why.text": "<p>Cette page n'utilise ni base de données, ni service tiers, ni cookie de tracking. Le formulaire compose un email pré-rempli (sujet, corps, signature) et ouvre votre application mail habituelle. Vous gardez la main avant l'envoi : vous pouvez modifier, ajouter une pièce jointe, choisir l'expéditeur. Si votre navigateur n'a pas de client mail configuré, écrivez directement à sayhi@naullynicolas.ch.</p><p>Je lis personnellement chaque email reçu. Pas de standardiste, pas de filtrage par mots-clés, pas de réponse automatique. La grande majorité des messages reçoivent une réponse en moins de quarante-huit heures ouvrées. Les sujets très techniques peuvent prendre plus de temps, mais ils arrivent toujours.</p>",
+    "ct.why.title": "Un formulaire qui n'enregistre rien <em>sans votre accord</em>.",
+    "ct.why.text": "<p>Votre message n'est enregistré nulle part sur ce site. Le formulaire compose un email pré-rempli (sujet, corps, signature) et ouvre votre application mail habituelle. Vous gardez la main avant l'envoi : vous pouvez modifier, ajouter une pièce jointe, choisir l'expéditeur. Si votre navigateur n'a pas de client mail configuré, écrivez directement à sayhi@naullynicolas.ch.</p><p>Seule exception : si vous cochez la case d'inscription, votre nom et votre email sont transmis à Mailchimp, le service qui envoie Le Dispatch·iA. Votre message, lui, n'y est jamais transmis.</p><p>Je lis personnellement chaque email reçu. Pas de standardiste, pas de filtrage par mots-clés, pas de réponse automatique. La grande majorité des messages reçoivent une réponse en moins de quarante-huit heures ouvrées. Les sujets très techniques peuvent prendre plus de temps, mais ils arrivent toujours.</p>",
     "ct.kf1": "Délai moyen de réponse",
     "ct.kf2": "Lecture personnelle des messages",
-    "ct.kf3": "Donnée stockée par le formulaire",
+    "ct.kf3": "Donnée stockée sans votre accord",
 
     "ct.f.name": "Nom",
     "ct.f.email": "Email",
     "ct.f.org": "Organisation (facultatif)",
     "ct.f.type": "Type de demande",
     "ct.f.message": "Votre message",
+    "ct.f.optin": "Je souhaite aussi recevoir Le Dispatch·iA et les nouveautés de l'observatoire par email. Facultatif, désinscription en un clic.",
+    "ct.mc.ok": "Inscription enregistrée. Si vous recevez un email de confirmation, cliquez sur son lien pour la valider.",
+    "ct.mc.deja": "Cette adresse est déjà inscrite.",
+    "ct.mc.email": "L'inscription a été refusée : vérifiez votre adresse email.",
+    "ct.mc.erreur": "L'inscription n'a pas abouti. Dites-le simplement dans votre message, je vous ajouterai.",
     "ct.f.send": "Préparer l'email",
-    "ct.f.note": "Le bouton ouvre votre client mail avec le message pré-rempli. Aucun envoi automatique. Aucune donnée stockée.",
+    "ct.f.note": "Le bouton ouvre votre client mail avec le message pré-rempli. Sans la case cochée, aucune donnée n'est stockée.",
 
     "ct.t.custom": "Le Dispatch·iA · Dispatch sur mesure pour mon organisation",
     "ct.t.ops": "Le Dispatch·iA · Mise en œuvre opérationnelle (architecture, agents, formation)",
@@ -7107,22 +7122,27 @@ window.PAGE_I18N = {
   en: {
     "ct.tag": "",
     "ct.title": "Write to me <em>directly</em>.",
-    "ct.lede": "A question, a remark, an order, a methodological critique, a conference or workshop request? The form below prepares a structured email that opens in your mail client. There is no database between you and me.",
+    "ct.lede": "A question, a remark, an order, a methodological critique, a conference or workshop request? The form below prepares a structured email that opens in your mail client. Your message goes through no database.",
 
     "ct.why.tag": "How it works",
-    "ct.why.title": "A form that stores <em>nothing</em>.",
-    "ct.why.text": "<p>This page uses no database, no third-party service, no tracking cookie. The form composes a pre-filled email (subject, body, signature) and opens your usual mail application. You keep control before sending: you can edit, attach a file, choose your sender address. If your browser has no mail client configured, write directly to sayhi@naullynicolas.ch.</p><p>I personally read every email received. No switchboard, no keyword filtering, no automated reply. The vast majority of messages get an answer within forty-eight working hours. Highly technical topics may take longer, but they always come back.</p>",
+    "ct.why.title": "A form that stores nothing <em>without your consent</em>.",
+    "ct.why.text": "<p>Your message is not stored anywhere on this site. The form composes a pre-filled email (subject, body, signature) and opens your usual mail application. You keep control before sending: you can edit, attach a file, choose your sender address. If your browser has no mail client configured, write directly to sayhi@naullynicolas.ch.</p><p>One exception: if you tick the subscription box, your name and email are sent to Mailchimp, the service that delivers The Dispatch·iA. Your message is never sent there.</p><p>I personally read every email received. No switchboard, no keyword filtering, no automated reply. The vast majority of messages get an answer within forty-eight working hours. Highly technical topics may take longer, but they always come back.</p>",
     "ct.kf1": "Average response time",
     "ct.kf2": "Messages personally read",
-    "ct.kf3": "Data stored by the form",
+    "ct.kf3": "Data stored without your consent",
 
     "ct.f.name": "Name",
     "ct.f.email": "Email",
     "ct.f.org": "Organisation (optional)",
     "ct.f.type": "Type of request",
     "ct.f.message": "Your message",
+    "ct.f.optin": "I would also like to receive The Dispatch·iA and observatory news by email. Optional, unsubscribe in one click.",
+    "ct.mc.ok": "Subscription recorded. If you receive a confirmation email, click its link to validate it.",
+    "ct.mc.deja": "This address is already subscribed.",
+    "ct.mc.email": "The subscription was refused: please check your email address.",
+    "ct.mc.erreur": "The subscription did not go through. Just say so in your message and I will add you.",
     "ct.f.send": "Prepare the email",
-    "ct.f.note": "The button opens your mail client with the message pre-filled. No automatic sending. No data stored.",
+    "ct.f.note": "The button opens your mail client with the message pre-filled. Unless you tick the box, no data is stored.",
 
     "ct.t.custom": "The Dispatch·iA · Custom dispatch for my organisation",
     "ct.t.ops": "The Dispatch·iA · Operational implementation (architecture, agents, training)",
@@ -7215,6 +7235,12 @@ function handleSubmit(e) {
   feedback.textContent = window.t("ct.feedback.opening");
   feedback.classList.add("visible");
   feedback.style.borderColor = "var(--ink)";
+
+  if (form.elements.optin.checked) {
+    window.obsMailchimp.subscribe({ EMAIL: email, FNAME: name, SOURCE: "Contact" }, status => {
+      feedback.textContent += " " + window.t("ct.mc." + status);
+    });
+  }
 
   window.location.href = mailto;
 }

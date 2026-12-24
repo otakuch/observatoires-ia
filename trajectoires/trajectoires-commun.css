@@ -70,7 +70,7 @@ html:not([data-theme="dark"]) .tj-seg button[aria-pressed="true"]{ background:#4
 .tj-dot:hover,.tj-dot.sel{ transform:scale(1.35); z-index:2; }
 html:not([data-theme="dark"]) .tj-dot{ border-color:#FFFFFF; }
 /* Chromium garde le fond en ligne du champ de recherche si la règle passe par [style*=] */
-html:not([data-theme="dark"]) #tq{ background:#F4FAFD !important; color:#1A1D21 !important; }
+html:not([data-theme="dark"]) #tq, html:not([data-theme="dark"]) #alert-email{ background:#F4FAFD !important; color:#1A1D21 !important; }
 html:not([data-theme="dark"]) .tj-cell[style*="--c:transparent"]{ border-color:#9DB2C6; }
 /* Teintes claires du thème sombre, illisibles en texte sur fond blanc */
 @media screen{

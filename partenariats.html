@@ -6276,6 +6276,11 @@ p,li,dd,dt,blockquote,figcaption,h1,h2,h3,h4,h5,h6,
 .diffusion-section > .section-head,.eumap-section > .section-head{ padding-left:0 !important; padding-right:0 !important; }
 .sg-wrap{ padding-left:var(--cm-gutter) !important; padding-right:var(--cm-gutter) !important; box-sizing:border-box; }
 /* CM:END */</style>
+<style>
+.form-optin { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.5; color: var(--ink-2); cursor: pointer; }
+.form-optin input { width: 20px; height: 20px; margin: 1px 0 0; flex: 0 0 auto; accent-color: var(--signal); }
+</style>
+<script src="assets/mailchimp.js"></script>
 </head>
 <body>
 
@@ -6498,6 +6503,11 @@ p,li,dd,dt,blockquote,figcaption,h1,h2,h3,h4,h5,h6,
       <textarea id="pt-message" name="message" class="form-textarea" rows="6" required></textarea>
       <p class="form-help" data-i18n="pt.f.message.help"></p>
     </div>
+
+    <label class="form-optin" for="pt-optin">
+      <input type="checkbox" id="pt-optin" name="optin" value="1">
+      <span data-i18n="pt.f.optin"></span>
+    </label>
 
     <div class="form-actions">
       <button type="submit" class="btn btn-primary form-submit">
@@ -7236,8 +7246,13 @@ window.PAGE_I18N = {
     "pt.f.format.discussion": "Premier échange exploratoire",
     "pt.f.message": "Votre demande",
     "pt.f.message.help": "Décrivez en quelques lignes votre secteur, vos publics, l'enjeu que vous souhaitez objectiver, et idéalement votre horizon temporel.",
+    "pt.f.optin": "Je souhaite aussi recevoir Le Dispatch·iA et les nouveautés de l'observatoire par email. Facultatif, désinscription en un clic.",
+    "pt.mc.ok": "Inscription enregistrée. Si vous recevez un email de confirmation, cliquez sur son lien pour la valider.",
+    "pt.mc.deja": "Cette adresse est déjà inscrite.",
+    "pt.mc.email": "L'inscription a été refusée : vérifiez votre adresse email.",
+    "pt.mc.erreur": "L'inscription n'a pas abouti. Dites-le simplement dans votre message, je vous ajouterai.",
     "pt.f.submit": "Envoyer ma demande",
-    "pt.f.note": "L'envoi du formulaire ouvre votre client mail avec un message pré-rempli vers <strong>sayhi@naullynicolas.ch</strong>. Aucune donnée n'est stockée par ce site. Réponse sous 48h ouvrées."
+    "pt.f.note": "L'envoi du formulaire ouvre votre client mail avec un message pré-rempli vers <strong>sayhi@naullynicolas.ch</strong>. Sans la case cochée, aucune donnée n'est stockée ; avec elle, votre nom et votre email sont transmis à Mailchimp. Réponse sous 48h ouvrées."
   },
   en: {
     "pt.title": "Let's work <em>together</em>.",
@@ -7316,8 +7331,13 @@ window.PAGE_I18N = {
     "pt.f.format.discussion": "Initial exploratory exchange",
     "pt.f.message": "Your request",
     "pt.f.message.help": "Briefly describe your sector, your audiences, the issue you want to objectively measure, and ideally your time horizon.",
+    "pt.f.optin": "I would also like to receive The Dispatch·iA and observatory news by email. Optional, unsubscribe in one click.",
+    "pt.mc.ok": "Subscription recorded. If you receive a confirmation email, click its link to validate it.",
+    "pt.mc.deja": "This address is already subscribed.",
+    "pt.mc.email": "The subscription was refused: please check your email address.",
+    "pt.mc.erreur": "The subscription did not go through. Just say so in your message and I will add you.",
     "pt.f.submit": "Send my request",
-    "pt.f.note": "Submitting the form opens your mail client with a pre-filled message to <strong>sayhi@naullynicolas.ch</strong>. No data is stored by this site. Reply within 48 working hours."
+    "pt.f.note": "Submitting the form opens your mail client with a pre-filled message to <strong>sayhi@naullynicolas.ch</strong>. Unless you tick the box, no data is stored; if you do, your name and email are sent to Mailchimp. Reply within 48 working hours."
   }
 };
 
@@ -7385,6 +7405,11 @@ function handleSubmit(e) {
     : "Opening your mail client…";
   feedback.classList.add("visible");
   feedback.style.borderColor = "var(--ink)";
+  if (form.elements.optin.checked) {
+    window.obsMailchimp.subscribe({ EMAIL: form.elements.email.value.trim(), FNAME: form.elements.name.value.trim(), SOURCE: "Partenariat" }, status => {
+      feedback.textContent += " " + window.t("pt.mc." + status);
+    });
+  }
   window.location.href = buildMailto();
 }
 
