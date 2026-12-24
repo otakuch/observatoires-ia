@@ -8,11 +8,12 @@
   var LIST = "1d1d9b7597";
   var FORM = "006188e0f0";
   var GDPR_EMAIL = "gdpr[30320]"; // autorisation « E-mail » de l'audience
+  var TAG_TRAJECTOIRES = "40202202"; // étiquette « Trajectoires·ia » dans Mailchimp
   var TIMEOUT = 12000;
   var n = 0;
 
   /* N'appeler qu'après un accord explicite de la personne.
-     fields : EMAIL obligatoire ; FNAME, SOURCE, METIER, PAYS facultatifs
+     fields : EMAIL obligatoire ; FNAME, SOURCE, METIER, PAYS, tags facultatifs
      (Mailchimp ignore les champs qui n'existent pas dans l'audience).
      done(statut, url) : "ok" | "deja" | "email" | "erreur", ou "captcha" quand
      Mailchimp veut vérifier que la personne n'est pas un robot. L'inscription
@@ -57,5 +58,5 @@
     el.appendChild(document.createTextNode(" "));
     el.appendChild(a);
   }
-  window.obsMailchimp = { subscribe: subscribe, lien: lien };
+  window.obsMailchimp = { subscribe: subscribe, lien: lien, TAG_TRAJECTOIRES: TAG_TRAJECTOIRES };
 })();

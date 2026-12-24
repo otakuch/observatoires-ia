@@ -443,7 +443,7 @@ return r;
     var btn=e.target.querySelector('button'); if(btn) btn.disabled=true;
     var sombre=document.documentElement.getAttribute('data-theme')==='dark';
     fb.style.color=sombre?'#D9E4F2':'#3B4450'; fb.textContent='Inscription en cours…';
-    window.obsMailchimp.subscribe({EMAIL:v,SOURCE:'Alerte métier',METIER:r.m.label,PAYS:pays},function(st,url){
+    window.obsMailchimp.subscribe({EMAIL:v,tags:window.obsMailchimp.TAG_TRAJECTOIRES,SOURCE:'Alerte métier',METIER:r.m.label,PAYS:pays},function(st,url){
       // la fiche a pu être redessinée entre-temps : on relit les éléments
       var f=document.getElementById('alert-fb'), b=document.querySelector('#alert-form button'); if(b) b.disabled=false; if(!f) return;
       var ok=st==='ok'||st==='deja';
