@@ -31,6 +31,10 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Changed
 
+- `trajectoires/index.html`, section Formules : quatre formules par abonnement avec
+  leurs prix (mensuel ou annuel, CHF ou EUR), comparatif et inscription « Me prévenir »
+  par formule (Mailchimp, champ Source). Aucun paiement ni compte à ce stade.
+  Prix et textes à garder identiques dans `trajectoires-formules.js` et la page
 - `exemple-equipe.html` et `exemple-organisation.html` redirigent vers les
   tableaux de bord, qui reprennent leur contenu avec les scores à jour
 - Onglet « Tableaux de bord » dans la barre Trajectoires·ia
