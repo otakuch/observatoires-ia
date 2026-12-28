@@ -1,13 +1,13 @@
 {
   "$schema": "https://github.com/otakuch/observatoires-ia/blob/main/schemas/indicateurs-ia-fr.schema.json",
   "version": "0.3.0",
-  "compiled_at": "2026-12-21",
+  "compiled_at": "2026-12-28",
   "country": "FR",
   "scope": "Indicateurs prospectifs IA & emploi · France",
   "license": "CC BY 4.0",
   "source_aggregator": "Naully Nicolas · observatoire[s]·ia",
   "documentation_url": "https://observatoire-ia.naullynicolas.ch/methodologie.html",
-  "count": 32,
+  "count": 33,
   "indicators": [
     {
       "title": "% emplois français automatisables d'ici 2030",
@@ -1519,6 +1519,26 @@
           "citation": "U.S. Census Bureau · Orr, Tucker & Warren · Graduating into Disruption · CES-WP-26-56 · septembre 2026",
           "ai_type": "generative",
           "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-56.html"
+        }
+      ]
+    },
+    {
+      "title": "Embauches de jeunes en CDI dans les métiers les plus exposés, par rapport à 2019 (LIFT, déc. 2026)",
+      "unit": "%",
+      "n_sources": 1,
+      "value_min": 12.4,
+      "value_max": 12.4,
+      "value_median": 12.4,
+      "summary_fr": "Comparées à 2019, les embauches en CDI des 21-29 ans reculent de 12,4% dans les métiers les plus exposés et progressent de 4,0% dans les moins exposés. Tous métiers confondus, elles sont à −1,1%.",
+      "description_fr": "Calcul de l'observatoire sur les données ouvertes du LIFT (HEC Paris, Dares) : douze mois d'avril 2025 à mars 2026 comparés à l'année 2019, secteur privé. Novembre 2022, base du chiffre de −28,3%, est un sommet d'après-Covid ; changer de base réduit le recul mais laisse 16 points d'écart entre métiers exposés et peu exposés. Les 30-39 ans reculent autant (−14,3%). Point de départ signalé par Alain Goudey (blog SIDE, 28 décembre 2026) à propos de Parcoursup 2027. Résultat descriptif, sans lien causal établi avec l'IA.",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 12.4,
+          "year": 2026,
+          "citation": "LIFT, HEC Paris · tracker Métiers exposés à l'IA générative · données Dares MMO janvier 2019 à mars 2026 · calcul observatoire[s]·ia, d'après une question posée par Alain Goudey (SIDE, 28 décembre 2026)",
+          "ai_type": "generative",
+          "url": "https://heclift.github.io/website/ai-trackers/metiers-exposes/"
         }
       ]
     }

@@ -4,6 +4,21 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Orientation et embauches de jeunes depuis 2019 (28 décembre 2026)
+
+### Added
+
+- `observatoires/france.html`, section « Choisir ses études » : 36 métiers visés, avec
+  leur exposition à l'IA et les embauches de jeunes en CDI, comparées à 2019 ou à
+  novembre 2022. Point de départ : article d'Alain Goudey sur Parcoursup 2027
+- `assets/data/embauches-jeunes-metiers-lift-2026.json` : données de la section, recalculées
+  depuis le tracker du LIFT (HEC Paris, CC BY 4.0)
+- Veille, indicateur France et tableau `/fr/` v89 (une tuile Prédictions)
+
+### Changed
+
+- Page France, note LIFT : précision sur novembre 2022, sommet d'après-Covid
+
 ## [Unreleased] · Trajectoires·ia : tableaux de bord et responsabilités nouvelles (24 décembre 2026)
 
 ### Added

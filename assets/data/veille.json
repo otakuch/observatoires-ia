@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-28",
+    "source": "Alain Goudey · blog SIDE · Parcoursup 2027 : l'IA doit-elle vraiment changer les vœux de votre enfant ?",
+    "country": "FR",
+    "title": {
+      "fr": "Alain Goudey · Parcoursup 2027 · l'exposition à l'IA ne suffit pas pour écarter une filière · embauches de jeunes en CDI à −1,1% de 2019, contre −16,6% depuis novembre 2022",
+      "en": "Alain Goudey · Parcoursup 2027 · AI exposure alone is no reason to rule out a course · permanent hires of young people 1.1% below 2019, against 16.6% below November 2022"
+    },
+    "excerpt": {
+      "fr": "Article d'Alain Goudey (directeur général adjoint de NEOMA Business School, intérêt déclaré), 28 décembre 2026. Il croise 98 filières et débouchés avec le rang d'exposition à l'IA et les embauches en CDI des 21-29 ans du tracker du LIFT (HEC Paris, données Dares), ainsi que les vœux Parcoursup 2026. Novembre 2022, point de départ habituel, est un sommet d'après-Covid : comparées à 2019, les embauches de jeunes sont presque stables. Une faible exposition ne protège pas (maçons, électriciens et architectes reculent nettement), et des métiers exposés tiennent bon. Dans les métiers les plus exposés, les trentenaires reculent autant que les débutants. Vérification de l'observatoire sur les données du LIFT : les calculs contrôlés sont confirmés, mais l'écart entre métiers exposés et peu exposés subsiste face à 2019 (−12,4% contre +4,0%). Résultats descriptifs, secteur privé seulement.",
+      "en": "Article by Alain Goudey (deputy director general of NEOMA Business School, interest declared), December 28, 2026. It crosses 98 courses and career outcomes with the AI exposure rank and permanent hires of 21-29 year-olds from the LIFT tracker (HEC Paris, Dares data), and with 2026 Parcoursup applications. November 2022, the usual starting point, is a post-Covid peak: compared with 2019, hiring of young people is almost flat. Low exposure is no protection (masons, electricians and architects fall sharply), and some exposed occupations hold up. In the most exposed occupations, people in their thirties fall as much as beginners. Check by the observatory on LIFT data: the calculations tested are confirmed, but the gap between exposed and less exposed occupations persists against 2019 (−12.4% versus +4.0%). Descriptive results, private sector only."
+    },
+    "summary": {
+      "fr": "Pour s'orienter, regarder le métier visé plutôt que le nom de la filière, et demander depuis quelle date un chiffre alarmant est calculé.",
+      "en": "When choosing a course, look at the target occupation rather than the course name, and ask which date an alarming figure starts from."
+    },
+    "url": "https://alain.goudey.eu/side/2026/12/28/parcoursup-2027-lia-doit-elle-vraiment-changer-les-voeux-de-votre-enfant/",
+    "ai_type": "generative"
+  },
+  {
     "date": "2026-12-21",
     "source": "The New York Times · Ben Casselman & Sydney Ember",
     "country": "US",
