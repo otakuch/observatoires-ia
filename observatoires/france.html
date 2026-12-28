@@ -7447,11 +7447,25 @@ html[data-theme="dark"] .fp-fact.is-accent .fp-v{color:var(--cm-orange);}
 html[data-theme="dark"] #choisir-ses-etudes .ce-x{color:#fff;}
 html[data-theme="dark"] #choisir-ses-etudes .ce-x4,html[data-theme="dark"] #choisir-ses-etudes .ce-x5{color:#14181C;}
 #choisir-ses-etudes .ce-v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600;width:84px;}
-#choisir-ses-etudes .ce-b{width:42%;}
-#choisir-ses-etudes .ce-t{position:relative;height:14px;}
-#choisir-ses-etudes .ce-t::before{content:"";position:absolute;left:50%;top:-6px;bottom:-6px;width:1px;background:var(--muted);}
-#choisir-ses-etudes .ce-t i{position:absolute;top:0;height:100%;border-radius:2px;}
-@media(max-width:700px){#choisir-ses-etudes .ce-b{display:none;}#choisir-ses-etudes .ce-v{width:72px;}}
+#choisir-ses-etudes th.ce-v{white-space:normal;}
+#choisir-ses-etudes #ce-plot{margin-top:var(--s-5);}
+#choisir-ses-etudes #ce-plot svg{display:block;max-width:100%;}
+#choisir-ses-etudes .ce-qh{fill:var(--signal);fill-opacity:.07;}
+#choisir-ses-etudes .ce-qb{fill:var(--cm-orange,#D97706);fill-opacity:.08;}
+#choisir-ses-etudes .ce-qt{fill:var(--ink);font-weight:600;}
+#choisir-ses-etudes .ce-qs,#choisir-ses-etudes .ce-ax{fill:var(--muted);}
+#choisir-ses-etudes .ce-ax{font-size:12px;}
+#choisir-ses-etudes .ce-l0{stroke:var(--muted);stroke-width:1;}
+#choisir-ses-etudes .ce-pl{fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:3px;stroke-linejoin:round;pointer-events:none;}
+#choisir-ses-etudes .ce-off{fill:var(--muted);opacity:.3;}
+#choisir-ses-etudes .ce-pt{cursor:pointer;outline:none;}
+#choisir-ses-etudes .ce-dot{fill:var(--signal);stroke:var(--paper);stroke-width:2;}
+#choisir-ses-etudes .ce-neg .ce-dot{fill:var(--cm-orange,#D97706);}
+#choisir-ses-etudes .ce-on .ce-dot,#choisir-ses-etudes .ce-pt:focus-visible .ce-dot{stroke:var(--ink);}
+#choisir-ses-etudes #ce-info{max-width:none;min-height:3em;font-size:15px;line-height:1.5;color:var(--ink);margin-top:10px;}
+#choisir-ses-etudes summary{cursor:pointer;font-size:15px;font-weight:600;color:var(--signal);padding:10px 0;}
+#choisir-ses-etudes details .ce-ctl{margin-top:var(--s-3);}
+@media(max-width:700px){#choisir-ses-etudes .ce-v{width:70px;}}
 </style>
 <section id="choisir-ses-etudes" style="border-top:1px solid var(--rule); padding: var(--s-8) 24px;">
   <div style="max-width: var(--max-w); margin:0 auto;">
@@ -7461,40 +7475,101 @@ html[data-theme="dark"] #choisir-ses-etudes .ce-x4,html[data-theme="dark"] #choi
     <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap: var(--s-4); margin-top: var(--s-5);"><div><div style="font-family:var(--font-display,serif); font-size:34px; color:var(--accent); line-height:1;">−1,1&nbsp;%</div><p style="font-size:14px; color:var(--muted); margin-top:8px;">d'embauches de jeunes en CDI sur douze mois (avril 2025 à mars 2026) par rapport à 2019, tous métiers. Depuis novembre 2022, la tendance recule de 16,6&nbsp;%.</p></div><div><div style="font-family:var(--font-display,serif); font-size:34px; color:var(--accent); line-height:1;">−12,4 / +4,0&nbsp;%</div><p style="font-size:14px; color:var(--muted); margin-top:8px;">par rapport à 2019, dans les métiers les plus exposés contre les moins exposés : 16 points d'écart, qui ne disparaissent pas quand on change de date de départ.</p></div><div><div style="font-family:var(--font-display,serif); font-size:34px; color:var(--accent); line-height:1;">−14,3&nbsp;%</div><p style="font-size:14px; color:var(--muted); margin-top:8px;">chez les 30-39 ans des métiers les plus exposés : les trentenaires reculent autant que les débutants.</p></div><div><div style="font-family:var(--font-display,serif); font-size:34px; color:var(--accent); line-height:1;">−0,19</div><p style="font-size:14px; color:var(--muted); margin-top:8px;">corrélation entre exposition et embauches de jeunes depuis 2019, sur 272 professions : pour un métier donné, le rang d'exposition prédit très peu.</p></div></div>
     <div class="ce-ctl">
       <div class="ce-grp" role="group" aria-label="Date de départ"><span class="ce-lab">Comparer à</span><button type="button" data-ce-base="5" aria-pressed="true">2019</button><button type="button" data-ce-base="6" aria-pressed="false">Novembre 2022</button></div>
-      <div class="ce-grp" role="group" aria-label="Ordre"><span class="ce-lab">Trier par</span><button type="button" data-ce-tri="v" aria-pressed="true">Embauches</button><button type="button" data-ce-tri="x" aria-pressed="false">Exposition à l'IA</button></div>
       <div class="ce-grp" role="group" aria-label="Domaine" id="ce-dom"></div>
     </div>
-    <table><caption id="ce-cap" aria-live="polite"></caption><thead><tr><th scope="col">Métier visé et formations</th><th scope="col">Exposition</th><th scope="col" class="ce-b">Embauches de jeunes en CDI</th><th scope="col" style="text-align:right;">Écart</th></tr></thead><tbody id="ce-body"></tbody></table>
-    <p style="max-width: var(--measure); color: var(--muted); font-size:14px; line-height:1.6; margin-top: var(--s-5);">Exposition : rang du métier parmi les salariés, de 1 à 100 ; il décrit ce que l'IA sait faire des tâches, pas la probabilité que l'emploi disparaisse. Embauches : entrées en CDI des 21-29 ans dans le secteur privé, tendance de mars 2026. Ni la fonction publique ni l'installation en libéral ne sont comptées, ce qui pèse surtout sur la santé et le social. L'astérisque signale une profession de moins de 30&nbsp;000 salariés, dont la série est plus instable. Le rapprochement entre formations et métiers est fait par l'observatoire. Ces résultats sont descriptifs : le crédit, la crise du bâtiment et la fin du rattrapage d'après-Covid jouent aussi, et un élève de terminale sera diplômé entre 2029 et 2032. Alain Goudey est directeur général adjoint de NEOMA Business School, et le déclare. Chiffres réutilisables : <a href="../assets/data/embauches-jeunes-metiers-lift-2026.json" style="color: var(--signal);">embauches-jeunes-metiers-lift-2026.json</a>. <a href="https://alain.goudey.eu/side/2026/12/28/parcoursup-2027-lia-doit-elle-vraiment-changer-les-voeux-de-votre-enfant/" target="_blank" rel="noopener" style="color: var(--signal);">Alain Goudey · blog SIDE ↗</a> · <a href="https://heclift.github.io/website/ai-trackers/metiers-exposes/" target="_blank" rel="noopener" style="color: var(--signal);">LIFT · tracker Métiers exposés ↗</a> · <a href="../trajectoires/situer.html" style="color: var(--signal);">Voir les tâches et les pistes d'un métier dans Trajectoires·ia</a></p>
+    <div id="ce-plot"></div>
+    <p id="ce-info" aria-live="polite"></p>
+    <details><summary>Voir les 36 métiers en tableau</summary>
+      <div class="ce-ctl"><div class="ce-grp" role="group" aria-label="Ordre"><span class="ce-lab">Trier par</span><button type="button" data-ce-tri="v" aria-pressed="true">Embauches</button><button type="button" data-ce-tri="x" aria-pressed="false">Exposition à l'IA</button></div></div>
+      <table><caption id="ce-cap"></caption><thead><tr><th scope="col">Métier visé et formations</th><th scope="col">Exposition</th><th scope="col" class="ce-v">Depuis 2019</th><th scope="col" class="ce-v">Depuis nov. 2022</th></tr></thead><tbody id="ce-body"></tbody></table>
+    </details>
+    <p style="max-width: var(--measure); color: var(--muted); font-size:14px; line-height:1.6; margin-top: var(--s-5);">Lecture : chaque point est un métier. À droite, l'IA sait faire une plus grande part des tâches ; en haut, les jeunes sont plus embauchés qu'à la date de départ. Exposition : rang du métier parmi les salariés, de 1 à 100, coupé à 50 ; il décrit ce que l'IA sait faire des tâches, pas la probabilité que l'emploi disparaisse. Embauches : entrées en CDI des 21-29 ans dans le secteur privé, tendance de mars 2026. Ni la fonction publique ni l'installation en libéral ne sont comptées, ce qui pèse surtout sur la santé et le social. L'astérisque signale une profession de moins de 30&nbsp;000 salariés, dont la série est plus instable. Le rapprochement entre formations et métiers est fait par l'observatoire. Ces résultats sont descriptifs : le crédit, la crise du bâtiment et la fin du rattrapage d'après-Covid jouent aussi, et un élève de terminale sera diplômé entre 2029 et 2032. Alain Goudey est directeur général adjoint de NEOMA Business School, et le déclare. Chiffres réutilisables : <a href="../assets/data/embauches-jeunes-metiers-lift-2026.json" style="color: var(--signal);">embauches-jeunes-metiers-lift-2026.json</a>. <a href="https://alain.goudey.eu/side/2026/12/28/parcoursup-2027-lia-doit-elle-vraiment-changer-les-voeux-de-votre-enfant/" target="_blank" rel="noopener" style="color: var(--signal);">Alain Goudey · blog SIDE ↗</a> · <a href="https://heclift.github.io/website/ai-trackers/metiers-exposes/" target="_blank" rel="noopener" style="color: var(--signal);">LIFT · tracker Métiers exposés ↗</a> · <a href="../trajectoires/situer.html" style="color: var(--signal);">Voir les tâches et les pistes d'un métier dans Trajectoires·ia</a></p>
   </div>
 </section>
 <script>
 (function(){
-  var D=[["Infirmier en soins généraux","Diplôme d'État infirmier · bac+3","Santé",13,1,-1.9,-1.1,0],["Aide-soignant","Diplôme d'État aide-soignant","Santé",21,2,-7.2,3.6,0],["Kinésithérapeute salarié","Diplôme d'État · bac+5","Santé",16,1,31.9,10.6,1],["Opticien, audioprothésiste","BTS opticien-lunetier, DE audioprothésiste","Santé",46,3,59.0,27.3,1],["Chirurgien-dentiste","Odontologie · bac+6 et plus","Santé",17,1,54.8,-8.8,1],["Vétérinaire","École vétérinaire · bac+6 et plus","Santé",17,1,32.3,14.3,1],["Psychologue","Master de psychologie · bac+5","Santé",26,2,56.2,5.7,0],["Éducateur spécialisé","Diplôme d'État · bac+3","Social et animation",9,1,25.5,4.6,0],["Éducateur de jeunes enfants","Diplôme d'État · bac+3","Social et animation",9,1,13.4,-17.3,1],["Animateur socioculturel","BPJEPS, BUT carrières sociales","Social et animation",27,2,32.8,-2.1,0],["Éducateur sportif","STAPS, BPJEPS","Social et animation",10,1,-3.1,-15.7,0],["Aide à domicile","Titre ou CAP du domaine","Social et animation",4,1,14.9,-2.1,0],["Juriste","Master de droit · bac+5","Droit, gestion, communication",47,3,1.2,-18.0,0],["Technicien comptable ou financier","BTS comptabilité et gestion, BUT GEA","Droit, gestion, communication",99,5,19.1,-9.7,0],["Employé comptable qualifié","Bac pro, BTS du tertiaire","Droit, gestion, communication",99,5,-15.4,-26.1,0],["Cadre comptable ou financier (PME)","DSCG, master, école de commerce","Droit, gestion, communication",78,4,5.4,-22.9,0],["Cadre RH et recrutement","Master RH, école de commerce","Droit, gestion, communication",56,3,-12.5,-44.8,0],["Cadre de la communication","Master, école de communication","Droit, gestion, communication",72,4,-11.3,-45.4,0],["Cadre de la publicité","Master, école de commerce","Droit, gestion, communication",72,4,-35.1,-46.3,1],["Secrétaire","Bac pro, BTS du tertiaire","Droit, gestion, communication",94,5,-18.0,-30.4,0],["Ingénieur en développement informatique","École d'ingénieurs, master informatique","Informatique et création",82,5,-34.2,-43.7,0],["Technicien en développement informatique","BTS SIO, BUT informatique","Informatique et création",90,5,-37.0,-42.1,0],["Technicien support et installation informatique","BTS SIO, BUT réseaux","Informatique et création",85,5,6.6,-21.3,0],["Chef de projet informatique","École d'ingénieurs, master","Informatique et création",82,5,-7.5,-28.9,0],["Journaliste","École de journalisme, master","Informatique et création",90,5,-11.6,-21.6,1],["Graphiste, assistant des arts graphiques","DN MADE, école de design","Informatique et création",62,4,-32.7,-50.6,1],["Architecte salarié","École d'architecture · bac+5","Informatique et création",34,2,-37.7,-51.8,1],["Maçon qualifié","CAP, bac pro","Artisanat, bâtiment, services",2,1,-24.8,-22.5,0],["Électricien qualifié du bâtiment","CAP, bac pro","Artisanat, bâtiment, services",23,2,-24.7,-27.6,0],["Plombier-chauffagiste","CAP, bac pro","Artisanat, bâtiment, services",45,3,-23.6,-24.9,0],["Menuisier du bâtiment","CAP, bac pro","Artisanat, bâtiment, services",25,2,-19.0,-29.2,0],["Cuisinier, commis de cuisine","CAP, bac pro","Artisanat, bâtiment, services",16,1,21.2,-3.7,0],["Boulanger, pâtissier","CAP, bac pro","Artisanat, bâtiment, services",16,1,23.8,-0.2,0],["Coiffeur salarié","CAP, brevet professionnel","Artisanat, bâtiment, services",32,2,-22.5,-11.9,0],["Conducteur routier","CAP, bac pro, titre","Artisanat, bâtiment, services",61,4,15.6,-4.3,0],["Agent de sécurité","CAP, titre professionnel","Artisanat, bâtiment, services",50,3,5.3,-1.8,0]];
-  var base=5,tri='v',dom='';
-  var body=document.getElementById('ce-body'),cap=document.getElementById('ce-cap'),box=document.getElementById('ce-dom');
-  if(!body)return;
+  var D=[["Infirmier en soins généraux","Diplôme d'État infirmier · bac+3","Santé",13,1,-1.9,-1.1,0,"Infirmier"],["Aide-soignant","Diplôme d'État aide-soignant","Santé",21,2,-7.2,3.6,0,"Aide-soignant"],["Kinésithérapeute salarié","Diplôme d'État · bac+5","Santé",16,1,31.9,10.6,1,"Kinésithérapeute"],["Opticien, audioprothésiste","BTS opticien-lunetier, DE audioprothésiste","Santé",46,3,59.0,27.3,1,"Opticien"],["Chirurgien-dentiste","Odontologie · bac+6 et plus","Santé",17,1,54.8,-8.8,1,"Dentiste"],["Vétérinaire","École vétérinaire · bac+6 et plus","Santé",17,1,32.3,14.3,1,"Vétérinaire"],["Psychologue","Master de psychologie · bac+5","Santé",26,2,56.2,5.7,0,"Psychologue"],["Éducateur spécialisé","Diplôme d'État · bac+3","Social et animation",9,1,25.5,4.6,0,"Éducateur spécialisé"],["Éducateur de jeunes enfants","Diplôme d'État · bac+3","Social et animation",9,1,13.4,-17.3,1,"Éducateur jeunes enfants"],["Animateur socioculturel","BPJEPS, BUT carrières sociales","Social et animation",27,2,32.8,-2.1,0,"Animateur"],["Éducateur sportif","STAPS, BPJEPS","Social et animation",10,1,-3.1,-15.7,0,"Éducateur sportif"],["Aide à domicile","Titre ou CAP du domaine","Social et animation",4,1,14.9,-2.1,0,"Aide à domicile"],["Juriste","Master de droit · bac+5","Droit, gestion, communication",47,3,1.2,-18.0,0,"Juriste"],["Technicien comptable ou financier","BTS comptabilité et gestion, BUT GEA","Droit, gestion, communication",99,5,19.1,-9.7,0,"Technicien comptable"],["Employé comptable qualifié","Bac pro, BTS du tertiaire","Droit, gestion, communication",99,5,-15.4,-26.1,0,"Employé comptable"],["Cadre comptable ou financier (PME)","DSCG, master, école de commerce","Droit, gestion, communication",78,4,5.4,-22.9,0,"Cadre comptable (PME)"],["Cadre RH et recrutement","Master RH, école de commerce","Droit, gestion, communication",56,3,-12.5,-44.8,0,"Cadre RH"],["Cadre de la communication","Master, école de communication","Droit, gestion, communication",72,4,-11.3,-45.4,0,"Communication"],["Cadre de la publicité","Master, école de commerce","Droit, gestion, communication",72,4,-35.1,-46.3,1,"Publicité"],["Secrétaire","Bac pro, BTS du tertiaire","Droit, gestion, communication",94,5,-18.0,-30.4,0,"Secrétaire"],["Ingénieur en développement informatique","École d'ingénieurs, master informatique","Informatique et création",82,5,-34.2,-43.7,0,"Ingénieur développement"],["Technicien en développement informatique","BTS SIO, BUT informatique","Informatique et création",90,5,-37.0,-42.1,0,"Technicien développement"],["Technicien support et installation informatique","BTS SIO, BUT réseaux","Informatique et création",85,5,6.6,-21.3,0,"Support informatique"],["Chef de projet informatique","École d'ingénieurs, master","Informatique et création",82,5,-7.5,-28.9,0,"Chef de projet informatique"],["Journaliste","École de journalisme, master","Informatique et création",90,5,-11.6,-21.6,1,"Journaliste"],["Graphiste, assistant des arts graphiques","DN MADE, école de design","Informatique et création",62,4,-32.7,-50.6,1,"Graphiste"],["Architecte salarié","École d'architecture · bac+5","Informatique et création",34,2,-37.7,-51.8,1,"Architecte"],["Maçon qualifié","CAP, bac pro","Artisanat, bâtiment, services",2,1,-24.8,-22.5,0,"Maçon"],["Électricien qualifié du bâtiment","CAP, bac pro","Artisanat, bâtiment, services",23,2,-24.7,-27.6,0,"Électricien"],["Plombier-chauffagiste","CAP, bac pro","Artisanat, bâtiment, services",45,3,-23.6,-24.9,0,"Plombier"],["Menuisier du bâtiment","CAP, bac pro","Artisanat, bâtiment, services",25,2,-19.0,-29.2,0,"Menuisier"],["Cuisinier, commis de cuisine","CAP, bac pro","Artisanat, bâtiment, services",16,1,21.2,-3.7,0,"Cuisinier"],["Boulanger, pâtissier","CAP, bac pro","Artisanat, bâtiment, services",16,1,23.8,-0.2,0,"Boulanger"],["Coiffeur salarié","CAP, brevet professionnel","Artisanat, bâtiment, services",32,2,-22.5,-11.9,0,"Coiffeur"],["Conducteur routier","CAP, bac pro, titre","Artisanat, bâtiment, services",61,4,15.6,-4.3,0,"Routier"],["Agent de sécurité","CAP, titre professionnel","Artisanat, bâtiment, services",50,3,5.3,-1.8,0,"Agent de sécurité"]];
+  var base=5,tri='v',dom='',on=null;
+  var $=function(i){return document.getElementById(i);},sec=$('choisir-ses-etudes'),plot=$('ce-plot'),info=$('ce-info'),body=$('ce-body'),cap=$('ce-cap');
+  if(!plot)return;
   var doms=[];D.forEach(function(r){if(doms.indexOf(r[2])<0)doms.push(r[2]);});
-  box.innerHTML='<span class="ce-lab">Domaine</span>'+[''].concat(doms).map(function(d){return '<button type="button" data-ce-dom="'+d+'" aria-pressed="'+(d===dom)+'">'+(d||'Tous')+'</button>';}).join('');
+  $('ce-dom').innerHTML='<span class="ce-lab">Domaine</span>'+[''].concat(doms).map(function(d){return '<button type="button" data-ce-dom="'+d+'" aria-pressed="'+(d===dom)+'">'+(d||'Tous')+'</button>';}).join('');
   function fmt(v){return (v<0?'\u2212':'+')+Math.abs(v).toFixed(1).replace('.',',')+'\u00a0%';}
-  function draw(){
+  function ref(){return base===5?'2019':'novembre 2022';}
+  function hit(a,b){return a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1];}
+  function quad(){
+    var W=Math.max(280,plot.clientWidth),mob=W<700,H=mob?600:680,L=mob?40:56,R=mob?8:16,T=14,B=44,fs=mob?12:13.5,rad=mob?5:6.5;
+    var x=function(v){return L+v/100*(W-L-R);},y=function(v){return T+(78-v)/138*(H-T-B);};
+    var x0=x(50),y0=y(0),o=[],boxes=[],c=document.createElement('canvas').getContext('2d');
+    var fam=getComputedStyle(plot).fontFamily;
+    function tw(s,f,w){c.font=(w||400)+' '+f+'px '+fam;return c.measureText(s).width;}
+    var vis=D.filter(function(r){return !dom||r[2]===dom;});
+    var Q=[[L,T,x0,y0,1,0],[x0,T,W-R,y0,1,1],[L,y0,x0,H-B,0,0],[x0,y0,W-R,H-B,0,1]];
+    o.push('<svg width="'+W+'" height="'+H+'" role="group" aria-label="Quadrant : exposition à l\'IA en abscisse, embauches de jeunes par rapport à '+ref()+' en ordonnée">');
+    Q.forEach(function(q){
+      o.push('<rect x="'+q[0]+'" y="'+q[1]+'" width="'+(q[2]-q[0])+'" height="'+(q[3]-q[1])+'" class="'+(q[4]?'ce-qh':'ce-qb')+'"/>');
+      var n=vis.filter(function(r){return (r[base]>=0)==!!q[4]&&(r[3]>50)==!!q[5];}).length;
+      var a=q[4]?'Embauche plus':'Embauche moins',b=(q[5]?'plus exposé':'peu exposé')+' · '+n+' métier'+(n>1?'s':'');
+      var f1=mob?14:17,f2=mob?12:13.5,tx=q[5]?q[2]-10:q[0]+10,ty=q[4]?q[1]+f1+6:q[3]-f2-13,an=q[5]?'end':'start',w=Math.max(tw(a,f1,600),tw(b,f2));
+      o.push('<text x="'+tx+'" y="'+ty+'" text-anchor="'+an+'" class="ce-qt" style="font-size:'+f1+'px">'+a+'</text><text x="'+tx+'" y="'+(ty+f2+4)+'" text-anchor="'+an+'" class="ce-qs" style="font-size:'+f2+'px">'+b+'</text>');
+      boxes.push(q[5]?[tx-w-4,ty-f1,tx,ty+f2+8]:[tx,ty-f1,tx+w+4,ty+f2+8]);
+    });
+    [-60,-40,-20,0,20,40,60].forEach(function(v){o.push('<text x="'+(L-6)+'" y="'+(y(v)+4)+'" text-anchor="end" class="ce-ax">'+(v<0?'\u2212':v>0?'+':'')+Math.abs(v)+(mob?'':'\u00a0%')+'</text>');});
+    o.push('<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y0+'" y2="'+y0+'" class="ce-l0"/><line x1="'+x0+'" x2="'+x0+'" y1="'+T+'" y2="'+(H-B)+'" class="ce-l0"/>');
+    o.push('<text x="'+L+'" y="'+(H-B+18)+'" class="ce-ax">\u2190 Peu exposé à l\'IA</text><text x="'+(W-R)+'" y="'+(H-B+18)+'" text-anchor="end" class="ce-ax">Très exposé à l\'IA \u2192</text>');
+    var lr='Au niveau de '+ref();
+    var P=vis.map(function(r){var a=x(r[3]),b=y(r[base]);var m=rad+(mob?2:4),z=[a-m,b-m,a+m,b+m];z.p=r;boxes.push(z);return {r:r,x:a,y:b};});
+    var bg=[],lab=[];
+    if(dom)D.forEach(function(r){if(r[2]!==dom)bg.push('<circle cx="'+x(r[3])+'" cy="'+y(r[base])+'" r="'+(rad-2)+'" class="ce-off"/>');});
+    P.slice().sort(function(a,b){return (b.r[3]>94)-(a.r[3]>94)||Math.abs(b.r[base])-Math.abs(a.r[base]);}).forEach(function(p){
+      var s=p.r[8],w=tw(s,fs),h=fs,g=rad+4,k=[
+        [p.x+g,p.y+h*.35,'start'],[p.x-g,p.y+h*.35,'end'],[p.x,p.y-g,'middle'],[p.x,p.y+g+h*.75,'middle'],
+        [p.x+g-2,p.y-g+2,'start'],[p.x+g-2,p.y+g+h*.5,'start'],[p.x-g+2,p.y-g+2,'end'],[p.x-g+2,p.y+g+h*.5,'end'],[p.x+rad,p.y+g+h*.75,'end'],[p.x+rad,p.y-g,'end'],
+        [p.x+rad,p.y+g+h*2,'end',1],[p.x+rad,p.y-g-h*1.4,'end',-1],[p.x-rad,p.y+g+h*2,'start',1],[p.x-rad,p.y-g-h*1.4,'start',-1]];
+      // passe 1 : sans couper l'axe vertical ; passe 2 : toléré
+      for(var i=0;i<k.length*2;i++){
+        var q=k[i%k.length],a=q[2]==='start'?q[0]:q[2]==='end'?q[0]-w:q[0]-w/2,bx=[a-2,q[1]-h*.85,a+w+2,q[1]+h*.28];
+        if(q[3]&&mob)continue;
+        if(bx[0]<L||bx[2]>W-R||bx[1]<T||bx[3]>H-B)continue;
+        if(i<k.length&&bx[0]<x0&&bx[2]>x0)continue;
+        if(boxes.some(function(z){return z.p!==p.r&&hit(bx,z);}))continue;
+        if(q[3])lab.push('<line x1="'+p.x+'" x2="'+p.x+'" y1="'+(p.y+q[3]*(rad+2))+'" y2="'+(q[3]>0?bx[1]:bx[3]+1)+'" class="ce-l0"/>');
+        boxes.push(bx);lab.push('<text x="'+q[0]+'" y="'+q[1]+'" text-anchor="'+q[2]+'" class="ce-pl" style="font-size:'+fs+'px">'+s+'</text>');break;
+      }
+    });
+    var refy=y0-6,rw=tw(lr,12),rb=[W-R-rw-8,refy-11,W-R,refy+3];
+    if(!boxes.some(function(z){return hit(rb,z);}))lab.push('<text x="'+(W-R-6)+'" y="'+refy+'" text-anchor="end" class="ce-ax">'+lr+'</text>');
+    o.push(bg.join('')+lab.join(''));
+    P.forEach(function(p){var r=p.r,i=D.indexOf(r);
+      o.push('<g class="ce-pt'+(r[base]>=0?'':' ce-neg')+(i===on?' ce-on':'')+'" data-ce-i="'+i+'" tabindex="0" role="img" aria-label="'+r[0]+' : exposition '+r[3]+' sur 100, embauches '+fmt(r[base])+'"><circle cx="'+p.x+'" cy="'+p.y+'" r="'+(mob?13:14)+'" fill="transparent"/><circle cx="'+p.x+'" cy="'+p.y+'" r="'+rad+'" class="ce-dot"/></g>');});
+    o.push('</svg>');plot.innerHTML=o.join('');
+  }
+  function show(i){
+    on=i;plot.querySelectorAll('.ce-pt').forEach(function(g){g.classList.toggle('ce-on',+g.dataset.ceI===i);});
+    if(i===null){info.textContent=(plot.clientWidth<700?'Touchez':'Survolez')+' un point pour voir le métier, ses formations et ses chiffres.';return;}
+    var r=D[i];info.innerHTML='<b>'+r[0]+(r[7]?'\u00a0*':'')+'</b> ('+r[1]+') · exposition '+r[3]+' sur 100 · embauches de jeunes '+fmt(r[5])+' depuis 2019, '+fmt(r[6])+' depuis novembre 2022';
+  }
+  function table(){
     var L=D.filter(function(r){return !dom||r[2]===dom;}).sort(function(a,b){return tri==='v'?b[base]-a[base]:b[3]-a[3];});
     body.innerHTML=L.map(function(r){
-      var v=r[base],w=Math.min(50,Math.abs(v)/60*50),neg=v<0;
       return '<tr><td>'+r[0]+(r[7]?'\u00a0*':'')+'<small>'+r[1]+'</small></td>'+
         '<td><span class="ce-x ce-x'+r[4]+'" style="background:var(--exp-'+r[4]+')">'+r[3]+'</span></td>'+
-        '<td class="ce-b" aria-hidden="true"><div class="ce-t"><i style="width:'+w+'%;'+(neg?'right:50%;background:var(--cm-orange,#D97706)':'left:50%;background:var(--signal)')+'"></i></div></td>'+
-        '<td class="ce-v">'+fmt(v)+'</td></tr>';}).join('');
+        '<td class="ce-v">'+fmt(r[5])+'</td><td class="ce-v">'+fmt(r[6])+'</td></tr>';}).join('');
     var n=L.filter(function(r){return r[base]>=0;}).length;
-    cap.textContent=n+' métier'+(n>1?'s':'')+' sur '+L.length+' au niveau ou au-dessus de '+(base===5?'2019':'novembre 2022')+' (mars 2026).';
+    cap.textContent=n+' métier'+(n>1?'s':'')+' sur '+L.length+' au niveau ou au-dessus de '+ref()+' (mars 2026).';
   }
-  document.getElementById('choisir-ses-etudes').addEventListener('click',function(e){
+  function draw(){quad();show(null);table();}
+  sec.addEventListener('click',function(e){
+    var g=e.target.closest('.ce-pt');if(g){show(+g.dataset.ceI);return;}
     var b=e.target.closest('button');if(!b)return;
     if(b.dataset.ceBase)base=+b.dataset.ceBase;else if(b.dataset.ceTri)tri=b.dataset.ceTri;else if(b.dataset.ceDom!==undefined)dom=b.dataset.ceDom;else return;
     b.parentNode.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b);});
     draw();
   });
-  draw();
+  ['mouseover','focusin'].forEach(function(k){plot.addEventListener(k,function(e){var g=e.target.closest('.ce-pt');if(g)show(+g.dataset.ceI);});});
+  var lw=0;window.addEventListener('resize',function(){if(plot.clientWidth!==lw){lw=plot.clientWidth;quad();show(null);}});
+  draw();lw=plot.clientWidth;
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(quad);
 })();
 </script>
 

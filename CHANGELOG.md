@@ -8,8 +8,8 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
-- `observatoires/france.html`, section « Choisir ses études » : 36 métiers visés, avec
-  leur exposition à l'IA et les embauches de jeunes en CDI, comparées à 2019 ou à
+- `observatoires/france.html`, section « Choisir ses études » : quadrant interactif et
+  tableau repliable de 36 métiers visés, avec leur exposition à l'IA et les embauches de jeunes en CDI, comparées à 2019 ou à
   novembre 2022. Point de départ : article d'Alain Goudey sur Parcoursup 2027
 - `assets/data/embauches-jeunes-metiers-lift-2026.json` : données de la section, recalculées
   depuis le tracker du LIFT (HEC Paris, CC BY 4.0)
