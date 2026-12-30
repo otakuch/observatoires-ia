@@ -76,6 +76,24 @@
     "ai_type": "generative"
   },
   {
+    "date": "2026-12-08",
+    "source": "Eastman Kodak Company · communiqué d'entreprise",
+    "country": "INT",
+    "title": {
+      "fr": "Kodak relance le microfilm pour les archives · vente à partir de 2027 · affirmation du fabricant, sans lien démontré avec l'IA",
+      "en": "Kodak brings back microfilm for archives · on sale from 2027 · manufacturer's claim, no demonstrated link to AI"
+    },
+    "excerpt": {
+      "fr": "Communiqué du 8 décembre 2026. Kodak annonce une gamme de microfilms, distribuée par Genus à partir de 2027 et présentée comme un complément aux archives numériques. La durée de conservation de 500 ans est avancée par le fabricant, sous conditions de traitement et de stockage. D'après Phototrend, Fujifilm a cessé de prendre des commandes de microfilm fin 2025 : la relance peut répondre à une pénurie. L'observatoire y voit un cas à suivre pour son hypothèse de singularité analogique, pas une preuve.",
+      "en": "Press release of December 8, 2026. Kodak announces a microfilm range, distributed by Genus from 2027 and presented as a complement to digital archives. The 500-year lifespan is the manufacturer's claim, subject to processing and storage conditions. According to Phototrend, Fujifilm stopped taking microfilm orders at the end of 2025: the relaunch may respond to a shortage. The observatory sees it as a case to follow for its analog singularity hypothesis, not as evidence."
+    },
+    "summary": {
+      "fr": "Un support analogique revient sur le marché. Reste à savoir si la cause est l'IA, les cyberattaques ou le départ d'un fournisseur.",
+      "en": "An analog medium returns to the market. Whether the cause is AI, cyberattacks or a supplier's exit remains an open question."
+    },
+    "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+  },
+  {
     "date": "2026-12-05",
     "source": "NBER Working Paper 36136 · Tianyu Fan (Princeton) & Pascual Restrepo (Yale)",
     "country": "US",

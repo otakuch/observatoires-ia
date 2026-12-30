@@ -22,7 +22,7 @@ SUB = "assets/ciel-marine-sous-pages.css"
 PAGES = [
     "index.html", "briefings.html", "contact.html", "donnees.html",
     "methodologie.html", "a-propos.html", "partenariats.html", "veille.html",
-    "styleguide.html",
+    "styleguide.html", "singularite-analogique.html",
     "observatoires/france.html", "observatoires/suisse.html",
     "observatoires/comparer.html", "observatoires/europe.html",
 ]

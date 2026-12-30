@@ -4,6 +4,15 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Singularité analogique, hypothèse à tester (30 décembre 2026)
+
+### Added
+
+- `singularite-analogique.html` (FR et EN) : hypothèse de recherche, six propositions réfutables,
+  huit indicateurs affichés « n.d. », cas du microfilm. Aucun score du site n'en dépend
+- Menu « Méthodologie » déroulant, lien en pied de page et section 13 de la méthodologie
+- Veille : communiqué Kodak du 8 décembre 2026
+
 ## [Unreleased] · Trajectoires·ia : suites de l'analyse externe (30 décembre 2026)
 
 ### Added

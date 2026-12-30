@@ -8356,6 +8356,7 @@ const I18N = {
     "nav.veille": "Veille",
     "nav.data": "Données",
     "nav.method": "Méthodologie",
+    "nav.hypo": "Singularité analogique",
     "nav.about": "À propos",
     "nav.partner": "Partenariats",
     "nav.contact": "Contact",
@@ -8399,6 +8400,7 @@ const I18N = {
     "nav.veille": "Field Report",
     "nav.data": "Open Data",
     "nav.method": "Methodology",
+    "nav.hypo": "Analog singularity",
     "nav.about": "About",
     "nav.partner": "Partnerships",
     "nav.contact": "Contact",
@@ -8532,7 +8534,13 @@ function renderNav(currentPage) {
         ${link("briefings.html", "memos", "briefings")}
         ${link("veille.html", "veille", "veille")}
         ${link("donnees.html", "data", "donnees")}
-        ${link("methodologie.html", "method", "methodologie")}
+        <div class="nav-dropdown${currentPage === "methodologie" || currentPage === "hypo" ? " current" : ""}">
+          <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.method">${t("nav.method")}</span><span class="nav-caret" aria-hidden="true">▾</span></button>
+          <div class="nav-dropdown-menu">
+            ${link("methodologie.html", "method", "methodologie")}
+            ${link("singularite-analogique.html", "hypo", "hypo")}
+          </div>
+        </div>
         ${link("a-propos.html", "about", "about")}
         ${link("partenariats.html", "partner", "partenariats")}
         ${link("contact.html", "contact", "contact")}
@@ -8566,6 +8574,7 @@ function renderNav(currentPage) {
       <a href="${root}veille.html" data-i18n="nav.veille">${t("nav.veille")}</a>
       <a href="${root}donnees.html" data-i18n="nav.data">${t("nav.data")}</a>
       <a href="${root}methodologie.html" data-i18n="nav.method">${t("nav.method")}</a>
+      <a href="${root}singularite-analogique.html" class="mobile-sub" data-i18n="nav.hypo">${t("nav.hypo")}</a>
       <a href="${root}a-propos.html" data-i18n="nav.about">${t("nav.about")}</a>
       <a href="${root}partenariats.html" data-i18n="nav.partner">${t("nav.partner")}</a>
       <a href="${root}contact.html" data-i18n="nav.contact">${t("nav.contact")}</a>
@@ -8597,6 +8606,7 @@ function renderFooter() {
       <div class="foot-col foot-col-links">
         <div class="foot-col-label mono" data-i18n="foot.about">${t("foot.about")}</div>
         <a href="${root}methodologie.html" data-i18n="foot.method">${t("foot.method")}</a>
+        <a href="${root}singularite-analogique.html" data-i18n="nav.hypo">${t("nav.hypo")}</a>
         <a href="${root}veille.html" data-i18n="nav.veille">${t("nav.veille")}</a>
         <a href="${root}partenariats.html" data-i18n="nav.partner">${t("nav.partner")}</a>
         <a href="${root}contact.html" data-i18n="nav.contact">${t("nav.contact")}</a>
