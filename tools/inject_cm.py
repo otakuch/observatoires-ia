@@ -64,7 +64,7 @@ def main():
         if key not in cache:
             css = "\n\n".join(io.open(os.path.join(ROOT, f), encoding="utf-8").read().strip() for f in layers)
             cache[key] = BEGIN + "\n" + css + "\n" + END + "\n"
-        block = cache[key]
+        block = cache[key].replace("url('polices.css')", "url('" + "../" * rel.count("/") + "assets/polices.css')")
         p = os.path.join(ROOT, rel)
         if not os.path.exists(p):
             print("SKIP (absent)", rel)

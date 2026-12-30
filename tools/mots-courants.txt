@@ -1,0 +1,211 @@
+# Mots courants testés dans la recherche de métiers (France et Suisse)
+infirmier
+infirmière
+aide-soignante
+aide soignant
+vendeur
+vendeuse
+secrétaire
+comptable
+caissier
+caissière
+électricien
+maçon
+livreur
+agent de sécurité
+agent d'entretien
+femme de ménage
+serveuse
+serveur
+coiffeuse
+coiffeur
+cuisinière
+cuisinier
+magasinier
+assistante maternelle
+avocate
+développeuse
+professeur des écoles
+assistante de direction
+médecin
+docteur
+dentiste
+kiné
+psychologue
+pharmacienne
+sage-femme
+vétérinaire
+ambulancier
+orthophoniste
+opticien
+auxiliaire de vie
+aide ménagère
+assistante sociale
+éducatrice
+nounou
+puéricultrice
+animatrice
+institutrice
+enseignante
+prof
+professeur
+formatrice
+chercheuse
+étudiant
+documentaliste
+bibliothécaire
+commercial
+commerciale
+technico-commercial
+acheteuse
+chef de rayon
+libraire
+fleuriste
+boucher
+boulangère
+pâtissier
+barman
+réceptionniste
+hôtesse d'accueil
+téléconseillère
+gouvernante
+chauffeur
+chauffeur routier
+chauffeur de bus
+taxi
+facteur
+cariste
+logisticienne
+préparateur de commandes
+conducteur de train
+pilote
+hôtesse de l'air
+mécanicien
+mécanicienne
+garagiste
+carrossier
+soudeur
+ouvrier
+ouvrière
+opérateur
+technicien de maintenance
+usineur
+ingénieur
+ingénieure
+architecte
+dessinateur
+géomètre
+plombier
+menuisier
+charpentier
+peintre
+carreleur
+couvreur
+chef de chantier
+paysagiste
+jardinier
+agriculteur
+agricultrice
+éleveuse
+vigneron
+bûcheron
+pêcheur
+banquier
+conseillère bancaire
+assureur
+courtier
+trader
+actuaire
+auditrice
+contrôleuse de gestion
+gestionnaire de paie
+rh
+ressources humaines
+recruteuse
+directrice des ressources humaines
+juriste
+notaire
+juge
+huissier
+greffière
+policier
+policière
+gendarme
+pompier
+militaire
+gardien
+douanier
+agent immobilier
+architecte d'intérieur
+décoratrice
+informaticien
+informaticienne
+développeur web
+programmeur
+technicien informatique
+data analyst
+data scientist
+chef de projet
+cheffe de projet
+product owner
+cybersécurité
+webmaster
+graphiste
+designer
+ux designer
+journaliste
+rédactrice
+traductrice
+interprète
+photographe
+vidéaste
+monteuse
+community manager
+marketing
+communication
+attachée de presse
+chargée de communication
+influenceuse
+musicienne
+comédienne
+danseuse
+chanteuse
+écrivain
+artiste
+styliste
+couturière
+bijoutière
+horloger
+esthéticienne
+maquilleuse
+coach
+coach sportif
+guide touristique
+agent de voyages
+consultante
+manager
+directeur général
+entrepreneur
+assistante administrative
+employé de commerce
+employé de bureau
+agent administratif
+standardiste
+laborantine
+technicien de laboratoire
+radiologue
+chirurgien
+kinésithérapeute
+physiothérapeute
+ergothérapeute
+éducateur spécialisé
+travailleur social
+surveillant
+concierge
+magazinier
+infirmire
+electricien
+comtable
+plombié
+mecanicien
+aide a domicile

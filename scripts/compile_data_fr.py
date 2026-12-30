@@ -65,7 +65,9 @@ def compile_metiers():
 
         # Average of all source values (rounded)
         scores = [s["val"] for s in job["sources"] if isinstance(s["val"], (int, float))]
-        avg_score = round(sum(scores) / len(scores), 1) if scores else None
+        # notes sur 10 seulement : une part de tâches ou une prime de prix ne se moyenne pas avec elles
+        notes = [x for x in scores if x <= 10]
+        avg_score = round(sum(notes) / len(notes), 1) if notes else None
 
         # Sources transformed
         sources = []

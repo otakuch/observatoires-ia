@@ -19,14 +19,7 @@ HEAD_INJECT = """<!-- Canonical & Social -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@naullyn">
 <meta name="theme-color" content="#103454">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q52TZ7QT84"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){{dataLayer.push(arguments);}}
-  gtag('js', new Date());
-  gtag('config', 'G-Q52TZ7QT84');
-</script>
+<script src="{racine}assets/mesure.js" data-ga="G-Q52TZ7QT84"></script>
 """
 
 # Read shared assets
@@ -69,7 +62,7 @@ def bundle(src_path, dst_path):
         canonical = SITE_URL + "/" + rel.replace(os.sep, "/")
 
     # Inject GA + canonical + OG before </head>
-    head_block = HEAD_INJECT.format(canonical=canonical)
+    head_block = HEAD_INJECT.format(canonical=canonical, racine="../" * rel.count(os.sep))
     html = html.replace("</head>", head_block + "</head>", 1)
 
     with open(dst_path, "w", encoding="utf-8") as f:

@@ -48,6 +48,7 @@ const dessiner = ({ roue, parcours, temps }) => {
 async function enregistrer(browser, base, nom) {
   const D = DEMOS[nom], dir = await mkdtemp(join(tmpdir(), `demo-${nom}-`)), images = [];
   const ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: ECHELLE, reducedMotion: 'reduce' });
+  await ctx.addInitScript(() => localStorage.setItem('obs-mesure', JSON.stringify({ c: 'non', t: Date.now() })));
   const page = await ctx.newPage();
   await page.goto(`${base}exemples-tableaux.html#${D.id}`, { waitUntil: 'domcontentloaded' });
   await page.addStyleTag({ content: HABILLAGE });

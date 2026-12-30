@@ -23,3 +23,6 @@
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ tog(db,dm,false); tog(mb,mm,false); } });
   lab();
 })();
+/* lien « Aller au contenu », visible au clavier */
+(function(){ var m; function pose(){ m=document.querySelector('main'); if(!m||document.querySelector('.tj-saut')) return; if(!m.id) m.id='contenu'; if(!m.hasAttribute('tabindex')) m.setAttribute('tabindex','-1'); var a=document.createElement('a'); a.className='tj-saut'; a.href='#'+m.id; a.textContent='Aller au contenu'; document.body.insertBefore(a,document.body.firstChild); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',pose); else pose(); })();

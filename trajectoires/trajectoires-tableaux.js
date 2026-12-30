@@ -25,6 +25,7 @@
   function chip(h){ return '<span class="tb-chip '+HOR[h][1]+'">'+HOR[h][0]+'</span>'; }
   function fiche(l,p,pr){ var b=PROFILS.find(function(x){ return x[0]===pr; }); return 'trajectoire.html?'+new URLSearchParams({pays:p,metier:l,xp:b?b[2]:'b3'}); }
   function find(txt){ var q=nrm(txt), L=D[S.pays]; if(q.length<2) return null;
+    if(window.TJRech){ var h=TJRech.chercher(L,S.pays,txt,function(x){ return x.l; },1); return L.find(function(x){ return nrm(x.l)===q; })||(h.mode==='proche'?null:h.hits[0])||null; }
     return L.find(function(x){ return nrm(x.l)===q; })||L.find(function(x){ return nrm(x.l).indexOf(q)===0; })||L.find(function(x){ return nrm(x.l).indexOf(q)>=0; })||null; }
   function clamp(v,a,b){ v=parseFloat(String(v).replace(',','.')); return isNaN(v)?a:Math.min(b,Math.max(a,v)); }
   function free(){ return 100-USE.reduce(function(t,u){ return t+S.al[u[0]]; },0); }
@@ -92,7 +93,7 @@
     print:function(){ setTimeout(function(){ var d=[].slice.call(host.querySelectorAll('details')), w=d.map(function(x){ return x.open; }), t=document.title; d.forEach(function(x){ x.open=true; }); document.title='Trajectoires-ia_tableau-'+vue; window.print(); setTimeout(function(){ document.title=t; d.forEach(function(x,i){ x.open=w[i]; }); },400); },0); },
     reset:function(){ S=VUES[vue].init(); err={}; msg=''; }
   };
-  function setJob(id,v,ok){ var j=find(v); if(j){ delete err[id]; ok(j); } else err[id]='Métier introuvable dans cette liste. Essayez un mot plus court.'; }
+  function setJob(id,v,ok){ var j=find(v); if(j){ delete err[id]; ok(j); } else { var w=window.TJRech?TJRech.chercher(D[S.pays],S.pays,v,function(x){ return x.l; },3).hits:[]; err[id]=w.length?'Pas encore de fiche pour ce métier. Les plus proches : '+w.map(function(x){ return x.l; }).join(' ; ')+'.':'Métier introuvable dans cette liste. Essayez un mot plus courant.'; }; }
 
   var VUES={};
   /* ───────── Personnel ───────── */
@@ -122,7 +123,8 @@
       var plan=[['30 jours',function(r){ return r.p; }],['60 jours',function(r){ return 'Se former : '+r.s.charAt(0).toLowerCase()+r.s.slice(1)+'.'; }],['90 jours',function(r){ return 'Négocier : '+r.o.charAt(0).toLowerCase()+r.o.slice(1); }]];
       var nb1=picks.length*3, dn=picks.reduce(function(t,p){ return t+[0,1,2].filter(function(i){ return S.done[p.id+i]; }).length; },0);
       var piste=j.r[S.piste];
-      var e='Objet : préparer l’évolution de mon poste\n\nMon métier : '+j.l+'.\n'+(fh==null?'':'Avec une hypothèse de '+fr(sh)+' % de temps gagné, l’IA pourrait me libérer environ '+dur(fh)+' par semaine.\n')+
+      var z=window.TJRep?TJRep.sit(S.pays,j.l):null;
+      var e='Objet : préparer l’évolution de mon poste\n\nMon métier : '+j.l+(z&&z.secteur&&z.secteur!=='Autre secteur'?' (secteur : '+z.secteur+')':'')+'.\n'+(z&&z.taches.length?'Mes tâches principales :\n'+z.taches.map(function(t){ return '· '+t; }).join('\n')+'\n\n':'')+(fh==null?'':'Avec une hypothèse de '+fr(sh)+' % de temps gagné, l’IA pourrait me libérer environ '+dur(fh)+' par semaine.\n')+
         (picks.length?'\nJe propose d’en consacrer une partie à :\n'+picks.map(function(p){ return '· '+p.n+'. Premier pas : '+p.p.charAt(0).toLowerCase()+p.p.slice(1); }).join('\n')+
         '\n\nPour y arriver, j’aurais besoin de :\n'+picks.map(function(p){ return '· '+p.o.replace(/\.$/,'')+' ; formation : '+p.s.charAt(0).toLowerCase()+p.s.slice(1)+'.'; }).join('\n'):'')+
         '\n\nCe rôle devrait figurer dans mon descriptif de poste et être pris en compte dans mon évaluation. Je propose un point dans trois mois pour mesurer ce qui a changé.';

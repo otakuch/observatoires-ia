@@ -110,7 +110,7 @@
           },
           "exposure_score_avg": {
             "type": ["number", "null"],
-            "description": "Moyenne pondérée des scores de toutes les sources"
+            "description": "Moyenne des notes sur 10 ; les autres mesures (pourcentage de tâches, prime de prix) en sont exclues"
           },
           "exposure_scale": {
             "type": "string",

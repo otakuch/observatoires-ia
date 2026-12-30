@@ -54,7 +54,7 @@ def main():
     ok = True
     for rel in PAGES:
         s = read(rel)
-        out = strip(strip(s, CSS_BEGIN, CSS_END), JS_BEGIN, JS_END) if mode == "--remove" else inject(s, css, js)
+        out = strip(strip(s, CSS_BEGIN, CSS_END), JS_BEGIN, JS_END) if mode == "--remove" else inject(s, css.replace("url('polices.css')", "url('" + "../" * rel.count("/") + "assets/polices.css')"), js)
         if mode == "--check":
             same = out == s
             ok &= same

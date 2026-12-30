@@ -17,6 +17,7 @@ const vues = exemples.map((id) => [id, `exemples-tableaux.html#${id}`, '.xp-app'
 const browser = await chromium.launch();
 await Promise.all([false, true].map(async (sombre) => {
   const ctx = await browser.newContext({ viewport: { width: 1360, height: 1020 }, reducedMotion: 'reduce' });
+  await ctx.addInitScript(() => localStorage.setItem('obs-mesure', JSON.stringify({ c: 'non', t: Date.now() })));
   if (sombre) await ctx.addInitScript(() => localStorage.setItem('obs-theme', 'dark'));
   for (const [nom, url, sel] of vues) {
     const page = await ctx.newPage();

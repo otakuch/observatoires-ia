@@ -227,7 +227,7 @@
         "AMF"
       ],
       "exposure_score_primary": 25.4,
-      "exposure_score_avg": 10.7,
+      "exposure_score_avg": 7.0,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -1092,7 +1092,7 @@
         "DSA"
       ],
       "exposure_score_primary": 6,
-      "exposure_score_avg": 8.1,
+      "exposure_score_avg": 6.4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": "reorg",
@@ -1225,7 +1225,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 9,
-      "exposure_score_avg": 10.7,
+      "exposure_score_avg": 8.4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": "auto",
@@ -1357,7 +1357,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 8,
-      "exposure_score_avg": 10.1,
+      "exposure_score_avg": 7.6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": "auto",
@@ -2742,7 +2742,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 4,
-      "exposure_score_avg": 5.4,
+      "exposure_score_avg": 4.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": "reorg",
@@ -2860,7 +2860,7 @@
         "CSP"
       ],
       "exposure_score_primary": 3,
-      "exposure_score_avg": 4.3,
+      "exposure_score_avg": 2.5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": "reorg",
@@ -3880,7 +3880,7 @@
         "DORA"
       ],
       "exposure_score_primary": 10,
-      "exposure_score_avg": 10.2,
+      "exposure_score_avg": 8.5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": "grow",
@@ -4034,7 +4034,7 @@
         "NIS2"
       ],
       "exposure_score_primary": 8,
-      "exposure_score_avg": 10.3,
+      "exposure_score_avg": 8.1,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": "reorg",
@@ -4174,7 +4174,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 9,
-      "exposure_score_avg": 9.7,
+      "exposure_score_avg": 7.7,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": "auto",
@@ -4398,7 +4398,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 7,
-      "exposure_score_avg": 9.5,
+      "exposure_score_avg": 7.7,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": "reorg",
@@ -4537,7 +4537,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 6.8,
-      "exposure_score_avg": 7.9,
+      "exposure_score_avg": 5.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -4663,7 +4663,7 @@
         "DSA"
       ],
       "exposure_score_primary": 7,
-      "exposure_score_avg": 8.8,
+      "exposure_score_avg": 6.9,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": "grow",
@@ -4902,7 +4902,7 @@
         "DORA"
       ],
       "exposure_score_primary": 7.2,
-      "exposure_score_avg": 8.3,
+      "exposure_score_avg": 6.5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -5601,7 +5601,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 6,
-      "exposure_score_avg": 8.6,
+      "exposure_score_avg": 6.4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": "reorg",
@@ -6938,7 +6938,7 @@
         "DSA"
       ],
       "exposure_score_primary": 8,
-      "exposure_score_avg": 9.2,
+      "exposure_score_avg": 8.2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7063,7 +7063,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 6,
-      "exposure_score_avg": 8.1,
+      "exposure_score_avg": 5.9,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -8258,7 +8258,7 @@
         "DSA"
       ],
       "exposure_score_primary": 44,
-      "exposure_score_avg": 9.5,
+      "exposure_score_avg": 2.6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -8447,7 +8447,7 @@
         "DSA"
       ],
       "exposure_score_primary": 44,
-      "exposure_score_avg": 13.8,
+      "exposure_score_avg": 6.2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9730,7 +9730,7 @@
       "headcount_fr_2024": 12000,
       "applicable_regulations": [],
       "exposure_score_primary": 44,
-      "exposure_score_avg": 16.0,
+      "exposure_score_avg": 2.0,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,

@@ -4,6 +4,34 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Trajectoires·ia : suites de l'analyse externe (30 décembre 2026)
+
+### Added
+
+- Recherche de métiers tolérante : féminin, pluriel, accents, fautes légères et mots courants.
+  Sans fiche exacte, la page le dit et propose les métiers les plus proches
+- Fiche métier : « Ma réponse » en 30 secondes, reprise des tâches, du secteur et de l'objectif
+  saisis dans Situer, plan sur 90 jours avec dates et fichier d'agenda, dossier de 2 pages
+  pour un conseiller, relais CEP (France), orientation.ch et viamia (Suisse)
+- `assets/mesure.js` : Google Analytics chargé seulement après accord, choix modifiable en bas de page
+- `assets/polices.css` et `assets/fonts/` : polices hébergées sur le site, plus d'appel à Google Fonts
+- `tools/verifier_trajectoires.mjs` : contrôle des libellés, des échelles et de 210 recherches courantes
+
+### Changed
+
+- Métiers voisins : regroupements par tâches et compétences proches, à relire par des professionnels,
+  à la place du rapprochement par la première lettre du code FAP
+- Seules les notes sur 10 entrent dans la fourchette. Les parts de tâches (Coface) et la prime
+  de prix (Imas & Mandel) s'affichent à part, dans leur unité
+- Mention « Lecture par famille de métiers » quand plusieurs métiers partagent les mêmes sources
+- Accessibilité des pages Trajectoires : contrastes, zones tactiles, repères, lien « Aller au contenu »,
+  liste de recherche utilisable au clavier. Sur téléphone, trois sections longues se déplient à la demande
+
+### Fixed
+
+- `metiers-ia-fr.json` : `exposure_score_avg` de 19 métiers mélangeait des échelles différentes
+- Texte « sans tracker » de la page À propos, qui ne correspondait pas à la pratique
+
 ## [Unreleased] · Orientation et embauches de jeunes depuis 2019 (28 décembre 2026)
 
 ### Added

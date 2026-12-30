@@ -1,9 +1,9 @@
 /* Trajectoires·ia · tableaux de bord personnel, équipe et organisation
    Clair par défaut, sombre au choix (html[data-theme="dark"]). */
 :root{ --tb-bg:#F4FAFD; --tb-card:#FFFFFF; --tb-soft:#F4FAFD; --tb-line:#D5E3EE; --tb-track:#E3EEF6; --tb-ink:#1A1D21; --tb-txt:#3B4450; --tb-mut:#5F6368; --tb-acc:#1C77BA; --tb-hi:#E8F2FA; --tb-navy:#103454;
-  --tb-c1:#1C77BA; --tb-c2:#C96A00; --tb-c3:#7A55C7; --tb-c4:#1F8A4C; --tb-c0:#B7C6D6; --tb-now:#1C77BA; --tb-next:#A9D2EE; --tb-warnbg:#FFF3D6; --tb-warn:#7A4A00; --tb-okbg:#E3F4E6; --tb-ok:#1F7A30; }
+  --tb-c1:#1C77BA; --tb-c2:#B05D00; --tb-c3:#7A55C7; --tb-c4:#1C7F46; --tb-c0:#B7C6D6; --tb-now:#1C77BA; --tb-next:#A9D2EE; --tb-warnbg:#FFF3D6; --tb-warn:#7A4A00; --tb-okbg:#E3F4E6; --tb-ok:#1F7A30; }
 html[data-theme="dark"]{ color-scheme:dark; --tb-bg:#081726; --tb-card:#0F2A44; --tb-soft:#0B1E31; --tb-line:#1C3F60; --tb-track:#1C3F60; --tb-ink:#EEF4FA; --tb-txt:#B7C6D6; --tb-mut:#93A6C0; --tb-acc:#6EB7E5; --tb-hi:#133556; --tb-navy:#FFFFFF;
-  --tb-c1:#3B93D3; --tb-c2:#D97B12; --tb-c3:#9475DB; --tb-c4:#33A163; --tb-c0:#5A7390; --tb-now:#5BB1E8; --tb-next:#2B6A97; --tb-warnbg:#3A2F1A; --tb-warn:#FFD9A0; --tb-okbg:#173A27; --tb-ok:#6BD77A; }
+  --tb-c1:#2676B2; --tb-c2:#AD5D08; --tb-c3:#7F5FCB; --tb-c4:#26804D; --tb-c0:#5A7390; --tb-now:#5BB1E8; --tb-next:#2B6A97; --tb-warnbg:#3A2F1A; --tb-warn:#FFD9A0; --tb-okbg:#173A27; --tb-ok:#6BD77A; }
 *{ box-sizing:border-box; } [hidden]{ display:none !important; }
 body{ margin:0; background:var(--tb-bg) !important; color:var(--tb-txt) !important; font-size:15px; line-height:23px; }
 .tb{ padding:32px var(--tj-pad) 0; display:flex; flex-direction:column; gap:20px; }
