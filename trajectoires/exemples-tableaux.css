@@ -44,3 +44,8 @@ html[data-theme="dark"] .xp-app{ box-shadow:none; }
   .xp-wl{ display:block; margin:14px 0 0; padding:0 0 0 24px; font-size:14px; line-height:20px; color:var(--tb-ink); }
   .xp-wl li{ padding:5px 0; border-top:1px solid var(--tb-line); } .xp-wl li b{ float:right; font-weight:500; }
 }
+
+/* tableau de bord personnel : roue et auto-évaluation côte à côte */
+.tb-comp{ align-items:center; } .tb-cg{ display:grid; grid-template-columns:minmax(0,1fr) 138px 138px; gap:6px 12px; align-items:center; padding:9px 0; border-top:1px solid var(--tb-line); } .tb-cg.h{ border:0; padding:0 0 6px; font-size:14px; color:var(--tb-mut); } .tb-cg b{ color:var(--tb-ink); font-size:16px; } .tb-cg select{ width:100%; min-width:0; }
+@media (max-width:560px){ .tb-cg{ grid-template-columns:1fr 1fr; } .tb-cg > span:first-child{ grid-column:1 / -1; } .tb-cg.h > span:first-child{ display:none; } }
+@media print{ .tb-cg{ grid-template-columns:1fr 90pt 90pt; padding:4pt 0; } }

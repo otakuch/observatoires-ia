@@ -321,8 +321,8 @@
           "explanation_fr": "Jumeaux numériques, immeubles connectés."
         },
         {
-          "role": "Expert immobilier durable RE2020",
-          "explanation_fr": "DPE, MaPrimeRénov', rénovation énergétique."
+          "role": "Expert immobilier durable Minergie & CECB",
+          "explanation_fr": "Certificat CECB, Programme Bâtiments, rénovation énergétique."
         },
         {
           "role": "Gestionnaire patrimoine locatif",
@@ -788,8 +788,8 @@
       "rationale_value": 0,
       "reconversion_paths": [
         {
-          "role": "Technicien bornes recharge VE (IRVE)",
-          "explanation_fr": "Installation bornes AC/DC, certification ADVENIR."
+          "role": "Technicien bornes recharge VE",
+          "explanation_fr": "Installation bornes AC/DC, autorisation d'installer de l'ESTI."
         },
         {
           "role": "Expert photovoltaïque & autoconsommation",
@@ -843,7 +843,7 @@
         },
         {
           "role": "Expert RSE & construction bas-carbone",
-          "explanation_fr": "Bilan carbone chantiers, CSRD."
+          "explanation_fr": "Bilan carbone chantiers, standard SNBS."
         },
         {
           "role": "Coordinateur chantier connecté IoT",
@@ -1147,7 +1147,7 @@
         },
         {
           "role": "Diagnostiqueur bâtiment & audit énergétique",
-          "explanation_fr": "DPE, audits thermiques, rénovation."
+          "explanation_fr": "CECB, audits thermiques, rénovation."
         }
       ],
       "sources": [
@@ -2415,8 +2415,8 @@
           "explanation_fr": "Assesseur technique dans les litiges algorithmiques et deepfakes."
         },
         {
-          "role": "Formateur ENM — éthique IA & justice prédictive",
-          "explanation_fr": "Formation initiale et continue des magistrats aux outils IA."
+          "role": "Formateur de magistrats · éthique IA & justice prédictive",
+          "explanation_fr": "CAS en magistrature, formation continue des juges aux outils IA."
         }
       ],
       "sources": [
@@ -2589,8 +2589,8 @@
           "explanation_fr": "TSA, TDAH, dys — rôle pivot en forte demande avec la loi handicap."
         },
         {
-          "role": "Conseiller en évolution professionnelle (CEP)",
-          "explanation_fr": "Transitions pro, VAE, bilan de compétences — marché en expansion."
+          "role": "Conseiller en transitions professionnelles",
+          "explanation_fr": "Bilan de compétences, certification professionnelle pour adultes, reconversion."
         },
         {
           "role": "Expert bien-être scolaire & climat éducatif",
@@ -2771,7 +2771,7 @@
           "explanation_fr": "Monitoring connecté à domicile — forte croissance post-Covid."
         },
         {
-          "role": "Coordinatrice réseau périnatal & HAD",
+          "role": "Coordinatrice réseau périnatal & suivi à domicile",
           "explanation_fr": "Parcours complexes, lien ville-hôpital, prématurité — coordination critique."
         }
       ],
@@ -3099,44 +3099,30 @@
       "fap_code": "3343",
       "median_salary_chf_month": 7800,
       "headcount_ch_2024": 22000,
-      "exposure_score_primary": 6.0,
-      "exposure_score_avg": 6.3,
+      "exposure_score_primary": 2.3,
+      "exposure_score_avg": 2.3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
       "reconversion_paths": [
         {
-          "role": "Journaliste data & fact-checker IA",
-          "explanation_fr": "Maîtriser les outils de vérification automatisée (deepfake, sources) · CAS Data Journalism HES-SO."
+          "role": "Responsable organisation & processus IA",
+          "explanation_fr": "Revoir les processus, choisir les outils et contrôler leurs résultats · brevet fédéral de spécialiste en organisation d'entreprise."
         },
         {
-          "role": "Présentateur·trice multiplateforme & podcast",
-          "explanation_fr": "Développer une audience propre sur YouTube/Spotify en complément du linéaire · formation MAZ."
+          "role": "Chef·fe de cabinet · bras droit de direction",
+          "explanation_fr": "Préparer les décisions, suivre les projets, garder la confidentialité · diplôme fédéral d'expert·e en management de l'organisation."
         },
         {
-          "role": "Responsable éditorial IA & médias (RTSR/SRG)",
-          "explanation_fr": "Superviser l'intégration IA dans les rédactions · Master journalisme UNIL."
+          "role": "Spécialiste RH & expérience collaborateur",
+          "explanation_fr": "Accueil, entretiens, situations sensibles · brevet fédéral de spécialiste RH."
         }
       ],
       "sources": [
         {
-          "tier": 2,
-          "exposure_score": 6.0,
-          "year": 2024,
-          "citation": "MAZ Lucerne · journaliste plateau et IA 2024",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7.0,
-          "year": 2025,
-          "citation": "RTSR · impact IA sur les présentateurs TV",
-          "ai_type": "unspecified"
-        },
-        {
           "tier": 1,
-          "exposure_score": 6.0,
+          "exposure_score": 2.3,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · News anchors 55.2% observed (Anthropic EconIndex 2026)",
+          "citation": "Massenkoff & McCrory · Executive Secretaries and Executive Administrative Assistants (SOC 43-6011) : 23.4% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
           "ai_type": "generative"
         }
       ],
@@ -3149,44 +3135,65 @@
       "fap_code": "4120",
       "median_salary_chf_month": 6200,
       "headcount_ch_2024": 52000,
-      "exposure_score_primary": 6.0,
-      "exposure_score_avg": 6.3,
+      "exposure_score_primary": 4.5,
+      "exposure_score_avg": 5.7,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
       "reconversion_paths": [
         {
-          "role": "Journaliste data & fact-checker IA",
-          "explanation_fr": "Maîtriser les outils de vérification automatisée (deepfake, sources) · CAS Data Journalism HES-SO."
+          "role": "Spécialiste en finance et comptabilité",
+          "explanation_fr": "Contrôler les écritures produites par l'IA, clôtures et cas particuliers · brevet fédéral."
         },
         {
-          "role": "Présentateur·trice multiplateforme & podcast",
-          "explanation_fr": "Développer une audience propre sur YouTube/Spotify en complément du linéaire · formation MAZ."
+          "role": "Spécialiste en assurances sociales",
+          "explanation_fr": "Dossiers complexes et conseil aux assurés, là où une erreur a des conséquences · brevet fédéral."
         },
         {
-          "role": "Responsable éditorial IA & médias (RTSR/SRG)",
-          "explanation_fr": "Superviser l'intégration IA dans les rédactions · Master journalisme UNIL."
+          "role": "Coordinateur·trice administratif·ve & référent·e outils IA",
+          "explanation_fr": "Organiser le travail du service, former les collègues, vérifier les résultats · brevet fédéral de spécialiste en organisation d'entreprise."
         }
       ],
       "sources": [
         {
-          "tier": 2,
-          "exposure_score": 6.0,
-          "year": 2024,
-          "citation": "MAZ Lucerne · journaliste plateau et IA 2024",
-          "ai_type": "unspecified"
+          "tier": 1,
+          "exposure_score": 4.5,
+          "year": 2026,
+          "citation": "Massenkoff & McCrory · Office Clerks, General (SOC 43-9061) : 45.0% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
+          "ai_type": "generative"
         },
         {
           "tier": 2,
-          "exposure_score": 7.0,
-          "year": 2025,
-          "citation": "RTSR · impact IA sur les présentateurs TV",
+          "exposure_score": 6,
+          "year": 2026,
+          "citation": "PwC Global AI Jobs Barometer 2026 · métier «démocratisé» par l'IA (l'IA prend les tâches complexes, laisse les moins expertes) · croissance +17% seulement · piste : viser la professionnalisation",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 3,
+          "exposure_score": 7,
+          "year": 2026,
+          "citation": "The Economist (4 sept 2026) · métier qui souffre : service client −10% depuis janvier 2023, admin ~−15% (tâches routinières où les agents IA excellent) · BLS −752 000 emplois support admin d'ici 2035",
+          "ai_type": "agentic"
         },
         {
           "tier": 1,
-          "exposure_score": 6.0,
+          "exposure_score": 5,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · News anchors 55.2% observed (Anthropic EconIndex 2026)",
+          "citation": "Anthropic Institute WP 2026-02 (sept 2026) · occupation COGNITIVE directement exposée · scénario substantiel : emploi cognitif −3,9%, chômage cognitif 4,5%, salaire cognitif −0,3% d'ici 2030 (extrême : −21,5%, 17,9%)",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 7,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · employés de bureau (classe d'exposition élevée, GPT-4 ≈ 0,7) · chômage +72% en classe élevée contre +18% en classe faible · formation professionnelle : effet net +22%, contre +86% chez les universitaires",
+          "ai_type": "automation_broad"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 4.5,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Secretaries and Administrative Assistants, Except Legal, Medical, and Executive (SOC 43-6014) : 45,3% des tâches couvertes dans l'usage Claude (mars 2026 : 45,3%) · mesure US, rattachement par intitulé",
           "ai_type": "generative"
         }
       ],
@@ -3199,44 +3206,51 @@
       "fap_code": "3252",
       "median_salary_chf_month": 5800,
       "headcount_ch_2024": 14000,
-      "exposure_score_primary": 6.0,
-      "exposure_score_avg": 6.3,
+      "exposure_score_primary": 3.6,
+      "exposure_score_avg": 5.1,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
       "reconversion_paths": [
         {
-          "role": "Journaliste data & fact-checker IA",
-          "explanation_fr": "Maîtriser les outils de vérification automatisée (deepfake, sources) · CAS Data Journalism HES-SO."
+          "role": "Coordinateur·trice en médecine ambulatoire · gestion",
+          "explanation_fr": "Diriger le cabinet : personnel, comptabilité, assurance qualité · brevet fédéral, orientation gestion."
         },
         {
-          "role": "Présentateur·trice multiplateforme & podcast",
-          "explanation_fr": "Développer une audience propre sur YouTube/Spotify en complément du linéaire · formation MAZ."
+          "role": "Coordinateur·trice en médecine ambulatoire · clinique",
+          "explanation_fr": "Accompagner les patients atteints de maladies chroniques · brevet fédéral, orientation clinique."
         },
         {
-          "role": "Responsable éditorial IA & médias (RTSR/SRG)",
-          "explanation_fr": "Superviser l'intégration IA dans les rédactions · Master journalisme UNIL."
+          "role": "Spécialiste en codage médical",
+          "explanation_fr": "Vérifier les codes proposés par l'IA à partir des dossiers · brevet fédéral, 3 ans de pratique dont 2 dans le codage."
         }
       ],
       "sources": [
         {
-          "tier": 2,
-          "exposure_score": 6.0,
-          "year": 2024,
-          "citation": "MAZ Lucerne · journaliste plateau et IA 2024",
-          "ai_type": "unspecified"
+          "tier": 1,
+          "exposure_score": 3.6,
+          "year": 2026,
+          "citation": "Massenkoff & McCrory · Medical Secretaries and Administrative Assistants (SOC 43-6013) : 36.2% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
+          "ai_type": "generative"
         },
         {
           "tier": 2,
-          "exposure_score": 7.0,
-          "year": 2025,
-          "citation": "RTSR · impact IA sur les présentateurs TV",
+          "exposure_score": 6,
+          "year": 2026,
+          "citation": "PwC Global AI Jobs Barometer 2026 · métier «démocratisé» par l'IA (l'IA prend les tâches complexes, laisse les moins expertes) · croissance +17% seulement · piste : viser la professionnalisation",
           "ai_type": "unspecified"
+        },
+        {
+          "tier": 3,
+          "exposure_score": 7,
+          "year": 2026,
+          "citation": "The Economist (4 sept 2026) · métier qui souffre : service client −10% depuis janvier 2023, admin ~−15% (tâches routinières où les agents IA excellent) · BLS −752 000 emplois support admin d'ici 2035",
+          "ai_type": "agentic"
         },
         {
           "tier": 1,
-          "exposure_score": 6.0,
+          "exposure_score": 3.6,
           "year": 2026,
-          "citation": "Massenkoff & McCrory · News anchors 55.2% observed (Anthropic EconIndex 2026)",
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Medical Secretaries and Administrative Assistants (SOC 43-6013) : 36,2% des tâches couvertes dans l'usage Claude (mars 2026 : 36,2%) · mesure US, rattachement par intitulé",
           "ai_type": "generative"
         }
       ],
@@ -4216,8 +4230,8 @@
       "fap_code": "2120",
       "median_salary_chf_month": 11500,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 8.5,
+      "exposure_score_avg": 5.8,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -4234,7 +4248,148 @@
           "explanation_fr": "ITDF alerte sur les inégalités IA — détecter discriminations et dérives des modèles est un rôle humain de plus en plus réglementé et demandé."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 8.5,
+          "year": 2026,
+          "citation": "OpenAI · AI Jobs Transition Framework · data work top exposition",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 8,
+          "year": 2025,
+          "citation": "Stanford WORKBank · analyse données = compétence high-wage en déclin",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 2,
+          "exposure_score": 7.5,
+          "year": 2026,
+          "citation": "DemoSCOPE/Angestellte Schweiz · adoption IA dans grandes entreprises CH (mars 2026)",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 7,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · exposition tâches",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 6.5,
+          "year": 2026,
+          "citation": "Yale Budget Lab · variance élevée pour métiers tech high-exposure",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 2,
+          "exposure_score": 6,
+          "year": 2026,
+          "citation": "BCG · 165M emplois transformés",
+          "ai_type": "automation_broad"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 7,
+          "year": 2026,
+          "citation": "Microsoft WTI 2026 · 49% chats Copilot pour cognitif · 19% Frontier zone · 67% impact orga",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 3,
+          "exposure_score": 8,
+          "year": 2026,
+          "citation": "Economist 2026 (analyse NACE) · diplômés CS/CE/Info Sci -6.6pp emploi temps plein 2022-2024 ; CS/CE/Info Sci 70%→55% en 3 ans post-ChatGPT ; CS inscriptions -11% en 2025",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 6,
+          "year": 2026,
+          "citation": "EY AI Survey 2026 · souveraineté données 8.7/10 · qualité données/silos 1er obstacle (20%) · sécurité/protection 2e (19%)",
+          "ai_type": "automation_broad"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 5,
+          "year": 2024,
+          "citation": "Qualinsight juin 2024 (n=895 + 21 entretiens) · 5 profils d'adoption romande : Pionniers 16% / Utilitaires 19% / Observateurs 21% / Indifférents 31% / Détracteurs 13%",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 5,
+          "year": 2026,
+          "citation": "Yin/Vu/Persico NBER WP 35110 · métiers Computer/Math/Tech : exposition 0.42 (Gemini) à 0.95 (Claude) · score isolé non-fiable · privilégier usage-based (Anthropic AEI v55)",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 5,
+          "year": 2026,
+          "citation": "UBS Outlook Suisse mai 2026 · compétences en HAUSSE : informatique/numérique +51%, analyse +40%, créativité +39%, direction +28% · ~70% peinent à recruter qualifiés",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 2,
+          "exposure_score": 5,
+          "year": 2026,
+          "citation": "PwC Global AI Jobs Barometer 2026 · emplois IA spécialistes +68,9% (2024-2025) vs +8,6% emploi total · prime salariale IA +62% · forte demande",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 5,
+          "year": 2026,
+          "citation": "Observatoire Data & IA Suisse 2026 · demande sur profils industrialisant l'IA (pipelines data, MLOps, déploiement production, monitoring) · rareté de talents alignant technique/scalabilité/impact business",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 4.6,
+          "year": 2026,
+          "citation": "Massenkoff & McCrory · Data Scientists (SOC 15-2051) : 46.1% observed (Anthropic EconIndex, job_exposure.csv mars 2026) · métier à forte exposition OBSERVÉE (usage automatisé élevé sur Claude) · mais exposition ≠ substitution, 0 impact chômage à ce jour",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 4,
+          "year": 2026,
+          "citation": "Observatoire Data & IA Suisse 2026 · conférence ASH · le Data & AI Office devient «orchestrateur de valeur ET de confiance» (priorisation, adoption, compliance/éthique/souveraineté, garde-fous d'autonomie) · rôle translationnel central",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 3,
+          "exposure_score": 3,
+          "year": 2026,
+          "citation": "The Economist (4 sept 2026) · nouvelle classe de cols blancs IA (heads of AI/engineers/forward-deployed) · +730 000 emplois pros au-dessus de la tendance, offres ×2 depuis 2023-24 · forte création nette",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 4,
+          "year": 2026,
+          "citation": "Anthropic Institute WP 2026-02 (sept 2026) · friction de transition : «un ingénieur logiciel peut avoir du mal à devenir électricien» · réallocation lente (réemploi médian ~8 mois) = chômage durable · pistes de reconversion cruciales",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 7,
+          "year": 2026,
+          "citation": "DEKMS (UZH / KOF ETH, déc. 2026) · registre SECO · métier de la classe d'exposition élevée (GPT-4 ≥ 0,50) · chômage +72% depuis oct. 2022 dans cette classe contre +18% dans la classe faible · effet net +44% (P90 vs P10), maximal chez les universitaires",
+          "ai_type": "automation_broad"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 4.6,
+          "year": 2026,
+          "citation": "Anthropic Economic Index déc. 2026 (scores d'exposition observée révisés, O*NET 27.2) · Data Scientists (SOC 15-2051) : 46,1% des tâches couvertes dans l'usage Claude (mars 2026 : 46,1%) · mesure US, rattachement par intitulé",
+          "ai_type": "generative"
+        }
+      ],
       "_origin_set": "D"
     },
     {
@@ -4244,12 +4399,68 @@
       "fap_code": "2166",
       "median_salary_chf_month": 10000,
       "headcount_ch_2024": 6000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 6,
+      "exposure_score_avg": 5.8,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
-      "reconversion_paths": [],
-      "sources": [],
+      "reconversion_paths": [
+        {
+          "role": "Stratège expérience & ethic UX",
+          "explanation_fr": "Concevoir les interactions humain-IA, anticiper les biais et frictions. La supervision éthique des produits IA devient un métier en soi."
+        },
+        {
+          "role": "Researcher senior · qualitative & terrain",
+          "explanation_fr": "L'observation ethnographique et l'analyse comportementale restent humaines. Le UX research devient encore plus stratégique."
+        },
+        {
+          "role": "Service designer · architecte de parcours",
+          "explanation_fr": "Concevoir des parcours cross-canaux complets, pas juste des écrans. Vision systémique que l'IA ne maîtrise pas."
+        }
+      ],
+      "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 6,
+          "year": 2026,
+          "citation": "OpenAI · AI Jobs Transition Framework · design partial exposure",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 6.5,
+          "year": 2025,
+          "citation": "Stanford WORKBank · creative & user research = H4 dominant",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 2,
+          "exposure_score": 6,
+          "year": 2026,
+          "citation": "DemoSCOPE/Angestellte Schweiz · adoption IA dans grandes entreprises CH (mars 2026)",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 2,
+          "exposure_score": 5,
+          "year": 2026,
+          "citation": "BCG · design augmenté plutôt qu'automatisé",
+          "ai_type": "automation_broad"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 6.5,
+          "year": 2026,
+          "citation": "Yale Budget Lab · web designers = forte variance entre mesures",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 2,
+          "exposure_score": 5,
+          "year": 2026,
+          "citation": "AFDAS · 60% créateurs musicaux <35 ans utilisent IAG · baisse prix prestations standardisées · postes juniors exposés",
+          "ai_type": "unspecified"
+        }
+      ],
       "_origin_set": "D"
     },
     {
@@ -4259,12 +4470,61 @@
       "fap_code": "2522",
       "median_salary_chf_month": 11000,
       "headcount_ch_2024": 12000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 5.5,
+      "exposure_score_avg": 6.0,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
-      "reconversion_paths": [],
-      "sources": [],
+      "reconversion_paths": [
+        {
+          "role": "Chief AI Officer · gouvernance IA d'entreprise",
+          "explanation_fr": "Coordonner stratégies IA, conformité (AI Act EU, FINMA), éthique. Métier émergent à très forte demande en Suisse."
+        },
+        {
+          "role": "Architecte produit · vision-driven PM",
+          "explanation_fr": "Vision produit, priorisation stratégique et négociation cross-département : valeur centrale qui résiste."
+        },
+        {
+          "role": "Consultant transformation digitale & change management",
+          "explanation_fr": "Accompagner les transitions IA dans les organisations CH. Le change management humain devient le bottleneck principal."
+        }
+      ],
+      "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 5.5,
+          "year": 2026,
+          "citation": "OpenAI · AI Jobs Transition Framework · management coordination partial exposure",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 2,
+          "exposure_score": 6,
+          "year": 2026,
+          "citation": "De Neve/Hancock/Niederhoffer HBR 2026 · 53% employés sceptiques de l'augmentation",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 6,
+          "year": 2025,
+          "citation": "Stanford WORKBank · gestion humaine = H4-H5 forte agency",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 2,
+          "exposure_score": 7.5,
+          "year": 2026,
+          "citation": "DemoSCOPE/Angestellte Schweiz · adoption IA dans grandes entreprises CH (mars 2026)",
+          "ai_type": "unspecified"
+        },
+        {
+          "tier": 2,
+          "exposure_score": 5,
+          "year": 2026,
+          "citation": "BCG · coordination managériale renforcée",
+          "ai_type": "automation_broad"
+        }
+      ],
       "_origin_set": "D"
     },
     {
@@ -8683,8 +8943,8 @@
           "explanation_fr": "Direction technique, budget, planning."
         },
         {
-          "role": "Expert sécurité spectacle & ERP",
-          "explanation_fr": "Normes feux, permis d'exploitation."
+          "role": "Expert sécurité des spectacles",
+          "explanation_fr": "Normes AEAI, permis d'exploitation."
         },
         {
           "role": "Directeur de production",
@@ -10001,7 +10261,7 @@
           "explanation_fr": "Assainissement, sursis concordataire."
         },
         {
-          "role": "Directeur financier externalise",
+          "role": "Directeur financier externalisé",
           "explanation_fr": "CFO as a service PME."
         }
       ],
@@ -10794,7 +11054,7 @@
       "reconversion_paths": [
         {
           "role": "Expert DPO & conformité RGPD/nLPD",
-          "explanation_fr": "Privacy by design, DPIA, CNIL."
+          "explanation_fr": "Privacy by design, analyse d'impact, PFPDT."
         },
         {
           "role": "Architecte Zero Trust & IAM",
@@ -12497,8 +12757,8 @@
           "explanation_fr": "Appels d'offres, pricing."
         },
         {
-          "role": "Expert CCTP & marchés publics",
-          "explanation_fr": "Rédaction, droit commande."
+          "role": "Expert soumissions (CAN) & marchés publics",
+          "explanation_fr": "Cahiers des charges, AIMP, simap."
         },
         {
           "role": "Responsable contract management",
@@ -12551,8 +12811,8 @@
           "explanation_fr": "Réseaux, voirie."
         },
         {
-          "role": "Responsable SPS",
-          "explanation_fr": "Sécurité chantier."
+          "role": "Responsable sécurité de chantier",
+          "explanation_fr": "Ordonnance sur les travaux de construction, Suva."
         }
       ],
       "sources": [
@@ -12843,8 +13103,8 @@
       "rationale_value": "IA pour rendus visuels. Vision écologique et dialogue maîtres d'ouvrage restent humains.",
       "reconversion_paths": [
         {
-          "role": "Paysagiste DPLG maîtrise d'œuvre",
-          "explanation_fr": "Marchés publics, ANRU."
+          "role": "Architecte-paysagiste FSAP · direction de projet",
+          "explanation_fr": "Marchés publics, projets communaux et cantonaux."
         },
         {
           "role": "Expert biodiversité urbaine",
@@ -13551,8 +13811,8 @@
           "explanation_fr": "PVD, CVD, DLC."
         },
         {
-          "role": "Responsable environnement ICPE",
-          "explanation_fr": "Rejets, REACH."
+          "role": "Responsable environnement industriel",
+          "explanation_fr": "Rejets, produits chimiques, prévention des accidents majeurs (OPAM)."
         }
       ],
       "sources": [
@@ -13701,7 +13961,7 @@
           "explanation_fr": "Réseaux, GTB."
         },
         {
-          "role": "Responsable travaux CFA/CFO",
+          "role": "Responsable travaux courants forts & faibles",
           "explanation_fr": "Pilotage chantiers."
         }
       ],
@@ -14347,12 +14607,12 @@
           "explanation_fr": "Réforme tutelles, MJPM."
         },
         {
-          "role": "Directeur association tutélaire",
-          "explanation_fr": "Agrément, qualité."
+          "role": "Responsable de service des curatelles",
+          "explanation_fr": "Équipe, qualité, lien avec l'autorité de protection (APEA)."
         },
         {
-          "role": "Notaire spécialisé protection",
-          "explanation_fr": "Mandats, habilitation."
+          "role": "Curateur professionnel spécialisé",
+          "explanation_fr": "CAS HES-SO en curatelles d'adultes."
         }
       ],
       "sources": [
@@ -14394,11 +14654,11 @@
       "reconversion_paths": [
         {
           "role": "Expert accompagnement chômeurs",
-          "explanation_fr": "CEP, bilan, co-construction."
+          "explanation_fr": "Bilan, suivi ORP, co-construction."
         },
         {
-          "role": "Responsable PLIE",
-          "explanation_fr": "FSE+, gouvernance locale."
+          "role": "Responsable de mesures du marché du travail (MMT)",
+          "explanation_fr": "Assurance-chômage, partenaires cantonaux."
         },
         {
           "role": "Coach emploi spécialisé",
@@ -14551,7 +14811,7 @@
           "explanation_fr": "Résidences, coproductions."
         },
         {
-          "role": "Expert droit auteur & SACD",
+          "role": "Expert droit d'auteur (SSA)",
           "explanation_fr": "Contrats, perception."
         }
       ],
@@ -14648,7 +14908,7 @@
         },
         {
           "role": "Expert sécurité scénique",
-          "explanation_fr": "DRAC, incendie."
+          "explanation_fr": "Normes AEAI, prévention incendie."
         },
         {
           "role": "Responsable décor & construction",
@@ -15593,8 +15853,8 @@
       "rationale_value": "IA pour données ESG. Évaluation terrain et certification restent humains.",
       "reconversion_paths": [
         {
-          "role": "Commissaire aux comptes RSE",
-          "explanation_fr": "CSRD, DPEF."
+          "role": "Réviseur de rapports de durabilité",
+          "explanation_fr": "Code des obligations (art. 964a), CSRD."
         },
         {
           "role": "Auditeur ISO 14001",
@@ -15844,7 +16104,7 @@
       "reconversion_paths": [
         {
           "role": "Responsable relations apprentis",
-          "explanation_fr": "CFA, OPCO, suivi."
+          "explanation_fr": "Écoles professionnelles, office cantonal, suivi."
         },
         {
           "role": "Expert alternance & ingénierie",
@@ -15893,8 +16153,8 @@
       "rationale_value": "Évaluation cognitive, soutien élèves. Relation enfant-famille irremplaçable.",
       "reconversion_paths": [
         {
-          "role": "Coordinateur RASED",
-          "explanation_fr": "Réseau aides spécialisées."
+          "role": "Coordinateur pédagogie spécialisée",
+          "explanation_fr": "Concept cantonal, équipe pluridisciplinaire."
         },
         {
           "role": "Expert troubles dys & TDAH",

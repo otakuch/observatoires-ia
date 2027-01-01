@@ -337,7 +337,7 @@
     {
       "label": "Agent immobilier",
       "rome_domain": "Q",
-      "rome_domain_label": "Immobilier (services)",
+      "rome_domain_label": "Immobilier & Conseil",
       "fap_code": "C3Z10",
       "median_salary_eur_month": 2420,
       "headcount_fr_2024": 148000,
@@ -460,7 +460,7 @@
     {
       "label": "Gestionnaire de copropriété (syndic)",
       "rome_domain": "Q",
-      "rome_domain_label": "Immobilier (services)",
+      "rome_domain_label": "Immobilier & Conseil",
       "fap_code": "C3Z20",
       "median_salary_eur_month": 2650,
       "headcount_fr_2024": 42000,
@@ -515,7 +515,7 @@
     {
       "label": "Expert immobilier / évaluateur foncier",
       "rome_domain": "Q",
-      "rome_domain_label": "Immobilier (services)",
+      "rome_domain_label": "Immobilier & Conseil",
       "fap_code": "C3Z30",
       "median_salary_eur_month": 3200,
       "headcount_fr_2024": 18000,
@@ -570,7 +570,7 @@
     {
       "label": "Conseiller en gestion de patrimoine (CGP)",
       "rome_domain": "Q",
-      "rome_domain_label": "Immobilier (services)",
+      "rome_domain_label": "Immobilier & Conseil",
       "fap_code": "C3Z40",
       "median_salary_eur_month": 3400,
       "headcount_fr_2024": 28000,
@@ -626,7 +626,7 @@
     {
       "label": "Diagnostiqueur immobilier (DPE/amiante)",
       "rome_domain": "Q",
-      "rome_domain_label": "Immobilier (services)",
+      "rome_domain_label": "Immobilier & Conseil",
       "fap_code": "C3Z50",
       "median_salary_eur_month": 2480,
       "headcount_fr_2024": 22000,
@@ -1186,7 +1186,7 @@
     {
       "label": "Photographe de presse",
       "rome_domain": "O",
-      "rome_domain_label": "Inconnu",
+      "rome_domain_label": "Médias & Audiovisuel",
       "fap_code": "E1Z40",
       "median_salary_eur_month": 2100,
       "headcount_fr_2024": 8000,
@@ -1317,7 +1317,7 @@
     {
       "label": "Présentateur-animateur TV-radio",
       "rome_domain": "O",
-      "rome_domain_label": "Inconnu",
+      "rome_domain_label": "Médias & Audiovisuel",
       "fap_code": "E6Z10",
       "median_salary_eur_month": 3200,
       "headcount_fr_2024": 12000,
@@ -1379,7 +1379,7 @@
     {
       "label": "Scénariste-auteur",
       "rome_domain": "O",
-      "rome_domain_label": "Inconnu",
+      "rome_domain_label": "Médias & Audiovisuel",
       "fap_code": "E7Z10",
       "median_salary_eur_month": 2500,
       "headcount_fr_2024": 8000,
@@ -2534,7 +2534,7 @@
     {
       "label": "Policier",
       "rome_domain": "P",
-      "rome_domain_label": "Éducation, Formation",
+      "rome_domain_label": "Droit & Justice",
       "fap_code": "K4Z10",
       "median_salary_eur_month": 2250,
       "headcount_fr_2024": 155000,
@@ -2736,7 +2736,7 @@
     {
       "label": "Réalisateur audiovisuel-cinéma",
       "rome_domain": "O",
-      "rome_domain_label": "Inconnu",
+      "rome_domain_label": "Médias & Audiovisuel",
       "fap_code": "L1Z10",
       "median_salary_eur_month": 3500,
       "headcount_fr_2024": 15000,
@@ -2812,7 +2812,7 @@
     {
       "label": "Monteur-vidéaste",
       "rome_domain": "O",
-      "rome_domain_label": "Inconnu",
+      "rome_domain_label": "Médias & Audiovisuel",
       "fap_code": "L1Z20",
       "median_salary_eur_month": 2400,
       "headcount_fr_2024": 18000,
@@ -3233,7 +3233,7 @@
     {
       "label": "Juriste droit social",
       "rome_domain": "P",
-      "rome_domain_label": "Éducation, Formation",
+      "rome_domain_label": "Droit & Justice",
       "fap_code": "M1Z10",
       "median_salary_eur_month": 3560,
       "headcount_fr_2024": 32000,
@@ -3866,7 +3866,7 @@
     {
       "label": "Greffier",
       "rome_domain": "P",
-      "rome_domain_label": "Éducation, Formation",
+      "rome_domain_label": "Droit & Justice",
       "fap_code": "O1Z10",
       "median_salary_eur_month": 2300,
       "headcount_fr_2024": 24000,
@@ -3949,7 +3949,7 @@
     {
       "label": "Commissaire de justice",
       "rome_domain": "P",
-      "rome_domain_label": "Éducation, Formation",
+      "rome_domain_label": "Droit & Justice",
       "fap_code": "O2Z10",
       "median_salary_eur_month": 4200,
       "headcount_fr_2024": 3800,
@@ -4018,7 +4018,7 @@
     {
       "label": "Expert judiciaire",
       "rome_domain": "P",
-      "rome_domain_label": "Éducation, Formation",
+      "rome_domain_label": "Droit & Justice",
       "fap_code": "O3Z10",
       "median_salary_eur_month": 4800,
       "headcount_fr_2024": 20000,
@@ -4087,7 +4087,7 @@
     {
       "label": "Médiateur-conciliateur",
       "rome_domain": "P",
-      "rome_domain_label": "Éducation, Formation",
+      "rome_domain_label": "Droit & Justice",
       "fap_code": "O4Z10",
       "median_salary_eur_month": 2800,
       "headcount_fr_2024": 5000,
@@ -4266,7 +4266,7 @@
     {
       "label": "Avocat",
       "rome_domain": "P",
-      "rome_domain_label": "Éducation, Formation",
+      "rome_domain_label": "Droit & Justice",
       "fap_code": "M2Z20",
       "median_salary_eur_month": 3800,
       "headcount_fr_2024": 79000,
@@ -4378,7 +4378,7 @@
     {
       "label": "Notaire",
       "rome_domain": "P",
-      "rome_domain_label": "Éducation, Formation",
+      "rome_domain_label": "Droit & Justice",
       "fap_code": "M2Z30",
       "median_salary_eur_month": 3600,
       "headcount_fr_2024": 17000,
@@ -4440,7 +4440,7 @@
     {
       "label": "Magistrat",
       "rome_domain": "P",
-      "rome_domain_label": "Éducation, Formation",
+      "rome_domain_label": "Droit & Justice",
       "fap_code": "M2Z40",
       "median_salary_eur_month": 4200,
       "headcount_fr_2024": 9300,
@@ -4510,7 +4510,7 @@
     {
       "label": "Juriste d'entreprise",
       "rome_domain": "P",
-      "rome_domain_label": "Éducation, Formation",
+      "rome_domain_label": "Droit & Justice",
       "fap_code": "M2Z50",
       "median_salary_eur_month": 3800,
       "headcount_fr_2024": 65000,
@@ -4573,7 +4573,7 @@
     {
       "label": "Greffier des services judiciaires",
       "rome_domain": "P",
-      "rome_domain_label": "Éducation, Formation",
+      "rome_domain_label": "Droit & Justice",
       "fap_code": "M2Z60",
       "median_salary_eur_month": 2000,
       "headcount_fr_2024": 11000,
@@ -4642,7 +4642,7 @@
     {
       "label": "Professeur des écoles",
       "rome_domain": "R",
-      "rome_domain_label": "Recherche",
+      "rome_domain_label": "Éducation & Formation",
       "fap_code": "K6Z20",
       "median_salary_eur_month": 2380,
       "headcount_fr_2024": 370000,
@@ -4666,7 +4666,7 @@
           "explanation_fr": "Pilotage des usages IA dans les écoles, formation des collègues."
         },
         {
-          "role": "Formateur ESPE & académique inclusion numérique",
+          "role": "Formateur INSPÉ & académique inclusion numérique",
           "explanation_fr": "Formation initiale aux pédagogies augmentées par l'IA."
         }
       ],
@@ -4732,7 +4732,7 @@
     {
       "label": "Professeur collège-lycée",
       "rome_domain": "R",
-      "rome_domain_label": "Recherche",
+      "rome_domain_label": "Éducation & Formation",
       "fap_code": "K6Z30",
       "median_salary_eur_month": 2680,
       "headcount_fr_2024": 530000,
@@ -4822,7 +4822,7 @@
     {
       "label": "Enseignant-chercheur",
       "rome_domain": "R",
-      "rome_domain_label": "Recherche",
+      "rome_domain_label": "Éducation & Formation",
       "fap_code": "K6Z40",
       "median_salary_eur_month": 3400,
       "headcount_fr_2024": 93000,
@@ -4898,7 +4898,7 @@
     {
       "label": "Conseiller d'orientation-psychologue",
       "rome_domain": "R",
-      "rome_domain_label": "Recherche",
+      "rome_domain_label": "Éducation & Formation",
       "fap_code": "K6Z50",
       "median_salary_eur_month": 2500,
       "headcount_fr_2024": 11000,
@@ -5309,7 +5309,7 @@
     {
       "label": "Community manager",
       "rome_domain": "O",
-      "rome_domain_label": "Inconnu",
+      "rome_domain_label": "Médias & Audiovisuel",
       "fap_code": "D4Z20",
       "median_salary_eur_month": 2500,
       "headcount_fr_2024": 95000,
@@ -6188,7 +6188,7 @@
     {
       "label": "Directeur artistique (DA) / créatif",
       "rome_domain": "O",
-      "rome_domain_label": "Inconnu",
+      "rome_domain_label": "Médias & Audiovisuel",
       "fap_code": "O1Z10",
       "median_salary_eur_month": 4000,
       "headcount_fr_2024": 24000,
@@ -6251,7 +6251,7 @@
     {
       "label": "Formateur professionnel / responsable formation",
       "rome_domain": "R",
-      "rome_domain_label": "Recherche",
+      "rome_domain_label": "Éducation & Formation",
       "fap_code": "R1Z10",
       "median_salary_eur_month": 2950,
       "headcount_fr_2024": 95000,
@@ -10687,7 +10687,7 @@
     {
       "label": "Consultant SEO / expert référencement",
       "rome_domain": "O",
-      "rome_domain_label": "Inconnu",
+      "rome_domain_label": "Médias & Audiovisuel",
       "fap_code": "O2Z10",
       "median_salary_eur_month": 3200,
       "headcount_fr_2024": 32000,
@@ -10735,7 +10735,7 @@
     {
       "label": "Créateur de contenu digital / influenceur",
       "rome_domain": "O",
-      "rome_domain_label": "Inconnu",
+      "rome_domain_label": "Médias & Audiovisuel",
       "fap_code": "O2Z20",
       "median_salary_eur_month": 2800,
       "headcount_fr_2024": 85000,
@@ -10783,7 +10783,7 @@
     {
       "label": "Directeur marketing / CMO",
       "rome_domain": "O",
-      "rome_domain_label": "Inconnu",
+      "rome_domain_label": "Médias & Audiovisuel",
       "fap_code": "O3Z10",
       "median_salary_eur_month": 7000,
       "headcount_fr_2024": 32000,
@@ -10832,7 +10832,7 @@
     {
       "label": "Promoteur immobilier / chargé de programmes",
       "rome_domain": "Q",
-      "rome_domain_label": "Immobilier (services)",
+      "rome_domain_label": "Immobilier & Conseil",
       "fap_code": "C3Z60",
       "median_salary_eur_month": 4500,
       "headcount_fr_2024": 28000,
@@ -10880,7 +10880,7 @@
     {
       "label": "Asset manager immobilier / gestionnaire de patrimoine",
       "rome_domain": "Q",
-      "rome_domain_label": "Immobilier (services)",
+      "rome_domain_label": "Immobilier & Conseil",
       "fap_code": "C3Z70",
       "median_salary_eur_month": 5800,
       "headcount_fr_2024": 12000,
@@ -10928,7 +10928,7 @@
     {
       "label": "Responsable de gestion locative / property manager",
       "rome_domain": "Q",
-      "rome_domain_label": "Immobilier (services)",
+      "rome_domain_label": "Immobilier & Conseil",
       "fap_code": "C3Z80",
       "median_salary_eur_month": 2800,
       "headcount_fr_2024": 38000,
@@ -10975,7 +10975,7 @@
     {
       "label": "Urbaniste / chargé d'études urbanisme",
       "rome_domain": "Q",
-      "rome_domain_label": "Immobilier (services)",
+      "rome_domain_label": "Immobilier & Conseil",
       "fap_code": "F3Z10",
       "median_salary_eur_month": 3000,
       "headcount_fr_2024": 8500,
@@ -11022,7 +11022,7 @@
     {
       "label": "Chargé de clientèle immobilier d'entreprise",
       "rome_domain": "Q",
-      "rome_domain_label": "Immobilier (services)",
+      "rome_domain_label": "Immobilier & Conseil",
       "fap_code": "C3Z90",
       "median_salary_eur_month": 3800,
       "headcount_fr_2024": 14000,
@@ -11070,7 +11070,7 @@
     {
       "label": "Directeur d'établissement scolaire",
       "rome_domain": "R",
-      "rome_domain_label": "Recherche",
+      "rome_domain_label": "Éducation & Formation",
       "fap_code": "K6Z10",
       "median_salary_eur_month": 4500,
       "headcount_fr_2024": 75000,
@@ -11118,7 +11118,7 @@
     {
       "label": "Documentaliste / professeur documentaliste",
       "rome_domain": "R",
-      "rome_domain_label": "Recherche",
+      "rome_domain_label": "Éducation & Formation",
       "fap_code": "K6Z60",
       "median_salary_eur_month": 2450,
       "headcount_fr_2024": 13000,
@@ -11165,7 +11165,7 @@
     {
       "label": "Éducateur de jeunes enfants (EJE)",
       "rome_domain": "R",
-      "rome_domain_label": "Recherche",
+      "rome_domain_label": "Éducation & Formation",
       "fap_code": "K6Z70",
       "median_salary_eur_month": 2050,
       "headcount_fr_2024": 55000,
@@ -11213,7 +11213,7 @@
     {
       "label": "Animateur périscolaire / BAFA",
       "rome_domain": "R",
-      "rome_domain_label": "Recherche",
+      "rome_domain_label": "Éducation & Formation",
       "fap_code": "K6Z80",
       "median_salary_eur_month": 1700,
       "headcount_fr_2024": 255000,
@@ -11258,7 +11258,7 @@
     {
       "label": "Moniteur d'auto-école / enseignant conduite",
       "rome_domain": "R",
-      "rome_domain_label": "Recherche",
+      "rome_domain_label": "Éducation & Formation",
       "fap_code": "N6Z10",
       "median_salary_eur_month": 2100,
       "headcount_fr_2024": 28000,

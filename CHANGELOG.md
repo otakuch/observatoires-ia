@@ -4,6 +4,26 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Pistes d'évolution corrigées, roue des compétences (1er janvier 2027)
+
+### Fixed
+
+- Suisse : employé·e de commerce, secrétaire médical·e et assistante de direction affichaient les pistes
+  et deux notes d'études d'un présentateur TV. Pistes réécrites à partir des brevets et diplômes fédéraux
+  (orientation.ch), deux notes retirées, moyennes recalculées
+- Suisse : pistes et sources absentes de la fiche pour le designer d'interaction et le chef de projet IT,
+  sources absentes pour le data scientist, reprises de la page Métiers en Suisse
+- Suisse : 22 métiers renvoyaient à des dispositifs ou termes français (RE2020, ENM, PLIE, RASED, SACD…) ou
+  comportaient une coquille
+- France : domaines décalés (Inconnu, Recherche, Éducation) remis sur Médias & Audiovisuel, Droit &
+  Justice, Immobilier & Conseil, Éducation & Formation ; ESPE devient INSPÉ
+- Un métier voisin n'est plus proposé comme « moins exposé » si l'IA actuelle y réalise plus de travail
+
+### Added
+
+- Tableau de bord personnel : roue des compétences, niveau actuel et niveau visé, à remplir soi-même
+  (`trajectoires-roue.js`, commun avec les exemples)
+
 ## [Unreleased] · Charte illustrée sur tout le site, version dosée (1er janvier 2027)
 
 ### Changed

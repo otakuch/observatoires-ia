@@ -26,9 +26,10 @@ ROME_DOMAINS = {
     "L": "Spectacle",
     "M": "Support à l'entreprise",
     "N": "Transport & Logistique",
-    "P": "Éducation, Formation",
-    "Q": "Immobilier (services)",
-    "R": "Recherche",
+    "O": "Médias & Audiovisuel",
+    "P": "Droit & Justice",
+    "Q": "Immobilier & Conseil",
+    "R": "Éducation & Formation",
     "S": "Numérique & Systèmes d'information",
     "T": "Industrie de process",
 }

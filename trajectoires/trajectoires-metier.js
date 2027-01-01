@@ -20,9 +20,9 @@
   function num(l){ var n=0; for(var i=0;i<l.length;i++) n=(n*31+l.charCodeAt(i))%997; return n; }
   function pousse(u){ try{ history.pushState(null,'',u); }catch(e){} }
   function mes(ev,o){ if(typeof gtag==='function') gtag('event',ev,o); }
-  function charge(){ if(R) return Promise.resolve(R); return attente=attente||fetch('metiers-rapport.json?v=20270101').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){ return R=d; }).catch(function(e){ attente=null; throw e; }); }
-  /* métiers voisins moins exposés : même règle que la fiche, au moins un point d'écart */
-  function voisins(x){ var m=moy(x); if(m==null) return []; return TJPass.voisins(pays,x.l).map(function(l){ return trouve(l); }).filter(function(v){ return v&&moy(v)!=null&&moy(v)<=m-1; }).sort(function(a,b){ return moy(a)-moy(b); }).slice(0,5); }
+  function charge(){ if(R) return Promise.resolve(R); return attente=attente||fetch('metiers-rapport.json?v=20270104').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){ return R=d; }).catch(function(e){ attente=null; throw e; }); }
+  /* métiers voisins moins exposés : même règle que la fiche, au moins un point d'écart, et pas plus de travail réalisable par l'IA actuelle */
+  function voisins(x){ var m=moy(x); if(m==null) return []; return TJPass.voisins(pays,x.l).map(function(l){ return trouve(l); }).filter(function(v){ var a=occ(x), b=v&&occ(v); return v&&moy(v)!=null&&moy(v)<=m-1&&!(a&&b&&b.w[0]>a.w[0]); }).sort(function(a,b){ return moy(a)-moy(b); }).slice(0,5); }
 
   /* ---- recherche avec liste, pour le badge et la comparaison ---- */
   function combo(inp,box,choisir){ var H=[], act=-1;
@@ -86,7 +86,7 @@
     h+='<section><h3>Trois pistes pour évoluer</h3><ul class="mt-l">'+d.r.slice(0,3).map(function(p){ return '<li><b>'+esc(p[0])+'</b><small>'+esc(p[1])+'</small></li>'; }).join('')+'</ul></section></div>';
     h+='<div class="mt-2"><section><h3>Métiers voisins moins exposés</h3><ul class="mt-l">'+(v.length?v.map(function(y){ return '<li>'+lien(y,fr(moy(y))+' sur 10')+(sal(y)?'<small>Salaire médian : '+sal(y)+' par mois</small>':'')+'</li>'; }).join(''):'<li>Pas de métier voisin nettement moins exposé dans nos regroupements. Partez plutôt des pistes ci-dessus.</li>')+'</ul><p class="n">Moyenne des études, contre '+(moy(x)==null?'n.d.':fr(moy(x))+' sur 10')+' pour votre métier. Vérifiez le diplôme, l\'autorisation et le salaire avant de décider.</p></section>';
     h+='<section><h3>Comparer avec un autre métier</h3><div class="mt-cmp"><input id="cq" type="text" role="combobox" aria-expanded="false" aria-controls="cq-sug" aria-autocomplete="list" aria-label="Métier à comparer" placeholder="Tapez un autre métier" autocomplete="off" spellcheck="false"><div class="mt-sug" id="cq-sug" role="listbox" aria-label="Métiers proposés" hidden></div></div><div id="ct" aria-live="polite"></div></section></div>';
-    h+='<div class="mt-fin"><a class="mt-b" href="'+esc(url('trajectoire.html',x))+'">Ouvrir la fiche détaillée</a><a class="mt-b v" href="'+esc(url('tableau-personnel.html',x))+'">Construire mon tableau de bord</a></div>';
+    h+='<div class="mt-fin"><a class="mt-b" href="'+esc(url('trajectoire.html',x))+'">Ouvrir la fiche détaillée</a><a class="mt-b v" href="'+esc(url('tableau-personnel.html',x))+'">Construire mon tableau de compétences</a></div>';
     $('rapport').innerHTML=h; $('rapport').hidden=false; combo($('cq'),$('cq-sug'),function(y){ $('cq').value=y.l; comparer(x,y); });
     if(v[0]) comparer(x,v[0]); }
   function comparer(x,y){ function l(t,f){ return '<tr><th scope="row">'+t+'</th><td>'+f(x)+'</td><td>'+f(y)+'</td></tr>'; }

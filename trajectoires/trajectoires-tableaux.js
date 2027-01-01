@@ -100,6 +100,16 @@
 
   var VUES={};
   /* ───────── Personnel ───────── */
+  /* compétences : valeur saisie, sinon point de départ tiré de l'expérience et des responsabilités choisies */
+  var NIV=['aucun','débutant','notions','autonome','confirmé','expert'];
+  function niveau(id){ if(S.comp&&S.comp[id]) return S.comp[id]; var a=S.pr==='debut'?1:S.pr==='senior'?3:2; return [a,Math.min(5,a+((S.picks||[]).indexOf(id)>=0?2:1))]; }
+  function competences(L){
+    var W=L.map(function(r){ var c=niveau(r.id); return { n:TJRoue.noms[r.id], full:r.s, a:c[0], b:c[1] }; }), O=NIV.map(function(n,i){ return [i,i+' · '+n]; });
+    return '<section class="tb-card" id="competences"><div class="tb-hd"><h2>Mes compétences</h2><p>Votre niveau aujourd’hui et celui que vous visez, pour les responsabilités qui conviennent à votre métier.</p></div><div class="tb-2 tb-comp"><div>'+
+      TJRoue.dessin({ wt:'Mes compétences', max:5, fixe:true, fmt:function(v){ return NIV[v]; }, ax:function(i){ return i; } },W)+
+      '<div class="tb-leg" style="justify-content:center"><span><i style="--ac:var(--tb-now)"></i>Niveau actuel</span><span><i style="--ac:var(--tb-next)"></i>Niveau visé</span></div></div>'+
+      '<div><div class="tb-cg h" aria-hidden="true"><span>Compétence</span><span>Aujourd’hui</span><span>Visé</span></div>'+L.map(function(r,i){ return '<div class="tb-cg"><span><b>'+esc(W[i].n)+'</b><br><span class="tb-note">'+esc(r.s)+'</span></span>'+sel('ca-'+r.id,'ca:'+r.id,W[i].a,O,W[i].n+', niveau actuel')+sel('cb-'+r.id,'cb:'+r.id,W[i].b,O,W[i].n+', niveau visé')+'</div>'; }).join('')+
+      '<p class="tb-note" style="margin-top:12px">Auto-évaluation. Les niveaux de départ viennent de votre expérience et de vos choix, pas d’une mesure : remplacez-les par les vôtres. '+(S.comp&&Object.keys(S.comp).length?'<button type="button" class="tb-x no-print" data-a="comp0">Revenir aux niveaux de départ</button>':'')+'</p></div></div></section>'; }
   VUES.personnel={
     init:function(){ var s={ pays:'CH', metier:'Comptable', pr:'confirme', h:42, hyp:'prudent', perso:5, al:{r:40,c:20,f:20,s:10}, picks:null, piste:0, done:{} };
       try{ var p=localStorage.getItem('oia-pays'); if(p==='CH'||p==='FR') s.pays=p; var m=JSON.parse(localStorage.getItem('oia-metier')||'null'); if(m&&D[s.pays].some(function(x){ return x.l===m[0]; })) s.metier=m[0];
@@ -108,13 +118,14 @@
     query:function(){ var q=new URLSearchParams(location.search), p=(q.get('pays')||'').toUpperCase(), m=q.get('metier'), x=q.get('xp'), n=false;
       if((p==='CH'||p==='FR')&&p!==S.pays){ S.pays=p; S.h=p==='FR'?35:42; n=true; if(!job(S.metier)) S.metier='Comptable'; }
       if(m&&job(m)&&m!==S.metier){ S.metier=m; n=true; } if(x){ var pr=x==='b5'?'senior':(x==='b1'||x==='b2')?'debut':'confirme'; if(pr!==S.pr){ S.pr=pr; n=true; } }
-      if(n){ S.picks=null; S.piste=0; S.done={}; } if(m||p) history.replaceState(null,'',location.pathname); },
+      if(n){ S.comp=null; S.picks=null; S.piste=0; S.done={}; } if(m||p) history.replaceState(null,'',location.pathname); },
     pays:function(){ S.h=S.pays==='FR'?35:42; if(!job(S.metier)) S.metier='Comptable'; this.fresh(); },
-    fresh:function(){ S.picks=null; S.piste=0; S.done={}; msg=''; },
+    fresh:function(){ S.comp=null; S.picks=null; S.piste=0; S.done={}; msg=''; },
     act:{
       metier:function(_,v){ setJob('metier',v,function(j){ if(j.l!==S.metier){ S.metier=j.l; VUES.personnel.fresh(); } }); },
-      pr:function(v){ if(v!==S.pr){ S.pr=v; S.picks=null; S.done={}; } }, h:function(_,v){ S.h=clamp(v,1,60); },
+      pr:function(v){ if(v!==S.pr){ S.pr=v; S.picks=null; S.done={}; } }, h:function(_,v){ S.h=clamp(v,1,60); }, comp0:function(){ S.comp=null; },
       pick:function(id){ var i=S.picks.indexOf(id); if(i>=0) S.picks.splice(i,1); else { S.picks.push(id); if(S.picks.length>3) S.picks.shift(); } msg=''; },
+      ca:function(id,v){ S.comp=S.comp||{}; var c=niveau(id); S.comp[id]=[+v,Math.max(+v,c[1])]; }, cb:function(id,v){ S.comp=S.comp||{}; var c=niveau(id); S.comp[id]=[Math.min(+v,c[0]),+v]; },
       piste:function(_,v){ S.piste=+v; }, done:function(k){ if(S.done[k]) delete S.done[k]; else S.done[k]=1; },
       copy:function(){ var t=document.getElementById('entretien').textContent; (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){ msg='Texte copié.'; draw(); },function(){ msg='Copie impossible : sélectionnez le texte à la main.'; draw(); }); }
     },
@@ -134,6 +145,7 @@
       return head(PRINT+RESET,'Mon tableau de bord','L’IA peut vous rendre du temps. La vraie question est ce que vous en ferez : ce tableau de bord part de votre métier et vous aide à choisir de nouvelles responsabilités.')+
       '<section class="tb-card ch-reg"><div class="tb-ctl"><div class="tb-f"><span>Pays</span>'+seg('Pays','pays',[['CH','Suisse'],['FR','France']],S.pays)+'<span class="print-only">'+(S.pays==='CH'?'Suisse':'France')+'</span></div><div class="tb-f grow"><label for="metier">Métier</label>'+txt('metier','metier',S.metier,'Métier','list="tb-metiers" autocomplete="off"')+'</div><div class="tb-f"><span>Expérience</span>'+seg('Expérience','pr',PROFILS,S.pr)+'<span class="print-only">'+PROFILS.find(function(p){ return p[0]===S.pr; })[1]+'</span></div><label class="tb-f">Heures par semaine'+nb('h','h',S.h,1,60,'Heures de travail par semaine')+'</label></div></section>'+
       kpis([['Exposition selon les études',expo(j),'tendance : '+OUT[j.t].toLowerCase()],['Réalisable par l’IA actuelle',o?o.w[0]+' %':'n.d.','du travail de ce métier'],['Avec une IA plus fiable',o?o.w[1]+' %':'n.d.','du travail de ce métier'],['Temps que je peux récupérer',fh==null?'n.d.':dur(fh),fh==null?'métier sans équivalent dans l’étude':'par semaine, soit '+fr(46*5*sh/100,0)+' jours par an']])+
+      competences(rk.slice(0,8).concat(picks.filter(function(p){ return rk.indexOf(p)>7; })))+
       '<div class="tb-2"><section class="tb-card"><div class="tb-hd"><h2>À quoi servira le temps libéré ?</h2><p>Répartissez-le vous-même. Ce que vous ne décidez pas, quelqu’un d’autre le décidera.</p></div>'+hypo()+split(fh,dur)+'</section>'+
       '<section class="tb-card"><div class="tb-hd"><h2>Ce que je délègue, ce que je garde</h2></div>'+(o?
         '<h3>À confier en partie à l’IA</h3>'+(o.a.length?'<ul class="tb-list" style="--ac:var(--tb-now)">'+o.a.map(function(t){ return '<li>'+esc(t)+'</li>'; }).join('')+'</ul>':'<p>Aucune tâche de ce métier n’est classée réalisable par l’IA actuelle.</p>')+
