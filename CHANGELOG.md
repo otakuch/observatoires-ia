@@ -4,6 +4,21 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Charte illustrée sur tout le site, version dosée (1er janvier 2027)
+
+### Changed
+
+- En-têtes clairs, titres serrés et boutons à angles doux sur toutes les pages hors Trajectoires :
+  `assets/charte-illustree.css`, injectée en dernier par `tools/inject_cm.py`, et une section
+  équivalente dans `ciel-marine-tableaux.css` pour `/ch/` et `/fr/`
+- Illustrations : foule de métiers à l'accueil, trois métiers sur France, Suisse et Europe, aucune
+  sur les tableaux de bord ni les dépêches. Couleurs des graphiques et données inchangées
+
+### Fixed
+
+- Europe : un ancien bloc de jetons gardait cette page en beige, hors de la charte du site
+- Barre du site en anglais : le bouton de thème dépassait à droite à 1 280 px
+
 ## [Unreleased] · Trajectoires·ia : la charte de l'accueil sur toutes les pages (1er janvier 2027)
 
 ### Changed

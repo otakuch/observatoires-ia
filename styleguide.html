@@ -735,6 +735,106 @@ p,li,dd,dt,blockquote,figcaption,h1,h2,h3,h4,h5,h6,
 /* Comparer : en-têtes de section doublement décalés (32 + 32 px)         */
 .diffusion-section > .section-head,.eumap-section > .section-head{ padding-left:0 !important; padding-right:0 !important; }
 .sg-wrap{ padding-left:var(--cm-gutter) !important; padding-right:var(--cm-gutter) !important; box-sizing:border-box; }
+
+/* ==================================================================== */
+/* CHARTE ILLUSTRÉE, version dosée · v1.0 · 1er janvier 2027            */
+/* Source canonique : assets/charte-illustree.css                       */
+/* Accorde le site à l'accueil de Trajectoires·ia : en-têtes clairs,    */
+/* titres serrés, boutons à angles doux. Injectée par tools/inject_cm.py */
+/* après Ciel & Marine, sur les pages du site et les dépêches. Les      */
+/* tableaux /ch/ et /fr/ ont leur équivalent dans                       */
+/* ciel-marine-tableaux.css (section « charte illustrée »).             */
+/*                                                                      */
+/* Dosage des illustrations : foule à l'accueil, trois métiers sur les  */
+/* pages pays, aucune sur les tableaux de bord ni les dépêches.         */
+/* Les couleurs des graphiques ne changent pas.                         */
+/* ==================================================================== */
+
+/* --- 1 · Jetons -------------------------------------------------------- */
+:root{ --ci-fond:#EAF3FA; --ci-fond2:#F8FBFE; --ci-encre:#0F2C47; --ci-txt:#3B4450; --ci-doux:#566677; --ci-bleu:#1C77BA; --ci-bleu2:#155E94; --ci-sur:#FFFFFF; --ci-trait:rgba(16,52,84,.18); }
+html[data-theme="dark"],body[data-theme="dark"]{ --ci-fond:#0F2A44; --ci-fond2:#0D2238; --ci-encre:#FFFFFF; --ci-txt:#D9E4F2; --ci-doux:#A9BACB; --ci-bleu:#6EB7E5; --ci-bleu2:#9DCDEF; --ci-sur:#0B1E31; --ci-trait:rgba(217,228,242,.22); }
+
+/* --- 2 · Titres --------------------------------------------------------- */
+body :is(h1,h2,h3),body :is(.hero-title,.dash-title,.frame-title,.debate-title,.warning-title,.section-title,.ds-title,.fp-title,.dispatch-tease-title,.brief-hero-title,.brief-section-title){ font-weight:700 !important; letter-spacing:-.03em !important; text-wrap:balance; }
+body :is(.stat-num,.fp-v,.kpi .fig,.kpi-val){ font-weight:700 !important; letter-spacing:-.035em; }
+body :is(.frame-eyebrow,.fp-eyebrow,.section-eyebrow,.ds-eyebrow,.debate-eyebrow,.hero-eyebrow,.eu-eyebrow){ font-family:var(--cm-sans) !important; font-size:15px !important; font-weight:700 !important; letter-spacing:0 !important; text-transform:none !important; }
+
+body :is(h1,h2) em,body :is(h1,h2) i{ font-weight:inherit !important; font-style:normal !important; }
+body .tldr{ border-left-width:1px !important; }
+
+/* --- 3 · En-têtes clairs ------------------------------------------------ */
+/* Les jetons sont redéfinis dans la bande : ce qui s'y lit suit le thème.  */
+body :is(.hero,.dash-header,.masthead,.brief-hero){
+  --tx:var(--ci-encre); --tx-sec:var(--ci-txt); --tx-mut:var(--ci-doux); --br:var(--ci-trait); --br-strong:var(--ci-trait); --ac:var(--ci-bleu);
+  --ink-1:var(--ci-encre); --ink-2:var(--ci-txt); --ink-3:var(--ci-doux); --ink-rule:var(--ci-trait); --ink-editorial:var(--ci-bleu); --ink-signal:var(--ci-bleu);
+  --ink:var(--ci-encre); --ink-sec:var(--ci-txt); --muted:var(--ci-doux); --rule:var(--ci-trait); --signal:var(--ci-bleu); --accent:var(--ci-bleu);
+  --sia-cream:var(--ci-txt); --sia-coral:var(--ci-bleu);
+  background:var(--ci-fond) !important; color:var(--ci-txt) !important;
+}
+/* pas sur .hero : son ombre couvrirait le bandeau des dépêches 05 et 06 */
+body :is(.dash-header,.brief-hero){ box-shadow:0 0 0 100vmax var(--ci-fond); }
+body :is(.hero,.dash-header,.masthead,.brief-hero) :is(h1,.hero-title,.dash-title,.brief-hero-title){ color:var(--ci-encre) !important; letter-spacing:-.04em !important; line-height:1.03 !important; }
+body :is(.hero,.dash-header,.masthead,.brief-hero) :is(em,i,.accent-bracket):not(.btn *){ color:var(--ci-bleu) !important; }
+body :is(.hero-pitch,.dash-lede,.standfirst,.hero-deck,.brief-hero-sub,.brief-hero .brief-hero-sub){ color:var(--ci-txt) !important; }
+body :is(.hero,.dash-header,.masthead,.brief-hero) :is(.mono,[class*="eyebrow"],.dash-flag,.meta-num,.hero-author-info,.hero-author-info *,.brief-byline,.brief-byline *,.brief-hero-meta *,.indep-label,.limites-strip,.limites-strip *):not(.ds-badge){ color:var(--ci-doux) !important; }
+body :is(.hero-author-info,.brief-byline) :is(strong,b){ color:var(--ci-encre) !important; }
+body :is(.hero,.dash-header,.masthead,.brief-hero) a:not(.btn):not(.brief-action):not([class*="cta"]){ color:var(--ci-bleu2) !important; }
+body :is(.hero,.masthead) :is(.indep-block,.limites-strip){ background:var(--ci-fond2) !important; border-color:var(--ci-trait) !important; color:var(--ci-txt) !important; }
+body :is(.hero,.masthead) .indep-block strong{ color:var(--ci-encre) !important; }
+body .brief-hero .meta-edition{ border-color:var(--ci-doux) !important; }
+body .masthead h1{ font-size:clamp(34px,4.6vw,58px) !important; }
+
+/* --- 4 · Boutons et cartes ---------------------------------------------- */
+body :is(.btn,.ds-cta,.dl-btn,.brief-action,.closing-cta a[class]){ border-radius:12px !important; font-weight:700 !important; }
+body :is(.hero,.dash-header) .btn-primary,body .brief-hero .brief-action:not(.brief-action--ghost){ background:var(--ci-bleu) !important; border:2px solid var(--ci-bleu) !important; color:var(--ci-sur) !important; box-shadow:none !important; }
+body :is(.hero,.dash-header) .btn-primary:hover,body .brief-hero .brief-action:not(.brief-action--ghost):hover{ background:var(--ci-bleu2) !important; border-color:var(--ci-bleu2) !important; }
+body :is(.hero,.dash-header) .btn-secondary,body .brief-hero .brief-action--ghost{ background:var(--ci-fond2) !important; border:2px solid var(--ci-encre) !important; color:var(--ci-encre) !important; }
+body :is(.hero,.dash-header) .btn-secondary:hover,body .brief-hero .brief-action--ghost:hover{ background:var(--ci-encre) !important; color:var(--ci-fond2) !important; }
+body :is(.hero,.dash-header,.brief-hero) :focus-visible{ outline:3px solid var(--ci-encre) !important; outline-offset:3px; }
+body :is(.stat,.frame-card,.warning-card,.debate-col,.ds-source-card,.ds-dispatch-card,.ds-job-card,.field-card,.brief-card,.dl-card,.obs-card,.fp-card,.fp-fact,.kpi,.tldr){ border-radius:16px; }
+
+/* --- 5 · Accueil : la foule de métiers ---------------------------------- */
+.hero--foule{ width:100%; max-width:none !important; min-height:min(640px,calc(100svh - 62px)); box-sizing:border-box; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; position:relative; overflow:hidden; clip-path:none !important; box-shadow:none !important; padding:56px 24px !important; }
+.hero--foule > *{ position:relative; z-index:2; }
+.hero--foule > canvas{ position:absolute; inset:0; width:100%; height:100%; z-index:0; }
+.hero--foule > .hero-voile{ position:absolute; inset:0; z-index:1; pointer-events:none; background:linear-gradient(0deg,var(--ci-fond) 0,transparent 90px),radial-gradient(ellipse 54% 58% at 50% 50%,var(--ci-fond2) 0,var(--ci-fond2) 62%,transparent 100%); }
+.hero--foule .hero-title{ font-size:clamp(38px,6vw,78px) !important; max-width:14ch !important; margin-inline:auto; line-height:.99 !important; }
+.hero--foule .hero-pitch{ max-width:720px !important; margin-inline:auto; font-weight:500; }
+.hero--foule .cta-row{ justify-content:center; }
+@media (max-width:720px){
+  .hero--foule{ padding:104px 24px 132px !important; }
+  .hero--foule > .hero-voile{ background:linear-gradient(transparent 0,var(--ci-fond2) 104px,var(--ci-fond2) calc(100% - 140px),transparent calc(100% - 50px)); }
+}
+
+/* --- 6 · Pages pays : trois métiers ------------------------------------- */
+.dash-header--metiers{ position:relative; }
+.entete-metiers{ display:flex; pointer-events:none; }
+.entete-metiers img{ display:block; width:200px; height:auto; }
+.entete-metiers img + img{ margin-left:-34px; }
+@media (min-width:961px){
+  .entete-metiers{ position:absolute; right:22px; bottom:6px; }
+  .dash-header--metiers .dash-title,.dash-header--metiers .dash-lede{ max-width:calc(100% - 560px) !important; }
+}
+@media (max-width:960px){ .entete-metiers{ margin:24px 0 -32px -12px; } .entete-metiers img{ width:36%; max-width:170px; } .entete-metiers img + img{ margin-left:-5%; } }
+
+/* --- 7 · Impression ----------------------------------------------------- */
+@media print{
+  .hero--foule > canvas,.hero--foule > .hero-voile,.entete-metiers{ display:none !important; }
+  .hero--foule{ min-height:0; padding:24px 0 !important; }
+}
+
+/* --- 8 · Pastilles des dépêches 05 et 06 -------------------------------- */
+body .hero :is(.hb-blue,.badge-coral){ background:var(--cm-navy) !important; color:#FFFFFF !important; }
+body .hero .badge-edition{ color:var(--ci-encre) !important; }
+body .hero .sia-mark{ color:var(--ci-bleu2) !important; }
+/* halo flou de la 05, pensé pour la bande marine */
+body .hero:not(.hero--foule)::before,body .hero:not(.hero--foule)::after{ display:none !important; }
+html[data-theme="dark"] :is(.hero,.masthead) .kpi{ --tx:var(--ci-encre); --tx-sec:var(--ci-txt); --tx-mut:var(--ci-doux); --ink-1:var(--ci-encre); --ink-2:var(--ci-txt); --ink:var(--ci-encre); --muted:var(--ci-doux); color:var(--ci-encre); }
+/* chiffres clés jointifs (04, hors-série) : pas d'angles arrondis isolés */
+body .hero .kpi{ border-radius:0; }
+
+/* --- 9 · Barre du site : en anglais, le bouton de thème sortait à 1 280 px */
+@media (min-width:961px) and (max-width:1360px){ #siteNav .nav-links{ gap:14px !important; } }
 /* CM:END */</style>
 </head>
 <body>

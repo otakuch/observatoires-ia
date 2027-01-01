@@ -322,3 +322,28 @@ html[data-theme="dark"] .cm-cp-us{ color:#FFAE4D; }
 /* Tableau Méthodologie : la première colonne passe à la ligne, sinon elle
    repousse le résumé hors de l'écran. */
 #tab-meth .meth-table td:first-child{ white-space:normal; min-width:180px; max-width:280px; }
+
+/* ==================================================================== */
+/* Charte illustrée, version dosée · 1er janvier 2027                   */
+/* Équivalent de assets/charte-illustree.css pour les deux tableaux :   */
+/* en-tête clair, titres et boutons accordés, aucune illustration.      */
+/* La hauteur de l'en-tête ne change pas : le graphique reste en haut.  */
+/* ==================================================================== */
+:root{ --ci-fond:#EAF3FA; --ci-carte:#FFFFFF; --ci-encre:#0F2C47; --ci-txt:#3B4450; --ci-trait:rgba(16,52,84,.3); }
+html[data-theme="dark"]{ --ci-fond:#0F2A44; --ci-carte:#133556; --ci-encre:#FFFFFF; --ci-txt:#D9E4F2; --ci-trait:rgba(217,228,242,.3); }
+body .hd{ background:var(--ci-fond) !important; }
+body .hd .hd-t h1{ color:var(--ci-encre) !important; font-size:clamp(16px,1.7vw,20px) !important; letter-spacing:-.025em !important; line-height:1.1 !important; }
+body .hd :is(.sub,.hd-sub,.hd-sub-link){ color:var(--ci-txt) !important; }
+body .hd .badge{ background:var(--ci-carte) !important; border-color:transparent !important; border-radius:10px !important; color:var(--ci-txt) !important; }
+body .hd .badge b{ color:var(--ci-encre) !important; }
+body .hd .th-btn{ border-color:var(--ci-trait) !important; border-radius:10px !important; }
+body .hd .th-btn svg{ stroke:var(--ci-encre) !important; }
+body .hd .lang-sw{ border-color:var(--ci-trait); border-radius:10px; }
+body .hd .lang-btn{ color:var(--ci-txt) !important; border-radius:8px !important; }
+body .hd .lang-btn.on{ background:var(--signal) !important; color:var(--on-signal) !important; }
+body .hd .lang-btn:not(.on):hover{ color:var(--ci-encre) !important; }
+body .hd :focus-visible{ outline-color:var(--ci-encre) !important; }
+body :is(h2,h3){ letter-spacing:-.025em !important; }
+body :is(.chip,.chip-d,.chip-impact,.impact-btn,.reg-chip,.srch,.vbtns,#tm-back-btn){ border-radius:10px !important; }
+body :is(.vbtn,.country-switch .cs-opt){ border-radius:8px !important; }
+body .country-switch{ border-radius:10px !important; }
