@@ -61,7 +61,8 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
 </style>
 <link rel="stylesheet" href="trajectoires-print.css?v=20261230">
 <link rel="stylesheet" href="trajectoires-clair.css?v=20261230">
-<link rel="stylesheet" href="trajectoires-commun.css?v=20270101">
+<link rel="stylesheet" href="trajectoires-commun.css?v=20270102">
+<link rel="stylesheet" href="trajectoires-charte.css?v=20270102">
 <meta name="description" content="Exemple de rapport Trajectoire personnelle pour un chef de communication, en Suisse et en France : exposition sourcée, tâches, trois pistes, plan à 90 jours et financements.">
 <link rel="canonical" href="https://observatoire.naullynicolas.ch/trajectoires/exemple-personnelle.html">
 <meta property="og:site_name" content="observatoire[s]·ia">
@@ -81,10 +82,13 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
 <script src="trajectoires-commun.js?v=20261231"></script>
 <div class="tj-bar no-print" role="banner"><a class="tj-brand" href="index.html">Trajectoires·ia</a><nav class="tj-tabs" aria-label="Trajectoires·ia"><a href="index.html">Mon métier</a><a href="presentation.html">Présentation</a><a href="situer.html">Mes tâches</a><a href="trajectoire.html">Fiche détaillée</a><a href="tableau-personnel.html">Tableaux de bord</a><a href="exemple-personnelle.html" aria-current="page">Exemple de rapport</a></nav></div>
 
+<script src="metiers-tableaux.js?v=20261230"></script>
+<script src="trajectoires-scene.js?v=20270103"></script>
+<script src="trajectoires-charte.js?v=20270102"></script>
 <main class="wrap" style="display:flex;flex-direction:column;gap:20px;padding-top:32px">
-<div style="display:flex;flex-direction:column;gap:10px">
+<div class="ch-tete" style="display:flex;flex-direction:column;gap:10px">
 <span class="tag" style="color:#6BD77A">Exemple de rapport · formule Personnelle · ouvre bientôt</span>
-<h1>Chef de communication : votre trajectoire face à l’IA</h1>
+<h1>Chef de communication&nbsp;: votre trajectoire face à l’IA</h1>
 <p style="font-size:17px;line-height:27px;color:#D9E4F2;max-width:860px">Ce que contiendra le rapport personnel, au-delà de la fiche gratuite : vos tâches une à une, les compétences à acquérir pour chaque piste, un plan à 90 jours et les financements de votre pays.</p>
 <p class="print-only lbl">Rapport d’exemple exporté le <span data-stamp></span> · observatoire.naullynicolas.ch/trajectoires</p>
 </div>
@@ -154,7 +158,7 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
 <p class="lbl">Les compétences sont décrites qualitativement. Le taux de recouvrement chiffré viendra de la correspondance avec ESCO (n.d. à ce jour).</p>
 </div>
 
-<div class="card">
+<div class="card ch-plan">
 <span class="tag">4 · Plan d’action 30 / 60 / 90 jours</span>
 <h2>Vers « Expert transformation communication »</h2>
 <div class="step"><b>1</b><div><strong style="color:#EEF4FA">30 jours</strong><p style="font-size:14px;line-height:21px">Inventorier les tâches de l’équipe et les outils d’IA déjà utilisés. Tester l’IA sur deux tâches (synthèse de veille, premières versions) avec une règle de vérification humaine, et noter gains et erreurs.</p></div></div><div class="step"><b>2</b><div><strong style="color:#EEF4FA">60 jours</strong><p style="font-size:14px;line-height:21px">Proposer une charte d’usage (sources, droits d’auteur, transparence, nLPD) et la faire valider. S’inscrire à un CAS ou à un module court.</p></div></div><div class="step"><b>3</b><div><strong style="color:#EEF4FA">90 jours</strong><p style="font-size:14px;line-height:21px">Piloter un projet pilote mesuré, présenter les résultats à la direction et faire inscrire le rôle dans votre prochain entretien annuel.</p></div></div>
@@ -233,7 +237,7 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
 <p class="lbl">Les compétences sont décrites qualitativement. Le taux de recouvrement chiffré viendra de la correspondance avec ESCO (n.d. à ce jour).</p>
 </div>
 
-<div class="card">
+<div class="card ch-plan">
 <span class="tag">4 · Plan d’action 30 / 60 / 90 jours</span>
 <h2>Vers « Expert communication de crise &amp; réputation »</h2>
 <div class="step"><b>1</b><div><strong style="color:#EEF4FA">30 jours</strong><p style="font-size:14px;line-height:21px">Cartographier les risques de réputation de l’entreprise et les canaux où ils naîtraient. Faire le point gratuitement avec un conseiller en évolution professionnelle.</p></div></div><div class="step"><b>2</b><div><strong style="color:#EEF4FA">60 jours</strong><p style="font-size:14px;line-height:21px">Proposer un protocole de crise qui inclut les contenus synthétiques et les fausses citations. Mobiliser le CPF sur un certificat en communication de crise.</p></div></div><div class="step"><b>3</b><div><strong style="color:#EEF4FA">90 jours</strong><p style="font-size:14px;line-height:21px">Organiser un exercice de simulation avec la direction, en tirer un retour d’expérience et demander l’inscription du rôle dans l’entretien professionnel.</p></div></div>
@@ -273,10 +277,12 @@ td{padding:10px;border-bottom:1px solid #16324E;vertical-align:top}
 <script>
 (function(){
   var tabs=document.querySelectorAll('[role=tab]');
-  function show(id){ tabs.forEach(function(t){ var on=t.id===id; t.setAttribute('aria-selected',on?'true':'false'); t.tabIndex=on?0:-1; document.getElementById(t.getAttribute('aria-controls')).hidden=!on; }); }
+  function show(id){ tabs.forEach(function(t){ var on=t.id===id; t.setAttribute('aria-selected',on?'true':'false'); t.tabIndex=on?0:-1; document.getElementById(t.getAttribute('aria-controls')).hidden=!on; }); scene(id.slice(2)); }
+  /* métier du profil d'exemple, avec les mesures de l'observatoire */
+  function scene(p){ var D=window.TJ_METIERS, j=D&&D[p].find(function(x){ return x.l===document.querySelector('#p-'+p+' h2').textContent; }), o=j&&j.o?D.occ[j.o]:null; if(j&&window.TJCharte) TJCharte.scene([{ l:j.l, d:j.d, ia:o?o.w[0]:null, plus:o?o.w[1]:null }]); }
   tabs.forEach(function(t,i){ t.addEventListener('click',function(){ show(t.id); });
     t.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length]; show(n.id); n.focus(); } }); });
-  if(location.hash==='#france') show('t-FR');
+  show(location.hash==='#france'?'t-FR':'t-CH');
 })();
 </script>
 </body>

@@ -42,12 +42,19 @@
       g.globalAlpha=de; bloc(g,u,ox,oy,-3+i*(L+e),-16-vol*0.6,z+vol*(3.2+(j-2)*0.9)+fl,gr,i*2+j); }
     /* le poste de travail, devant le mur */
     var res=Math.min(1,t/350); g.globalAlpha=res; pose(g,nomPoste(o),F.poste,0,0,1,1,u,ox+px(0.5,4)*u,oy+(py(0.5,4,0)-(1-res)*3)*u); g.globalAlpha=1; }
-  function metier(cv,o,zone){ stop(); var moi=fin, nuit=sombre(); cv.getContext('2d').clearRect(0,0,cv.width,cv.height); pret(o,nuit).then(function(){ if(moi!==fin) return; var P=prep(cv); boucle(function(t){ P.g.clearRect(0,0,cv.width,cv.height); dessiner(P.g,o,zone,P.d,t,nuit); }); }).catch(function(){}); }
+  /* L : postes { type, n } d'une équipe ou d'une organisation, disposés en quinconce ; plein : répète la liste jusqu'aux bords */
+  function groupe(cv,L,plein){ stop(); var moi=fin; pret().then(function(){ if(moi!==fin||!L.length) return; var P=prep(cv), g=P.g, W=cv.width, H=cv.height, pts=[], i, j, u; g.imageSmoothingQuality='high';
+      if(plein){ u=(P.w<700?3.4:plein)*P.d; for(j=-1;j*14.5*u<H+20*u;j++) for(i=-1;i*27*u<W+20*u;i++) pts.push([i*27*u+(j&1?13.5*u:0)+13*u,j*14.5*u+20*u]); }
+      else { var n=L.length, best=null; for(var c=1;c<=n;c++){ var l=Math.ceil(n/c), lu=Math.min(W/(27*c+(l>1?13.5:0)+3),H/(14.5*(l-1)+35)); if(!best||lu>best.u) best={ u:lu, c:c, l:l }; }
+        u=Math.min(best.u,(n>1?7.5:10.5)*P.d); var w=(27*best.c+(best.l>1?13.5:0))*u, h=(14.5*(best.l-1)+34)*u, x0=(W-w)/2, y0=(H-h)/2;
+        for(i=0;i<n;i++){ var li=Math.floor(i/best.c); pts.push([x0+(13+27*(i%best.c)+(li&1?13.5:0))*u,y0+(20+14.5*li)*u]); } }
+      pts.forEach(function(p,k){ var o=plein?L[(k*5+Math.floor(k/3))%L.length]:L[k]; pose(g,'foule',F.poste,TYPES.indexOf(o.type),(plein?k:o.n)%NV,TYPES.length,NV,u,p[0],p[1]); }); }).catch(function(){}); }
+  function metier(cv,o,zone,duree){ stop(); var moi=fin, nuit=sombre(); cv.getContext('2d').clearRect(0,0,cv.width,cv.height); pret(o,nuit).then(function(){ if(moi!==fin) return; var P=prep(cv); boucle(function(t){ P.g.clearRect(0,0,cv.width,cv.height); dessiner(P.g,o,zone,P.d,t,nuit); },duree); }).catch(function(){}); }
   function image(g,o,zone,nuit){ dessiner(g,o,zone,1,1e6,nuit); }
   function stop(){ fin++; cancelAnimationFrame(raf); }
   /* poste illustré selon l'intitulé, sinon le domaine */
   var REGLES=[[/enseign|professeur|formateur|instituteur|pédagog|maître·sse d'app|moniteur|orientation/i,'classe'],[/cuisin|pâtiss|boulang|barman|serveur|sommelier/i,'cuisine'],[/policier|gendarme|sécurité cfc|pompier|douanier|militaire/i,'garde'],[/infirm|médecin|soin|pharmac|dentist|sage-femme|kiné|physio|ergo|vétérin|radiolog|chirurg|psychiatre|laboratoire/i,'soin'],[/architecte|dessinateur|ingénieur|directeur|économiste|urbaniste|bim|responsable|consultant|chef de projet/i,'bureau'],[/chauffeur|conducteur (bus|de train)|entrepôt|cariste|quai|fret|logistic|transit/i,'transport'],[/vendeur|rayon|merchand|réception|coiff|esthétic|concierge/i,'commerce'],[/photograph|vidéa|réalisat|musicien|comédien|son\b|lumière|régisseur|danseur|présentateur|animateur radio|technicien vidéo|opérateur \//i,'scene'],
     [/agricult|maraîch|éleveur|viticult|vigneron|arboricult|horticult|paysag|jardin|forest|ouvrier agricole/i,'champ'],[/maçon|couvreur|charpent|carrel|peintre|plomb|électricien|travaux/i,'chantier'],[/technicien|mécanic|soud|opérateur|horlog|automatic|menuis|joaill|bijout|céram|frigor|carross|électron/i,'atelier']];
   function type(l,dom){ for(var i=0;i<REGLES.length;i++) if(REGLES[i][0].test(l)) return REGLES[i][1]; return /agric/i.test(dom)?'champ':/santé/i.test(dom)?'soin':/industrie|maintenance|artisanat|façonnage/i.test(dom)?'atelier':/spectacle|audiovis/i.test(dom)?'scene':/transport/i.test(dom)?'transport':'bureau'; }
-  window.TJScene={ pret:pret, accueil:accueil, metier:metier, image:image, stop:stop, type:type, cubes:cubes, types:TYPES };
+  window.TJScene={ pret:pret, accueil:accueil, metier:metier, groupe:groupe, image:image, stop:stop, type:type, cubes:cubes, types:TYPES };
 })();

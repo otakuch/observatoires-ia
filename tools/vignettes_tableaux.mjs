@@ -22,7 +22,7 @@ await Promise.all([false, true].map(async (sombre) => {
   for (const [nom, url, sel] of vues) {
     const page = await ctx.newPage();
     await page.goto(base + url, { waitUntil: 'domcontentloaded' });
-    await page.evaluate(() => document.fonts.ready);
+    await page.evaluate(() => Promise.all([document.fonts.ready, ...[...document.querySelectorAll('.xp-pt img')].map((i) => i.decode().catch(() => {}))]));
     const box = await page.locator(sel).evaluate((e) => { const r = e.getBoundingClientRect(); return { x: r.x + scrollX, y: r.y + scrollY, width: r.width }; });
     const nomFichier = nom + (sombre ? '-sombre' : ''), png = join(tmpdir(), `vignette-${nomFichier}.png`);
     await page.screenshot({ path: png, fullPage: true, clip: { ...box, height: box.width * 0.75 } });

@@ -53,7 +53,7 @@ async function enregistrer(browser, base, nom) {
   await page.goto(`${base}exemples-tableaux.html#${D.id}`, { waitUntil: 'domcontentloaded' });
   await page.addStyleTag({ content: HABILLAGE });
   await page.evaluate(async () => {
-    await document.fonts.ready;
+    await document.fonts.ready; await Promise.all([...document.querySelectorAll('.xp-pt img')].map((i) => i.decode().catch(() => {})));
     document.body.insertAdjacentHTML('beforeend', '<div id="dm-b"><i id="dm-p"></i><b hidden></b><span></span><em>Trajectoires·ia · données fictives</em></div><div id="dm-c"><i></i><svg width="26" height="26" viewBox="0 0 26 26"><path d="M4 2v19l5-4.6 3.4 7.4 3.4-1.6-3.4-7.2H19z" fill="#1A1D21" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/></svg></div>');
   });
   let x = W * 0.72, y = H * 0.62, cam;

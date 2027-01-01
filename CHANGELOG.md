@@ -4,6 +4,16 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Trajectoires·ia : la charte de l'accueil sur toutes les pages (1er janvier 2027)
+
+### Changed
+
+- Tableaux de bord, fiche métier, situer, présentation et exemples reprennent la charte de l'accueil :
+  titres, filets, blocs bleus, boutons et scène low poly en tête de page (`trajectoires-charte.css/.js`)
+- Jauge en 25 cubes dans les tableaux de bord, portraits low poly à la place des initiales
+- Image « Exporter en image » de la fiche redessinée, claire et sombre
+- Vignettes et démos animées régénérées
+
 ## [Unreleased] · Trajectoires·ia : nouvel accueil illustré (1er janvier 2027)
 
 ### Added
