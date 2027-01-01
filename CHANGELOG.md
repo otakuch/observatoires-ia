@@ -13,6 +13,8 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   pistes, métiers voisins, comparaison. Listes « plus exposés », « moins exposés », « où évoluer »
 - Image à partager créée sur l'appareil, et image d'aperçu `partage-trajectoires.jpg`
 - `metiers-rapport.json`, généré par `tools/build_tableaux_trajectoires.mjs`
+- Illustrations low poly détaillées (33 personnages au travail, 11 décors, cubes, sols) dans
+  `trajectoires/illustrations/`, modélisées et rendues par `tools/illustrations_low_poly.mjs`
 
 ### Changed
 
