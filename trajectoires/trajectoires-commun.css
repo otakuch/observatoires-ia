@@ -141,3 +141,18 @@ html:not([data-theme="dark"]) .tj-combo [role="listbox"]{ box-shadow:none !impor
   #dossier table{ width:100%; border-collapse:collapse; } #dossier th,#dossier td{ text-align:left; vertical-align:top; border:.75pt solid #D5DDE6 !important; padding:4pt 6pt; } #dossier td:first-child{ white-space:nowrap; }
   #dossier .lg{ height:16pt; border-bottom:.75pt solid #B7C6D6 !important; } #dossier .s,#dossier footer{ display:block !important; font-size:8.5pt; color:#5B6B7C !important; } #dossier footer{ margin-top:10pt; }
 }
+
+/* 6 · Même allure que l'accueil : titres forts, barre claire, boutons francs (pages de détail) */
+@media screen{
+.tj-bar{ background:#EAF3FA; border-bottom:1px solid #D5E3EE; padding-top:16px; padding-bottom:16px; }
+.tj-brand{ font-size:22px; font-weight:800; letter-spacing:-.02em; color:#0F2C47 !important; }
+.tj-tabs{ gap:4px 22px; font-size:16px; }
+.tj-tabs a,.tj-tabs a[aria-current]{ border:0; border-bottom:3px solid transparent; border-radius:0; background:transparent; padding:8px 0; font-weight:700; color:#0F2C47 !important; }
+.tj-tabs a:hover{ color:#155E94 !important; } .tj-tabs a[aria-current]{ border-color:#1C77BA; }
+html[data-theme="dark"] .tj-bar{ background:#0D2238; border-color:#1C3F60; } html[data-theme="dark"] .tj-brand,html[data-theme="dark"] .tj-tabs a{ color:#FFFFFF !important; } html[data-theme="dark"] .tj-tabs a[aria-current]{ border-color:#43A5E4; }
+body:not(.mt) h1{ font-size:clamp(34px,4.2vw,58px) !important; line-height:1.02 !important; font-weight:800 !important; letter-spacing:-.04em; text-wrap:balance; }
+body:not(.mt) h2{ font-weight:800 !important; letter-spacing:-.025em; line-height:1.15 !important; text-wrap:balance; }
+body:not(.mt) section > .ac-hd h2{ font-size:clamp(26px,2.8vw,40px) !important; }
+.tb-btn,.btn{ border-radius:12px !important; font-weight:700 !important; }
+}
+@media screen and (max-width:900px){ .tj-bar{ flex-wrap:wrap; padding-bottom:6px; } .tj-tabs{ flex-wrap:nowrap; overflow-x:auto; max-width:100%; scrollbar-width:thin; padding-bottom:6px; } .tj-tabs a{ white-space:nowrap; } }

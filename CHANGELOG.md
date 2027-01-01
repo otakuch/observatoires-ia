@@ -4,6 +4,22 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Trajectoires·ia : nouvel accueil illustré (1er janvier 2027)
+
+### Added
+
+- `trajectoires/index.html` : on tape son métier, la scène affiche un poste de travail et un mur de
+  25 cubes (environ 4 % du travail chacun), puis un rapport : plan 2027, tâches, frictions, études,
+  pistes, métiers voisins, comparaison. Listes « plus exposés », « moins exposés », « où évoluer »
+- Image à partager créée sur l'appareil, et image d'aperçu `partage-trajectoires.jpg`
+- `metiers-rapport.json`, généré par `tools/build_tableaux_trajectoires.mjs`
+
+### Changed
+
+- L'ancienne page d'accueil devient `trajectoires/presentation.html` ; les anciens liens vers ses
+  sections (`#formules`, etc.) y renvoient
+- Barre, titres et boutons accordés sur toutes les pages Trajectoires
+
 ## [Unreleased] · Singularité analogique, hypothèse à tester (30 décembre 2026)
 
 ### Added

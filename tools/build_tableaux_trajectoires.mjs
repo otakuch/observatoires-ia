@@ -1,8 +1,11 @@
 /* Construit trajectoires/metiers-tableaux.js à partir des données de la fiche
    métier (trajectoires/trajectoire.html : M, PA_JOB, PA_OCC).
    À relancer après chaque mise à jour des données de la fiche :
-   node tools/build_tableaux_trajectoires.mjs */
+   node tools/build_tableaux_trajectoires.mjs
+   Écrit aussi trajectoires/metiers-rapport.json, lu par l'accueil Trajectoires (sources, pistes,
+   frictions, salaire et emplois) : même origine, aucune valeur recopiée à la main. */
 import fs from 'node:fs';
+import vm from 'node:vm';
 const root = new URL('../trajectoires/', import.meta.url);
 const src = fs.readFileSync(new URL('trajectoire.html', root), 'utf8');
 const read = (name) => {
@@ -25,3 +28,19 @@ for (const pays of ['CH', 'FR']) {
 }
 fs.writeFileSync(new URL('metiers-tableaux.js', root), '/* Généré par tools/build_tableaux_trajectoires.mjs, ne pas modifier à la main */\nwindow.TJ_METIERS=' + JSON.stringify(out) + ';\n');
 console.log(out.CH.length + ' métiers CH, ' + out.FR.length + ' métiers FR, ' + Object.keys(out.occ).length + ' métiers O*NET');
+
+/* rapport de l'accueil : textes partagés avec la fiche, évalués depuis son code */
+const bloc = (name) => {
+  const m = src.match(new RegExp('^const ' + name + ' = (\\{[\\s\\S]*?\\}|\\[[\\s\\S]*?\\]);$', 'm'));
+  if (!m) throw new Error('Bloc introuvable : ' + name);
+  return vm.runInNewContext('(' + m[1] + ')');
+};
+const rap = { cats: bloc('CATS'), fric: bloc('FRIC'), out: bloc('OUT'), occ: {}, CH: {}, FR: {} };
+for (const pays of ['CH', 'FR']) {
+  for (const x of M[pays]) {
+    const j = JOB[x.l];
+    rap[pays][x.l] = { s: x.s.filter((s) => s[1] <= 10), r: x.r, sal: x.$ || null, emp: x.h || null, near: j && j[1] ? 1 : 0 };
+    if (j && OCC[j[0]]) { const o = OCC[j[0]]; rap.occ[j[0]] = { t: o.t, n: o.s.length, k: [o.k[0][0], o.k[1][0]], x: o.n.slice(0, 3).map((t) => t[1]) }; }
+  }
+}
+fs.writeFileSync(new URL('metiers-rapport.json', root), JSON.stringify(rap) + '\n');
