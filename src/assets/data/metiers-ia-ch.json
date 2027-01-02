@@ -840,8 +840,8 @@
       "fap_code": "E1Z10",
       "median_salary_chf_month": 7200,
       "headcount_ch_2024": 14000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 2.3,
+      "exposure_score_avg": 4.4,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -859,6 +859,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 6.5,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · News Analysts, Reporters, and Journalists (SOC 27-3023) : indice β de 0,65 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 7,
@@ -995,8 +1004,8 @@
       "fap_code": "E1Z20",
       "median_salary_chf_month": 6500,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 4,
+      "exposure_score_avg": 6.3,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -1014,6 +1023,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 8.7,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Writers and Authors (SOC 27-3043) : indice β de 0,865 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 9,
@@ -1291,8 +1309,8 @@
       "fap_code": "E2Z10",
       "median_salary_chf_month": 6800,
       "headcount_ch_2024": 18000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 3.7,
+      "exposure_score_avg": 4.1,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -1310,6 +1328,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 5.0,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Graphic Designers (SOC 27-1024) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 6,
@@ -1415,8 +1442,8 @@
       "fap_code": "F0Z10",
       "median_salary_chf_month": 6200,
       "headcount_ch_2024": 38000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 0,
+      "exposure_score_avg": 0.2,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -1434,6 +1461,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 0.4,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Brickmasons and Blockmasons (SOC 47-2021) : indice β de 0,038 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 1,
@@ -1793,8 +1829,8 @@
       "fap_code": "G0Z10",
       "median_salary_chf_month": 5200,
       "headcount_ch_2024": 55000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 0.1,
+      "exposure_score_avg": 0.5,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -1812,6 +1848,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 0.9,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Cooks, Restaurant (SOC 35-2014) : indice β de 0,095 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 2,
@@ -2180,8 +2225,8 @@
       "fap_code": "I1Z20",
       "median_salary_chf_month": 8500,
       "headcount_ch_2024": 14000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 0,
+      "exposure_score_avg": 1.8,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -2199,6 +2244,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 3.5,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Electro-Mechanical and Mechatronics Technologists and Technicians (SOC 17-3024) : indice β de 0,354 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 5,
@@ -2255,8 +2309,8 @@
       "fap_code": "J3Z40",
       "median_salary_chf_month": 11000,
       "headcount_ch_2024": 18000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 0,
+      "exposure_score_avg": 2.2,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -2274,6 +2328,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 4.4,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Family Medicine Physicians (SOC 29-1215) : indice β de 0,438 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 5,
@@ -2418,8 +2481,8 @@
       "fap_code": "J4Z30",
       "median_salary_chf_month": 7800,
       "headcount_ch_2024": 95000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 0.6,
+      "exposure_score_avg": 1.9,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -2437,6 +2500,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 3.3,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Registered Nurses (SOC 29-1141) : indice β de 0,333 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 3,
@@ -2560,8 +2632,8 @@
       "fap_code": "J3Z20",
       "median_salary_chf_month": 15000,
       "headcount_ch_2024": 4500,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 2,
+      "exposure_score_avg": 3.5,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -2579,6 +2651,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 4.9,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Radiologists (SOC 29-1224) : indice β de 0,489 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 8,
@@ -2905,8 +2986,8 @@
       "fap_code": "K1Z10",
       "median_salary_chf_month": 7000,
       "headcount_ch_2024": 28000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 0.1,
+      "exposure_score_avg": 2.0,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -2924,6 +3005,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 3.9,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Social and Human Service Assistants (SOC 21-1093) : indice β de 0,393 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 3,
@@ -3762,8 +3852,8 @@
       "fap_code": "M1Z40",
       "median_salary_chf_month": 12000,
       "headcount_ch_2024": 9000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 0,
+      "exposure_score_avg": 1.7,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -3781,6 +3871,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 4.8,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Human Resources Managers (SOC 11-3121) : indice β de 0,48 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 6,
@@ -3902,8 +4001,8 @@
       "fap_code": "M1Z60",
       "median_salary_chf_month": 9500,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 2.5,
+      "exposure_score_avg": 5.4,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -3921,6 +4020,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 8.3,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Web and Digital Interface Designers (SOC 15-1255) : indice β de 0,833 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 7,
@@ -4117,8 +4225,8 @@
       "fap_code": "M1Z70",
       "median_salary_chf_month": 10500,
       "headcount_ch_2024": 22000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 1.6,
+      "exposure_score_avg": 3.7,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -4136,6 +4244,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 5.7,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Information Technology Project Managers (SOC 15-1299.09) : indice β de 0,571 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 6,
@@ -4224,8 +4341,8 @@
       "fap_code": "N4Z10",
       "median_salary_chf_month": 5800,
       "headcount_ch_2024": 42000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 0,
+      "exposure_score_avg": 1.4,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -4243,6 +4360,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 2.8,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Heavy and Tractor-Trailer Truck Drivers (SOC 53-3032) : indice β de 0,279 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 4,
@@ -5548,8 +5674,8 @@
       "fap_code": "I0Z30",
       "median_salary_chf_month": 6200,
       "headcount_ch_2024": 28000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 0,
+      "exposure_score_avg": 0.4,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -5567,6 +5693,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 0.8,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Automotive Service Technicians and Mechanics (SOC 49-3023) : indice β de 0,082 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 3,
@@ -5647,8 +5782,8 @@
       "fap_code": "G0Z30",
       "median_salary_chf_month": 4500,
       "headcount_ch_2024": 22000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 0.3,
+      "exposure_score_avg": 0.6,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -5666,6 +5801,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 0.8,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Hairdressers, Hairstylists, and Cosmetologists (SOC 39-5012) : indice β de 0,079 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 1,
@@ -5823,8 +5967,8 @@
       "fap_code": "4120",
       "median_salary_chf_month": 6200,
       "headcount_ch_2024": 52000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 4.5,
+      "exposure_score_avg": 4.9,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -5842,6 +5986,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 5.8,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Office Clerks, General (SOC 43-9061) : indice β de 0,576 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 4.5,
@@ -5935,8 +6088,8 @@
       "fap_code": "3252",
       "median_salary_chf_month": 5800,
       "headcount_ch_2024": 14000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 3.6,
+      "exposure_score_avg": 4.6,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -5954,6 +6107,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 6.7,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Medical Secretaries and Administrative Assistants (SOC 43-6013) : indice β de 0,667 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 3.6,
@@ -6019,8 +6181,8 @@
       "fap_code": "2641",
       "median_salary_chf_month": 8500,
       "headcount_ch_2024": 3500,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 2.1,
+      "exposure_score_avg": 4.3,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -6038,6 +6200,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 6.5,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · News Analysts, Reporters, and Journalists (SOC 27-3023) : indice β de 0,65 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 6,
@@ -6110,8 +6281,8 @@
       "fap_code": "2654",
       "median_salary_chf_month": 8000,
       "headcount_ch_2024": 2000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 0.9,
+      "exposure_score_avg": 2.8,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -6129,6 +6300,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 4.7,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Producers and Directors (SOC 27-2012) : indice β de 0,468 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 5,
@@ -6185,8 +6365,8 @@
       "fap_code": "2655",
       "median_salary_chf_month": 7500,
       "headcount_ch_2024": 5000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 2.2,
+      "exposure_score_avg": 3.8,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -6204,6 +6384,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 5.3,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Film and Video Editors (SOC 27-4032) : indice β de 0,528 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 8,
@@ -6352,8 +6541,8 @@
       "fap_code": "2651",
       "median_salary_chf_month": 6200,
       "headcount_ch_2024": 1800,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 2,
+      "exposure_score_avg": 3.0,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -6371,6 +6560,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 3.9,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Photographers (SOC 27-4021) : indice β de 0,385 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 6,
@@ -6427,8 +6625,8 @@
       "fap_code": "2642",
       "median_salary_chf_month": 6500,
       "headcount_ch_2024": 1200,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 0.9,
+      "exposure_score_avg": 2.8,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -6446,6 +6644,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 4.7,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Producers and Directors (SOC 27-2012) : indice β de 0,468 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 7,
@@ -6502,8 +6709,8 @@
       "fap_code": "1221",
       "median_salary_chf_month": 14000,
       "headcount_ch_2024": 3500,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 2.3,
+      "exposure_score_avg": 3.9,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -6521,6 +6728,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 5.5,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Public Relations Managers (SOC 11-2032) : indice β de 0,55 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 6,
@@ -6585,8 +6801,8 @@
       "fap_code": "2611",
       "median_salary_chf_month": 14000,
       "headcount_ch_2024": 1200,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 1.7,
+      "exposure_score_avg": 3.0,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -6604,6 +6820,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 4.2,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Lawyers (SOC 23-1011) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 3,
@@ -6652,8 +6877,8 @@
       "fap_code": "3411",
       "median_salary_chf_month": 7500,
       "headcount_ch_2024": 2000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 1,
+      "exposure_score_avg": 3.1,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -6671,6 +6896,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 5.2,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Judicial Law Clerks (SOC 23-1012) : indice β de 0,517 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 7,
@@ -6727,8 +6961,8 @@
       "fap_code": "2632",
       "median_salary_chf_month": 9000,
       "headcount_ch_2024": 800,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 0,
+      "exposure_score_avg": 1.9,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -6746,6 +6980,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 3.9,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Forensic Science Technicians (SOC 19-4092) : indice β de 0,387 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 6,
@@ -6794,8 +7037,8 @@
       "fap_code": "2611",
       "median_salary_chf_month": 10000,
       "headcount_ch_2024": 1800,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 1.7,
+      "exposure_score_avg": 3.0,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -6813,6 +7056,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 4.2,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Lawyers (SOC 23-1011) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 7,
@@ -6861,8 +7113,8 @@
       "fap_code": "2635",
       "median_salary_chf_month": 6800,
       "headcount_ch_2024": 1200,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 0,
+      "exposure_score_avg": 1.9,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -6880,6 +7132,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 3.9,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Probation Officers and Correctional Treatment Specialists (SOC 21-1092) : indice β de 0,395 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 3,
@@ -6936,8 +7197,8 @@
       "fap_code": "2611",
       "median_salary_chf_month": 10000,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 1.7,
+      "exposure_score_avg": 3.0,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -6955,6 +7216,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 4.2,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Lawyers (SOC 23-1011) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 7,
@@ -7011,8 +7281,8 @@
       "fap_code": "2611",
       "median_salary_chf_month": 11000,
       "headcount_ch_2024": 6000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 1.7,
+      "exposure_score_avg": 3.0,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -7030,6 +7300,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 4.2,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Lawyers (SOC 23-1011) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 8,
@@ -7142,8 +7421,8 @@
       "fap_code": "2612",
       "median_salary_chf_month": 14000,
       "headcount_ch_2024": 2000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 3.1,
+      "exposure_score_avg": 3.7,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -7161,6 +7440,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 4.2,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Judges, Magistrate Judges, and Magistrates (SOC 23-1023) : indice β de 0,417 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 3,
@@ -7209,8 +7497,8 @@
       "fap_code": "2611",
       "median_salary_chf_month": 11500,
       "headcount_ch_2024": 5000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 1.7,
+      "exposure_score_avg": 3.0,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -7228,6 +7516,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 4.2,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Lawyers (SOC 23-1011) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 2,
           "exposure_score": 8,
@@ -7425,8 +7722,8 @@
       "fap_code": "2330",
       "median_salary_chf_month": 9800,
       "headcount_ch_2024": 42000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 2.9,
+      "exposure_score_avg": 3.0,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -7444,6 +7741,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 3.3,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Secondary School Teachers, Except Special and Career/Technical Education (SOC 25-2031) : indice β de 0,333 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 5,
@@ -7620,8 +7926,8 @@
       "fap_code": "2423",
       "median_salary_chf_month": 8500,
       "headcount_ch_2024": 4000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 1.2,
+      "exposure_score_avg": 2.0,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -7639,6 +7945,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 2.9,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Educational, Guidance, and Career Counselors and Advisors (SOC 21-1012) : indice β de 0,289 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 6,
@@ -7711,8 +8026,8 @@
       "fap_code": "2351",
       "median_salary_chf_month": 7500,
       "headcount_ch_2024": 28000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 2.8,
+      "exposure_score_avg": 4.2,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -7730,6 +8045,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 5.5,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Training and Development Specialists (SOC 13-1151) : indice β de 0,553 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 4,
@@ -7794,8 +8118,8 @@
       "fap_code": "2512",
       "median_salary_chf_month": 11000,
       "headcount_ch_2024": 35000,
-      "exposure_score_primary": null,
-      "exposure_score_avg": null,
+      "exposure_score_primary": 6.9,
+      "exposure_score_avg": 6.2,
       "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -7813,6 +8137,15 @@
         }
       ],
       "sources": [
+        {
+          "tier": 1,
+          "exposure_score": 8.7,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs · Software Developers (SOC 15-1252) : indice β de 0,868 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative",
+          "published_per_occupation": true,
+          "observed_use": false
+        },
         {
           "tier": 1,
           "exposure_score": 7.5,

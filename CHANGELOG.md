@@ -9,11 +9,13 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Changed
 
 - Un métier dont tous les chiffres publiés mesurent l'usage déjà observé de l'IA (Massenkoff & McCrory / Anthropic)
-  affiche « n.d. » : 38 métiers suisses et 11 français. Le chiffre reste visible comme contexte
+  affiche « n.d. », et le chiffre reste visible comme contexte. Seul « Enseignant-chercheur » (Suisse) est concerné
 - Données ouvertes 0.5.0 : champ `observed_use` sur les sources qui publient un chiffre par métier
 
 ### Added
 
+- Eloundou et al. : chiffre publié (occ_level.csv, dv_rating_beta) ajouté à 37 métiers suisses et 11 français qui
+  n'avaient qu'un chiffre d'usage observé
 - WEF Future of Jobs Report 2027, reprise de la pull request 1 : champ `wef_fojr_2027` sur 19 métiers suisses et
   13 français (évolution nette des emplois 2027-2032 attendue par les employeurs), affiché hors score sur /ch/, /fr/ et
   dans Trajectoires depuis `assets/wef-2027.js` (`node tools/build_wef_2027.mjs`)
