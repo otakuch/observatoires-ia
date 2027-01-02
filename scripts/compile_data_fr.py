@@ -4,6 +4,7 @@ Compile ROME IA observatory data into clean, publishable JSON files
 for the observatoire[s]·ia GitHub repo.
 """
 import json
+import re
 from pathlib import Path
 
 SRC_DIR = Path("/tmp/data_in/rome-ia-observatoire")
@@ -35,6 +36,16 @@ ROME_DOMAINS = {
 }
 
 # === IA type inference from source text (heuristic) ===
+FAMILLES = re.compile(r"^(Eloundou et al\.|Gmyrek et al\.|ILO WP140|Massenkoff & McCrory|"
+                      r"Anthropic Economic Index déc|Digital Planet · Tufts)")
+
+
+def publiee(s):
+    """Chiffre publié métier par métier : même règle que notePubliee() dans ch/ et fr/index.html."""
+    return s["val"] is not None and s["val"] <= 10 and bool(FAMILLES.match(s["src"])) \
+        and not s["src"].endswith(" · source à confirmer")
+
+
 def infer_ai_type(src_text: str) -> str:
     """Guess which type of AI a source refers to based on its description."""
     s = src_text.lower()
@@ -60,14 +71,13 @@ def compile_metiers():
     metiers = []
     for job in raw:
         # Extract latest validated tier-1 or tier-2 source for the headline score
-        sorted_src = sorted(job["sources"],
+        sorted_src = sorted(filter(publiee, job["sources"]),
                             key=lambda s: (s["tier"], -s["year"]))
         primary_score = sorted_src[0]["val"] if sorted_src else None
 
         # Average of all source values (rounded)
-        scores = [s["val"] for s in job["sources"] if isinstance(s["val"], (int, float))]
-        # notes sur 10 seulement : une part de tâches ou une prime de prix ne se moyenne pas avec elles
-        notes = [x for x in scores if x <= 10]
+        scores = [s["val"] for s in job["sources"] if publiee(s)]
+        notes = scores
         avg_score = round(sum(notes) / len(notes), 1) if notes else None
 
         # Sources transformed
@@ -79,6 +89,7 @@ def compile_metiers():
                 "year": s["year"],
                 "citation": s["src"],
                 "ai_type": infer_ai_type(s["src"]),
+                "published_per_occupation": publiee(s),
             })
 
         metier = {
@@ -91,7 +102,7 @@ def compile_metiers():
             "applicable_regulations": job.get("reg", []),
             "exposure_score_primary": primary_score,
             "exposure_score_avg": avg_score,
-            "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
+            "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true. Une valeur de source supérieure à 10 est un pourcentage.",
             "impact_pattern": job.get("impact"),  # "pol" (polarisation) ou "vol" (volume)
             "openai_archetype": job.get("archetype_openai"),
             "rationale_fr": job.get("rat"),

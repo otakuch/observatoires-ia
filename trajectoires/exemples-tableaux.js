@@ -46,7 +46,7 @@
   function share(j){ return Math.min(3,occ(j).w[0]); }
   function dur(h){ var m=Math.round(h*12)*5, a=Math.floor(m/60), b=m%60; return a?a+' h'+(b?' '+(b<10?'0':'')+b:''):b+' min'; }
   function ini(n){ return n.replace(/[^A-ZÀ-Ý]/g,'').slice(0,2); }
-  function expo(j){ return (j.e[0]===j.e[1]?fr(j.e[0]):fr(j.e[0])+' à '+fr(j.e[1]))+' / 10'; }
+  function expo(j){ return !j.e?'n.d.':(j.e[0]===j.e[1]?fr(j.e[0]):fr(j.e[0])+' à '+fr(j.e[1]))+' / 10'; }
   function hz(j){ var w=occ(j).w; return w[0]>=20?'Agir maintenant':w[1]>=50?'Préparer':'Suivre'; }
 
   /* chaque exemple est ramené à la même forme : profil, temps, parcours, roue, formations, tâches, activité */

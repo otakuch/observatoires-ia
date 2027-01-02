@@ -2549,10 +2549,10 @@ body .country-switch{ border-radius:10px !important; }
         <b style="color:var(--tx)">Cadres de référence · MIT CCI & Digital Planet 2026</b><br>
         Cai et al. (MIT CCI, mars 2026) ont classifié 13 275 applications IA dans une ontologie de 40 000 activités. En parallèle, Meltzer, Tindle &amp; Winthrop (Digital Planet, Tufts University, mars 2026) ont mesuré l'exposition de 757 professions américaines avec un score composite intégrant les avancées IA réelles. Coface/OEM (2026) : <b style="color:var(--acc2)">Suisse = 18% contenu tâches à risque</b> · cluster 'headquarters trap' (finance, IT, droit, conseil). Matrix : data→data = le plus exposé (IT 27%, finance 25%, droit 27%) · matter→matter = le plus protégé (agriculture &lt;8%, BTP ~15%). MIT CCI : <b style="color:var(--acc2)">72% de la valeur marchande mondiale de l'IA</b> est concentrée dans les activités informationnelles (Think). Digital Planet : <b style="color:var(--acc2)">IT/Data score 93/100</b>, Communication 77/100, Finance 69/100 — vs Agriculture 42/100, Santé 54/100. Ces deux cadres convergent et valident notre logique de scoring : les métiers informationnels scorent haut, les métiers physiques restent protégés. ⚠ Les chiffres Digital Planet sont américains — appliqués à la Suisse avec correction réglementaire (−10% à −35%).
       </div>
-      <p class="meth-p" data-i18n-html="meth_sp1">Chaque métier reçoit un <b>score pondéré multi-sources</b> (0–10) reflétant l'exposition de ses tâches à l'IA générative. Contrairement à un scoring LLM unique, cette approche croise des études académiques, institutionnelles et journalistiques, chacune pondérée par son niveau de preuve et sa récence.</p>
-      <p class="meth-p" data-i18n-html="meth_sp2"><b>Formule :</b> score = Σ(valeur × poids_tier × poids_récence) / Σpoids · où le poids de récence varie de 1× (source la plus ancienne) à 2× (source la plus récente).</p>
+      <p class="meth-p" data-i18n-html="meth_sp1">Chaque métier reçoit un <b>score de 0 à 10</b>, calculé uniquement avec les chiffres que des études publient métier par métier : Eloundou et al. (potentiel technique), l'OIT (exposition des tâches) et Massenkoff &amp; McCrory, Anthropic (usage observé). Les autres sources (enquêtes, presse, études sectorielles) servent de contexte et ne comptent pas dans le score. Sans chiffre publié, le métier affiche « n.d. » et sort des moyennes.</p>
+      <p class="meth-p" data-i18n-html="meth_sp2"><b>Formule :</b> score = Σ(valeur × poids_tier × poids_récence) / Σpoids. Le poids de récence va de 1× pour la source la plus ancienne à 2× pour la plus récente.</p>
       <div style="background:rgba(30,92,184,0.06);border:1px solid rgba(30,92,184,0.18);border-radius:8px;padding:12px 14px;margin-bottom:14px;font-size:12px;color:var(--tx2);font-family:'Inter',sans-serif;line-height:1.7;">
-        <b style="color:var(--tx)">Qui attribue les scores initiaux ?</b> Les valeurs d'exposition par métier proviennent des études académiques et institutionnelles listées en sources. Depuis mars 2026, les scores intègrent également les données Digital Planet (Tufts University) pour les correspondances avec les professions SOC/BLS américaines ,  avec une correction géographique pour tenir compte des spécificités suisses (formation duale, CCT, réglementation FINMA/LaMal). Le LLM n'est pas utilisé comme outil de scoring : il sert uniquement à la synthèse des rationales et à la rédaction des pistes de réinvention.<br>
+        <b style="color:var(--tx)">Qui attribue les scores initiaux ?</b> Personne à l'observatoire : chaque valeur reprend le chiffre publié par l'étude citée, ramené sur 10. Seul le rattachement au métier américain ou international est fait par nous, et il est indiqué dans la citation. Le LLM n'est pas utilisé comme outil de scoring : il sert uniquement à la synthèse des rationales et à la rédaction des pistes de réinvention.<br>
         <b style="color:var(--tx)">Pourquoi pondérer par récence ?</b> Les capacités des modèles évoluent rapidement. Une étude de 2026 mesure un modèle différent d'une étude de 2022. La pondération (1× à 2×) traduit cette réalité, non un jugement sur la qualité de l'étude. Acemoglu (2022) reste une référence de niveau T1 — son poids de récence est inférieur, mais son poids de tier reste maximal (×4).
       </div>
       <div style="margin:10px 0 12px">
@@ -2566,9 +2566,7 @@ body .country-switch{ border-radius:10px !important; }
     <div style="background:rgba(19,128,80,0.06);border:1px solid rgba(19,128,80,0.2);border-radius:10px;padding:14px 16px;margin-bottom:22px;">
       <div style="font-size:11px;font-weight:700;color:var(--acc3);font-family:'Inter',sans-serif;margin-bottom:8px;text-transform:uppercase;letter-spacing:.3px;" data-i18n="fund_title">Distinction fondamentale · exposition ≠ suppression d'emploi</div>
       <div style="font-size:13px;color:var(--tx2);line-height:1.75;font-family:'Inter',sans-serif;">
-        <span data-i18n-html="meth_score_explain"><strong style="color:var(--tx)">Ce que ce score mesure :</strong> la proportion des tâches d'un métier que l'IA générative pourrait théoriquement effectuer aujourd'hui. Un score de 8/10 signifie que 80% des tâches sont exposées · pas que 80% des travailleurs perdront leur emploi.<br><br>
-        <strong style="color:var(--tx)">Ce que la recherche montre :</strong> Acemoglu, Autor, Hazell &amp; Restrepo (2022, <em>Journal of Labor Economics</em>) trouvent <strong style="color:var(--acc3)">aucun impact agrégé détectable</strong> sur l'emploi malgré l'exposition. Albanesi et al. (2025, <em>Economic Policy</em>) constatent que les occupations plus exposées à l'IA en Europe ont vu leur <strong style="color:var(--acc3)">part d'emploi augmenter</strong> entre 2011 et 2019. Aldasoro et al. (BIS 2026, Bâle) confirment sur 12 000 firmes européennes · dont des firmes suisses · : <strong style="color:var(--acc3)">aucune réduction d'emploi à court terme</strong>.<br><br>
-        <strong style="color:var(--tx)">Le consensus académique en 2026 :</strong> l'IA transforme les tâches plutôt qu'elle ne supprime les emplois · du moins à ce stade. Le signal préoccupant reste le ralentissement des embauches des 22-25 ans dans les métiers très exposés (−14%, Massenkoff &amp; McCrory 2026, à peine significatif). En Suisse, le taux de chômage reste à 2.4% (SECO mars 2026), sans signal d'impact IA détectable à ce jour.</span>
+        <span data-i18n-html="meth_score_explain"><strong style='color:var(--tx)'>Ce que ce score mesure :</strong> l'exposition des tâches d'un métier à l'IA générative, selon les chiffres publiés. Les études ne mesurent pas toutes la même chose : certaines estiment ce que l'IA pourrait faire, d'autres ce qu'elle fait déjà. Un score élevé ne veut pas dire que l'emploi va disparaître, et un score proche de 0 peut vouloir dire qu'aucun usage n'a encore été observé.</span>
       </div>
     </div>
 
@@ -2577,11 +2575,11 @@ body .country-switch{ border-radius:10px !important; }
       <table class="meth-table">
         <thead><tr><th data-i18n="th_score_col">Score</th><th data-i18n="th_couleur">Couleur</th><th data-i18n="th_interpretation">Interprétation</th><th data-i18n="th_exemples">Exemples</th></tr></thead>
         <tbody>
-          <tr><td>0 – 2</td><td><span class="meth-swatch" style="background:#4ECDC4"></span>Teal</td><td><span data-i18n="meth_scale_0">Exposition minimale · tâches manuelles, relationnelles ou créatives non-reproductibles</span></td><td><span data-i18n="meth_ex_0">Aide à domicile, Maçon, Guide de montagne</span></td></tr>
-          <tr><td>3 – 4</td><td><span class="meth-swatch" style="background:#62BFA3"></span>Vert</td><td><span data-i18n="meth_scale_1">Faible · certaines tâches assistables mais le cœur reste humain</span></td><td><span data-i18n="meth_ex_1">Infirmier, Policier, Horloger</span></td></tr>
-          <tr><td>5 – 6</td><td><span class="meth-swatch" style="background:#F7B731"></span>Jaune</td><td><span data-i18n="meth_scale_2">Modérée · mix de tâches exposées et résistantes</span></td><td><span data-i18n="meth_ex_2">Médecin généraliste, Ingénieur process, Architecte</span></td></tr>
-          <tr><td>7 – 8</td><td><span class="meth-swatch" style="background:#FF8C69"></span>Corail</td><td><span data-i18n="meth_scale_3">Élevée · majorité des tâches partiellement automatisables</span></td><td><span data-i18n="meth_ex_3">Conseiller bancaire, Gestionnaire de fortune, Analyste financier</span></td></tr>
-          <tr><td>9 – 10</td><td><span class="meth-swatch" style="background:#FF6B6B"></span>Rouge</td><td><span data-i18n="meth_scale_4">Très élevée · tâches majoritairement reproductibles par l'IA</span></td><td><span data-i18n="meth_ex_4">Rédacteur web, Compliance officer, Analyste financier, Data scientist</span></td></tr>
+          <tr><td>0 – 2</td><td><span class="meth-swatch" style="background:#4ECDC4"></span>Teal</td><td><span data-i18n="meth_scale_0">Exposition minimale · tâches manuelles, relationnelles ou créatives non-reproductibles</span></td><td><span data-i18n="meth_ex_0">Maçon, Cuisinier, Chauffeur routier</span></td></tr>
+          <tr><td>3 – 4</td><td><span class="meth-swatch" style="background:#62BFA3"></span>Vert</td><td><span data-i18n="meth_scale_1">Faible · certaines tâches assistables mais le cœur reste humain</span></td><td><span data-i18n="meth_ex_1">Rédacteur web, Psychologue scolaire, Cardiologue</span></td></tr>
+          <tr><td>5 – 6</td><td><span class="meth-swatch" style="background:#F7B731"></span>Jaune</td><td><span data-i18n="meth_scale_2">Modérée · mix de tâches exposées et résistantes</span></td><td><span data-i18n="meth_ex_2">Traducteur, Analyste financier, Data engineer</span></td></tr>
+          <tr><td>7 – 8</td><td><span class="meth-swatch" style="background:#FF8C69"></span>Corail</td><td><span data-i18n="meth_scale_3">Élevée · majorité des tâches partiellement automatisables</span></td><td><span data-i18n="meth_ex_3">Architecte cloud, Analyste business, Administrateur systèmes</span></td></tr>
+          <tr><td>9 – 10</td><td><span class="meth-swatch" style="background:#FF6B6B"></span>Rouge</td><td><span data-i18n="meth_scale_4">Très élevée · tâches majoritairement reproductibles par l'IA</span></td><td><span data-i18n="meth_ex_4">Auteur dramatique, Interprète de conférence</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -2592,7 +2590,7 @@ body .country-switch{ border-radius:10px !important; }
       <div class="meth-vs">
         <div class="meth-vs-col">
           <div class="meth-vs-title" data-i18n="meth_our">Spécificités de ce projet</div>
-          <div class="meth-vs-item"><span>·</span><span data-i18n="meth_ours_1">Scoring multi-sources pondéré par niveau de preuve (T1×4 à T4×0.5)</span></div>
+          <div class="meth-vs-item"><span>·</span><span data-i18n="meth_ours_1">Score fondé sur les seuls chiffres publiés métier par métier</span></div>
           <div class="meth-vs-item"><span>·</span><span data-i18n="meth_ours_2">3 pistes de réinvention par métier</span></div>
           <div class="meth-vs-item"><span>·</span><span data-i18n="meth_ours_3">8 onglets analytiques (à propos, exposition, emploi, prédictions, productivité, usage, méthodologie, bilan)</span></div>
           <div class="meth-vs-item"><span>·</span><span data-i18n="meth_ours_4">Données usage IA Suisse (OFS ICT, KPMG, Digitalswitzerland)</span></div>
@@ -2616,15 +2614,13 @@ body .country-switch{ border-radius:10px !important; }
         <tbody>
           <tr><td>Exposition ≠ suppression</td><td><span data-i18n="meth_lim_1">Un métier fortement exposé peut évoluer plutôt que disparaître. Le score mesure les tâches, pas la probabilité de remplacement.</span></td></tr>
           <tr><td><span data-i18n="meth_limlbl_2">Données ESPA approximatives</span></td><td><span data-i18n="meth_lim_2">Certains effectifs sont des estimations ESPA 2024 arrondies. La NP 2010 couvre 394 groupes de professions ; ce dashboard en couvre 325 (83% de la nomenclature NP 2010). Les 13 groupes restants manquent de données ESPA/ESS suffisantes ou ont des effectifs inférieurs au seuil de représentativité (< 1 000 travailleurs).</span></td></tr>
-          <tr><td><span data-i18n="meth_limlbl_3">Hétérogénéité des sources</span></td><td><span data-i18n="meth_lim_3">Les sources T1 à T4 peuvent définir « exposition » différemment. La pondération atténue ce biais mais ne l'élimine pas.</span></td></tr>
+          <tr><td><span data-i18n="meth_limlbl_3">Hétérogénéité des sources</span></td><td><span data-i18n="meth_lim_3">Les études définissent « exposition » différemment : potentiel technique, tâches exposées ou usage observé. Quand un métier n'a qu'un chiffre, son score dépend de cette seule définition.</span></td></tr>
           <tr><td><span data-i18n="meth_limlbl_4">Obsolescence rapide</span></td><td><span data-i18n="meth_lim_4">Les capacités des modèles évoluent vite. Ce snapshot date d'avril 2026 (v17) · les scores sont à réévaluer tous les 6 mois.</span></td></tr>
           <tr><td><span data-i18n="meth_limlbl_5">Limites géographiques</span></td><td><span data-i18n="meth_lim_5">Certaines études sont américaines ou européennes. L'extrapolation au marché suisse peut introduire un biais (structure salariale, formation duale, place financière).</span></td></tr>
           <tr><td>Couverture partielle</td><td>325 métiers sur 394 groupes NP 2010 (83%). La sélection reflète les groupes professionnels avec des données ESPA &amp; ESS disponibles et une masse critique d'emplois (≥ 1 000 effectifs). Ce n'est pas un recensement exhaustif.</td></tr>
-          <tr><td>Limites données Digital Planet</td><td>L'étude Meltzer, Tindle &amp; Winthrop (Tufts, mars 2026) couvre 757 professions <strong>américaines</strong> (SOC/BLS). L'extrapolation aux métiers suisses (NP 2010) est effectuée par correspondance SOC ↔ ISCO-08 avec correction des facteurs suisses : réglementation sectorielle (FINMA, LaMal, LAVS), formation duale, conventions collectives de travail (CCT). Cette correction peut atténuer le score de −10% à −35% selon le secteur.</td></tr>
-          <tr><td>Scores initiaux par métier</td><td>Les valeurs de départ (ex. 7/10 pour un analyste) proviennent des études académiques et institutionnelles listées en sources, pas d'un LLM. Le LLM n'est pas utilisé comme scoreur mais comme assistant de synthèse et de rédaction des pistes de réinvention.</td></tr>
+          <tr><td>Scores initiaux par métier</td><td>Les valeurs de départ reprennent les chiffres publiés métier par métier par les études citées, pas ceux d'un LLM. Le LLM n'est pas utilisé comme scoreur mais comme assistant de synthèse et de rédaction des pistes de réinvention.</td></tr>
           <tr><td>Récence ≠ qualité</td><td>La pondération par récence (1× à 2×) avantage les études récentes. Ce choix peut défavoriser une étude T1 fondatrice (ex. Acemoglu 2022) face à un working paper de 2025. C'est un arbitrage assumé, pas une mesure de qualité.</td></tr>
           <tr><td>Conflit d'intérêts Anthropic</td><td>Massenkoff &amp; McCrory (2026) est classée T1 mais publiée par Anthropic, producteur de Claude. Ce biais de source est noté : les résultats sont cohérents avec les études indépendantes (BIS, Albanesi), mais la prudence s'impose sur l'extrapolation à "l'IA générative" dans son ensemble. L'étude mesure l'usage sur Claude uniquement.</td></tr>
-          <tr><td>Facteur réglementaire</td><td>Le buffer réglementaire suisse (formule : score_net = score_brut × (1 − reg.score/10 × 0.35)) est documenté dans le code source. L'ampleur du facteur (max −35%) est calibrée sur la densité normative observée, pas sur un impact emploi démontré empiriquement.</td></tr>
         </tbody>
       </table>
     </div>
@@ -2668,7 +2664,7 @@ body .country-switch{ border-radius:10px !important; }
         <div class="meth-contact-title" data-i18n="contact_title">Suggestions & contact</div>
         <div class="meth-contact-body" data-i18n-html="contact_body">Vous avez repéré une erreur, souhaitez proposer un métier manquant ou discuter de la méthodologie ? N'hésitez pas à me contacter directement · toute suggestion est la bienvenue.</div>
         <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:6px;">
-          <a class="meth-contact-mail" href="/cdn-cgi/l/email-protection#3a495b4352537a545b4f56564354535955565b49145952"><span class="__cf_email__" data-cfemail="98ebf9e1f0f1d8f6f9edf4f4e1f6f1fbf7f4f9ebb6fbf0">[email&#160;protected]</span></a>
+          <a class="meth-contact-mail" href="mailto:sayhi@naullynicolas.ch">sayhi@naullynicolas.ch</a>
           <span style="font-size:11px;color:var(--tx3);font-family:'Inter',sans-serif;">· <a href="https://naullynicolas.ch" target="_blank" style="color:var(--acc2);text-decoration:none;">naullynicolas.ch</a></span>
         </div>
       </div>
@@ -3218,9 +3214,16 @@ function weightedScore(sources){
 const TIER_C={1:"#1E5CB8",2:"#138050",3:"#C94A12",4:"#8B3DAA"};
 
 function recencyWeight(year,minYear,maxYear){if(maxYear===minYear)return 1;return 1+((year-minYear)/(maxYear-minYear));}
+/* Seules comptent dans le score les notes tirées d'un chiffre publié métier par métier
+   (Eloundou et al., OIT, Massenkoff & McCrory / Anthropic, Tufts). Les autres sources restent
+   dans les données comme contexte. Sans chiffre publié : null, affiché « n.d. ». */
+function notePubliee(s){return s.val<=10&&/^(Eloundou et al\.|Gmyrek et al\.|ILO WP140|Massenkoff & McCrory|Anthropic Economic Index déc|Digital Planet · Tufts)/.test(s.src)&&!/ · source à confirmer$/.test(s.src);}
+function scTxt(s,nu){return s==null?"n.d.":s.toFixed(1)+(nu?"":"/10");}
+function moyScores(jobs){const v=jobs.map(j=>getWScore(j)).filter(x=>x!=null);return v.length?v.reduce((a,b)=>a+b,0)/v.length:null;}
+function parScore(a,b){const x=getWScore(a),y=getWScore(b);return (y==null?-1:y)-(x==null?-1:x);}
 function getWScore(job){
-  const srcs=job.sources;
-  if(!srcs||srcs.length===0)return 0;
+  const srcs=(job.sources||[]).filter(notePubliee);
+  if(!srcs.length)return null;
   const years=srcs.map(s=>s.year);
   const mn=Math.min(...years),mx=Math.max(...years);
   let n=0,d=0;
@@ -3231,10 +3234,10 @@ function getWScore(job){
     n+=v*w;d+=w;
   });
   // Garde-fou : score final également clampé à [0,10]
-  return d>0?Math.max(0,Math.min(10,n/d)):0;
+  return d>0?Math.max(0,Math.min(10,n/d)):null;
 }
 
-function scCol(s){if(s<=1.5)return"#4ECDC4";if(s<=3)return"#62BFA3";if(s<=5)return"#F7B731";if(s<=7)return"#FF8C69";if(s<=9)return"#FF6B6B";return"#E84040";}
+function scCol(s){if(s==null)return"#5E6B7A";if(s<=1.5)return"#4ECDC4";if(s<=3)return"#62BFA3";if(s<=5)return"#F7B731";if(s<=7)return"#FF8C69";if(s<=9)return"#FF6B6B";return"#E84040";}
 function fmt(n){if(!n)return"";if(n>=1e6)return(n/1e6).toFixed(1)+"M";if(n>=1e3)return Math.round(n/1e3)+"K";return n.toString();}
 
 // ═══════════════════════════════ I18N — FR / DE / IT ══════════════════════
@@ -3433,22 +3436,22 @@ const T18N={
     contact_title:"Suggestions & contact",
     contact_body:"Vous avez repéré une erreur, souhaitez proposer un métier manquant ou discuter de la méthodologie ? N'hésitez pas à me contacter.",
     meth_h_scoring:"Méthode de scoring",
-    meth_score_explain:"Chaque métier reçoit un score pondéré (0–10) calculé à partir de plusieurs sources académiques classées T1–T4.",
-    meth_sp1:"Chaque métier reçoit un",
-    meth_sp2:"score pondéré (0–10)",
+    meth_score_explain:"<strong style='color:var(--tx)'>Ce que ce score mesure :</strong> l'exposition des tâches d'un métier à l'IA générative, selon les chiffres publiés. Les études ne mesurent pas toutes la même chose : certaines estiment ce que l'IA pourrait faire, d'autres ce qu'elle fait déjà. Un score élevé ne veut pas dire que l'emploi va disparaître, et un score proche de 0 peut vouloir dire qu'aucun usage n'a encore été observé.",
+    meth_sp1:"Chaque métier reçoit un <b>score de 0 à 10</b>, calculé uniquement avec les chiffres que des études publient métier par métier : Eloundou et al. (potentiel technique), l'OIT (exposition des tâches) et Massenkoff &amp; McCrory, Anthropic (usage observé). Les autres sources (enquêtes, presse, études sectorielles) servent de contexte et ne comptent pas dans le score. Sans chiffre publié, le métier affiche « n.d. » et sort des moyennes.",
+    meth_sp2:"<b>Formule :</b> score = Σ(valeur × poids_tier × poids_récence) / Σpoids. Le poids de récence va de 1× pour la source la plus ancienne à 2× pour la plus récente.",
     meth_scale_0:"Exposition minimale · tâches manuelles ou relationnelles non reproductibles",
     meth_scale_1:"Faible · certaines tâches assistables, le cœur reste humain",
     meth_scale_2:"Modérée · mix de tâches exposées et résistantes",
     meth_scale_3:"Élevée · majorité des tâches partiellement automatisables",
     meth_scale_4:"Très élevée · tâches majoritairement reproductibles par l'IA",
-    meth_ex_0:"Aide à domicile, Maçon, Guide de montagne",
-    meth_ex_1:"Infirmier, Policier, Horloger",
-    meth_ex_2:"Médecin généraliste, Ingénieur process, Architecte",
-    meth_ex_3:"Conseiller bancaire, Gestionnaire de fortune, Analyste financier",
-    meth_ex_4:"Rédacteur web, Compliance officer, Analyste financier, Data scientist",
+    meth_ex_0:"Maçon, Cuisinier, Chauffeur routier",
+    meth_ex_1:"Rédacteur web, Psychologue scolaire, Cardiologue",
+    meth_ex_2:"Traducteur, Analyste financier, Data engineer",
+    meth_ex_3:"Architecte cloud, Analyste business, Administrateur systèmes",
+    meth_ex_4:"Auteur dramatique, Interprète de conférence",
     meth_lim_1:"Un métier fortement exposé peut évoluer plutôt que disparaître. Le score mesure les tâches, pas la probabilité de remplacement.",
     meth_lim_2:"Certains effectifs sont des estimations ESPA 2024 arrondies. La NP 2010 couvre 394 groupes de professions ; ce dashboard en couvre 325 (83%). Les 69 groupes restants ont des effectifs insuffisants pour être statistiquement représentatifs.",
-    meth_lim_3:"Les sources T1–T4 peuvent définir « exposition » différemment. La pondération atténue ce biais mais ne l'élimine pas.",
+    meth_lim_3:"Les études définissent « exposition » différemment : potentiel technique, tâches exposées ou usage observé. Quand un métier n'a qu'un chiffre, son score dépend de cette seule définition.",
     meth_lim_4:"Les capacités des modèles évoluent vite. Ce snapshot date d'avril 2026 (v17) · les scores sont à réévaluer tous les 6 mois.",
     meth_lim_5:"Certaines études sont américaines ou européennes. L'extrapolation au marché suisse peut introduire un biais.",
     meth_limlbl_1:"Exposition ≠ suppression",
@@ -3456,7 +3459,7 @@ const T18N={
     meth_limlbl_3:"Hétérogénéité des sources",
     meth_limlbl_4:"Obsolescence rapide",
     meth_limlbl_5:"Limites géographiques",
-    meth_ours_1:"Scoring multi-sources pondéré par niveau de preuve (T1×4 à T4×0.5)",
+    meth_ours_1:"Score fondé sur les seuls chiffres publiés métier par métier",
     meth_ours_2:"3 pistes de réinvention par métier",
     meth_ours_3:"8 onglets analytiques (à propos, exposition, emploi, prédictions, productivité, usage, méthodologie, bilan)",
     meth_ours_4:"Données usage IA Suisse (OFS ICT, KPMG, Digitalswitzerland)",
@@ -3797,22 +3800,22 @@ const T18N={
     contact_title:"Vorschläge & Kontakt",
     contact_body:"Haben Sie einen Fehler entdeckt, möchten Sie einen fehlenden Beruf vorschlagen oder die Methodik besprechen? Kontaktieren Sie mich gerne.",
     meth_h_scoring:"Scoring-Methode",
-    meth_score_explain:"Jeder Beruf erhält einen gewichteten Score (0–10), berechnet aus mehreren akademischen Quellen (T1–T4).",
-    meth_sp1:"Jeder Beruf erhält einen",
-    meth_sp2:"gewichteten Score (0–10)",
+    meth_score_explain:"<strong style='color:var(--tx)'>Was dieser Score misst:</strong> die Exposition der Aufgaben eines Berufs gegenüber generativer KI, gemäss den veröffentlichten Werten. Nicht alle Studien messen dasselbe: Einige schätzen, was KI tun könnte, andere, was sie bereits tut. Ein hoher Score bedeutet nicht, dass die Stelle verschwindet, und ein Score nahe 0 kann bedeuten, dass noch keine Nutzung beobachtet wurde.",
+    meth_sp1:"Jeder Beruf erhält einen <b>Score von 0 bis 10</b>, berechnet nur aus Werten, die Studien Beruf für Beruf veröffentlichen: Eloundou et al. (technisches Potenzial), IAO (Exposition der Aufgaben) und Massenkoff &amp; McCrory, Anthropic (beobachtete Nutzung). Andere Quellen (Umfragen, Presse, Branchenstudien) dienen als Kontext und zählen nicht zum Score. Ohne veröffentlichten Wert steht beim Beruf «n.d.», und er fliesst nicht in die Durchschnitte ein.",
+    meth_sp2:"<b>Formel:</b> Score = Σ(Wert × Gewicht_Tier × Gewicht_Aktualität) / ΣGewichte. Das Aktualitätsgewicht reicht von 1× für die älteste bis 2× für die neueste Quelle.",
     meth_scale_0:"Minimale Exposition · manuelle oder relationale nicht reproduzierbare Aufgaben",
     meth_scale_1:"Gering · einige unterstützbare Aufgaben, Kernbereich bleibt menschlich",
     meth_scale_2:"Moderat · Mix aus exponierten und resistenten Aufgaben",
     meth_scale_3:"Hoch · Mehrheit der Aufgaben teilweise automatisierbar",
     meth_scale_4:"Sehr hoch · Aufgaben mehrheitlich durch KI reproduzierbar",
-    meth_ex_0:"Haushaltshilfe, Maurer, Bergführer",
-    meth_ex_1:"Krankenpfleger, Polizist, Uhrmacher",
-    meth_ex_2:"Hausarzt, Verfahrensingenieur, Architekt",
-    meth_ex_3:"Bankberater, Vermögensverwalter, Personalleiter",
-    meth_ex_4:"Webtexter, Compliance-Officer, Finanzanalyst, Data Scientist",
+    meth_ex_0:"Maurer, Koch, Lastwagenfahrer",
+    meth_ex_1:"Webtexter, Schulpsychologe, Kardiologe",
+    meth_ex_2:"Übersetzer, Finanzanalyst, Data Engineer",
+    meth_ex_3:"Cloud-Architekt, Business Analyst, Systemadministrator",
+    meth_ex_4:"Dramatiker, Konferenzdolmetscher",
     meth_lim_1:"Ein stark exponierter Beruf kann sich weiterentwickeln statt zu verschwinden. Der Score misst Aufgaben, nicht die Wahrscheinlichkeit einer Verdrängung.",
     meth_lim_2:"Einige Beschäftigtenzahlen sind gerundete SAKE 2024-Schätzungen. Die BN 2010 umfasst 394 Berufsgruppen; dieses Dashboard deckt 325 davon ab (83%). Die verbleibenden 13 Gruppen haben zu geringe Fallzahlen.",
-    meth_lim_3:"T1–T4-Quellen können «Exposition» unterschiedlich definieren. Die Gewichtung mindert diesen Bias, eliminiert ihn aber nicht.",
+    meth_lim_3:"Die Studien definieren «Exposition» unterschiedlich: technisches Potenzial, exponierte Aufgaben oder beobachtete Nutzung. Hat ein Beruf nur einen Wert, hängt sein Score von dieser einen Definition ab.",
     meth_lim_4:"Die Modellkapazitäten entwickeln sich schnell. Dieser Schnappschuss stammt von April 2026 (v17) · Scores sollten alle 6 Monate neu bewertet werden.",
     meth_lim_5:"Einige Studien sind amerikanisch oder europäisch. Die Extrapolation auf den Schweizer Markt kann Verzerrungen einführen.",
     meth_limlbl_1:"Exposition ≠ Stellenabbau",
@@ -3820,7 +3823,7 @@ const T18N={
     meth_limlbl_3:"Quellenheterogenität",
     meth_limlbl_4:"Schnelle Obsoleszenz",
     meth_limlbl_5:"Geografische Grenzen",
-    meth_ours_1:"Mehrquellen-Scoring gewichtet nach Evidenzgrad",
+    meth_ours_1:"Score nur aus Werten, die Beruf für Beruf veröffentlicht sind",
     meth_ours_2:"3 Neuorientierungsoptionen pro Beruf",
     meth_ours_3:"5 analytische Tabs (Timeline, Prognosen, Produktivität, Nutzung)",
     meth_ours_4:"KI-Nutzungsdaten Schweiz (BFS ICT, KPMG, Digitalswitzerland)",
@@ -4240,22 +4243,22 @@ const T18N={
     contact_title:"Suggerimenti & contatto",
     contact_body:"Avete trovato un errore, volete proporre una professione mancante o discutere la metodologia? Non esitate a contattarmi.",
     meth_h_scoring:"Metodo di scoring",
-    meth_score_explain:"Ogni professione riceve un punteggio ponderato (0–10) calcolato da più fonti accademiche classificate T1–T4.",
-    meth_sp1:"Ogni professione riceve un",
-    meth_sp2:"punteggio ponderato (0–10)",
+    meth_score_explain:"<strong style='color:var(--tx)'>Cosa misura questo punteggio:</strong> l'esposizione dei compiti di una professione all'IA generativa, secondo i valori pubblicati. Gli studi non misurano tutti la stessa cosa: alcuni stimano ciò che l'IA potrebbe fare, altri ciò che fa già. Un punteggio alto non significa che l'impiego scomparirà, e un punteggio vicino a 0 può significare che nessun uso è ancora stato osservato.",
+    meth_sp1:"Ogni professione riceve un <b>punteggio da 0 a 10</b>, calcolato solo con i valori che gli studi pubblicano professione per professione: Eloundou et al. (potenziale tecnico), OIL (esposizione dei compiti) e Massenkoff &amp; McCrory, Anthropic (uso osservato). Le altre fonti (sondaggi, stampa, studi settoriali) servono da contesto e non contano nel punteggio. Senza un valore pubblicato, la professione mostra «n.d.» ed è esclusa dalle medie.",
+    meth_sp2:"<b>Formula:</b> punteggio = Σ(valore × peso_tier × peso_attualità) / Σpesi. Il peso di attualità va da 1× per la fonte più vecchia a 2× per la più recente.",
     meth_scale_0:"Esposizione minima · compiti manuali o relazionali non riproducibili",
     meth_scale_1:"Bassa · alcuni compiti assistibili, il nucleo rimane umano",
     meth_scale_2:"Moderata · mix di compiti esposti e resistenti",
     meth_scale_3:"Elevata · maggioranza dei compiti parzialmente automatizzabili",
     meth_scale_4:"Molto elevata · compiti prevalentemente riproducibili dall'IA",
-    meth_ex_0:"Assistente domiciliare, Muratore, Guida alpina",
-    meth_ex_1:"Infermiere, Poliziotto, Orologiaio",
-    meth_ex_2:"Medico di base, Ingegnere di processo, Architetto",
-    meth_ex_3:"Consulente bancario, Gestore patrimoniale, Direttore HR",
-    meth_ex_4:"Redattore web, Compliance officer, Analista finanziario, Data scientist",
+    meth_ex_0:"Muratore, Cuoco, Camionista",
+    meth_ex_1:"Redattore web, Psicologo scolastico, Cardiologo",
+    meth_ex_2:"Traduttore, Analista finanziario, Data engineer",
+    meth_ex_3:"Architetto cloud, Business analyst, Amministratore di sistemi",
+    meth_ex_4:"Drammaturgo, Interprete di conferenza",
     meth_lim_1:"Una professione molto esposta può evolversi anziché scomparire. Il punteggio misura i compiti, non la probabilità di sostituzione.",
     meth_lim_2:"Alcuni effettivi sono stime arrotondate SAKE 2024. La NP 2010 copre 394 gruppi; questo dashboard ne copre 325 (83%). I 13 gruppi rimanenti hanno effettivi insufficienti.",
-    meth_lim_3:"Le fonti T1–T4 possono definire «esposizione» diversamente. La ponderazione attenuante questo bias ma non lo elimina.",
+    meth_lim_3:"Gli studi definiscono «esposizione» in modo diverso: potenziale tecnico, compiti esposti o uso osservato. Se una professione ha un solo valore, il suo punteggio dipende da quella sola definizione.",
     meth_lim_4:"Le capacità dei modelli evolvono rapidamente. Questo snapshot è di aprile 2026 (v17) · i punteggi vanno rivalutati ogni 6 mesi.",
     meth_lim_5:"Alcuni studi sono americani o europei. L'estrapolazione al mercato svizzero può introdurre distorsioni.",
     meth_limlbl_1:"Esposizione ≠ soppressione",
@@ -4263,7 +4266,7 @@ const T18N={
     meth_limlbl_3:"Eterogeneità delle fonti",
     meth_limlbl_4:"Rapida obsolescenza",
     meth_limlbl_5:"Limiti geografici",
-    meth_ours_1:"Scoring multi-fonte ponderato per livello di evidenza",
+    meth_ours_1:"Punteggio basato solo sui valori pubblicati professione per professione",
     meth_ours_2:"3 percorsi di reinvenzione per professione",
     meth_ours_3:"5 schede analitiche (timeline, previsioni, produttività, utilizzo)",
     meth_ours_4:"Dati utilizzo IA Svizzera (UST ICT, KPMG, Digitalswitzerland)",
@@ -4685,22 +4688,22 @@ const T18N={
     contact_title:"Suggestions & contact",
     contact_body:"Found an error, want to suggest a missing occupation or discuss the methodology? Feel free to reach out.",
     meth_h_scoring:"Scoring method",
-    meth_score_explain:"Each occupation receives a weighted score (0–10) calculated from multiple academic sources classified T1–T4.",
-    meth_sp1:"Each occupation receives a",
-    meth_sp2:"weighted score (0–10)",
+    meth_score_explain:"<strong style='color:var(--tx)'>What this score measures:</strong> how exposed an occupation's tasks are to generative AI, according to published figures. Studies do not all measure the same thing: some estimate what AI could do, others what it already does. A high score does not mean the job will disappear, and a score close to 0 can mean that no use has been observed yet.",
+    meth_sp1:"Each occupation receives a <b>score from 0 to 10</b>, based only on figures that studies publish occupation by occupation: Eloundou et al. (technical potential), the ILO (task exposure) and Massenkoff &amp; McCrory, Anthropic (observed use). Other sources (surveys, press, sector studies) provide context and do not count in the score. Without a published figure, the occupation shows “n.d.” (no data) and is left out of the averages.",
+    meth_sp2:"<b>Formula:</b> score = Σ(value × tier_weight × recency_weight) / Σweights. The recency weight runs from 1× for the oldest source to 2× for the newest.",
     meth_scale_0:"Minimal exposure · manual or relational tasks not reproducible",
     meth_scale_1:"Low · some assistable tasks, core remains human",
     meth_scale_2:"Moderate · mix of exposed and resistant tasks",
     meth_scale_3:"High · majority of tasks partially automatable",
     meth_scale_4:"Very high · tasks largely reproducible by AI",
-    meth_ex_0:"Home carer, Mason, Mountain guide",
-    meth_ex_1:"Nurse, Police officer, Watchmaker",
-    meth_ex_2:"General practitioner, Process engineer, Architect",
-    meth_ex_3:"Bank adviser, Wealth manager, HR director",
-    meth_ex_4:"Web writer, Compliance officer, Financial analyst, Data scientist",
+    meth_ex_0:"Mason, Cook, Truck driver",
+    meth_ex_1:"Web writer, School psychologist, Cardiologist",
+    meth_ex_2:"Translator, Financial analyst, Data engineer",
+    meth_ex_3:"Cloud architect, Business analyst, Systems administrator",
+    meth_ex_4:"Playwright, Conference interpreter",
     meth_lim_1:"A highly exposed occupation may evolve rather than disappear. The score measures tasks, not the probability of replacement.",
     meth_lim_2:"Some headcount figures are rounded ESPA 2024 estimates. The NP 2010 covers 394 occupational groups; this dashboard covers 325 (83%). The remaining 69 groups have insufficient headcount to be statistically representative.",
-    meth_lim_3:"T1–T4 sources may define 'exposure' differently. Weighting reduces this bias but does not eliminate it.",
+    meth_lim_3:"Studies define “exposure” differently: technical potential, exposed tasks or observed use. When an occupation has a single figure, its score depends on that one definition.",
     meth_lim_4:"Model capabilities evolve rapidly. This snapshot dates from April 2026 (v17) · scores should be reassessed every 6 months.",
     meth_lim_5:"Some studies are American or European. Extrapolation to the Swiss market may introduce bias.",
     meth_limlbl_1:"Exposure ≠ job loss",
@@ -4708,7 +4711,7 @@ const T18N={
     meth_limlbl_3:"Source heterogeneity",
     meth_limlbl_4:"Rapid obsolescence",
     meth_limlbl_5:"Geographic limits",
-    meth_ours_1:"Multi-source scoring weighted by evidence level (T1×4 to T4×0.5)",
+    meth_ours_1:"Score based only on figures published occupation by occupation",
     meth_ours_2:"3 reinvention pathways per occupation",
     meth_ours_3:"9 analytical tabs (about, exposure, employment, predictions, productivity, usage, methodology, career check, training)",
     meth_ours_4:"Swiss AI usage data (OFS ICT, KPMG, Digitalswitzerland)",
@@ -4995,8 +4998,8 @@ const T18N={
 };
 let CUR_LANG="fr";
 function t(k){return T18N[CUR_LANG]?.[k]??T18N.fr[k]??k;}
-function scLab(s){const sc=T18N[CUR_LANG]?.scores??T18N.fr.scores;const n=+s.toFixed(1);if(n<=1)return sc[0];if(n<=3)return sc[1];if(n<=5)return sc[2];if(n<=7)return sc[3];if(n<=9)return sc[4];return sc[5];}
-function qd(sal,exp){const z=T18N[CUR_LANG]?.zones??T18N.fr.zones;if(sal<2500&&exp>=5)return{l:z.vuln,c:"#E84040",b:"rgba(232,64,64,0.08)"};if(sal>=2500&&exp>=5)return{l:z.transfo,c:"#C94A12",b:"rgba(201,74,18,0.08)"};if(sal<2500&&exp<5)return{l:z.stable,c:"#138050",b:"rgba(19,128,80,0.08)"};return{l:z.protege,c:"#1E5CB8",b:"rgba(30,92,184,0.08)"};}
+function scLab(s){if(s==null)return({de:"Nicht gemessen",it:"Non misurata",en:"Not measured"})[CUR_LANG]||"Non mesurée";const sc=T18N[CUR_LANG]?.scores??T18N.fr.scores;const n=+s.toFixed(1);if(n<=1)return sc[0];if(n<=3)return sc[1];if(n<=5)return sc[2];if(n<=7)return sc[3];if(n<=9)return sc[4];return sc[5];}
+function qd(sal,exp){if(exp==null)return{l:"n.d.",c:"#5E6B7A",b:"rgba(94,107,122,0.10)"};const z=T18N[CUR_LANG]?.zones??T18N.fr.zones;if(sal<2500&&exp>=5)return{l:z.vuln,c:"#E84040",b:"rgba(232,64,64,0.08)"};if(sal>=2500&&exp>=5)return{l:z.transfo,c:"#C94A12",b:"rgba(201,74,18,0.08)"};if(sal<2500&&exp<5)return{l:z.stable,c:"#138050",b:"rgba(19,128,80,0.08)"};return{l:z.protege,c:"#1E5CB8",b:"rgba(30,92,184,0.08)"};}
 
 function applyLang(){
   document.documentElement.setAttribute("lang",CUR_LANG);
@@ -5022,7 +5025,7 @@ function applyLang(){
   const tmLbl=document.getElementById("tm-domain-label");
   if(tmLbl&&tmDomain)tmLbl.textContent=getDN(tmDomain);
   // Update stats label in back bar
-  if(tmDomain){const dj=fil.filter(j=>j.d===tmDomain);const avg=dj.length?(dj.map(j=>getWScore(j)).reduce((a,b)=>a+b,0)/dj.length).toFixed(1):"";const statsEl=document.getElementById("tm-domain-stats");if(statsEl)statsEl.textContent=dj.length+" "+t("metiers")+" · "+t("avg_short")+" "+avg+"/10";}
+  if(tmDomain){const dj=fil.filter(j=>j.d===tmDomain);const avg=scTxt(moyScores(dj));const statsEl=document.getElementById("tm-domain-stats");if(statsEl)statsEl.textContent=dj.length+" "+t("metiers")+" · "+t("avg_short")+" "+avg;}
   // Changelog is now static HTML — no re-render needed
 }
 
@@ -5212,7 +5215,7 @@ const D_EXT2=[
   {"l": "Technicien lumière", "d": "L", "fap": "L4Z10", "sal": 5800, "eff": 2500, "rat": "Lumière scénique : systèmes LED programmables, IA pour shows automatisés. Création artistique, collaboration metteur en scène restent humaines.", "rn": [{"t": "Directeur lumière & créateur scénographie", "x": "Opéra, théâtres, concerts."}, {"t": "Expert événements & live entertainment", "x": "Stades, festivals, conventions."}, {"t": "Formateur éclairage scénique", "x": "HETSR, ERACOM, CFC."}], "sources": [{"tier": 2, "val": 5, "year": 2024, "src": "McKinsey · automatisation tâches cognitives · source à confirmer"}, {"tier": 1, "val": 1.6, "year": 2024, "src": "Eloundou et al. · GPTs are GPTs · Lighting Technicians (SOC 27-4015) : indice β de 0,156 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US"}, {"tier": 3, "val": 5, "year": 2025, "src": "NZZ · Digitalisierung und Berufe · source à confirmer"}], "_src": "D_EXT2"},
   {"l": "Régisseur de spectacle", "d": "L", "fap": "L5Z10", "sal": 5500, "eff": 2000, "rat": "Régie : coordination générale plateau, sécurité. Gestion équipes et décisions temps réel restent humaines. IA pour planning et logistique en appui.", "rn": [{"t": "Directeur technique théâtre", "x": "Direction technique, budget, planning."}, {"t": "Expert sécurité des spectacles", "x": "Normes AEAI, permis d'exploitation."}, {"t": "Directeur de production", "x": "Tournées, production indépendante."}], "sources": [{"tier": 2, "val": 2, "year": 2023, "src": "France Stratégie · automatisation travail manuel · source à confirmer"}, {"tier": 1, "val": 2, "year": 2024, "src": "Acemoglu & Restrepo · travail physique non-routinier · source à confirmer"}, {"tier": 3, "val": 3, "year": 2024, "src": "Le Temps · IA et métiers de terrain · source à confirmer"}, {"tier": 2, "val": 5, "year": 2026, "src": "AFDAS · 60% créateurs musicaux <35 ans utilisent IAG · baisse prix prestations standardisées · postes juniors exposés"}], "_src": "D_EXT2"},
   {"l": "Danseur professionnel", "d": "L", "fap": "L6Z10", "sal": 4800, "eff": 1500, "rat": "Danse : corps en mouvement, expression physique irremplaçable. IA pour chorégraphie assistée mais la performance reste humaine.", "rn": [{"t": "Chorégraphe & directeur artistique", "x": "Compagnies, créations, tournées."}, {"t": "Pédagogue danse & bien-être", "x": "Studios, conservatoires, thérapie."}, {"t": "Expert santé & performance du danseur", "x": "Kinésithérapie, prévention blessures."}], "sources": [{"tier": 2, "val": 2, "year": 2023, "src": "France Stratégie · automatisation travail manuel · source à confirmer"}, {"tier": 1, "val": 2, "year": 2024, "src": "Acemoglu & Restrepo · travail physique non-routinier · source à confirmer"}, {"tier": 3, "val": 3, "year": 2024, "src": "Le Temps · IA et métiers de terrain · source à confirmer"}], "_src": "D_EXT2"},
-  {"l": "DJ / Producteur musical", "d": "L", "fap": "L7Z10", "sal": 5000, "eff": 3000, "rat": "Production musicale : Suno, Udio, AIVA génèrent de la musique. La production unique et identitaire, la performance live et la curation artistique restent humaines.", "rn": [{"t": "Producteur musique sync & placement", "x": "Films, pubs, médias, librairies."}, {"t": "Expert music tech & production IA", "x": "Formation outils, consultant labels."}, {"t": "Directeur artistique label indépendant", "x": "A&R, développement artistes, catalogue."}], "sources": [{"tier": 1, "val": 5.3, "year": 2024, "src": "Eloundou et al. · GPTs are GPTs · Disc Jockeys, Except Radio (SOC 27-2091) : indice β de 0,526 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US"}, {"tier": 1, "val": 7, "year": 2026, "src": "Massenkoff & McCrory · Anthropic Economic Index 2026 · source à confirmer"}, {"tier": 2, "val": 5, "year": 2026, "src": "AFDAS · 60% créateurs musicaux <35 ans utilisent IAG · baisse prix prestations standardisées · postes juniors exposés"}], "_src": "D_EXT2"},
+  {"l": "DJ / Producteur musical", "d": "L", "fap": "L7Z10", "sal": 5000, "eff": 3000, "rat": "Production musicale : Suno, Udio, AIVA génèrent de la musique. La production unique et identitaire, la performance live et la curation artistique restent humaines.", "rn": [{"t": "Producteur musique sync & placement", "x": "Films, pubs, médias, librairies."}, {"t": "Expert music tech & production IA", "x": "Formation outils, consultant labels."}, {"t": "Directeur artistique label indépendant", "x": "A&R, développement artistes, catalogue."}], "sources": [{"tier": 1, "val": 5.3, "year": 2024, "src": "Eloundou et al. · GPTs are GPTs · Disc Jockeys, Except Radio (SOC 27-2091) : indice β de 0,526 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US"}, {"tier": 1, "val": 0.6, "year": 2026, "src": "Massenkoff & McCrory · Broadcast Announcers and Radio Disc Jockeys (SOC 27-3011) : 6.3% observed (Anthropic EconIndex, job_exposure.csv mars 2026)"}, {"tier": 2, "val": 5, "year": 2026, "src": "AFDAS · 60% créateurs musicaux <35 ans utilisent IAG · baisse prix prestations standardisées · postes juniors exposés"}], "_src": "D_EXT2"},
   {"l": "Responsable RH", "d": "M", "fap": "M3Z10", "sal": 9500, "eff": 18000, "rat": "Gestion RH opérationnelle : recrutement, onboarding, administration du personnel, formation. Les outils IA (ATS, SIRH) automatisent les tâches répétitives. La médiation, le conseil aux managers et le développement humain restent centraux.", "rn": [{"t": "Partenaire business RH & conseil aux managers", "x": "Accompagnement des équipes dans les transformations induites par l'IA, recrutement de profils hybrides, gestion des reconversions internes."}, {"t": "Expert relations sociales & syndicales", "x": "CCT, négociations, droit travail CH."}, {"t": "Consultant talent management", "x": "Assessment, succession, mobilité."}], "sources": [{"tier": 2, "val": 5, "year": 2024, "src": "McKinsey · automatisation tâches cognitives · source à confirmer"}, {"tier": 1, "val": 4.8, "year": 2024, "src": "Eloundou et al. · GPTs are GPTs · Human Resources Managers (SOC 11-3121) : indice β de 0,48 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US"}, {"tier": 3, "val": 5, "year": 2025, "src": "NZZ · Digitalisierung und Berufe · source à confirmer"}, {"tier": 2, "val": 7.5, "year": 2026, "src": "DemoSCOPE/Angestellte Schweiz · adoption IA dans grandes entreprises CH (mars 2026)"}, {"tier": 1, "val": 7, "year": 2025, "src": "Stanford WORKBank · Shao/Brynjolfsson · Human Agency Scale H1-H5"}, {"tier": 2, "val": 6, "year": 2026, "src": "De Neve/Hancock/Niederhoffer HBR 2026 · 53% employés sceptiques de l'augmentation"}, {"tier": 1, "val": 6.5, "year": 2026, "src": "Centre for British Progress · UK 412 métiers 2004-2025 · pas de déplacement détecté"}, {"tier": 1, "val": 5.5, "year": 2026, "src": "Yin/Vu/Persico NBER WP 35110 · réplication multi-modèles · score fragile selon annotateur"}, {"tier": 2, "val": 5, "year": 2026, "src": "OpinionWay/Kelio · 33% RH FR utilisent IA · 78% protégés"}, {"tier": 1, "val": 5, "year": 2025, "src": "MGI Skills Partnerships · 73% compétences transverses, AI fluency × 6.8"}, {"tier": 1, "val": 5, "year": 2025, "src": "AXA/Sotomo PME CH · adoption 22%→34% · ratio 5:1 création/suppression"}, {"tier": 1, "val": 8, "year": 2026, "src": "BNS · 1/5 entreprises CH · fonctions support touchées (consulting/dev/RH/compta)"}, {"tier": 1, "val": 5, "year": 2025, "src": "Colombus/Oracle/HEG · 62% dirigeants CH bons en IA · industrialisation 21%→52%"}, {"tier": 1, "val": 7, "year": 2026, "src": "Microsoft WTI 2026 · 49% chats Copilot pour cognitif · 19% Frontier zone · 67% impact orga"}, {"tier": 1, "val": 7, "year": 2026, "src": "Gallup Q1 2026 · 50% US workers · 21% leaders gains forts vs 13% IC · 65% productivité indiv mais 10% transformation systémique"}, {"tier": 1, "val": 6, "year": 2026, "src": "Microsoft AI Diffusion Q1 2026 · CH 37.8% adoption · rang 14 mondial · +5.4pp en 1 an"}, {"tier": 1, "val": 7, "year": 2026, "src": "EY AI Survey 2026 · pénurie talents IA = 3e obstacle (18%) · compétence IA management moyenne (5-7/10) · 58% demandent formation IA"}, {"tier": 3, "val": 4, "year": 2026, "src": "ClickFinder 2026 (O*NET) · désescalade de crise & résolution conflits (38% des jobs, risque 18.8%) + engagement parties prenantes · jugement adaptatif live"}, {"tier": 1, "val": 6, "year": 2026, "src": "Qualinsight × SwissTranscript 2026 (n=1'030 actifs romands) · 72% utilisent IA / 49% sans règles / 79% jamais formés · gouvernance absente"}, {"tier": 1, "val": 4, "year": 2026, "src": "Yin/Vu/Persico NBER WP 35110 (avril 2026) · spread 77pp sur rôles de supervision · score d'exposition LLM fragile · triangulation multi-source impérative"}, {"tier": 1, "val": 6, "year": 2026, "src": "Google ATLAS v1.0 · l'un des rares métiers (3%) où l'IA touche >75% des tâches (analystes QA logiciel, spécialistes RH, gestion documentaire) · profondeur d'usage élevée mais reste collaborative"}], "_src": "D_EXT2"},
   {"l": "Auditeur interne", "d": "M", "fap": "M2Z10", "sal": 11500, "eff": 4000, "rat": "Audit interne : IA pour analyse continue (continuous auditing), détection anomalies. Jugement professionnel, interview management et rapport restent humains.", "rn": [{"t": "Expert forensic & lutte contre la fraude", "x": "CFE, investigations, contentieux."}, {"t": "Responsable risques & contrôle interne", "x": "COSO, ISO 31000, SOX."}, {"t": "Directeur audit & conformité", "x": "CAE, comité audit, Board reporting."}], "sources": [{"tier": 1, "val": 5.6, "year": 2024, "src": "Eloundou et al. · GPTs are GPTs · Accountants and Auditors (SOC 13-2011) : indice β de 0,56 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US"}, {"tier": 1, "val": 3.5, "year": 2026, "src": "Massenkoff & McCrory · Accountants and Auditors (SOC 13-2011) : 34.8% observed (Anthropic EconIndex, job_exposure.csv mars 2026)"}, {"tier": 1, "val": 6, "year": 2026, "src": "AISI UK RCT · +25% qualité, +61% productivité tâches cognitives"}, {"tier": 1, "val": 9, "year": 2025, "src": "KOF/ETH (β élevé) · +27% chômeurs · -38% offres en métiers exposés"}, {"tier": 1, "val": 5, "year": 2025, "src": "Colombus/Oracle/HEG · 62% dirigeants CH bons en IA · industrialisation 21%→52%"}, {"tier": 1, "val": 7, "year": 2026, "src": "Microsoft WTI 2026 · 49% chats Copilot pour cognitif · 19% Frontier zone · 67% impact orga"}, {"tier": 3, "val": 6, "year": 2026, "src": "Forbes Cook 2026 · diplôme cité comme «perdant» mais reconfiguration plutôt que disparition (réfuté par Microsoft Q1/Hartley/Gallup)"}, {"tier": 1, "val": 6, "year": 2026, "src": "Hartley & Jolevski 2026 · US adoption 38.3% (déc 2025) · +8.2pp en 1 an · effets salariaux + faibles · aucun effet emploi"}, {"tier": 3, "val": 6, "year": 2026, "src": "Economist 2026 (analyse NACE) · filière exposition IA intermédiaire ; entry-level entry contraction documentée"}, {"tier": 3, "val": 7, "year": 2026, "src": "Economist Leader 14 mai 2026 · pascal-wager préparation policy · seniority cliff Brynjolfsson · tournant éditorial 2025→2026"}, {"tier": 1, "val": 5, "year": 2026, "src": "Qualinsight × SwissTranscript 2026 (n=1'030) · 82% gagnent <3h/semaine grâce à l'IA · 77% niveau basique prompting · formés utilisent 2× plus"}], "_src": "D_EXT2"},
   {"l": "Responsable supply chain", "d": "M", "fap": "M4Z10", "sal": 11500, "eff": 6000, "rat": "Supply chain : IA pour prévision demande, optimisation stocks. Gestion fournisseurs stratégiques, resilience et décisions risque géopolitique restent humaines.", "rn": [{"t": "Directeur supply chain & opérations", "x": "Stratégie, nearshoring, risques."}, {"t": "Expert logistique durable & circular", "x": "Reverse logistics, empreinte carbone."}, {"t": "Consultant supply chain résilience", "x": "Dual sourcing, business continuity."}], "sources": [{"tier": 2, "val": 5, "year": 2024, "src": "McKinsey · automatisation tâches cognitives · source à confirmer"}, {"tier": 1, "val": 4.9, "year": 2024, "src": "Eloundou et al. · GPTs are GPTs · Supply Chain Managers (SOC 11-3071.04) : indice β de 0,491 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US"}, {"tier": 3, "val": 5, "year": 2025, "src": "NZZ · Digitalisierung und Berufe · source à confirmer"}], "_src": "D_EXT2"},
@@ -5369,8 +5372,7 @@ const D_EXT2=[
 
 function refreshAll(){
   af();
-  const avg=D.map(j=>getWScore(j)).reduce((a,b)=>a+b,0)/D.length;
-  document.getElementById("ba").textContent=avg.toFixed(1);
+  document.getElementById("ba").textContent=scTxt(moyScores(all),1);
 }
 
 // ═══════════════════════════════ LANG SWITCHER ════════════════════════════
@@ -5418,9 +5420,8 @@ document.getElementById("thbtn").addEventListener("click",()=>{
 });
 
 // ═══════════════════════════════ MATRIX FILTERS ═══════════════════════
-const all_jobs=[...D,...(typeof D_EXT!=="undefined"?D_EXT:[]),...(typeof D_EXT2!=="undefined"?D_EXT2:[])];let all=all_jobs,fil=all_jobs,adF="all",asF="all",sqF="",aiF="all",sel=null,lv=false;
+const all_jobs=[...D,...(typeof D_EXT!=="undefined"?D_EXT:[]),...(typeof D_EXT2!=="undefined"?D_EXT2:[])];const allJobs=all_jobs;let all=all_jobs,fil=all_jobs,adF="all",asF="all",sqF="",aiF="all",sel=null,lv=false;
 let tmMode="domain",tmDomain=null; // treemap drill-down state
-const allJobs=D;
 
 // Domain chip click handler
 document.getElementById("dc2").addEventListener("click",e=>{
@@ -5452,9 +5453,9 @@ function af(){
   if(dc2){dc2.querySelectorAll(".chip-d").forEach(x=>{x.classList.toggle("on",x.dataset.d===adF||(adF==="all"&&x.dataset.d==="all"));});}
   let d=all;
   if(adF!=="all")d=d.filter(x=>x.d===adF);
-  if(asF!=="all"){const[mn,mx]=asF.split("-").map(Number);d=d.filter(x=>{const ws=getWScore(x);return ws>=mn&&ws<=mx;});}
+  if(asF!=="all"){const[mn,mx]=asF.split("-").map(Number);d=d.filter(x=>{const ws=getWScore(x);return ws!=null&&ws>=mn&&ws<=mx;});}
   if(sqF){const q=sqF.toLowerCase();d=d.filter(x=>x.l.toLowerCase().includes(q)||getDN(x.d).toLowerCase().includes(q));}
-  if(aiF!=="all"){d=d.filter(x=>{const ws=getWScore(x);const imp=ws>=8?"compression":ws>=5?"polarisation":"resistance";return imp===aiF;});}
+  if(aiF!=="all"){d=d.filter(x=>{const ws=getWScore(x);if(ws==null)return false;const imp=ws>=8?"compression":ws>=5?"polarisation":"resistance";return imp===aiF;});}
   fil=d; lv?blist():btreemap(); uStats();
 }
 
@@ -5466,7 +5467,7 @@ function showPopup(job, event){
   const overlay=document.getElementById("popup-overlay");
   document.getElementById("pop-title").textContent=job.l;
   document.getElementById("pop-domain").textContent=getDN(job.d)+" · FAP "+job.fap;
-  document.getElementById("pop-score").textContent=ws.toFixed(1)+"/10";
+  document.getElementById("pop-score").textContent=scTxt(ws);
   document.getElementById("pop-score").style.color=scCol(ws);
   document.getElementById("pop-score-label").textContent=scLab(ws);
   document.getElementById("pop-detail-btn").textContent=t("btn_reinvention");
@@ -5614,7 +5615,7 @@ function openP(job){
   document.getElementById("pcode").textContent=getDN(job.d)+" · "+ED[job.d]+" · FAP "+job.fap;
   document.getElementById("ptitle").textContent=job.l;
   document.getElementById("pdom").textContent=getDN(job.d)+" · "+TE[job.d]+"% "+t("ten_lbl_short");
-  document.getElementById("psn").textContent=ws.toFixed(1)+"/10";
+  document.getElementById("psn").textContent=scTxt(ws);
   document.getElementById("psn").style.color=scCol(ws);
   document.getElementById("pslab").textContent=t("score_lbl")+" · "+scLab(ws);
   // Hide friction note element (no longer used)
@@ -5702,7 +5703,8 @@ function openP(job){
 
   // Type d'impact
   const impEl=document.getElementById("p-impact");
-  if(impEl){
+  if(impEl&&ws==null){impEl.style.display="none";}
+  else if(impEl){
     let impLabel,impDesc,impColor;
     if(ws>=8){
       impLabel=t("impact_compression_label");
@@ -5780,8 +5782,8 @@ function tmDrillInto(domainCode){
   document.getElementById("tm-domain-label").textContent=getDN(domainCode);
   document.getElementById("tm-domain-label").style.color=DC[domainCode]||"var(--tx)";
   const domJobs=fil.filter(j=>j.d===domainCode);
-  const avg=domJobs.length?(domJobs.map(j=>getWScore(j)).reduce((a,b)=>a+b,0)/domJobs.length).toFixed(1):"";
-  document.getElementById("tm-domain-stats").textContent=domJobs.length+" "+t("metiers")+" · "+t("score_avg_short")+" "+avg+"/10";
+  const avg=scTxt(moyScores(domJobs));
+  document.getElementById("tm-domain-stats").textContent=domJobs.length+" "+t("metiers")+" · "+t("score_avg_short")+" "+avg;
   btreemap();
 }
 
@@ -5824,7 +5826,7 @@ function renderDomainMap(){
     const d=domain.data;
     const w=domain.x1-domain.x0, h=domain.y1-domain.y0;
     const clr=DC[d.code]||"#888";
-    const avgScore=d.jobs.length?d.scoreSum/d.jobs.length:0;
+    const avgScore=moyScores(d.jobs);
     const el=g.append("g").attr("transform",`translate(${domain.x0},${domain.y0})`).style("cursor","pointer");
 
     // Background rect
@@ -5897,7 +5899,7 @@ function renderDomainMap(){
         .style("font-size","10px").style("font-weight","600")
         .style("font-family","'IBM Plex Mono',monospace")
         .attr("fill","rgba(255,255,255,0.88)").attr("pointer-events","none")
-        .text("moy. "+avgScore.toFixed(1)+"/10");
+        .text("moy. "+scTxt(avgScore));
     }
 
     // Click indicator for large cells
@@ -5992,7 +5994,7 @@ function renderJobMap(domCode){
         .style("font-size","10px").style("font-weight","400")
         .style("font-family","'IBM Plex Mono',monospace")
         .attr("fill","rgba(255,255,255,0.70)").attr("pointer-events","none")
-        .text(ws.toFixed(1)+"/10");
+        .text(scTxt(ws));
     }
   });
 
@@ -6009,7 +6011,7 @@ function renderJobMap(domCode){
 
 
 function blist(){
-  const sorted=fil.slice().sort((a,b)=>getWScore(b)-getWScore(a));
+  const sorted=fil.slice().sort(parScore);
 
   // Table (desktop)
   document.getElementById("lbody").innerHTML=sorted.map(d=>{
@@ -6017,7 +6019,7 @@ function blist(){
     return`<tr onclick="opL('${d.l.replace(/'/g,"\'")}')">
       <td><div class="tll">${d.l}</div></td>
       <td><div class="tld">${getDN(d.d)}</div></td>
-      <td><div class="spill"><span class="sdot" style="background:${scCol(ws)}"></span><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;color:${scCol(ws)};font-weight:500">${ws.toFixed(1)}/10</span><span style="font-size:12px;color:var(--tx3)">${scLab(ws)}</span></div></td>
+      <td><div class="spill"><span class="sdot" style="background:${scCol(ws)}"></span><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;color:${scCol(ws)};font-weight:500">${scTxt(ws)}</span><span style="font-size:12px;color:var(--tx3)">${scLab(ws)}</span></div></td>
       <td><span style="font-family:'IBM Plex Mono',monospace;font-size:13px">${d.sal.toLocaleString("fr-FR")} CHF</span></td>
       <td><span style="font-family:'IBM Plex Mono',monospace;font-size:13px">${fmt(d.eff)}</span></td>
       <td><span class="rpill">${d.rn?d.rn.length:0} ${t("pistes_lbl")}</span></td>
@@ -6039,7 +6041,7 @@ function blist(){
     return`<div class="lt-card" onclick="opL('${d.l.replace(/'/g,"\'")}')">
       <div class="lt-card-top">
         <div class="lt-card-title">${d.l}</div>
-        <div class="lt-card-score" style="color:${col}">${ws.toFixed(1)}<span style="font-size:11px;font-weight:400;color:var(--tx3)">/10</span></div>
+        <div class="lt-card-score" style="color:${col}">${scTxt(ws,1)}${ws==null?"":`<span style="font-size:11px;font-weight:400;color:var(--tx3)">/10</span>`}</div>
       </div>
       <div class="lt-card-bar"><div class="lt-card-bar-fill" style="width:${pct}%;background:${col}"></div></div>
       <div class="lt-card-meta">
@@ -6054,18 +6056,18 @@ function blist(){
 window.opL=function(lib){const job=fil.find(d=>d.l===lib);if(!job)return;lv=false;document.getElementById("bsc").classList.add("on");document.getElementById("bls").classList.remove("on");document.getElementById("cwrap").style.display="block";document.getElementById("lview").style.display="none";btreemap();setTimeout(()=>showPopup(job,null),50);};
 
 function uStats(){
-  const scs=fil.map(d=>getWScore(d));const emp=fil.reduce((a,d)=>a+(d.eff||0),0);
-  const avg=scs.length?(scs.reduce((a,b)=>a+b,0)/scs.length).toFixed(1):"";
+  const emp=fil.reduce((a,d)=>a+(d.eff||0),0);
+  const avg=scTxt(moyScores(fil));
   const vuln=fil.filter(d=>getWScore(d)>=7).length;
   document.getElementById("bt").textContent=fil.length;
   document.getElementById("sm").textContent=fil.length;document.getElementById("se").textContent=fmt(emp);
-  document.getElementById("sa").textContent=avg+"/10";document.getElementById("sv2").textContent=vuln;
+  document.getElementById("sa").textContent=avg;document.getElementById("sv2").textContent=vuln;
   document.getElementById("sbar").classList.add("sbar-on");
   // Populate intro KPIs
   const kEff=document.getElementById("intro-k-eff");
   if(kEff)kEff.textContent=fmt(all.reduce((a,d)=>a+(d.eff||0),0));
   const kAvg=document.getElementById("intro-k-avg");
-  if(kAvg){const allScs=all.map(d=>getWScore(d));kAvg.textContent=(allScs.reduce((a,b)=>a+b,0)/allScs.length).toFixed(1);}
+  if(kAvg){kAvg.textContent=scTxt(moyScores(all),1);}
 }
 
 // domain legend removed (duplicate of treemap + filter chips)
@@ -7306,8 +7308,7 @@ function drawHBar(svgId,data,xLabel,tc,tc2){
 renderUsage();
 
 // ═════════════════════════════════ INIT ════════════════════════════════
-const allScores=allJobs.map(j=>getWScore(j));
-if(document.getElementById("ba"))document.getElementById("ba").textContent=(allScores.reduce((a,b)=>a+b,0)/allScores.length).toFixed(1);
+if(document.getElementById("ba"))document.getElementById("ba").textContent=scTxt(moyScores(allJobs),1);
 // Methodology KPIs
 
 
@@ -7444,6 +7445,7 @@ let diagJob = null;
 
 function diagGetHorizon(score) {
   // score 0-10 → horizon text + gauge % + color
+  if (score == null) return {label:"n.d. · aucune étude ne publie de chiffre pour ce métier", pct:null, color:"#5E6B7A", badge:"#EEF1F4"};
   if (score >= 9) return {label:"Immédiat · transition urgente", pct:4,  color:"#e74c3c", badge:"#fdecea"};
   if (score >= 8) return {label:"1 à 2 ans · préparer dès maintenant", pct:15, color:"#e67e22", badge:"#fef3e2"};
   if (score >= 7) return {label:"2 à 4 ans · anticiper la transformation", pct:28, color:"#f39c12", badge:"#fef9e7"};
@@ -7477,7 +7479,7 @@ function diagRender(job) {
   document.getElementById("diag-job-rat").textContent = job.rat || "";
 
   // Score
-  document.getElementById("diag-score-big").textContent = ws.toFixed(1).replace(".", ".");
+  document.getElementById("diag-score-big").textContent = scTxt(ws,1);
   document.getElementById("diag-score-big").style.color = scCol(ws);
   document.getElementById("diag-score-label").textContent = scLab(ws);
   const fill = document.getElementById("diag-score-fill");
@@ -7487,6 +7489,7 @@ function diagRender(job) {
 
   // Horizon gauge
   const cursor = document.getElementById("diag-gauge-cursor");
+  cursor.style.display = horizon.pct == null ? "none" : "";
   cursor.style.left = "0%";
   setTimeout(() => { cursor.style.left = horizon.pct + "%"; }, 80);
   const verdict = document.getElementById("diag-horizon-verdict");
@@ -7555,7 +7558,7 @@ function initDiag() {
         onclick="diagSelect(${jobIdx})">
         <span class="diag-opt-domain" style="background:${DC[job.d]||"#888"}">${getDN(job.d)||job.d}</span>
         <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${cleanL}</span>
-        <span class="diag-opt-score">${ws.toFixed(1)}/10</span>
+        <span class="diag-opt-score">${scTxt(ws)}</span>
       </div>`;
     }).join("");
     dropdown.classList.add("open");
@@ -10019,12 +10022,12 @@ var CARTE_STOPS = [
 
   function step(s){s=+s||0;return s<2.5?0:s<4.5?1:s<6.5?2:s<8.5?3:4;}
   function isDark(){return document.documentElement.getAttribute("data-theme")==="dark";}
-  function fill(s){return EXP[step(s)];}
-  function inkOn(s){return step(s)<4?"#1A1D21":"#FFFFFF";}
+  function fill(s){return s==null?(isDark()?"#3A4654":"#D5DBE2"):EXP[step(s)];}
+  function inkOn(s){if(s==null)return isDark()?"#FFFFFF":"#1A1D21";return step(s)<4?"#1A1D21":"#FFFFFF";}
 
   /* scCol sert au texte, aux pastilles et aux barres posés sur la surface :
      on lui donne une rampe orange lisible (contraste 4.5:1 en clair). */
-  window.scCol=function(s){return (isDark()?INK_DARK:INK_LIGHT)[step(s)];};
+  window.scCol=function(s){if(s==null)return isDark()?"#A9B6C6":"#566373";return (isDark()?INK_DARK:INK_LIGHT)[step(s)];};
   window.scFill=fill;
 
   var LANG={
@@ -10094,7 +10097,7 @@ var CARTE_STOPS = [
         var jobs=e[1];
         return {code:e[0],jobs:jobs,count:jobs.length,
           eff:jobs.reduce(function(s,j){return s+(j.eff||1000);},0),
-          avg:jobs.reduce(function(s,j){return s+getWScore(j);},0)/jobs.length};
+          avg:moyScores(jobs)};
       });
       var root=d3.hierarchy({children:groups}).sum(function(d){return d.eff||0;}).sort(function(a,b){return b.value-a.value;});
       d3.treemap().size([W,H]).paddingOuter(3).paddingInner(3).round(true)(root);
@@ -10107,7 +10110,7 @@ var CARTE_STOPS = [
         if(DOMAIN_FILL==="domain"&&typeof DC!=="undefined"){bg=DC[d.code]||"#647092";ink="#FFFFFF";}
         else{bg=fill(d.avg);ink=inkOn(d.avg);}
         g.append("rect").attr("x",x).attr("y",y).attr("width",w).attr("height",h).attr("rx",4).attr("fill",bg);
-        var name=domName(d.code),label=name+" · "+L("avg")+" "+d.avg.toFixed(1)+"/10 · "+d.count+" "+L("jobs");
+        var name=domName(d.code),label=name+" · "+L("avg")+" "+scTxt(d.avg)+" · "+d.count+" "+L("jobs");
         if(w>=30&&h>=22){
           var pad=8,avail=w-pad*2,fs=avail>150?14:avail>90?13:avail>55?12:11;
           var maxCh=Math.max(3,Math.floor(avail/(fs*0.56))),lh=Math.round(fs*1.3);
@@ -10121,7 +10124,7 @@ var CARTE_STOPS = [
           var tg=clip(x,y,w,h);
           lines.forEach(function(line,i){text(tg,x+w/2,y0+i*lh,line,fs,700,ink);});
           var yy=y0+lines.length*lh-lh/2+10;
-          if(showAvg){text(tg,x+w/2,yy,L("avg")+" "+d.avg.toFixed(1)+"/10",13,600,ink,.9);yy+=16;}
+          if(showAvg){text(tg,x+w/2,yy,L("avg")+" "+scTxt(d.avg)+"",13,600,ink,.9);yy+=16;}
           if(showCount){text(tg,x+w/2,yy,d.count+" "+L("jobs"),12.5,500,ink,.78);}
           if(w>110&&h>96){
             tg.append("text").attr("x",x+w-8).attr("y",y+h-8).attr("text-anchor","end")
@@ -10156,9 +10159,9 @@ var CARTE_STOPS = [
           var block=lines.length*lh+extra,y0=y+Math.max(pad+fs/2,Math.round((h-block)/2)+lh/2);
           var tg=clip(x,y,w,h);
           lines.forEach(function(line,i){text(tg,x+w/2,y0+i*lh,line,fs,fs>=13?700:600,ink);});
-          if(showScore)text(tg,x+w/2,y0+lines.length*lh-lh/2+10,ws.toFixed(1)+"/10",13,600,ink,.85);
+          if(showScore)text(tg,x+w/2,y0+lines.length*lh-lh/2+10,scTxt(ws),13,600,ink,.85);
         }
-        hit(x,y,w,h,job.l+" · "+ws.toFixed(1)+"/10",function(e){showPopup(job,e);});
+        hit(x,y,w,h,job.l+" · "+scTxt(ws),function(e){showPopup(job,e);});
       });
     }
   }
@@ -10170,9 +10173,8 @@ var CARTE_STOPS = [
     window.tmDrillInto=function(code){
       _drill(code);
       var jobs=((typeof fil!=="undefined"&&fil)||[]).filter(function(j){return j.d===code;});
-      var avg=jobs.length?jobs.reduce(function(s,j){return s+getWScore(j);},0)/jobs.length:0;
       var st=document.getElementById("tm-domain-stats");
-      if(st)st.textContent=jobs.length+" "+L("jobs")+" · "+L("avg")+" "+avg.toFixed(1)+"/10";
+      if(st)st.textContent=jobs.length+" "+L("jobs")+" · "+L("avg")+" "+scTxt(moyScores(jobs));
     };
   }
 
@@ -10294,15 +10296,21 @@ var CARTE_STOPS = [
     document.querySelectorAll(".lang-btn").forEach(function(b){b.addEventListener("click",function(){setTimeout(function(){render(last);},0);});});
   })();
 
-  /* Sources à confirmer : notes dont le document cité n'a pas été retrouvé */
-  (function cmAConfirmer(){
+  /* D'où vient le score : notes publiées par métier, puis sources de contexte qui n'y comptent pas */
+  (function cmSources(){
     var sum=document.getElementById("psum");if(!sum||typeof window.openP!=="function")return;
-    var W={fr:["source à confirmer","sources à confirmer","Score calculé sur","note","notes"],de:["Quelle noch zu bestätigen","Quellen noch zu bestätigen","Score berechnet aus","Wert","Werten"],it:["fonte da confermare","fonti da confermare","Punteggio calcolato su","valore","valori"],en:["source to be confirmed","sources to be confirmed","Score based on","rating","ratings"]};
+    var W={
+      fr:{u:" Il mesure l'usage de l'IA déjà observé, pas son potentiel : 0 veut dire « aucun usage observé ».",n:"Aucune étude ne publie de chiffre d'exposition pour ce métier.",s:function(n){return "Score calculé sur "+n+(n>1?" chiffres publiés":" chiffre publié")+" pour ce métier.";},c:function(k,m){return " "+k+(k>1?" autres sources servent":" autre source sert")+" de contexte"+(m?", dont "+m+" à confirmer":"")+".";}},
+      de:{u:" Er misst die bereits beobachtete KI-Nutzung, nicht das Potenzial: 0 heisst «keine Nutzung beobachtet».",n:"Keine Studie veröffentlicht einen Expositionswert für diesen Beruf.",s:function(n){return "Score berechnet aus "+n+(n>1?" veröffentlichten Werten":" veröffentlichten Wert")+" für diesen Beruf.";},c:function(k,m){return " "+k+(k>1?" weitere Quellen dienen":" weitere Quelle dient")+" als Kontext"+(m?", davon "+m+" noch zu bestätigen":"")+".";}},
+      it:{u:" Misura l'uso dell'IA già osservato, non il potenziale: 0 significa «nessun uso osservato».",n:"Nessuno studio pubblica un valore di esposizione per questa professione.",s:function(n){return "Punteggio calcolato su "+n+(n>1?" valori pubblicati":" valore pubblicato")+" per questa professione.";},c:function(k,m){return " "+k+(k>1?" altre fonti servono":" altra fonte serve")+" da contesto"+(m?", di cui "+m+" da confermare":"")+".";}},
+      en:{u:" It measures AI use already observed, not potential: 0 means “no use observed”.",n:"No study publishes an exposure figure for this occupation.",s:function(n){return "Score based on "+n+" published "+(n>1?"figures":"figure")+" for this occupation.";},c:function(k,m){return " "+k+" other "+(k>1?"sources provide":"source provides")+" context"+(m?", including "+m+" to be confirmed":"")+".";}}
+    };
     var p=document.createElement("p"),last=null;p.id="p-aconfirmer";p.className="cm-cp-src";p.hidden=true;sum.parentNode.insertBefore(p,sum.nextSibling);
     function render(job){
       if(!job)return;last=job;
-      var w=W[typeof CUR_LANG!=="undefined"&&W[CUR_LANG]?CUR_LANG:"fr"],S=(job.sources||[]).filter(function(s){return s.val<=10;}),n=S.filter(function(s){return / · source à confirmer$/.test(s.src);}).length;
-      p.hidden=!n;p.textContent=n?w[2]+" "+S.length+" "+w[S.length>1?4:3]+" · "+n+" "+w[n>1?1:0]:"";
+      var w=W[typeof CUR_LANG!=="undefined"&&W[CUR_LANG]?CUR_LANG:"fr"],S=job.sources||[],n=S.filter(notePubliee).length,k=S.length-n,m=S.filter(function(s){return / · source à confirmer$/.test(s.src);}).length;
+      var u=n&&S.filter(notePubliee).every(function(s){return /^(Massenkoff|Anthropic)/.test(s.src);});
+      p.hidden=false;p.textContent=(n?w.s(n):w.n)+(u?w.u:"")+(k?w.c(k,m):"");
     }
     var base=window.openP;
     window.openP=function(job){base(job);render(job);};

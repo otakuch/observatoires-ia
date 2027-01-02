@@ -29,12 +29,12 @@
 
   function step(s){s=+s||0;return s<2.5?0:s<4.5?1:s<6.5?2:s<8.5?3:4;}
   function isDark(){return document.documentElement.getAttribute("data-theme")==="dark";}
-  function fill(s){return EXP[step(s)];}
-  function inkOn(s){return step(s)<4?"#1A1D21":"#FFFFFF";}
+  function fill(s){return s==null?(isDark()?"#3A4654":"#D5DBE2"):EXP[step(s)];}
+  function inkOn(s){if(s==null)return isDark()?"#FFFFFF":"#1A1D21";return step(s)<4?"#1A1D21":"#FFFFFF";}
 
   /* scCol sert au texte, aux pastilles et aux barres posés sur la surface :
      on lui donne une rampe orange lisible (contraste 4.5:1 en clair). */
-  window.scCol=function(s){return (isDark()?INK_DARK:INK_LIGHT)[step(s)];};
+  window.scCol=function(s){if(s==null)return isDark()?"#A9B6C6":"#566373";return (isDark()?INK_DARK:INK_LIGHT)[step(s)];};
   window.scFill=fill;
 
   var LANG={
@@ -104,7 +104,7 @@
         var jobs=e[1];
         return {code:e[0],jobs:jobs,count:jobs.length,
           eff:jobs.reduce(function(s,j){return s+(j.eff||1000);},0),
-          avg:jobs.reduce(function(s,j){return s+getWScore(j);},0)/jobs.length};
+          avg:moyScores(jobs)};
       });
       var root=d3.hierarchy({children:groups}).sum(function(d){return d.eff||0;}).sort(function(a,b){return b.value-a.value;});
       d3.treemap().size([W,H]).paddingOuter(3).paddingInner(3).round(true)(root);
@@ -117,7 +117,7 @@
         if(DOMAIN_FILL==="domain"&&typeof DC!=="undefined"){bg=DC[d.code]||"#647092";ink="#FFFFFF";}
         else{bg=fill(d.avg);ink=inkOn(d.avg);}
         g.append("rect").attr("x",x).attr("y",y).attr("width",w).attr("height",h).attr("rx",4).attr("fill",bg);
-        var name=domName(d.code),label=name+" · "+L("avg")+" "+d.avg.toFixed(1)+"/10 · "+d.count+" "+L("jobs");
+        var name=domName(d.code),label=name+" · "+L("avg")+" "+scTxt(d.avg)+" · "+d.count+" "+L("jobs");
         if(w>=30&&h>=22){
           var pad=8,avail=w-pad*2,fs=avail>150?14:avail>90?13:avail>55?12:11;
           var maxCh=Math.max(3,Math.floor(avail/(fs*0.56))),lh=Math.round(fs*1.3);
@@ -131,7 +131,7 @@
           var tg=clip(x,y,w,h);
           lines.forEach(function(line,i){text(tg,x+w/2,y0+i*lh,line,fs,700,ink);});
           var yy=y0+lines.length*lh-lh/2+10;
-          if(showAvg){text(tg,x+w/2,yy,L("avg")+" "+d.avg.toFixed(1)+"/10",13,600,ink,.9);yy+=16;}
+          if(showAvg){text(tg,x+w/2,yy,L("avg")+" "+scTxt(d.avg)+"",13,600,ink,.9);yy+=16;}
           if(showCount){text(tg,x+w/2,yy,d.count+" "+L("jobs"),12.5,500,ink,.78);}
           if(w>110&&h>96){
             tg.append("text").attr("x",x+w-8).attr("y",y+h-8).attr("text-anchor","end")
@@ -166,9 +166,9 @@
           var block=lines.length*lh+extra,y0=y+Math.max(pad+fs/2,Math.round((h-block)/2)+lh/2);
           var tg=clip(x,y,w,h);
           lines.forEach(function(line,i){text(tg,x+w/2,y0+i*lh,line,fs,fs>=13?700:600,ink);});
-          if(showScore)text(tg,x+w/2,y0+lines.length*lh-lh/2+10,ws.toFixed(1)+"/10",13,600,ink,.85);
+          if(showScore)text(tg,x+w/2,y0+lines.length*lh-lh/2+10,scTxt(ws),13,600,ink,.85);
         }
-        hit(x,y,w,h,job.l+" · "+ws.toFixed(1)+"/10",function(e){showPopup(job,e);});
+        hit(x,y,w,h,job.l+" · "+scTxt(ws),function(e){showPopup(job,e);});
       });
     }
   }
@@ -180,9 +180,8 @@
     window.tmDrillInto=function(code){
       _drill(code);
       var jobs=((typeof fil!=="undefined"&&fil)||[]).filter(function(j){return j.d===code;});
-      var avg=jobs.length?jobs.reduce(function(s,j){return s+getWScore(j);},0)/jobs.length:0;
       var st=document.getElementById("tm-domain-stats");
-      if(st)st.textContent=jobs.length+" "+L("jobs")+" · "+L("avg")+" "+avg.toFixed(1)+"/10";
+      if(st)st.textContent=jobs.length+" "+L("jobs")+" · "+L("avg")+" "+scTxt(moyScores(jobs));
     };
   }
 
@@ -304,15 +303,21 @@
     document.querySelectorAll(".lang-btn").forEach(function(b){b.addEventListener("click",function(){setTimeout(function(){render(last);},0);});});
   })();
 
-  /* Sources à confirmer : notes dont le document cité n'a pas été retrouvé */
-  (function cmAConfirmer(){
+  /* D'où vient le score : notes publiées par métier, puis sources de contexte qui n'y comptent pas */
+  (function cmSources(){
     var sum=document.getElementById("psum");if(!sum||typeof window.openP!=="function")return;
-    var W={fr:["source à confirmer","sources à confirmer","Score calculé sur","note","notes"],de:["Quelle noch zu bestätigen","Quellen noch zu bestätigen","Score berechnet aus","Wert","Werten"],it:["fonte da confermare","fonti da confermare","Punteggio calcolato su","valore","valori"],en:["source to be confirmed","sources to be confirmed","Score based on","rating","ratings"]};
+    var W={
+      fr:{u:" Il mesure l'usage de l'IA déjà observé, pas son potentiel : 0 veut dire « aucun usage observé ».",n:"Aucune étude ne publie de chiffre d'exposition pour ce métier.",s:function(n){return "Score calculé sur "+n+(n>1?" chiffres publiés":" chiffre publié")+" pour ce métier.";},c:function(k,m){return " "+k+(k>1?" autres sources servent":" autre source sert")+" de contexte"+(m?", dont "+m+" à confirmer":"")+".";}},
+      de:{u:" Er misst die bereits beobachtete KI-Nutzung, nicht das Potenzial: 0 heisst «keine Nutzung beobachtet».",n:"Keine Studie veröffentlicht einen Expositionswert für diesen Beruf.",s:function(n){return "Score berechnet aus "+n+(n>1?" veröffentlichten Werten":" veröffentlichten Wert")+" für diesen Beruf.";},c:function(k,m){return " "+k+(k>1?" weitere Quellen dienen":" weitere Quelle dient")+" als Kontext"+(m?", davon "+m+" noch zu bestätigen":"")+".";}},
+      it:{u:" Misura l'uso dell'IA già osservato, non il potenziale: 0 significa «nessun uso osservato».",n:"Nessuno studio pubblica un valore di esposizione per questa professione.",s:function(n){return "Punteggio calcolato su "+n+(n>1?" valori pubblicati":" valore pubblicato")+" per questa professione.";},c:function(k,m){return " "+k+(k>1?" altre fonti servono":" altra fonte serve")+" da contesto"+(m?", di cui "+m+" da confermare":"")+".";}},
+      en:{u:" It measures AI use already observed, not potential: 0 means “no use observed”.",n:"No study publishes an exposure figure for this occupation.",s:function(n){return "Score based on "+n+" published "+(n>1?"figures":"figure")+" for this occupation.";},c:function(k,m){return " "+k+" other "+(k>1?"sources provide":"source provides")+" context"+(m?", including "+m+" to be confirmed":"")+".";}}
+    };
     var p=document.createElement("p"),last=null;p.id="p-aconfirmer";p.className="cm-cp-src";p.hidden=true;sum.parentNode.insertBefore(p,sum.nextSibling);
     function render(job){
       if(!job)return;last=job;
-      var w=W[typeof CUR_LANG!=="undefined"&&W[CUR_LANG]?CUR_LANG:"fr"],S=(job.sources||[]).filter(function(s){return s.val<=10;}),n=S.filter(function(s){return / · source à confirmer$/.test(s.src);}).length;
-      p.hidden=!n;p.textContent=n?w[2]+" "+S.length+" "+w[S.length>1?4:3]+" · "+n+" "+w[n>1?1:0]:"";
+      var w=W[typeof CUR_LANG!=="undefined"&&W[CUR_LANG]?CUR_LANG:"fr"],S=job.sources||[],n=S.filter(notePubliee).length,k=S.length-n,m=S.filter(function(s){return / · source à confirmer$/.test(s.src);}).length;
+      var u=n&&S.filter(notePubliee).every(function(s){return /^(Massenkoff|Anthropic)/.test(s.src);});
+      p.hidden=false;p.textContent=(n?w.s(n):w.n)+(u?w.u:"")+(k?w.c(k,m):"");
     }
     var base=window.openP;
     window.openP=function(job){base(job);render(job);};

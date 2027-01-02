@@ -4,6 +4,26 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Scores fondés sur les seuls chiffres publiés (2 janvier 2027)
+
+### Changed
+
+- Le score d'un métier ne retient que les chiffres publiés métier par métier (Eloundou et al., OIT,
+  Massenkoff & McCrory / Anthropic, Tufts). Les autres sources restent listées comme contexte
+- Sans chiffre publié (96 métiers suisses, 81 français), le métier affiche « n.d. » et sort des moyennes, des filtres
+  de score et des classements
+- Données ouvertes 0.4.0 : champ `published_per_occupation` par source, `exposure_score_avg` et `exposure_score_primary`
+  calculés sur ces seules sources, `null` sinon
+- Méthodologie réécrite dans les quatre langues de /ch/ et sur /fr/. Textes sur une correction suisse des scores Tufts
+  et sur un facteur réglementaire retirés : aucun des deux n'entre dans le calcul
+
+### Fixed
+
+- Mêmes sources et mêmes pistes d'évolution partout : pages Métiers, Trajectoires et données ouvertes. Les 26 métiers
+  français concernés reprennent les pistes de /fr/, accents corrigés
+- Massenkoff & McCrory : chiffre publié pour « DJ / Producteur musical » (SOC 27-3011, 6,3 %), niveau T1 partout
+- Liens vers le formulaire de contact depuis trois Dispatchs, adresse e-mail de /ch/
+
 ## [Unreleased] · Revue de cohérence des notes (2 janvier 2027)
 
 ### Fixed

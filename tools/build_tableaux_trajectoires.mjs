@@ -14,11 +14,13 @@ const read = (name) => {
   return JSON.parse(m[1]);
 };
 const M = read('M'), JOB = read('PA_JOB'), OCC = read('PA_OCC');
-/* seules les notes sur 10 sont comparables : voir trajectoires-mesures.js */
+/* seuls les chiffres publiés métier par métier comptent : règle lue dans trajectoires-mesures.js */
+const ctx = { window: {} }; vm.runInNewContext(fs.readFileSync(new URL('trajectoires-mesures.js', root), 'utf8'), ctx);
+const { notes, contexte } = ctx.window.TJMes;
 const out = { CH: [], FR: [], occ: {} };
 for (const pays of ['CH', 'FR']) {
   for (const x of M[pays]) {
-    const sc = x.s.filter((s) => s[1] <= 10), t1 = sc.filter((s) => s[0] === 1), base = (t1.length ? t1 : sc).map((s) => s[1]);
+    const sc = notes(x.s), t1 = sc.filter((s) => s[0] === 1), base = (t1.length ? t1 : sc).map((s) => s[1]);
     const v = x.v || ['', [], 'T'], j = JOB[x.l], code = j && OCC[j[0]] ? j[0] : null;
     out[pays].push({ l: x.l, d: x.d, c: v[0], f: v[1], t: v[2],
       e: base.length ? [Math.min(...base), Math.max(...base)] : null, t1: t1.length, r: x.r.map((p) => p[0]), o: code });
@@ -39,7 +41,7 @@ const rap = { cats: bloc('CATS'), fric: bloc('FRIC'), out: bloc('OUT'), occ: {},
 for (const pays of ['CH', 'FR']) {
   for (const x of M[pays]) {
     const j = JOB[x.l];
-    rap[pays][x.l] = { s: x.s.filter((s) => s[1] <= 10), r: x.r, sal: x.$ || null, emp: x.h || null, near: j && j[1] ? 1 : 0 };
+    rap[pays][x.l] = { s: notes(x.s), c: contexte(x.s).length, r: x.r, sal: x.$ || null, emp: x.h || null, near: j && j[1] ? 1 : 0 };
     if (j && OCC[j[0]]) { const o = OCC[j[0]]; rap.occ[j[0]] = { t: o.t, n: o.s.length, k: [o.k[0][0], o.k[1][0]], x: o.n.slice(0, 3).map((t) => t[1]) }; }
   }
 }

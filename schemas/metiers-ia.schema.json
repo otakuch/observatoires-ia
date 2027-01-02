@@ -106,11 +106,11 @@
           },
           "exposure_score_primary": {
             "type": ["number", "null"],
-            "description": "Score d'exposition de la source primaire la plus récente / mieux notée"
+            "description": "Chiffre publié le mieux classé (niveau de preuve, puis année) ; null si aucune étude ne publie de chiffre pour ce métier"
           },
           "exposure_score_avg": {
             "type": ["number", "null"],
-            "description": "Moyenne des notes sur 10 ; les autres mesures (pourcentage de tâches, prime de prix) en sont exclues"
+            "description": "Moyenne des sources dont published_per_occupation vaut true ; null s'il n'y en a aucune"
           },
           "exposure_scale": {
             "type": "string",
@@ -274,6 +274,10 @@
                 "exposure_score": {
                   "type": ["number", "null"],
                   "description": "Valeur d'exposition (échelle dépend de la source)"
+                },
+                "published_per_occupation": {
+                  "type": "boolean",
+                  "description": "true si la valeur reprend un chiffre publié pour ce métier ou son équivalent américain ou international ; les autres sources servent de contexte et ne comptent pas dans la moyenne"
                 },
                 "year": {
                   "type": "integer",
