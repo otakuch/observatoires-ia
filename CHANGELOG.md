@@ -4,6 +4,19 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Notes de l'OIT en France et sources à confirmer (2 janvier 2027)
+
+### Fixed
+
+- France : 30 notes de l'OIT (document de travail 140) reprennent le score publié par les auteurs. 17 dépassaient
+  d'au moins 1 point le chiffre de leur propre citation. 7 citations visaient un mauvais métier ou une mauvaise moyenne
+
+### Added
+
+- Suisse : mention « source à confirmer » sur les notes dont le document n'a pas été retrouvé ou ne donne pas de note
+  par métier (McKinsey, NZZ, Le Temps, France Stratégie, Acemoglu & Restrepo, Goldman Sachs, 2 à 3 notes de l'OIT).
+  Notes et scores inchangés. Sur /ch/, la fiche du métier indique combien de notes sont à confirmer
+
 ## [Unreleased] · Notes sans valeur par métier retirées (2 janvier 2027)
 
 ### Removed

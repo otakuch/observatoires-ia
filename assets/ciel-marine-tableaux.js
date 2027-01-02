@@ -304,6 +304,21 @@
     document.querySelectorAll(".lang-btn").forEach(function(b){b.addEventListener("click",function(){setTimeout(function(){render(last);},0);});});
   })();
 
+  /* Sources à confirmer : notes dont le document cité n'a pas été retrouvé */
+  (function cmAConfirmer(){
+    var sum=document.getElementById("psum");if(!sum||typeof window.openP!=="function")return;
+    var W={fr:["source à confirmer","sources à confirmer","Score calculé sur","note","notes"],de:["Quelle noch zu bestätigen","Quellen noch zu bestätigen","Score berechnet aus","Wert","Werten"],it:["fonte da confermare","fonti da confermare","Punteggio calcolato su","valore","valori"],en:["source to be confirmed","sources to be confirmed","Score based on","rating","ratings"]};
+    var p=document.createElement("p"),last=null;p.id="p-aconfirmer";p.className="cm-cp-src";p.hidden=true;sum.parentNode.insertBefore(p,sum.nextSibling);
+    function render(job){
+      if(!job)return;last=job;
+      var w=W[typeof CUR_LANG!=="undefined"&&W[CUR_LANG]?CUR_LANG:"fr"],S=job.sources||[],n=S.filter(function(s){return / · source à confirmer$/.test(s.src);}).length;
+      p.hidden=!n;p.textContent=n?w[2]+" "+S.length+" "+w[S.length>1?4:3]+" · "+n+" "+w[n>1?1:0]:"";
+    }
+    var base=window.openP;
+    window.openP=function(job){base(job);render(job);};
+    document.querySelectorAll(".lang-btn").forEach(function(b){b.addEventListener("click",function(){setTimeout(function(){render(last);},0);});});
+  })();
+
   var tm=document.getElementById("tab-matrix");
   if(tm&&tm.classList.contains("on"))window.btreemap();
 })();
