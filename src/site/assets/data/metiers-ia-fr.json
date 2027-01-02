@@ -71,7 +71,7 @@
       "headcount_fr_2024": 52000,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -164,7 +164,7 @@
         "AMF"
       ],
       "exposure_score_primary": 25.4,
-      "exposure_score_avg": 7.0,
+      "exposure_score_avg": 7,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -290,8 +290,8 @@
         "DORA",
         "NIS2"
       ],
-      "exposure_score_primary": 8,
-      "exposure_score_avg": 7.7,
+      "exposure_score_primary": 5.3,
+      "exposure_score_avg": 6.8,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -327,9 +327,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 5.3,
           "year": 2023,
-          "citation": "Eloundou et al. (OpenAI) · LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Financial Risk Specialists (SOC 13-2054) : indice β de 0,533 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -346,7 +346,7 @@
         "AMF"
       ],
       "exposure_score_primary": 5,
-      "exposure_score_avg": 5.2,
+      "exposure_score_avg": 5.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -407,7 +407,7 @@
         "RGPD"
       ],
       "exposure_score_primary": 5,
-      "exposure_score_avg": 5.0,
+      "exposure_score_avg": 5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": "grow",
@@ -469,7 +469,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 5,
-      "exposure_score_avg": 5.0,
+      "exposure_score_avg": 5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -524,7 +524,7 @@
         "AMF"
       ],
       "exposure_score_primary": 4,
-      "exposure_score_avg": 4.0,
+      "exposure_score_avg": 4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -580,7 +580,7 @@
         "DORA"
       ],
       "exposure_score_primary": 6,
-      "exposure_score_avg": 6.0,
+      "exposure_score_avg": 6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -691,7 +691,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 8.8,
-      "exposure_score_avg": 7.5,
+      "exposure_score_avg": 7.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -734,9 +734,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 6.3,
           "year": 2024,
-          "citation": "Eloundou et al. · marketing & LLMs",
+          "citation": "Eloundou et al. · GPTs are GPTs · Online Merchants (SOC 13-1199.06) : indice β de 0,629 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -750,7 +750,7 @@
       "headcount_fr_2024": 58000,
       "applicable_regulations": [],
       "exposure_score_primary": 4,
-      "exposure_score_avg": 4.0,
+      "exposure_score_avg": 4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -1007,7 +1007,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 8,
-      "exposure_score_avg": 8.0,
+      "exposure_score_avg": 8.1,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": "auto",
@@ -1085,9 +1085,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 8.8,
           "year": 2023,
-          "citation": "Eloundou et al. · LLM translation",
+          "citation": "Eloundou et al. · GPTs are GPTs · Interpreters and Translators (SOC 27-3091) : indice β de 0,88 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -1194,8 +1194,8 @@
         "RGPD",
         "DSA"
       ],
-      "exposure_score_primary": 5,
-      "exposure_score_avg": 5.6,
+      "exposure_score_primary": 3.9,
+      "exposure_score_avg": 5.4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -1238,9 +1238,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5,
+          "exposure_score": 3.9,
           "year": 2024,
-          "citation": "Eloundou et al. · creative & visual tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Photographers (SOC 27-4021) : indice β de 0,385 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
         {
@@ -1263,7 +1263,7 @@
         "RGPD",
         "DSA"
       ],
-      "exposure_score_primary": 6,
+      "exposure_score_primary": 5.9,
       "exposure_score_avg": 6.5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
@@ -1307,9 +1307,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 5.9,
           "year": 2024,
-          "citation": "Eloundou et al. · PR & communications tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Public Relations Specialists (SOC 27-3031) : indice β de 0,591 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -1389,7 +1389,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 7,
-      "exposure_score_avg": 6.3,
+      "exposure_score_avg": 6.8,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -1439,9 +1439,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 8.9,
           "year": 2024,
-          "citation": "Eloundou et al. · creative writing & narrative tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Poets, Lyricists and Creative Writers (SOC 27-3043.05) : indice β de 0,889 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
         {
@@ -1462,7 +1462,7 @@
       "headcount_fr_2024": 128000,
       "applicable_regulations": [],
       "exposure_score_primary": 1,
-      "exposure_score_avg": 1.2,
+      "exposure_score_avg": 1.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": "less",
@@ -1521,7 +1521,7 @@
       "headcount_fr_2024": 112000,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -1625,7 +1625,7 @@
       "headcount_fr_2024": 38000,
       "applicable_regulations": [],
       "exposure_score_primary": 6,
-      "exposure_score_avg": 5.8,
+      "exposure_score_avg": 5.5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -1668,9 +1668,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 4.9,
           "year": 2023,
-          "citation": "Eloundou · design tasks LLM",
+          "citation": "Eloundou et al. · GPTs are GPTs · Architects, Except Landscape and Naval (SOC 17-1011) : indice β de 0,488 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -1750,7 +1750,7 @@
       "headcount_fr_2024": 62000,
       "applicable_regulations": [],
       "exposure_score_primary": 3,
-      "exposure_score_avg": 4.0,
+      "exposure_score_avg": 4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -1902,7 +1902,7 @@
         "NIS2"
       ],
       "exposure_score_primary": 3,
-      "exposure_score_avg": 3.0,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -2495,7 +2495,7 @@
         "RGPD"
       ],
       "exposure_score_primary": 3,
-      "exposure_score_avg": 3.0,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -2802,9 +2802,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5,
+          "exposure_score": 4.7,
           "year": 2024,
-          "citation": "Eloundou et al. · film & audiovisual directing tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Producers and Directors (SOC 27-2012) : indice β de 0,468 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -2821,8 +2821,8 @@
         "DSA",
         "IA_Act"
       ],
-      "exposure_score_primary": 8,
-      "exposure_score_avg": 8.2,
+      "exposure_score_primary": 5.3,
+      "exposure_score_avg": 7.7,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -2872,9 +2872,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 5.3,
           "year": 2024,
-          "citation": "Eloundou et al. · video editing tasks LLM & generative AI exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Film and Video Editors (SOC 27-4032) : indice β de 0,528 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -3019,7 +3019,7 @@
         "NIS2"
       ],
       "exposure_score_primary": 8,
-      "exposure_score_avg": 8.4,
+      "exposure_score_avg": 8.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": "reorg",
@@ -3104,9 +3104,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 9,
+          "exposure_score": 7.5,
           "year": 2024,
-          "citation": "Eloundou et al. · data analysis LLMs",
+          "citation": "Eloundou et al. · GPTs are GPTs · Data Scientists (SOC 15-2051) : indice β de 0,75 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
         {
@@ -3131,7 +3131,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 9,
-      "exposure_score_avg": 8.0,
+      "exposure_score_avg": 7.8,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": "auto",
@@ -3223,9 +3223,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 5.6,
           "year": 2024,
-          "citation": "Eloundou · financial tasks LLMs",
+          "citation": "Eloundou et al. · GPTs are GPTs · Accountants and Auditors (SOC 13-2011) : indice β de 0,56 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -3242,7 +3242,7 @@
         "LOPJ"
       ],
       "exposure_score_primary": 7.8,
-      "exposure_score_avg": 7.7,
+      "exposure_score_avg": 6.8,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -3278,9 +3278,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 4.2,
           "year": 2024,
-          "citation": "Eloundou · legal tasks LLMs",
+          "citation": "Eloundou et al. · GPTs are GPTs · Lawyers (SOC 23-1011) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
         {
@@ -3306,7 +3306,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 7,
-      "exposure_score_avg": 7.9,
+      "exposure_score_avg": 7.5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": "reorg",
@@ -3391,9 +3391,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 9,
+          "exposure_score": 4.6,
           "year": 2024,
-          "citation": "Eloundou et al. · financial analysis",
+          "citation": "Eloundou et al. · GPTs are GPTs · Financial and Investment Analysts (SOC 13-2051) : indice β de 0,462 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
         {
@@ -3627,7 +3627,7 @@
         "DORA"
       ],
       "exposure_score_primary": 7.5,
-      "exposure_score_avg": 7.2,
+      "exposure_score_avg": 6.8,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -3691,9 +3691,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 5.2,
           "year": 2024,
-          "citation": "Eloundou · financial reporting",
+          "citation": "Eloundou et al. · GPTs are GPTs · Budget Analysts (SOC 13-2031) : indice β de 0,52 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         }
       ]
@@ -3813,7 +3813,7 @@
       "headcount_fr_2024": 278000,
       "applicable_regulations": [],
       "exposure_score_primary": 4,
-      "exposure_score_avg": 4.2,
+      "exposure_score_avg": 4.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": "less",
@@ -3875,7 +3875,7 @@
         "LOPJ"
       ],
       "exposure_score_primary": 7,
-      "exposure_score_avg": 7.0,
+      "exposure_score_avg": 7,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": "reorg",
@@ -3941,7 +3941,7 @@
           "tier": 1,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "Eloundou et al. · legal & administrative documentation LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Court, Municipal, and License Clerks (SOC 43-4031) : indice β de 0,7 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         }
       ]
@@ -4165,7 +4165,7 @@
         "NIS2"
       ],
       "exposure_score_primary": 6,
-      "exposure_score_avg": 6.0,
+      "exposure_score_avg": 6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -4220,7 +4220,7 @@
         "NIS2"
       ],
       "exposure_score_primary": 3,
-      "exposure_score_avg": 3.0,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -4276,7 +4276,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 6,
-      "exposure_score_avg": 6.8,
+      "exposure_score_avg": 6.4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": "reorg",
@@ -4361,9 +4361,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 4.2,
           "year": 2024,
-          "citation": "Eloundou et al. · legal tasks LLM exposure (NBER 2023)",
+          "citation": "Eloundou et al. · GPTs are GPTs · Lawyers (SOC 23-1011) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
         {
@@ -4386,8 +4386,8 @@
         "RGPD",
         "LOPJ"
       ],
-      "exposure_score_primary": 6,
-      "exposure_score_avg": 6.2,
+      "exposure_score_primary": 4.2,
+      "exposure_score_avg": 5.8,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -4423,9 +4423,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 4.2,
           "year": 2024,
-          "citation": "Eloundou et al. · document drafting & authentication tasks LLM",
+          "citation": "Eloundou et al. · GPTs are GPTs · Lawyers (SOC 23-1011) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         },
         {
@@ -4450,7 +4450,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 3.1,
-      "exposure_score_avg": 4.0,
+      "exposure_score_avg": 4.1,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -4493,9 +4493,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 4,
+          "exposure_score": 4.2,
           "year": 2024,
-          "citation": "Eloundou et al. · judicial decision tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Judges, Magistrate Judges, and Magistrates (SOC 23-1023) : indice β de 0,417 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
         {
@@ -4519,8 +4519,8 @@
         "LOPJ",
         "IA_Act"
       ],
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 7.2,
+      "exposure_score_primary": 4.2,
+      "exposure_score_avg": 6.6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -4563,9 +4563,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 4.2,
           "year": 2024,
-          "citation": "Eloundou et al. · in-house counsel tasks LLM",
+          "citation": "Eloundou et al. · GPTs are GPTs · Lawyers (SOC 23-1011) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -4634,7 +4634,7 @@
           "tier": 1,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "Eloundou et al. · administrative & legal clerical tasks very high LLM exposure (NBER 2023)",
+          "citation": "Eloundou et al. · GPTs are GPTs · Court, Municipal, and License Clerks (SOC 43-4031) : indice β de 0,7 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         }
       ]
@@ -5055,8 +5055,8 @@
         "RGPD",
         "CSP"
       ],
-      "exposure_score_primary": 4,
-      "exposure_score_avg": 4.5,
+      "exposure_score_primary": 2.5,
+      "exposure_score_avg": 4.1,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -5099,9 +5099,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 4,
+          "exposure_score": 2.5,
           "year": 2024,
-          "citation": "Eloundou et al. · physical healthcare tasks low LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Dentists, General (SOC 29-1021) : indice β de 0,25 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -5201,7 +5201,7 @@
         "CSP"
       ],
       "exposure_score_primary": 3,
-      "exposure_score_avg": 3.0,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -5255,8 +5255,8 @@
         "RGPD",
         "CSP"
       ],
-      "exposure_score_primary": 4,
-      "exposure_score_avg": 4.2,
+      "exposure_score_primary": 2.7,
+      "exposure_score_avg": 3.9,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -5299,9 +5299,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 4,
+          "exposure_score": 2.7,
           "year": 2024,
-          "citation": "Eloundou et al. · veterinary diagnostic tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Veterinarians (SOC 29-1131) : indice β de 0,27 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -5318,7 +5318,7 @@
         "DSA"
       ],
       "exposure_score_primary": 8,
-      "exposure_score_avg": 8.2,
+      "exposure_score_avg": 7.8,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -5396,9 +5396,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 9,
+          "exposure_score": 5.9,
           "year": 2024,
-          "citation": "Eloundou et al. · social media & content generation LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Public Relations Specialists (SOC 27-3031) : indice β de 0,591 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         },
         {
@@ -5422,7 +5422,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 6,
-      "exposure_score_avg": 6.3,
+      "exposure_score_avg": 6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -5507,9 +5507,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 4,
           "year": 2024,
-          "citation": "Eloundou et al. · knowledge worker & strategy tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Management Analysts (SOC 13-1111) : indice β de 0,405 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -5582,7 +5582,7 @@
       "headcount_fr_2024": 110000,
       "applicable_regulations": [],
       "exposure_score_primary": 1,
-      "exposure_score_avg": 1.2,
+      "exposure_score_avg": 1.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -5645,7 +5645,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 7,
-      "exposure_score_avg": 7.8,
+      "exposure_score_avg": 7,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -5688,9 +5688,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 5,
           "year": 2024,
-          "citation": "Eloundou et al. · financial advisory LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Personal Financial Advisors (SOC 13-2052) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -5710,7 +5710,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 7,
-      "exposure_score_avg": 7.4,
+      "exposure_score_avg": 7.6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -5760,9 +5760,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 6.8,
           "year": 2024,
-          "citation": "Eloundou et al. · compliance & legal tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Compliance Officers (SOC 13-1041) : indice β de 0,682 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -5780,7 +5780,7 @@
         "DORA"
       ],
       "exposure_score_primary": 8,
-      "exposure_score_avg": 8.2,
+      "exposure_score_avg": 7.7,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -5830,9 +5830,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 5.6,
           "year": 2024,
-          "citation": "Eloundou et al. · financial scoring tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Credit Analysts (SOC 13-2041) : indice β de 0,556 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -5907,7 +5907,7 @@
         "RGPD"
       ],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.2,
+      "exposure_score_avg": 2.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -5969,7 +5969,7 @@
         "AMF"
       ],
       "exposure_score_primary": 7,
-      "exposure_score_avg": 6.6,
+      "exposure_score_avg": 6.4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -6019,9 +6019,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 4.8,
           "year": 2024,
-          "citation": "Eloundou et al. · financial management tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Financial Managers (SOC 11-3031) : indice β de 0,481 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -6178,9 +6178,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 8.4,
           "year": 2024,
-          "citation": "Eloundou et al. · payroll processing LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Payroll and Timekeeping Clerks (SOC 43-3051) : indice β de 0,838 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -6198,7 +6198,7 @@
         "DSA"
       ],
       "exposure_score_primary": 6,
-      "exposure_score_avg": 6.5,
+      "exposure_score_avg": 6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -6241,9 +6241,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 5,
           "year": 2024,
-          "citation": "Eloundou et al. · creative direction & visual tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Art Directors (SOC 27-1011) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -6322,8 +6322,8 @@
         "IA_Act",
         "DSA"
       ],
-      "exposure_score_primary": 44,
-      "exposure_score_avg": 2.6,
+      "exposure_score_primary": 2,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -6380,9 +6380,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
+          "exposure_score": 4.2,
           "year": 2024,
-          "citation": "Eloundou et al. (OpenAI) · visual art & creative tasks · LLM exposure score bas pour création plastique originale",
+          "citation": "Eloundou et al. · GPTs are GPTs · Fine Artists, Including Painters, Sculptors, and Illustrators (SOC 27-1013) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -6400,7 +6400,7 @@
         "DSA"
       ],
       "exposure_score_primary": 7,
-      "exposure_score_avg": 7.8,
+      "exposure_score_avg": 7.2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -6450,9 +6450,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 4.2,
           "year": 2024,
-          "citation": "Eloundou et al. · illustration & graphic tasks · exposition significative LLMs",
+          "citation": "Eloundou et al. · GPTs are GPTs · Fine Artists, Including Painters, Sculptors, and Illustrators (SOC 27-1013) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -6469,8 +6469,8 @@
         "IA_Act",
         "DSA"
       ],
-      "exposure_score_primary": 44,
-      "exposure_score_avg": 6.2,
+      "exposure_score_primary": 6,
+      "exposure_score_avg": 6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -6520,9 +6520,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5,
+          "exposure_score": 3.9,
           "year": 2024,
-          "citation": "Eloundou et al. · photography & visual capture tasks · exposition modérée, partie technique automatisable",
+          "citation": "Eloundou et al. · GPTs are GPTs · Photographers (SOC 27-4021) : indice β de 0,385 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -6602,7 +6602,7 @@
         "DSA"
       ],
       "exposure_score_primary": 8,
-      "exposure_score_avg": 8.0,
+      "exposure_score_avg": 7.6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -6652,9 +6652,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 5,
           "year": 2024,
-          "citation": "Eloundou et al. · graphic design & layout tasks · exposition élevée aux LLMs pour tâches de production",
+          "citation": "Eloundou et al. · GPTs are GPTs · Graphic Designers (SOC 27-1024) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -6729,9 +6729,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
+          "exposure_score": 1.9,
           "year": 2024,
-          "citation": "Eloundou et al. · performing arts & embodied expression · très faible exposition LLMs pour jeu scénique physique",
+          "citation": "Eloundou et al. · GPTs are GPTs · Actors (SOC 27-2011) : indice β de 0,188 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -6871,9 +6871,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 4,
+          "exposure_score": 4.3,
           "year": 2024,
-          "citation": "Eloundou et al. · audio-visual technical tasks · exposition modérée, partie conception automatisable",
+          "citation": "Eloundou et al. · GPTs are GPTs · Sound Engineering Technicians (SOC 27-4014) : indice β de 0,426 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -6887,7 +6887,7 @@
       "headcount_fr_2024": 8500,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.5,
+      "exposure_score_avg": 3.4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -6944,9 +6944,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
+          "exposure_score": 7.1,
           "year": 2024,
-          "citation": "Eloundou et al. · musical direction & ensemble coordination · exposition très faible",
+          "citation": "Eloundou et al. · GPTs are GPTs · Music Directors and Composers (SOC 27-2041) : indice β de 0,711 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -7005,7 +7005,7 @@
       "headcount_fr_2024": 28000,
       "applicable_regulations": [],
       "exposure_score_primary": 3,
-      "exposure_score_avg": 3.0,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7043,7 +7043,7 @@
       "headcount_fr_2024": 18000,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7088,7 +7088,7 @@
       "headcount_fr_2024": 35000,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7126,7 +7126,7 @@
       "headcount_fr_2024": 285000,
       "applicable_regulations": [],
       "exposure_score_primary": 1,
-      "exposure_score_avg": 1.0,
+      "exposure_score_avg": 1,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7216,7 +7216,7 @@
       "headcount_fr_2024": 4500,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7261,7 +7261,7 @@
       "headcount_fr_2024": 52000,
       "applicable_regulations": [],
       "exposure_score_primary": 3,
-      "exposure_score_avg": 3.0,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7305,8 +7305,8 @@
       "median_salary_eur_month": 2800,
       "headcount_fr_2024": 8000,
       "applicable_regulations": [],
-      "exposure_score_primary": 4,
-      "exposure_score_avg": 4.0,
+      "exposure_score_primary": 3.9,
+      "exposure_score_avg": 4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7335,9 +7335,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 4,
+          "exposure_score": 3.9,
           "year": 2024,
-          "citation": "Eloundou et al. · design spatial & créatif LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Set and Exhibit Designers (SOC 27-1027) : indice β de 0,391 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -7350,8 +7350,8 @@
       "median_salary_eur_month": 2600,
       "headcount_fr_2024": 22000,
       "applicable_regulations": [],
-      "exposure_score_primary": 5,
-      "exposure_score_avg": 5.0,
+      "exposure_score_primary": 3.9,
+      "exposure_score_avg": 4.5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7380,9 +7380,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5,
+          "exposure_score": 3.9,
           "year": 2024,
-          "citation": "Eloundou et al. · creative design tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Fashion Designers (SOC 27-1022) : indice β de 0,391 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -7396,7 +7396,7 @@
       "headcount_fr_2024": 12000,
       "applicable_regulations": [],
       "exposure_score_primary": 44,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7447,8 +7447,8 @@
       "median_salary_eur_month": 2900,
       "headcount_fr_2024": 4500,
       "applicable_regulations": [],
-      "exposure_score_primary": 3,
-      "exposure_score_avg": 3.0,
+      "exposure_score_primary": 2.4,
+      "exposure_score_avg": 2.7,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7477,9 +7477,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 3,
+          "exposure_score": 2.4,
           "year": 2024,
-          "citation": "Eloundou et al. · expert visual analysis tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Museum Technicians and Conservators (SOC 25-4013) : indice β de 0,237 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -7492,8 +7492,8 @@
       "median_salary_eur_month": 3000,
       "headcount_fr_2024": 18000,
       "applicable_regulations": [],
-      "exposure_score_primary": 6,
-      "exposure_score_avg": 5.5,
+      "exposure_score_primary": 4.7,
+      "exposure_score_avg": 4.9,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7522,9 +7522,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 4.7,
           "year": 2024,
-          "citation": "Eloundou et al. · product design & CAD tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Commercial and Industrial Designers (SOC 27-1021) : indice β de 0,466 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -7590,7 +7590,7 @@
         "DORA"
       ],
       "exposure_score_primary": 8,
-      "exposure_score_avg": 8.0,
+      "exposure_score_avg": 6.5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7619,9 +7619,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 5,
           "year": 2024,
-          "citation": "Eloundou et al. · portfolio management tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Investment Fund Managers (SOC 11-3031.03) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -7639,8 +7639,8 @@
         "DORA",
         "MiFID2"
       ],
-      "exposure_score_primary": 9,
-      "exposure_score_avg": 8.5,
+      "exposure_score_primary": 6.1,
+      "exposure_score_avg": 7.1,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -7669,9 +7669,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 9,
+          "exposure_score": 6.1,
           "year": 2024,
-          "citation": "Eloundou et al. · financial trading tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Securities, Commodities, and Financial Services Sales Agents (SOC 41-3031) : indice β de 0,606 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -7688,8 +7688,8 @@
         "AMF",
         "DDA"
       ],
-      "exposure_score_primary": 5,
-      "exposure_score_avg": 5.0,
+      "exposure_score_primary": 5.8,
+      "exposure_score_avg": 5.4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7718,9 +7718,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5,
+          "exposure_score": 5.8,
           "year": 2024,
-          "citation": "Eloundou et al. · insurance advisory tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Insurance Sales Agents (SOC 41-3021) : indice β de 0,576 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -7735,8 +7735,8 @@
       "applicable_regulations": [
         "RGPD"
       ],
-      "exposure_score_primary": 6,
-      "exposure_score_avg": 6.0,
+      "exposure_score_primary": 4.7,
+      "exposure_score_avg": 5.4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7765,9 +7765,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 4.7,
           "year": 2024,
-          "citation": "Eloundou et al. · procurement tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Purchasing Agents, Except Wholesale, Retail, and Farm Products (SOC 13-1023) : indice β de 0,474 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -7783,7 +7783,7 @@
         "RGPD"
       ],
       "exposure_score_primary": 5,
-      "exposure_score_avg": 5.0,
+      "exposure_score_avg": 5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7875,7 +7875,7 @@
         "RGPD"
       ],
       "exposure_score_primary": 4,
-      "exposure_score_avg": 4.0,
+      "exposure_score_avg": 4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -7919,8 +7919,8 @@
       "median_salary_eur_month": 3200,
       "headcount_fr_2024": 42000,
       "applicable_regulations": [],
-      "exposure_score_primary": 6,
-      "exposure_score_avg": 6.0,
+      "exposure_score_primary": 4.7,
+      "exposure_score_avg": 5.4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -7949,9 +7949,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 4.7,
           "year": 2024,
-          "citation": "Eloundou et al. · data analytics & marketing tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Wholesale and Retail Buyers, Except Farm Products (SOC 13-1022) : indice β de 0,467 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -8026,7 +8026,7 @@
       "headcount_fr_2024": 58000,
       "applicable_regulations": [],
       "exposure_score_primary": 3,
-      "exposure_score_avg": 3.0,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -8119,8 +8119,8 @@
       "applicable_regulations": [
         "RGPD"
       ],
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 6.5,
+      "exposure_score_primary": 5.9,
+      "exposure_score_avg": 6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -8149,9 +8149,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 5.9,
           "year": 2024,
-          "citation": "Eloundou et al. · communication tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Public Relations Specialists (SOC 27-3031) : indice β de 0,591 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -8168,7 +8168,7 @@
         "DSA"
       ],
       "exposure_score_primary": 8,
-      "exposure_score_avg": 7.7,
+      "exposure_score_avg": 6.8,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -8204,9 +8204,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 5.5,
           "year": 2024,
-          "citation": "Eloundou et al. · marketing & content tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Search Marketing Strategists (SOC 13-1161.01) : indice β de 0,549 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -8278,7 +8278,7 @@
         "DSA"
       ],
       "exposure_score_primary": 7,
-      "exposure_score_avg": 6.3,
+      "exposure_score_avg": 6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -8314,9 +8314,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 5,
           "year": 2024,
-          "citation": "Eloundou et al. · brand management tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Marketing Managers (SOC 11-2021) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -8330,7 +8330,7 @@
       "headcount_fr_2024": 45000,
       "applicable_regulations": [],
       "exposure_score_primary": 4,
-      "exposure_score_avg": 4.0,
+      "exposure_score_avg": 4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -8466,7 +8466,7 @@
       "applicable_regulations": [
         "RGPD"
       ],
-      "exposure_score_primary": 5,
+      "exposure_score_primary": 4.9,
       "exposure_score_avg": 4.5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
@@ -8496,9 +8496,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5,
+          "exposure_score": 4.9,
           "year": 2024,
-          "citation": "Eloundou et al. · survey & measurement tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Surveyors (SOC 17-1022) : indice β de 0,489 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -8511,8 +8511,8 @@
       "median_salary_eur_month": 2900,
       "headcount_fr_2024": 28000,
       "applicable_regulations": [],
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 6.5,
+      "exposure_score_primary": 5,
+      "exposure_score_avg": 5.5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -8541,9 +8541,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 5,
           "year": 2024,
-          "citation": "Eloundou et al. · quantity surveying & estimation tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Cost Estimators (SOC 13-1051) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -8556,8 +8556,8 @@
       "median_salary_eur_month": 2700,
       "headcount_fr_2024": 45000,
       "applicable_regulations": [],
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 6.5,
+      "exposure_score_primary": 5.4,
+      "exposure_score_avg": 5.7,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -8586,9 +8586,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 5.4,
           "year": 2024,
-          "citation": "Eloundou et al. · CAD & drafting tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Architectural and Civil Drafters (SOC 17-3011) : indice β de 0,54 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -8601,8 +8601,8 @@
       "median_salary_eur_month": 3600,
       "headcount_fr_2024": 38000,
       "applicable_regulations": [],
-      "exposure_score_primary": 6,
-      "exposure_score_avg": 5.5,
+      "exposure_score_primary": 4.5,
+      "exposure_score_avg": 4.8,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -8631,9 +8631,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 4.5,
           "year": 2024,
-          "citation": "Eloundou et al. · structural engineering design tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Civil Engineers (SOC 17-2051) : indice β de 0,446 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -8921,7 +8921,7 @@
       "headcount_fr_2024": 28000,
       "applicable_regulations": [],
       "exposure_score_primary": 4,
-      "exposure_score_avg": 4.0,
+      "exposure_score_avg": 4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9025,7 +9025,7 @@
       "headcount_fr_2024": 48000,
       "applicable_regulations": [],
       "exposure_score_primary": 4,
-      "exposure_score_avg": 4.0,
+      "exposure_score_avg": 4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9070,7 +9070,7 @@
       "headcount_fr_2024": 890000,
       "applicable_regulations": [],
       "exposure_score_primary": 4,
-      "exposure_score_avg": 4.0,
+      "exposure_score_avg": 4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9114,8 +9114,8 @@
       "median_salary_eur_month": 2400,
       "headcount_fr_2024": 68000,
       "applicable_regulations": [],
-      "exposure_score_primary": 5,
-      "exposure_score_avg": 5.0,
+      "exposure_score_primary": 4.2,
+      "exposure_score_avg": 4.6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9144,9 +9144,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5,
+          "exposure_score": 4.2,
           "year": 2024,
-          "citation": "Eloundou et al. · quality control inspection tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Inspectors, Testers, Sorters, Samplers, and Weighers (SOC 51-9061) : indice β de 0,417 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -9161,8 +9161,8 @@
       "applicable_regulations": [
         "RGPD"
       ],
-      "exposure_score_primary": 6,
-      "exposure_score_avg": 5.5,
+      "exposure_score_primary": 4.8,
+      "exposure_score_avg": 4.9,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9191,9 +9191,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 4.8,
           "year": 2024,
-          "citation": "Eloundou et al. · R&D engineering tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Mechanical Engineering Technologists and Technicians (SOC 17-3027) : indice β de 0,48 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -9206,8 +9206,8 @@
       "median_salary_eur_month": 3400,
       "headcount_fr_2024": 42000,
       "applicable_regulations": [],
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 6.5,
+      "exposure_score_primary": 4.8,
+      "exposure_score_avg": 5.4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9236,9 +9236,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 4.8,
           "year": 2024,
-          "citation": "Eloundou et al. · process optimization & methods engineering",
+          "citation": "Eloundou et al. · GPTs are GPTs · Manufacturing Engineers (SOC 17-2112.03) : indice β de 0,479 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -9251,8 +9251,8 @@
       "median_salary_eur_month": 2700,
       "headcount_fr_2024": 48000,
       "applicable_regulations": [],
-      "exposure_score_primary": 8,
-      "exposure_score_avg": 7.5,
+      "exposure_score_primary": 5,
+      "exposure_score_avg": 6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -9281,9 +9281,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 8,
+          "exposure_score": 5,
           "year": 2024,
-          "citation": "Eloundou et al. · CAD & technical drawing tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Mechanical Drafters (SOC 17-3013) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -9298,8 +9298,8 @@
       "applicable_regulations": [
         "RGPD"
       ],
-      "exposure_score_primary": 6,
-      "exposure_score_avg": 5.5,
+      "exposure_score_primary": 3.9,
+      "exposure_score_avg": 4.5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -9328,9 +9328,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 3.9,
           "year": 2024,
-          "citation": "Eloundou et al. · laboratory analysis tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Chemical Technicians (SOC 19-4031) : indice β de 0,393 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -9344,7 +9344,7 @@
       "headcount_fr_2024": 125000,
       "applicable_regulations": [],
       "exposure_score_primary": 3,
-      "exposure_score_avg": 3.0,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9437,7 +9437,7 @@
         "NIS2"
       ],
       "exposure_score_primary": 7,
-      "exposure_score_avg": 7.0,
+      "exposure_score_avg": 7,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -9482,7 +9482,7 @@
       "headcount_fr_2024": 32000,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9529,8 +9529,8 @@
         "RGPD",
         "NIS2"
       ],
-      "exposure_score_primary": 6,
-      "exposure_score_avg": 5.5,
+      "exposure_score_primary": 6.6,
+      "exposure_score_avg": 5.8,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9559,9 +9559,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 6.6,
           "year": 2024,
-          "citation": "Eloundou et al. · network engineering tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Computer Network Architects (SOC 15-1241) : indice β de 0,664 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -9575,7 +9575,7 @@
       "headcount_fr_2024": 165000,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9620,7 +9620,7 @@
       "headcount_fr_2024": 28000,
       "applicable_regulations": [],
       "exposure_score_primary": 4,
-      "exposure_score_avg": 4.0,
+      "exposure_score_avg": 4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9710,7 +9710,7 @@
       "headcount_fr_2024": 41000,
       "applicable_regulations": [],
       "exposure_score_primary": 1,
-      "exposure_score_avg": 1.0,
+      "exposure_score_avg": 1,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": "less",
@@ -9766,7 +9766,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 3,
-      "exposure_score_avg": 3.0,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9811,7 +9811,7 @@
       "headcount_fr_2024": 85000,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9859,7 +9859,7 @@
         "CSP"
       ],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9907,7 +9907,7 @@
         "CSP"
       ],
       "exposure_score_primary": 1,
-      "exposure_score_avg": 1.0,
+      "exposure_score_avg": 1,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9952,7 +9952,7 @@
       "headcount_fr_2024": 25000,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -9997,7 +9997,7 @@
       "headcount_fr_2024": 8500,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10041,8 +10041,8 @@
       "median_salary_eur_month": 2400,
       "headcount_fr_2024": 12000,
       "applicable_regulations": [],
-      "exposure_score_primary": 3,
-      "exposure_score_avg": 3.0,
+      "exposure_score_primary": 4.2,
+      "exposure_score_avg": 3.6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10071,9 +10071,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 3,
+          "exposure_score": 4.2,
           "year": 2024,
-          "citation": "Eloundou et al. · production management arts scéniques",
+          "citation": "Eloundou et al. · GPTs are GPTs · Media Technical Directors/Managers (SOC 27-2012.05) : indice β de 0,423 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -10086,8 +10086,8 @@
       "median_salary_eur_month": 2600,
       "headcount_fr_2024": 9500,
       "applicable_regulations": [],
-      "exposure_score_primary": 4,
-      "exposure_score_avg": 3.5,
+      "exposure_score_primary": 4.3,
+      "exposure_score_avg": 3.7,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10116,9 +10116,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 4,
+          "exposure_score": 4.3,
           "year": 2024,
-          "citation": "Eloundou et al. · audio engineering & production tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Sound Engineering Technicians (SOC 27-4014) : indice β de 0,426 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -10134,8 +10134,8 @@
         "RGPD",
         "DSA"
       ],
-      "exposure_score_primary": 5,
-      "exposure_score_avg": 4.5,
+      "exposure_score_primary": 4.7,
+      "exposure_score_avg": 4.4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10164,9 +10164,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5,
+          "exposure_score": 4.7,
           "year": 2024,
-          "citation": "Eloundou et al. · creative production management tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Producers and Directors (SOC 27-2012) : indice β de 0,468 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -10181,8 +10181,8 @@
       "applicable_regulations": [
         "RGPD"
       ],
-      "exposure_score_primary": 4,
-      "exposure_score_avg": 3.5,
+      "exposure_score_primary": 4.2,
+      "exposure_score_avg": 3.6,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10211,9 +10211,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 4,
+          "exposure_score": 4.2,
           "year": 2024,
-          "citation": "Eloundou et al. · cinematography & visual direction tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Camera Operators, Television, Video, and Film (SOC 27-4031) : indice β de 0,424 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -10325,7 +10325,7 @@
         "RGPD"
       ],
       "exposure_score_primary": 3,
-      "exposure_score_avg": 3.0,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10372,7 +10372,7 @@
         "RGPD"
       ],
       "exposure_score_primary": 3,
-      "exposure_score_avg": 3.0,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10417,7 +10417,7 @@
       "headcount_fr_2024": 145000,
       "applicable_regulations": [],
       "exposure_score_primary": 5,
-      "exposure_score_avg": 5.0,
+      "exposure_score_avg": 5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -10462,7 +10462,7 @@
       "headcount_fr_2024": 480000,
       "applicable_regulations": [],
       "exposure_score_primary": 5,
-      "exposure_score_avg": 5.0,
+      "exposure_score_avg": 5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "vol",
       "openai_archetype": null,
@@ -10509,7 +10509,7 @@
         "RGPD"
       ],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10553,8 +10553,8 @@
       "median_salary_eur_month": 3600,
       "headcount_fr_2024": 38000,
       "applicable_regulations": [],
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 6.5,
+      "exposure_score_primary": 5.7,
+      "exposure_score_avg": 5.9,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10583,9 +10583,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 5.7,
           "year": 2024,
-          "citation": "Eloundou et al. · supply chain analytics & reporting tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Logistics Analysts (SOC 13-1081.02) : indice β de 0,566 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -10601,7 +10601,7 @@
         "RGPD"
       ],
       "exposure_score_primary": 5,
-      "exposure_score_avg": 5.0,
+      "exposure_score_avg": 5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10647,8 +10647,8 @@
       "applicable_regulations": [
         "RGPD"
       ],
-      "exposure_score_primary": 5,
-      "exposure_score_avg": 4.5,
+      "exposure_score_primary": 4.5,
+      "exposure_score_avg": 4.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10677,9 +10677,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5,
+          "exposure_score": 4.5,
           "year": 2024,
-          "citation": "Eloundou et al. · regulatory compliance tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Customs and Border Protection Officers (SOC 33-3051.04) : indice β de 0,452 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -10695,8 +10695,8 @@
         "RGPD",
         "DSA"
       ],
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 7.0,
+      "exposure_score_primary": 5.5,
+      "exposure_score_avg": 6.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10725,9 +10725,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 7,
+          "exposure_score": 5.5,
           "year": 2024,
-          "citation": "Eloundou et al. · content & search optimization tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Search Marketing Strategists (SOC 13-1161.01) : indice β de 0,549 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -10888,8 +10888,8 @@
         "RGPD",
         "AMF"
       ],
-      "exposure_score_primary": 6,
-      "exposure_score_avg": 6.0,
+      "exposure_score_primary": 4.4,
+      "exposure_score_avg": 5.2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10918,9 +10918,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 4.4,
           "year": 2024,
-          "citation": "Eloundou et al. · asset management tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Property, Real Estate, and Community Association Managers (SOC 11-9141) : indice β de 0,443 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         }
       ]
@@ -10936,7 +10936,7 @@
         "RGPD"
       ],
       "exposure_score_primary": 5,
-      "exposure_score_avg": 5.0,
+      "exposure_score_avg": 5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10982,8 +10982,8 @@
       "applicable_regulations": [
         "RGPD"
       ],
-      "exposure_score_primary": 5,
-      "exposure_score_avg": 4.5,
+      "exposure_score_primary": 4.8,
+      "exposure_score_avg": 4.4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -11012,9 +11012,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5,
+          "exposure_score": 4.8,
           "year": 2024,
-          "citation": "Eloundou et al. · urban planning & research tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Urban and Regional Planners (SOC 19-3051) : indice β de 0,477 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -11031,7 +11031,7 @@
         "AMF"
       ],
       "exposure_score_primary": 5,
-      "exposure_score_avg": 5.0,
+      "exposure_score_avg": 5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -11062,7 +11062,7 @@
           "tier": 1,
           "exposure_score": 5,
           "year": 2024,
-          "citation": "Eloundou et al. · commercial real estate advisory",
+          "citation": "Eloundou et al. · GPTs are GPTs · Real Estate Brokers (SOC 41-9021) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         }
       ]
@@ -11125,8 +11125,8 @@
       "applicable_regulations": [
         "RGPD"
       ],
-      "exposure_score_primary": 6,
-      "exposure_score_avg": 5.5,
+      "exposure_score_primary": 5.4,
+      "exposure_score_avg": 5.2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -11155,9 +11155,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 5.4,
           "year": 2024,
-          "citation": "Eloundou et al. · documentation & information management tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Librarians and Media Collections Specialists (SOC 25-4022) : indice β de 0,535 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -11174,7 +11174,7 @@
         "CSP"
       ],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -11219,7 +11219,7 @@
       "headcount_fr_2024": 255000,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -11264,7 +11264,7 @@
       "headcount_fr_2024": 28000,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -11363,7 +11363,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 6,
-      "exposure_score_avg": 5.5,
+      "exposure_score_avg": 6.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -11392,9 +11392,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5,
+          "exposure_score": 6.5,
           "year": 2024,
-          "citation": "Eloundou et al. · cybersecurity analysis & threat intelligence",
+          "citation": "Eloundou et al. · GPTs are GPTs · Information Security Analysts (SOC 15-1212) : indice β de 0,652 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -11410,8 +11410,8 @@
         "RGPD",
         "NIS2"
       ],
-      "exposure_score_primary": 6,
-      "exposure_score_avg": 6.0,
+      "exposure_score_primary": 7.3,
+      "exposure_score_avg": 6.7,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -11440,9 +11440,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 7.3,
           "year": 2024,
-          "citation": "Eloundou et al. · sysadmin & IT operations tasks LLM exposure",
+          "citation": "Eloundou et al. · GPTs are GPTs · Network and Computer Systems Administrators (SOC 15-1244) : indice β de 0,73 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -11554,8 +11554,8 @@
         "RGPD",
         "IA_Act"
       ],
-      "exposure_score_primary": 6,
-      "exposure_score_avg": 5.5,
+      "exposure_score_primary": 7.5,
+      "exposure_score_avg": 6.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -11584,9 +11584,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 6,
+          "exposure_score": 7.5,
           "year": 2024,
-          "citation": "Eloundou et al. · ERP consulting & implementation tasks",
+          "citation": "Eloundou et al. · GPTs are GPTs · Computer Systems Analysts (SOC 15-1211) : indice β de 0,75 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -11600,7 +11600,7 @@
       "headcount_fr_2024": 28000,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -11647,7 +11647,7 @@
         "RGPD"
       ],
       "exposure_score_primary": 5,
-      "exposure_score_avg": 5.0,
+      "exposure_score_avg": 5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -11678,7 +11678,7 @@
           "tier": 1,
           "exposure_score": 5,
           "year": 2024,
-          "citation": "Eloundou et al. · commercial real estate negotiation",
+          "citation": "Eloundou et al. · GPTs are GPTs · Real Estate Brokers (SOC 41-9021) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
       ]
@@ -11692,7 +11692,7 @@
       "headcount_fr_2024": 15000,
       "applicable_regulations": [],
       "exposure_score_primary": 2,
-      "exposure_score_avg": 2.0,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -11739,7 +11739,7 @@
         "RGPD"
       ],
       "exposure_score_primary": 3,
-      "exposure_score_avg": 3.0,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -11789,7 +11789,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 5,
-      "exposure_score_avg": 5.0,
+      "exposure_score_avg": 5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,

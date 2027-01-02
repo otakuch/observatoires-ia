@@ -4,6 +4,17 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Notes Eloundou et al. remplacées par les chiffres de l'étude (2 janvier 2027)
+
+### Fixed
+
+- 222 notes attribuées à Eloundou et al. (148 en Suisse, 74 en France) étaient des valeurs arrondies par famille.
+  Elles reprennent l'indice β noté par GPT-4 du fichier publié par les auteurs (github.com/openai/GPTs-are-GPTs,
+  data/occ_level.csv), multiplié par 10, pour le métier O*NET déjà rattaché à chaque métier. Chaque citation
+  nomme le métier américain et son code ; 33 rattachements à un métier proche sont signalés
+- Moyennes recalculées, y compris 44 moyennes des fichiers de données qui ne correspondaient plus à leurs sources
+- 16 notes sans métier équivalent dans l'étude restent à traiter : 10 en Suisse, 6 en France
+
 ## [Unreleased] · Sources vérifiées pour l'assistante de direction (2 janvier 2027)
 
 ### Fixed
