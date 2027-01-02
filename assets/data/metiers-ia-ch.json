@@ -4403,7 +4403,7 @@
       "median_salary_chf_month": 7800,
       "headcount_ch_2024": 22000,
       "exposure_score_primary": 2.3,
-      "exposure_score_avg": 2.3,
+      "exposure_score_avg": 4.7,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -4426,6 +4426,20 @@
           "exposure_score": 2.3,
           "year": 2026,
           "citation": "Massenkoff & McCrory · Executive Secretaries and Executive Administrative Assistants (SOC 43-6011) : 23.4% observed (Anthropic EconIndex, job_exposure.csv mars 2026)",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 6.5,
+          "year": 2024,
+          "citation": "Eloundou et al. · GPTs are GPTs (Science, 2024) · Executive Secretaries and Executive Administrative Assistants (SOC 43-6011) : indice β de 0,65 noté par GPT-4, 0,74 par des évaluateurs humains · potentiel technique, pas usage constaté · mesure US",
+          "ai_type": "generative"
+        },
+        {
+          "tier": 1,
+          "exposure_score": 5.4,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Administrative and Executive Secretaries (ISCO-08 3343) : score moyen 0,54, écart-type 0,14, niveau d'exposition 3 sur 4 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "generative"
         }
       ],
@@ -4558,7 +4572,7 @@
       "reconversion_paths": [
         {
           "role": "Coordinateur·trice en médecine ambulatoire · gestion",
-          "explanation_fr": "Diriger le cabinet : personnel, comptabilité, assurance qualité · brevet fédéral, orientation gestion."
+          "explanation_fr": "Superviser la facturation, les encaissements et les commandes du cabinet · brevet fédéral, orientation gestion."
         },
         {
           "role": "Coordinateur·trice en médecine ambulatoire · clinique",

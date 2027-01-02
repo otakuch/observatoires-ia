@@ -4,6 +4,15 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Sources vérifiées pour l'assistante de direction (2 janvier 2027)
+
+### Fixed
+
+- Suisse, assistante de direction : deux sources de potentiel ajoutées (Eloundou et al. 6,5 ; OIT, document
+  de travail 140, 5,4) à la seule note d'usage constaté (2,3). Moyenne 4,7, et explication de l'écart dans la fiche
+- Suisse, secrétaire médical·e : tâches de l'orientation gestion du brevet de médecine ambulatoire corrigées
+  (facturation, encaissements, commandes)
+
 ## [Unreleased] · Pistes d'évolution corrigées, roue des compétences (1er janvier 2027)
 
 ### Fixed

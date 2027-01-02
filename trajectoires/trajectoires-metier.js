@@ -20,7 +20,7 @@
   function num(l){ var n=0; for(var i=0;i<l.length;i++) n=(n*31+l.charCodeAt(i))%997; return n; }
   function pousse(u){ try{ history.pushState(null,'',u); }catch(e){} }
   function mes(ev,o){ if(typeof gtag==='function') gtag('event',ev,o); }
-  function charge(){ if(R) return Promise.resolve(R); return attente=attente||fetch('metiers-rapport.json?v=20270104').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){ return R=d; }).catch(function(e){ attente=null; throw e; }); }
+  function charge(){ if(R) return Promise.resolve(R); return attente=attente||fetch('metiers-rapport.json?v=20270105').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){ return R=d; }).catch(function(e){ attente=null; throw e; }); }
   /* métiers voisins moins exposés : même règle que la fiche, au moins un point d'écart, et pas plus de travail réalisable par l'IA actuelle */
   function voisins(x){ var m=moy(x); if(m==null) return []; return TJPass.voisins(pays,x.l).map(function(l){ return trouve(l); }).filter(function(v){ var a=occ(x), b=v&&occ(v); return v&&moy(v)!=null&&moy(v)<=m-1&&!(a&&b&&b.w[0]>a.w[0]); }).sort(function(a,b){ return moy(a)-moy(b); }).slice(0,5); }
 
