@@ -3648,13 +3648,6 @@
       ],
       "sources": [
         {
-          "tier": 1,
-          "exposure_score": 6,
-          "year": 2024,
-          "citation": "Eloundou et al. — knowledge work tasks LLM exposure",
-          "ai_type": "generative"
-        },
-        {
           "tier": 2,
           "exposure_score": 6,
           "year": 2024,
@@ -5674,8 +5667,8 @@
       "fap_code": "2341",
       "median_salary_chf_month": 8800,
       "headcount_ch_2024": 55000,
-      "exposure_score_primary": 5,
-      "exposure_score_avg": 3,
+      "exposure_score_primary": 1,
+      "exposure_score_avg": 2.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
       "reconversion_paths": [
@@ -5702,9 +5695,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 5,
+          "exposure_score": 2.6,
           "year": 2025,
-          "citation": "Gmyrek et al. ILO WP140 · ISCO 2341 score moyen 0.26",
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Primary School Teachers (ISCO-08 2341) : score moyen 0,26 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -7804,7 +7797,7 @@
       "median_salary_chf_month": 10000,
       "headcount_ch_2024": 5000,
       "exposure_score_primary": 1.7,
-      "exposure_score_avg": 4,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Analyse crédit : scoring IA pour dossiers standard. L'IA automatise 60-70% des dossiers simples. Crédit complexe (entreprises, LBO) reste humain.",
       "reconversion_paths": [
@@ -7828,13 +7821,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Credit Analysts (SOC 13-2041) : indice β de 0,556 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -7953,7 +7939,7 @@
       "median_salary_chf_month": 13000,
       "headcount_ch_2024": 2500,
       "exposure_score_primary": 5.7,
-      "exposure_score_avg": 6.3,
+      "exposure_score_avg": 6.1,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "M&A : due diligence IA pour data rooms, modélisation automatisée. Négociation, structuration créative, relation client senior restent humaines.",
       "reconversion_paths": [
@@ -7977,13 +7963,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Financial and Investment Analysts (SOC 13-2051) : indice β de 0,462 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -8031,7 +8010,7 @@
       "median_salary_chf_month": 14000,
       "headcount_ch_2024": 2000,
       "exposure_score_primary": 5.7,
-      "exposure_score_avg": 5.8,
+      "exposure_score_avg": 5.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Private equity : sourcing et screening IA, mais conviction d'investissement, structuration et accompagnement portefeuille restent humains.",
       "reconversion_paths": [
@@ -8055,13 +8034,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Financial and Investment Analysts (SOC 13-2051) : indice β de 0,462 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -8315,7 +8287,7 @@
       "median_salary_chf_month": 10000,
       "headcount_ch_2024": 6000,
       "exposure_score_primary": 3.2,
-      "exposure_score_avg": 5.5,
+      "exposure_score_avg": 4.8,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "E-commerce : IA transforme recommendation, pricing dynamique, personnalisation. Le stratège canal, UX et P&L global restent humains.",
       "reconversion_paths": [
@@ -8339,13 +8311,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Online Merchants (SOC 13-1199.06) : indice β de 0,629 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -8812,7 +8777,7 @@
       "median_salary_chf_month": 8500,
       "headcount_ch_2024": 3500,
       "exposure_score_primary": 4.5,
-      "exposure_score_avg": 5.8,
+      "exposure_score_avg": 5.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Relations presse : rédaction IA pour communiqués simples. Stratégie médias, gestion crise, réseau journalistes restent humains.",
       "reconversion_paths": [
@@ -8836,13 +8801,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Public Relations Specialists (SOC 27-3031) : indice β de 0,591 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -9025,7 +8983,7 @@
       "median_salary_chf_month": 10500,
       "headcount_ch_2024": 12000,
       "exposure_score_primary": 3.2,
-      "exposure_score_avg": 5.8,
+      "exposure_score_avg": 5.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Marketing digital : personnalisation IA, SEO automatisé, A/B testing. Stratégie globale, brand positioning, budget allocation restent humains.",
       "reconversion_paths": [
@@ -9049,13 +9007,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Search Marketing Strategists (SOC 13-1161.01) : indice β de 0,549 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -9110,7 +9061,7 @@
       "median_salary_chf_month": 8000,
       "headcount_ch_2024": 5000,
       "exposure_score_primary": 6.5,
-      "exposure_score_avg": 6.3,
+      "exposure_score_avg": 6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Référencement : outils IA (Semrush, Ahrefs AI) transforment l'analyse. Stratégie contenu, compréhension intent, architecture site restent humains.",
       "reconversion_paths": [
@@ -9134,13 +9085,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Search Marketing Strategists (SOC 13-1161.01) : indice β de 0,549 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -12837,7 +12781,7 @@
       "median_salary_chf_month": 5000,
       "headcount_ch_2024": 3000,
       "exposure_score_primary": 0.6,
-      "exposure_score_avg": 4.3,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Production musicale : Suno, Udio, AIVA génèrent de la musique. La production unique et identitaire, la performance live et la curation artistique restent humaines.",
       "reconversion_paths": [
@@ -12861,13 +12805,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Disc Jockeys, Except Radio (SOC 27-2091) : indice β de 0,526 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -12979,7 +12916,7 @@
       "median_salary_chf_month": 11500,
       "headcount_ch_2024": 4000,
       "exposure_score_primary": 3.5,
-      "exposure_score_avg": 5.4,
+      "exposure_score_avg": 4.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Audit interne : IA pour analyse continue (continuous auditing), détection anomalies. Jugement professionnel, interview management et rapport restent humains.",
       "reconversion_paths": [
@@ -13003,13 +12940,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Accountants and Auditors (SOC 13-2011) : indice β de 0,56 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -13192,7 +13122,7 @@
       "median_salary_chf_month": 7200,
       "headcount_ch_2024": 12000,
       "exposure_score_primary": 1.9,
-      "exposure_score_avg": 5.6,
+      "exposure_score_avg": 5.1,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Office management : tâches administratives de plus en plus automatisées (IA secrétariat, agenda, voyages). Coordination transversale et relation humaine restent centrales.",
       "reconversion_paths": [
@@ -13216,13 +13146,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · First-Line Supervisors of Office and Administrative Support Workers (SOC 43-1011) : indice β de 0,49 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -13703,7 +13626,7 @@
       "median_salary_chf_month": 5500,
       "headcount_ch_2024": 28000,
       "exposure_score_primary": 0,
-      "exposure_score_avg": 2.9,
+      "exposure_score_avg": 0.9,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Entrepôt : picking robotisé (Kiva, Geek+), tri automatique. La gestion des exceptions, articles hors-gabarit et supervision restent humaines. Fort impact attendu.",
       "reconversion_paths": [
@@ -13727,13 +13650,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Stockers and Order Fillers (SOC 53-7065) : indice β de 0,182 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -14058,7 +13974,7 @@
       "median_salary_chf_month": 9000,
       "headcount_ch_2024": 22000,
       "exposure_score_primary": 2.5,
-      "exposure_score_avg": 5.9,
+      "exposure_score_avg": 5.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Design d'interface : Figma AI, Adobe Firefly transforment la production. Stratégie UX, recherche utilisateur et design système restent humains.",
       "reconversion_paths": [
@@ -14082,13 +13998,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Web and Digital Interface Designers (SOC 15-1255) : indice β de 0,833 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -14180,7 +14089,7 @@
       "median_salary_chf_month": 12000,
       "headcount_ch_2024": 6000,
       "exposure_score_primary": 1.7,
-      "exposure_score_avg": 4.3,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Juriste d'entreprise : IA pour due diligence, contrats standards (Kira, Luminance). Conseil stratégique, négociation et contentieux complexe restent humains.",
       "reconversion_paths": [
@@ -14204,13 +14113,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Lawyers (SOC 23-1011) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -14444,7 +14346,7 @@
       "median_salary_chf_month": 12500,
       "headcount_ch_2024": 5000,
       "exposure_score_primary": 1.3,
-      "exposure_score_avg": 4.8,
+      "exposure_score_avg": 3.8,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Fiscalité : IA pour déclarations simples (TaxGPT, ELSTER). Optimisation fiscale complexe, internationale et conseil stratégique restent humains. Réglementation AFC CH.",
       "reconversion_paths": [
@@ -14468,13 +14370,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Tax Preparers (SOC 13-2082) : indice β de 0,625 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -14515,7 +14410,7 @@
       "median_salary_chf_month": 11000,
       "headcount_ch_2024": 7000,
       "exposure_score_primary": 3.5,
-      "exposure_score_avg": 5.4,
+      "exposure_score_avg": 4.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Expertise comptable : comptabilité IA automatisée (Crésus, Abacus AI). Révision, conseil et certification légale restent humains. Réforme CO suisse.",
       "reconversion_paths": [
@@ -14539,13 +14434,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Accountants and Auditors (SOC 13-2011) : indice β de 0,56 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -14664,7 +14552,7 @@
       "median_salary_chf_month": 14000,
       "headcount_ch_2024": 4000,
       "exposure_score_primary": 2.4,
-      "exposure_score_avg": 4.5,
+      "exposure_score_avg": 3.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Conseil stratégique : analyses IA, benchmarks automatisés. Synthèse, créativité stratégique, conseil dirigeants et transformation restent humains.",
       "reconversion_paths": [
@@ -14688,13 +14576,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Management Analysts (SOC 13-1111) : indice β de 0,405 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -14901,13 +14782,6 @@
           "year": 2024,
           "citation": "McKinsey · automatisation tâches cognitives",
           "ai_type": "automation_broad"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 5,
-          "year": 2023,
-          "citation": "Eloundou et al. · GPTs are GPTs · exposition tâches",
-          "ai_type": "generative"
         },
         {
           "tier": 3,
@@ -15573,13 +15447,6 @@
           "ai_type": "automation_broad"
         },
         {
-          "tier": 1,
-          "exposure_score": 5,
-          "year": 2023,
-          "citation": "Eloundou et al. · GPTs are GPTs · exposition tâches",
-          "ai_type": "generative"
-        },
-        {
           "tier": 3,
           "exposure_score": 5,
           "year": 2025,
@@ -15669,7 +15536,7 @@
       "median_salary_chf_month": 13000,
       "headcount_ch_2024": 5000,
       "exposure_score_primary": 2.4,
-      "exposure_score_avg": 4.5,
+      "exposure_score_avg": 3.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Transformation digitale : IA transforme aussi les outils du consultant. Vision stratégique, conduite du changement et management de crise technologique restent humains.",
       "reconversion_paths": [
@@ -15693,13 +15560,6 @@
           "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Management Analysts (SOC 13-1111) : indice β de 0,405 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "WEF Future of Jobs Report 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -15739,8 +15599,8 @@
       "fap_code": "A9Z20",
       "median_salary_chf_month": 6000,
       "headcount_ch_2024": 9000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.6,
+      "exposure_score_avg": 2.5,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Gestion technico-administrative exploitation. Logiciels agricoles en appui, expertise terrain irremplaçable.",
       "reconversion_paths": [
@@ -15767,9 +15627,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.6,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Agricultural Technicians (ISCO-08 3142) : score moyen 0,26 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -15810,8 +15670,8 @@
       "fap_code": "A9Z40",
       "median_salary_chf_month": 4800,
       "headcount_ch_2024": 12000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 1.2,
+      "exposure_score_avg": 2.1,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Tracteurs, moissonneuses. GPS et autoguidage en appui, supervision humaine sur terrain variable.",
       "reconversion_paths": [
@@ -15838,9 +15698,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 1.2,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Mobile Farm and Forestry Plant Operators (ISCO-08 8341) : score moyen 0,12 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -15881,8 +15741,8 @@
       "fap_code": "A4Z20",
       "median_salary_chf_month": 5500,
       "headcount_ch_2024": 5000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 1.7,
+      "exposure_score_avg": 2.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Viticulture et vinification : terroir, assemblage. Capteurs et IA prédictive en appui, irremplaçable en cave.",
       "reconversion_paths": [
@@ -15909,9 +15769,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 1.7,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Tree and Shrub Crop Growers (ISCO-08 6112) : score moyen 0,17 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -15984,13 +15844,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Soil and Plant Scientists (SOC 19-1013) : indice β de 0,489 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -16048,20 +15901,6 @@
           "year": 2024,
           "citation": "McKinsey · automatisation cognitive",
           "ai_type": "automation_broad"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 5,
-          "year": 2023,
-          "citation": "Eloundou et al. · LLM exposition",
-          "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -16074,8 +15913,8 @@
       "fap_code": "A9Z80",
       "median_salary_chf_month": 5800,
       "headcount_ch_2024": 6000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.1,
+      "exposure_score_avg": 2.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Surveillance forêt, coupe, reboisement. Drones en appui, décision locale irremplaçable.",
       "reconversion_paths": [
@@ -16102,9 +15941,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.1,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Forestry Technicians (ISCO-08 3143) : score moyen 0,21 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -16145,8 +15984,8 @@
       "fap_code": "A9Z30",
       "median_salary_chf_month": 6200,
       "headcount_ch_2024": 5000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 1.4,
+      "exposure_score_avg": 2.1,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Soins animaux, assistance chirurgie. Relation animal-propriétaire irremplaçable.",
       "reconversion_paths": [
@@ -16173,9 +16012,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 1.4,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Veterinary Technicians and Assistants (ISCO-08 3240) : score moyen 0,14 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -16217,7 +16056,7 @@
       "median_salary_chf_month": 7000,
       "headcount_ch_2024": 4500,
       "exposure_score_primary": 3.2,
-      "exposure_score_avg": 4.4,
+      "exposure_score_avg": 4.1,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Diagnostic exploitation, recommandations. Relation de confiance agriculteur reste humaine.",
       "reconversion_paths": [
@@ -16248,13 +16087,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Agricultural Technicians (SOC 19-4012) : indice β de 0,319 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -16287,8 +16119,8 @@
       "fap_code": "B9Z10",
       "median_salary_chf_month": 6500,
       "headcount_ch_2024": 1500,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 3.7,
+      "exposure_score_avg": 2.9,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Conception espaces scéniques. Créativité spatiale et collaboration irremplaçables.",
       "reconversion_paths": [
@@ -16315,9 +16147,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 3.7,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Interior Designers and Decorators (ISCO-08 3432) : score moyen 0,37 · potentiel technique, pas usage constaté · mesure mondiale, métier proche",
           "ai_type": "automation_broad"
         },
         {
@@ -16358,7 +16190,7 @@
       "fap_code": "B9Z20",
       "median_salary_chf_month": 4500,
       "headcount_ch_2024": 3000,
-      "exposure_score_primary": 7,
+      "exposure_score_primary": 4,
       "exposure_score_avg": 7,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "LLMs génèrent du texte. Voix singulière et profondeur narrative restent humaines. Marché perturbé.",
@@ -16389,13 +16221,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         },
         {
@@ -16443,8 +16268,8 @@
       "fap_code": "B9Z30",
       "median_salary_chf_month": 6800,
       "headcount_ch_2024": 12000,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 6.5,
+      "exposure_score_primary": 5.4,
+      "exposure_score_avg": 6.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Catalogage IA automatisé. Médiation culturelle et curation restent humaines.",
       "reconversion_paths": [
@@ -16474,13 +16299,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -16546,13 +16364,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Archivists (SOC 25-4011) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -16585,8 +16396,8 @@
       "fap_code": "B9Z60",
       "median_salary_chf_month": 8500,
       "headcount_ch_2024": 2500,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 4.7,
+      "exposure_score_avg": 3.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Expertise scientifique, relation collections. Jugement curatorial reste humain.",
       "reconversion_paths": [
@@ -16613,9 +16424,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 4.7,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Archivists and Curators (ISCO-08 2621) : score moyen 0,47 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -16656,8 +16467,8 @@
       "fap_code": "B9Z70",
       "median_salary_chf_month": 8000,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 6.3,
+      "exposure_score_primary": 5,
+      "exposure_score_avg": 6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA génère des rendus. Conception fonctionnelle et relation client restent humaines.",
       "reconversion_paths": [
@@ -16687,13 +16498,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -16727,7 +16531,7 @@
       "fap_code": "B9Z80",
       "median_salary_chf_month": 5500,
       "headcount_ch_2024": 1500,
-      "exposure_score_primary": 7,
+      "exposure_score_primary": 6.5,
       "exposure_score_avg": 6.8,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA analyse des œuvres mais sensibilité et autorité intellectuelle restent humaines.",
@@ -16758,13 +16562,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -16798,8 +16595,8 @@
       "fap_code": "C9Z10",
       "median_salary_chf_month": 13000,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 6.3,
+      "exposure_score_primary": 5,
+      "exposure_score_avg": 6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Robo-advisors pour portefeuilles standards. Conseil HNWI et planning successoral restent humains.",
       "reconversion_paths": [
@@ -16829,13 +16626,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -16901,13 +16691,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Financial Managers (SOC 11-3031) : indice β de 0,481 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -16940,8 +16723,8 @@
       "fap_code": "C9Z30",
       "median_salary_chf_month": 7000,
       "headcount_ch_2024": 25000,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 6.3,
+      "exposure_score_primary": 5,
+      "exposure_score_avg": 6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "58% exposition observée sur Claude (Massenkoff 2026). Opérations auto, conseil crédit reste humain.",
       "reconversion_paths": [
@@ -16971,13 +16754,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -17043,13 +16819,6 @@
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
           "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -17107,20 +16876,6 @@
           "year": 2024,
           "citation": "McKinsey · automatisation cognitive",
           "ai_type": "automation_broad"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 5,
-          "year": 2023,
-          "citation": "Eloundou et al. · LLM exposition",
-          "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -17133,8 +16888,8 @@
       "fap_code": "C9Z40",
       "median_salary_chf_month": 13000,
       "headcount_ch_2024": 1800,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 6.3,
+      "exposure_score_primary": 5,
+      "exposure_score_avg": 6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Modèles mortalité, réserves. IA accélère les calculs, validation FINMA reste humaine.",
       "reconversion_paths": [
@@ -17164,13 +16919,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -17236,13 +16984,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Sales Managers (SOC 11-2022) : indice β de 0,45 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -17307,13 +17048,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Transportation, Storage, and Distribution Managers (SOC 11-3071) : indice β de 0,482 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -17347,7 +17081,7 @@
       "median_salary_chf_month": 6800,
       "headcount_ch_2024": 10000,
       "exposure_score_primary": 3.4,
-      "exposure_score_avg": 4.5,
+      "exposure_score_avg": 4.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Logiciels 3D IA en appui mais conseil client et coordination terrain restent humains.",
       "reconversion_paths": [
@@ -17378,13 +17112,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Retail Salespersons (SOC 41-2031) : indice β de 0,342 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -17442,20 +17169,6 @@
           "year": 2024,
           "citation": "McKinsey · automatisation cognitive",
           "ai_type": "automation_broad"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 5,
-          "year": 2023,
-          "citation": "Eloundou et al. · LLM exposition",
-          "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -17469,7 +17182,7 @@
       "median_salary_chf_month": 10500,
       "headcount_ch_2024": 4000,
       "exposure_score_primary": 7,
-      "exposure_score_avg": 5.5,
+      "exposure_score_avg": 5.7,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Planogrammes IA, analyse sell-out. Créativité activation et relation enseigne restent humaines.",
       "reconversion_paths": [
@@ -17500,13 +17213,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Marketing Managers (SOC 11-2021) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -17547,7 +17253,7 @@
       "median_salary_chf_month": 9000,
       "headcount_ch_2024": 5000,
       "exposure_score_primary": 6.2,
-      "exposure_score_avg": 5.4,
+      "exposure_score_avg": 5.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Prospection IA, doublage traduction. Négociation interculturelle et partenaires locaux restent humains.",
       "reconversion_paths": [
@@ -17578,13 +17284,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products (SOC 41-4012) : indice β de 0,621 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -17649,13 +17348,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Sales Managers (SOC 11-2022) : indice β de 0,45 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -17689,7 +17381,7 @@
       "median_salary_chf_month": 8000,
       "headcount_ch_2024": 14000,
       "exposure_score_primary": 6.2,
-      "exposure_score_avg": 5.4,
+      "exposure_score_avg": 5.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "CRM IA, prédiction churn. Fidélisation et gestion crise client restent humaines.",
       "reconversion_paths": [
@@ -17720,13 +17412,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products (SOC 41-4012) : indice β de 0,621 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -17759,8 +17444,8 @@
       "fap_code": "E9Z10",
       "median_salary_chf_month": 7500,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 7.6,
+      "exposure_score_primary": 8.7,
+      "exposure_score_avg": 7.9,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "ChatGPT, Claude transforment la production standard. Concept créatif différenciant et storytelling restent humains.",
       "reconversion_paths": [
@@ -17790,13 +17475,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -17831,7 +17509,7 @@
       "median_salary_chf_month": 14000,
       "headcount_ch_2024": 3500,
       "exposure_score_primary": 5.5,
-      "exposure_score_avg": 5.2,
+      "exposure_score_avg": 5.3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA pour monitoring. Stratégie narrative et crise management restent humains.",
       "reconversion_paths": [
@@ -17862,13 +17540,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Public Relations Managers (SOC 11-2032) : indice β de 0,55 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -17901,8 +17572,8 @@
       "fap_code": "E9Z70",
       "median_salary_chf_month": 9000,
       "headcount_ch_2024": 4000,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 7.6,
+      "exposure_score_primary": 8.7,
+      "exposure_score_avg": 7.9,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA accélère production mais vision éditoriale et impact business restent humains.",
       "reconversion_paths": [
@@ -17932,13 +17603,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -18004,13 +17668,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Cost Estimators (SOC 13-1051) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -18043,8 +17700,8 @@
       "fap_code": "F9Z20",
       "median_salary_chf_month": 8500,
       "headcount_ch_2024": 3000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.8,
+      "exposure_score_avg": 2.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Vérification stabilité, incendie. Responsabilité légale décennale irremplaçable.",
       "reconversion_paths": [
@@ -18071,9 +17728,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.8,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Civil Engineering Technicians (ISCO-08 3112) : score moyen 0,28 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -18115,7 +17772,7 @@
       "median_salary_chf_month": 9500,
       "headcount_ch_2024": 3000,
       "exposure_score_primary": 5.4,
-      "exposure_score_avg": 5.1,
+      "exposure_score_avg": 5.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "BIM crée une demande pour des profils humains maîtrisant les outils.",
       "reconversion_paths": [
@@ -18146,13 +17803,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Architectural and Civil Drafters (SOC 17-3011) : indice β de 0,54 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -18185,8 +17835,8 @@
       "fap_code": "F9Z40",
       "median_salary_chf_month": 6800,
       "headcount_ch_2024": 12000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 1.3,
+      "exposure_score_avg": 2.1,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "CNC pour débit. Montage terrain et savoir-faire compagnonnique irremplaçables.",
       "reconversion_paths": [
@@ -18213,9 +17863,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 1.3,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Carpenters and Joiners (ISCO-08 7115) : score moyen 0,13 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -18256,8 +17906,8 @@
       "fap_code": "F9Z50",
       "median_salary_chf_month": 6200,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 1,
+      "exposure_score_avg": 2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Pose manuelle, découpes précises. Artisanat résidentiel reste manuel.",
       "reconversion_paths": [
@@ -18284,9 +17934,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 1,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Floor Layers and Tile Setters (ISCO-08 7122) : score moyen 0,1 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -18327,8 +17977,8 @@
       "fap_code": "F9Z60",
       "median_salary_chf_month": 6000,
       "headcount_ch_2024": 18000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 1.3,
+      "exposure_score_avg": 2.1,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Robots pour grandes surfaces planes. Finitions et préparation restent manuelles.",
       "reconversion_paths": [
@@ -18355,9 +18005,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 1.3,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Painters and Related Workers (ISCO-08 7131) : score moyen 0,13 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -18398,8 +18048,8 @@
       "fap_code": "F9Z70",
       "median_salary_chf_month": 7200,
       "headcount_ch_2024": 6000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.8,
+      "exposure_score_avg": 2.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Levés LiDAR semi-automatiques. Traitement et responsabilité légale restent humains.",
       "reconversion_paths": [
@@ -18426,9 +18076,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.8,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Civil Engineering Technicians (ISCO-08 3112) : score moyen 0,28 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -18469,8 +18119,8 @@
       "fap_code": "F9Z80",
       "median_salary_chf_month": 8500,
       "headcount_ch_2024": 3000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 3.7,
+      "exposure_score_avg": 2.9,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA pour rendus visuels. Vision écologique et dialogue maîtres d'ouvrage restent humains.",
       "reconversion_paths": [
@@ -18497,9 +18147,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 3.7,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Landscape Architects (ISCO-08 2162) : score moyen 0,37 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -18560,24 +18210,10 @@
       ],
       "sources": [
         {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2024,
-          "citation": "Eloundou et al. · LLM reproductibles",
-          "ai_type": "generative"
-        },
-        {
           "tier": 2,
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -18591,8 +18227,8 @@
       "fap_code": "G9Z20",
       "median_salary_chf_month": 5000,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.6,
+      "exposure_score_avg": 2.5,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Créativité cocktails, atmosphère. Expérience live et personnalisation restent humaines.",
       "reconversion_paths": [
@@ -18619,9 +18255,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.6,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Bartenders (ISCO-08 5132) : score moyen 0,26 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -18662,8 +18298,8 @@
       "fap_code": "G9Z30",
       "median_salary_chf_month": 6500,
       "headcount_ch_2024": 5000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.2,
+      "exposure_score_avg": 2.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Robots de nettoyage existent mais supervision qualité et formation restent humaines.",
       "reconversion_paths": [
@@ -18690,9 +18326,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.2,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Cleaning and Housekeeping Supervisors in Offices, Hotels and Other Establishments (ISCO-08 5151) : score moyen 0,22 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -18765,13 +18401,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Hotel, Motel, and Resort Desk Clerks (SOC 43-4081) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -18805,7 +18434,7 @@
       "median_salary_chf_month": 4500,
       "headcount_ch_2024": 3500,
       "exposure_score_primary": 2.7,
-      "exposure_score_avg": 4.2,
+      "exposure_score_avg": 3.9,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Audioguides IA. Récit vivant et interaction humaine différenciants pour circuits premium.",
       "reconversion_paths": [
@@ -18836,13 +18465,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Tour Guides and Escorts (SOC 39-7011) : indice β de 0,269 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -18875,8 +18497,8 @@
       "fap_code": "G9Z70",
       "median_salary_chf_month": 4200,
       "headcount_ch_2024": 4000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.5,
+      "exposure_score_avg": 2.5,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Présence, énergie, créativité collective. Irremplaçable humainement.",
       "reconversion_paths": [
@@ -18903,9 +18525,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.5,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Fitness and Recreation Instructors and Programme Leaders (ISCO-08 3423) : score moyen 0,25 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -18946,8 +18568,8 @@
       "fap_code": "G9Z80",
       "median_salary_chf_month": 6000,
       "headcount_ch_2024": 3500,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.7,
+      "exposure_score_avg": 2.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Multitechnique, réactivité J/J. IoT monitoring, intervention physique irremplaçable.",
       "reconversion_paths": [
@@ -18974,9 +18596,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.7,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Building Caretakers (ISCO-08 5153) : score moyen 0,27 · potentiel technique, pas usage constaté · mesure mondiale, métier proche",
           "ai_type": "automation_broad"
         },
         {
@@ -19017,8 +18639,8 @@
       "fap_code": "H9Z30",
       "median_salary_chf_month": 7000,
       "headcount_ch_2024": 18000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 1.3,
+      "exposure_score_avg": 2.1,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Robots pour séries standards. Soudures complexes et positions spéciales restent manuelles.",
       "reconversion_paths": [
@@ -19045,9 +18667,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 1.3,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Welders and Flame Cutters (ISCO-08 7212) : score moyen 0,13 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -19088,7 +18710,7 @@
       "fap_code": "H9Z40",
       "median_salary_chf_month": 7200,
       "headcount_ch_2024": 12000,
-      "exposure_score_primary": 2,
+      "exposure_score_primary": 1.8,
       "exposure_score_avg": 2.3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "CNC automatise les opérations répétitives. L'ajusteur intervient sur les pièces complexes.",
@@ -19116,9 +18738,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 1.8,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Metal Working Machine Tool Setters and Operators (ISCO-08 7223) : score moyen 0,18 · potentiel technique, pas usage constaté · mesure mondiale, métier proche",
           "ai_type": "automation_broad"
         },
         {
@@ -19160,7 +18782,7 @@
       "median_salary_chf_month": 6800,
       "headcount_ch_2024": 14000,
       "exposure_score_primary": 2.5,
-      "exposure_score_avg": 4.2,
+      "exposure_score_avg": 3.8,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Programmation IA en développement. Réglage, contrôle pièces et résolution problèmes restent humains.",
       "reconversion_paths": [
@@ -19191,13 +18813,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Computer Numerically Controlled Tool Operators (SOC 51-9161) : indice β de 0,25 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -19231,7 +18846,7 @@
       "median_salary_chf_month": 6500,
       "headcount_ch_2024": 8000,
       "exposure_score_primary": 0.8,
-      "exposure_score_avg": 3.6,
+      "exposure_score_avg": 2.9,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Injection automatisée mais réglage presse et contrôle qualité restent humains.",
       "reconversion_paths": [
@@ -19262,13 +18877,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic (SOC 51-4072) : indice β de 0,081 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -19301,7 +18909,7 @@
       "fap_code": "H9Z70",
       "median_salary_chf_month": 8500,
       "headcount_ch_2024": 5000,
-      "exposure_score_primary": 2,
+      "exposure_score_primary": 1.9,
       "exposure_score_avg": 2.3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "PART-145, procédures strictes. Chaque intervention sous responsabilité humaine qualifiée.",
@@ -19329,9 +18937,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 1.9,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Aircraft Engine Mechanics and Repairers (ISCO-08 7232) : score moyen 0,19 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -19372,8 +18980,8 @@
       "fap_code": "H9Z90",
       "median_salary_chf_month": 7800,
       "headcount_ch_2024": 4500,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.1,
+      "exposure_score_avg": 2.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Révision mouvement, réglage. Pénurie mondiale de réparateurs qualifiés. Arc jurassien.",
       "reconversion_paths": [
@@ -19400,9 +19008,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.1,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Precision-instrument Makers and Repairers (ISCO-08 7311) : score moyen 0,21 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -19472,8 +19080,8 @@
         {
           "tier": 1,
           "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Metal Finishing, Plating and Coating Machine Operators (ISCO-08 8122) : score moyen 0,2 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -19515,7 +19123,7 @@
       "median_salary_chf_month": 10000,
       "headcount_ch_2024": 10000,
       "exposure_score_primary": 7,
-      "exposure_score_avg": 5.5,
+      "exposure_score_avg": 5.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Simulation IA. Optimisation process et amélioration continue restent humains.",
       "reconversion_paths": [
@@ -19546,13 +19154,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Manufacturing Engineers (SOC 17-2112.03) : indice β de 0,479 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -19592,8 +19193,8 @@
       "fap_code": "I9Z10",
       "median_salary_chf_month": 7500,
       "headcount_ch_2024": 4000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.1,
+      "exposure_score_avg": 2.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Installations complexes, frigorigènes réglementés. Intervention technique irremplaçable.",
       "reconversion_paths": [
@@ -19620,9 +19221,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.1,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Air Conditioning and Refrigeration Mechanics (ISCO-08 7127) : score moyen 0,21 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -19663,7 +19264,7 @@
       "fap_code": "I9Z20",
       "median_salary_chf_month": 7200,
       "headcount_ch_2024": 12000,
-      "exposure_score_primary": 2,
+      "exposure_score_primary": 1.9,
       "exposure_score_avg": 2.3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "NF C 15-100, habilitations. Travaux physiques irremplaçables.",
@@ -19691,9 +19292,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 1.9,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Building and Related Electricians (ISCO-08 7411) : score moyen 0,19 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -19734,8 +19335,8 @@
       "fap_code": "I9Z30",
       "median_salary_chf_month": 8200,
       "headcount_ch_2024": 5000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.5,
+      "exposure_score_avg": 2.5,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Calibration, diagnostic. IA de surveillance en appui mais remise en conformité reste humaine.",
       "reconversion_paths": [
@@ -19762,9 +19363,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.5,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Electronics Mechanics and Servicers (ISCO-08 7421) : score moyen 0,25 · potentiel technique, pas usage constaté · mesure mondiale, métier proche",
           "ai_type": "automation_broad"
         },
         {
@@ -19805,7 +19406,7 @@
       "fap_code": "I9Z40",
       "median_salary_chf_month": 7200,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": 2,
+      "exposure_score_primary": 1.9,
       "exposure_score_avg": 2.3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Marché en forte croissance. Installation PV, éoliennes. Travaux hauteur irremplaçables.",
@@ -19833,9 +19434,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 1.9,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Building and Related Electricians (ISCO-08 7411) : score moyen 0,19 · potentiel technique, pas usage constaté · mesure mondiale, métier proche",
           "ai_type": "automation_broad"
         },
         {
@@ -19877,7 +19478,7 @@
       "median_salary_chf_month": 7500,
       "headcount_ch_2024": 9000,
       "exposure_score_primary": 2.8,
-      "exposure_score_avg": 4.3,
+      "exposure_score_avg": 3.9,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Déploiement fibre, 5G. Travaux terrain et interconnexion irremplaçables.",
       "reconversion_paths": [
@@ -19908,13 +19509,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Telecommunications Equipment Installers and Repairers, Except Line Installers (SOC 49-2022) : indice β de 0,281 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -19947,8 +19541,8 @@
       "fap_code": "I9Z70",
       "median_salary_chf_month": 8000,
       "headcount_ch_2024": 4000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.5,
+      "exposure_score_avg": 2.5,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Maintenance équipements médicaux. Réglementation stricte. Irremplaçable en milieu hospitalier.",
       "reconversion_paths": [
@@ -19975,9 +19569,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.5,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Electronics Mechanics and Servicers (ISCO-08 7421) : score moyen 0,25 · potentiel technique, pas usage constaté · mesure mondiale, métier proche",
           "ai_type": "automation_broad"
         },
         {
@@ -20018,8 +19612,8 @@
       "fap_code": "J9Z80",
       "median_salary_chf_month": 18000,
       "headcount_ch_2024": 3500,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.7,
+      "exposure_score_avg": 2.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Da Vinci assiste mais le chirurgien décide et exécute. LPMéd CH.",
       "reconversion_paths": [
@@ -20046,9 +19640,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.7,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Specialist Medical Practitioners (ISCO-08 2212) : score moyen 0,27 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -20089,8 +19683,8 @@
       "fap_code": "J9Z50",
       "median_salary_chf_month": 15000,
       "headcount_ch_2024": 3000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.7,
+      "exposure_score_avg": 2.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Chatbots pour anxiété légère. Diagnostic DSM et psychothérapies complexes restent médicaux.",
       "reconversion_paths": [
@@ -20117,9 +19711,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.7,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Specialist Medical Practitioners (ISCO-08 2212) : score moyen 0,27 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -20160,8 +19754,8 @@
       "fap_code": "J9Z60",
       "median_salary_chf_month": 14000,
       "headcount_ch_2024": 2500,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.7,
+      "exposure_score_avg": 2.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA pour surveillance développement. Examen clinique et relation familles irremplaçables.",
       "reconversion_paths": [
@@ -20188,9 +19782,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.7,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Specialist Medical Practitioners (ISCO-08 2212) : score moyen 0,27 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -20231,8 +19825,8 @@
       "fap_code": "J9Z70",
       "median_salary_chf_month": 16000,
       "headcount_ch_2024": 2200,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.7,
+      "exposure_score_avg": 2.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA pour screening prénatal. Accouchement et urgences restent médicaux.",
       "reconversion_paths": [
@@ -20259,9 +19853,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.7,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Specialist Medical Practitioners (ISCO-08 2212) : score moyen 0,27 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -20302,8 +19896,8 @@
       "fap_code": "J9Z40",
       "median_salary_chf_month": 19000,
       "headcount_ch_2024": 2800,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.7,
+      "exposure_score_avg": 2.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA pour monitoring peropératoire. Décision anesthésique et urgences vitales restent humaines.",
       "reconversion_paths": [
@@ -20330,9 +19924,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.7,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Specialist Medical Practitioners (ISCO-08 2212) : score moyen 0,27 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -20373,8 +19967,8 @@
       "fap_code": "J9Z20",
       "median_salary_chf_month": 17000,
       "headcount_ch_2024": 2500,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 5.8,
+      "exposure_score_primary": 3.5,
+      "exposure_score_avg": 5.3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA (HeartFlow, Viz.ai) pour ECG et échocardiographie. Interprétation complexe reste médicale.",
       "reconversion_paths": [
@@ -20404,13 +19998,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -20444,8 +20031,8 @@
       "fap_code": "J9Z30",
       "median_salary_chf_month": 14500,
       "headcount_ch_2024": 1800,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 5.9,
+      "exposure_score_primary": 3.8,
+      "exposure_score_avg": 5.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA détecte mélanomes. Diagnostic global et dermoscopie clinique restent humains.",
       "reconversion_paths": [
@@ -20475,13 +20062,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -20515,8 +20095,8 @@
       "fap_code": "K9Z20",
       "median_salary_chf_month": 4500,
       "headcount_ch_2024": 22000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.5,
+      "exposure_score_avg": 2.5,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Maintien à domicile. Présence humaine irremplaçable. Forte demande démographique.",
       "reconversion_paths": [
@@ -20543,9 +20123,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.5,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Home-based Personal Care Workers (ISCO-08 5322) : score moyen 0,25 · potentiel technique, pas usage constaté · mesure mondiale, métier proche",
           "ai_type": "automation_broad"
         },
         {
@@ -20611,20 +20191,6 @@
           "year": 2024,
           "citation": "McKinsey · automatisation cognitive",
           "ai_type": "automation_broad"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 5,
-          "year": 2023,
-          "citation": "Eloundou et al. · LLM exposition",
-          "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -20638,7 +20204,7 @@
       "median_salary_chf_month": 7000,
       "headcount_ch_2024": 6500,
       "exposure_score_primary": 2.9,
-      "exposure_score_avg": 4.3,
+      "exposure_score_avg": 4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Matching IA pour offres emploi. Accompagnement et levée des freins restent humains.",
       "reconversion_paths": [
@@ -20669,13 +20235,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Educational, Guidance, and Career Counselors and Advisors (SOC 21-1012) : indice β de 0,289 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -20709,7 +20268,7 @@
       "median_salary_chf_month": 5800,
       "headcount_ch_2024": 2000,
       "exposure_score_primary": 4.4,
-      "exposure_score_avg": 4.8,
+      "exposure_score_avg": 4.7,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Mapping IA, générateurs vidéo. Configuration systèmes et intervention live restent humaines.",
       "reconversion_paths": [
@@ -20740,13 +20299,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Audio and Video Technicians (SOC 27-4011) : indice β de 0,438 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -20779,8 +20331,8 @@
       "fap_code": "L9Z20",
       "median_salary_chf_month": 5000,
       "headcount_ch_2024": 1500,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 7,
+      "exposure_score_primary": 7.1,
+      "exposure_score_avg": 7.1,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Suno, AIVA composent. Création signature et interprétation directionnelle restent humaines.",
       "reconversion_paths": [
@@ -20810,13 +20362,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -20850,8 +20395,8 @@
       "fap_code": "L9Z30",
       "median_salary_chf_month": 4000,
       "headcount_ch_2024": 800,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 7.6,
+      "exposure_score_primary": 8.9,
+      "exposure_score_avg": 8,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA peut écrire des dialogues mais vision d'auteur et mise en scène restent humaines.",
       "reconversion_paths": [
@@ -20881,13 +20426,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -20921,7 +20459,7 @@
       "fap_code": "L9Z40",
       "median_salary_chf_month": 4500,
       "headcount_ch_2024": 1500,
-      "exposure_score_primary": 2,
+      "exposure_score_primary": 1.8,
       "exposure_score_avg": 2.3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Geste manuel unique. IA pour simulation rendu. Créativité et relation artiste irremplaçables.",
@@ -20949,9 +20487,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 1.8,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Beauticians and Related Workers (ISCO-08 5142) : score moyen 0,18 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -21044,7 +20582,7 @@
       "median_salary_chf_month": 15000,
       "headcount_ch_2024": 8000,
       "exposure_score_primary": 4.6,
-      "exposure_score_avg": 4.9,
+      "exposure_score_avg": 4.8,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Vision stratégique, leadership. Décisions en incertitude irremplaçables.",
       "reconversion_paths": [
@@ -21075,13 +20613,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Chief Executives (SOC 11-1011) : indice β de 0,46 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -21146,13 +20677,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Financial Managers (SOC 11-3031) : indice β de 0,481 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -21186,7 +20710,7 @@
       "median_salary_chf_month": 13000,
       "headcount_ch_2024": 6500,
       "exposure_score_primary": 5.3,
-      "exposure_score_avg": 5.1,
+      "exposure_score_avg": 5.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA pour monitoring infra. Architecture et gouvernance SI restent humaines.",
       "reconversion_paths": [
@@ -21217,13 +20741,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Computer and Information Systems Managers (SOC 11-3021) : indice β de 0,53 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -21256,8 +20773,8 @@
       "fap_code": "M9Z60",
       "median_salary_chf_month": 9500,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 7.2,
+      "exposure_score_primary": 7.5,
+      "exposure_score_avg": 7.3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA pour collecte et synthèse besoins. Modélisation processus et validation métier restent humains.",
       "reconversion_paths": [
@@ -21287,13 +20804,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -21328,7 +20838,7 @@
       "median_salary_chf_month": 10500,
       "headcount_ch_2024": 4000,
       "exposure_score_primary": 5.6,
-      "exposure_score_avg": 5.2,
+      "exposure_score_avg": 5.3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Reporting IA, bilan carbone auto. Stratégie impact et relation parties prenantes restent humaines.",
       "reconversion_paths": [
@@ -21359,13 +20869,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Chief Sustainability Officers (SOC 11-1011.03) : indice β de 0,556 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -21398,8 +20901,8 @@
       "fap_code": "N9Z10",
       "median_salary_chf_month": 9500,
       "headcount_ch_2024": 800,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.9,
+      "exposure_score_avg": 2.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Navigation automatisée partielle. Décisions sécurité et manœuvres portuaires restent humains.",
       "reconversion_paths": [
@@ -21426,9 +20929,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.9,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Ships' Deck Officers and Pilots (ISCO-08 3152) : score moyen 0,29 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -21469,7 +20972,7 @@
       "fap_code": "N9Z30",
       "median_salary_chf_month": 6500,
       "headcount_ch_2024": 22000,
-      "exposure_score_primary": 2,
+      "exposure_score_primary": 1.8,
       "exposure_score_avg": 2.3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Bus autonomes en test. Réglementation contraignante, transition lente. Relation voyageurs.",
@@ -21497,9 +21000,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 1.8,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Bus and Tram Drivers (ISCO-08 8331) : score moyen 0,18 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -21572,13 +21075,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Customs and Border Protection Officers (SOC 33-3051.04) : indice β de 0,452 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -21612,7 +21108,7 @@
       "median_salary_chf_month": 8500,
       "headcount_ch_2024": 5000,
       "exposure_score_primary": 5.8,
-      "exposure_score_avg": 5.3,
+      "exposure_score_avg": 5.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Optimisation IA routes et modes. Coordination inter-opérateurs et gestion incidents restent humaines.",
       "reconversion_paths": [
@@ -21643,13 +21139,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Freight Forwarders (SOC 43-5011.01) : indice β de 0,585 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -21682,7 +21171,7 @@
       "fap_code": "N9Z70",
       "median_salary_chf_month": 7500,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": 2,
+      "exposure_score_primary": 1.8,
       "exposure_score_avg": 2.3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Diagnostic OBD2 assisté IA. Réparation moteurs et systèmes restent manuels.",
@@ -21710,9 +21199,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 1.8,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Motor Vehicle Mechanics and Repairers (ISCO-08 7231) : score moyen 0,18 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -21754,7 +21243,7 @@
       "median_salary_chf_month": 5500,
       "headcount_ch_2024": 14000,
       "exposure_score_primary": 0.4,
-      "exposure_score_avg": 3.5,
+      "exposure_score_avg": 2.7,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Grues automatisées. Supervision machines et gestion denrées restent humaines.",
       "reconversion_paths": [
@@ -21785,13 +21274,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Laborers and Freight, Stock, and Material Movers, Hand (SOC 53-7062) : indice β de 0,04 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -21824,8 +21306,8 @@
       "fap_code": "O9Z10",
       "median_salary_chf_month": 6500,
       "headcount_ch_2024": 10000,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 6.4,
+      "exposure_score_primary": 5.2,
+      "exposure_score_avg": 6.1,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA génère des assets 3D. Création complexe et pipeline production restent humains.",
       "reconversion_paths": [
@@ -21855,13 +21337,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -21896,7 +21371,7 @@
       "median_salary_chf_month": 11000,
       "headcount_ch_2024": 18000,
       "exposure_score_primary": 7,
-      "exposure_score_avg": 6.6,
+      "exposure_score_avg": 6.5,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA personnalise et optimise. Stratégie budgétaire et créativité campagne restent humaines.",
       "reconversion_paths": [
@@ -21926,13 +21401,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         },
         {
@@ -21974,7 +21442,7 @@
       "median_salary_chf_month": 11000,
       "headcount_ch_2024": 2500,
       "exposure_score_primary": 4.2,
-      "exposure_score_avg": 4.7,
+      "exposure_score_avg": 4.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA pour veille jurisprudentielle. Conseil collectivités et contentieux restent humains.",
       "reconversion_paths": [
@@ -22005,13 +21473,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Lawyers (SOC 23-1011) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -22044,8 +21505,8 @@
       "fap_code": "Q9Z10",
       "median_salary_chf_month": 12000,
       "headcount_ch_2024": 3500,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 6,
+      "exposure_score_primary": 4,
+      "exposure_score_avg": 5.5,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA analyse processus. Co-construction avec direction et terrain restent humains.",
       "reconversion_paths": [
@@ -22075,13 +21536,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -22115,8 +21569,8 @@
       "fap_code": "Q9Z20",
       "median_salary_chf_month": 11000,
       "headcount_ch_2024": 2500,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 6.3,
+      "exposure_score_primary": 5,
+      "exposure_score_avg": 6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA pour OSINT et veille auto. Synthèse stratégique et recommandation restent humaines.",
       "reconversion_paths": [
@@ -22146,13 +21600,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -22262,20 +21709,6 @@
           "year": 2024,
           "citation": "McKinsey · automatisation cognitive",
           "ai_type": "automation_broad"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 5,
-          "year": 2023,
-          "citation": "Eloundou et al. · LLM exposition",
-          "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -22313,20 +21746,6 @@
           "year": 2024,
           "citation": "McKinsey · automatisation cognitive",
           "ai_type": "automation_broad"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 5,
-          "year": 2023,
-          "citation": "Eloundou et al. · LLM exposition",
-          "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -22339,8 +21758,8 @@
       "fap_code": "Q9Z60",
       "median_salary_chf_month": 9500,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 6.8,
+      "exposure_score_primary": 6.4,
+      "exposure_score_avg": 6.7,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA pour sourcing et matching. Évaluation culturelle et negotiation restent humaines.",
       "reconversion_paths": [
@@ -22370,13 +21789,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -22410,8 +21822,8 @@
       "fap_code": "R9Z30",
       "median_salary_chf_month": 8000,
       "headcount_ch_2024": 10000,
-      "exposure_score_primary": 7,
-      "exposure_score_avg": 5.9,
+      "exposure_score_primary": 3.6,
+      "exposure_score_avg": 5.3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Duolingo AI transforme l'autonomie. Conversation naturelle et pragmatique culturelle restent humains.",
       "reconversion_paths": [
@@ -22441,13 +21853,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         }
       ],
@@ -22481,8 +21886,8 @@
       "fap_code": "R9Z40",
       "median_salary_chf_month": 8500,
       "headcount_ch_2024": 5000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 2.8,
+      "exposure_score_avg": 2.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "E-learning adaptatif IA. Formations pratiques obligatoires irremplaçables en présentiel.",
       "reconversion_paths": [
@@ -22509,9 +21914,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 2.8,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Environmental and Occupational Health and Hygiene Professionals (ISCO-08 2263) : score moyen 0,28 · potentiel technique, pas usage constaté · mesure mondiale, métier proche",
           "ai_type": "automation_broad"
         },
         {
@@ -22584,13 +21989,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Instructional Coordinators (SOC 25-9031) : indice β de 0,488 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -22623,8 +22021,8 @@
       "fap_code": "R9Z60",
       "median_salary_chf_month": 6500,
       "headcount_ch_2024": 18000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 4.1,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Transmission savoir-faire en situation. Irremplaçable dans le système dual.",
       "reconversion_paths": [
@@ -22651,9 +22049,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 4.1,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Training and Staff Development Professionals (ISCO-08 2424) : score moyen 0,41 · potentiel technique, pas usage constaté · mesure mondiale, métier proche",
           "ai_type": "automation_broad"
         },
         {
@@ -22694,8 +22092,8 @@
       "fap_code": "R9Z80",
       "median_salary_chf_month": 8500,
       "headcount_ch_2024": 4000,
-      "exposure_score_primary": 2,
-      "exposure_score_avg": 2.3,
+      "exposure_score_primary": 3.9,
+      "exposure_score_avg": 3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Évaluation cognitive, soutien élèves. Relation enfant-famille irremplaçable.",
       "reconversion_paths": [
@@ -22722,9 +22120,9 @@
         },
         {
           "tier": 1,
-          "exposure_score": 2,
-          "year": 2024,
-          "citation": "ILO WP140 · exposition minimale",
+          "exposure_score": 3.9,
+          "year": 2025,
+          "citation": "Gmyrek et al. · OIT, document de travail 140 (mai 2025) · Psychologists (ISCO-08 2634) : score moyen 0,39 · potentiel technique, pas usage constaté · mesure mondiale",
           "ai_type": "automation_broad"
         },
         {
@@ -22766,7 +22164,7 @@
       "median_salary_chf_month": 13500,
       "headcount_ch_2024": 8000,
       "exposure_score_primary": 6.9,
-      "exposure_score_avg": 6.7,
+      "exposure_score_avg": 7.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "Copilot, Cursor accélèrent production code. Architecture et debugging complexe restent humains.",
       "reconversion_paths": [
@@ -22797,13 +22195,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Software Developers (SOC 15-1252) : indice β de 0,868 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         },
         {
           "tier": 1,
@@ -22882,13 +22273,6 @@
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
           "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -22921,7 +22305,7 @@
       "fap_code": "S9Z30",
       "median_salary_chf_month": 9000,
       "headcount_ch_2024": 5000,
-      "exposure_score_primary": 7,
+      "exposure_score_primary": 5.2,
       "exposure_score_avg": 7,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA pour test generation auto. Tests exploratoires et validation UX restent humains.",
@@ -22952,13 +22336,6 @@
           "exposure_score": 7,
           "year": 2025,
           "citation": "Goldman Sachs · col blanc",
-          "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 7,
-          "year": 2026,
-          "citation": "MIT CCI · activités Think 72% valeur",
           "ai_type": "unspecified"
         },
         {
@@ -23000,7 +22377,7 @@
       "median_salary_chf_month": 11500,
       "headcount_ch_2024": 10000,
       "exposure_score_primary": 5.7,
-      "exposure_score_avg": 5.2,
+      "exposure_score_avg": 5.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA pour planning automatisé. Gestion humaine équipe et arbitrages restent humains.",
       "reconversion_paths": [
@@ -23031,13 +22408,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Information Technology Project Managers (SOC 15-1299.09) : indice β de 0,571 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -23071,7 +22441,7 @@
       "median_salary_chf_month": 9500,
       "headcount_ch_2024": 8000,
       "exposure_score_primary": 7.3,
-      "exposure_score_avg": 5.8,
+      "exposure_score_avg": 6.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA pour automatisation récurrente. Architecture et réponse incidents restent humaines.",
       "reconversion_paths": [
@@ -23102,13 +22472,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Network and Computer Systems Administrators (SOC 15-1244) : indice β de 0,73 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -23173,13 +22536,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Compliance Managers (SOC 11-9199.02) : indice β de 0,52 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",
@@ -23213,7 +22569,7 @@
       "median_salary_chf_month": 10500,
       "headcount_ch_2024": 4500,
       "exposure_score_primary": 5.7,
-      "exposure_score_avg": 5.2,
+      "exposure_score_avg": 5.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": "IA pour métriques équipe. Animation cérémonies et coaching restent humains.",
       "reconversion_paths": [
@@ -23244,13 +22600,6 @@
           "year": 2023,
           "citation": "Eloundou et al. · GPTs are GPTs · Information Technology Project Managers (SOC 15-1299.09) : indice β de 0,571 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
-        },
-        {
-          "tier": 2,
-          "exposure_score": 5,
-          "year": 2025,
-          "citation": "WEF Future of Jobs 2025",
-          "ai_type": "unspecified"
         }
       ],
       "_origin_set": "D_EXT2",

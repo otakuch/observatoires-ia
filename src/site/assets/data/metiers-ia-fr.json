@@ -4005,13 +4005,6 @@
           "year": 2024,
           "citation": "RSJ 2024 · Rapport statistique sur la Justice · effectifs OPM",
           "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 6,
-          "year": 2024,
-          "citation": "Eloundou et al. · legal process & enforcement tasks LLM exposure",
-          "ai_type": "generative"
         }
       ]
     },
@@ -4027,7 +4020,7 @@
         "LOPJ"
       ],
       "exposure_score_primary": 5,
-      "exposure_score_avg": 5.2,
+      "exposure_score_avg": 5.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -4067,13 +4060,6 @@
           "year": 2024,
           "citation": "Sénat · IA et professions du droit, rapport 2024 · experts judiciaires",
           "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 5,
-          "year": 2024,
-          "citation": "Eloundou et al. · expert analysis & report writing tasks",
-          "ai_type": "generative"
         },
         {
           "tier": 1,
@@ -4831,7 +4817,7 @@
         "IA_Act"
       ],
       "exposure_score_primary": 5,
-      "exposure_score_avg": 5.5,
+      "exposure_score_avg": 5.3,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -4878,13 +4864,6 @@
           "year": 2024,
           "citation": "OCDE · IA et recherche académique 2024",
           "ai_type": "automation_broad"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 6,
-          "year": 2024,
-          "citation": "Eloundou et al. · knowledge work tasks LLM exposure",
-          "ai_type": "generative"
         },
         {
           "tier": 2,
@@ -10277,8 +10256,8 @@
         "RGPD",
         "IA_Act"
       ],
-      "exposure_score_primary": 6,
-      "exposure_score_avg": 5.5,
+      "exposure_score_primary": 5,
+      "exposure_score_avg": 5,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10304,13 +10283,6 @@
           "year": 2025,
           "citation": "Bpifrance · baromètre innovation PME 2025",
           "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 6,
-          "year": 2024,
-          "citation": "Eloundou et al. · creative strategy & innovation tasks",
-          "ai_type": "generative"
         }
       ]
     },
@@ -10743,8 +10715,8 @@
         "RGPD",
         "DSA"
       ],
-      "exposure_score_primary": 8,
-      "exposure_score_avg": 7.5,
+      "exposure_score_primary": 7,
+      "exposure_score_avg": 7,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10770,13 +10742,6 @@
           "year": 2025,
           "citation": "ARPP · observatoire publicité digitale 2025",
           "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 8,
-          "year": 2024,
-          "citation": "Eloundou et al. · content creation tasks LLM exposure",
-          "ai_type": "generative"
         }
       ]
     },
@@ -10840,8 +10805,8 @@
         "RGPD",
         "AMF"
       ],
-      "exposure_score_primary": 5,
-      "exposure_score_avg": 4.5,
+      "exposure_score_primary": 4,
+      "exposure_score_avg": 4,
       "exposure_scale": "0-100 (sources Tufts/Coface) ou 0-10 (sources académiques). Voir methodologie.",
       "impact_pattern": "pol",
       "openai_archetype": null,
@@ -10867,13 +10832,6 @@
           "year": 2024,
           "citation": "FPI · Fédération des Promoteurs Immobiliers 2024",
           "ai_type": "unspecified"
-        },
-        {
-          "tier": 1,
-          "exposure_score": 5,
-          "year": 2024,
-          "citation": "Eloundou et al. · real estate development tasks",
-          "ai_type": "generative"
         }
       ]
     },

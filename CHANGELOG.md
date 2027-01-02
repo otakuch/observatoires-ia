@@ -4,6 +4,22 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Notes sans valeur par métier retirées (2 janvier 2027)
+
+### Removed
+
+- 99 notes que leur source ne publie pas par métier. Suisse : WEF Future of Jobs 2025 (59, croissance de
+  l'emploi par fonction, pas d'exposition), MIT CCI (24, part de la valeur de l'IA par activité) et Eloundou et al.
+  sans métier équivalent (10). France : Eloundou et al. sans métier équivalent (6). Aucun métier sans source
+
+### Fixed
+
+- Suisse : 41 notes de l'OIT (document de travail 140) reprennent le score moyen publié par métier ISCO-08
+  (github.com/pgmyrek/2025_GenAI_scores_ISCO08) au lieu d'une valeur unique de 2 (et de 5 pour l'enseignement
+  primaire). Rattachement aux métiers ISCO fait par l'observatoire, « métier proche » signalé
+- Notes répétées laissées en place, source introuvable ou non consultable : McKinsey, NZZ, Le Temps,
+  France Stratégie, Acemoglu & Restrepo, Goldman Sachs
+
 ## [Unreleased] · Notes Eloundou et al. remplacées par les chiffres de l'étude (2 janvier 2027)
 
 ### Fixed
