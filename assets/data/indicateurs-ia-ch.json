@@ -1,14 +1,14 @@
 {
  "$schema": "https://github.com/otakuch/observatoires-ia/blob/main/schemas/indicateurs-ia-ch.schema.json",
  "version": "0.3.0",
- "compiled_at": "2026-09-17",
+ "compiled_at": "2026-12-21",
  "country": "CH",
  "scope": "Indicateurs prospectifs IA & emploi · Suisse",
  "license": "CC BY 4.0",
  "source_aggregator": "Naully Nicolas · observatoire[s]·ia",
  "documentation_url": "https://observatoire-ia.naullynicolas.ch/methodologie.html",
  "underlying_dashboard": "https://observatoire.naullynicolas.ch/ch/",
- "count": 18,
+ "count": 26,
  "indicators": [
   {
    "title": "% emplois suisses exposés à l'IA d'ici 2030",
@@ -925,6 +925,189 @@
      "url": "https://www.angestellte.ch",
      "tier": 1,
      "ai_type": "generative"
+    }
+   ]
+  },
+  {
+   "title": "Hausse du chômage attribuable à l'IA générative en Suisse · métiers exposés vs peu exposés",
+   "unit": "%",
+   "n_sources": 1,
+   "value_min": 44,
+   "value_max": 44,
+   "value_median": 44,
+   "summary_fr": "Depuis la sortie de ChatGPT, le chômage des professions les plus exposées à l'IA générative a progressé de 44% de plus que celui des moins exposées (registre SECO complet, UZH / KOF ETH, décembre 2026). L'IA expliquerait 0,8 point de chômage, plus de la moitié de la hausse récente.",
+   "description_fr": "Écart de progression du chômage entre les professions au 90e et au 10e centile d'exposition GPT-4 (Eloundou et al., 2024), novembre 2022 à octobre 2026, sur l'univers du registre de l'assurance-chômage (118 professions ISCO-08 × 19 branches NOGA). Deux tiers de l'effet viennent de pertes d'emploi, un tiers d'un retour à l'emploi plus lent. Effet maximal chez les universitaires (+86% pour un demi-point d'exposition), deux fois moindre chez les 50-65 ans. Indemnités versées +57%. Agrégat : 0,8 point de chômage attribué à l'IA, plus de la moitié de la hausse dans les branches privées enquêtées (54% sous l'hypothèse prudente, 72% sinon). Document de travail non évalué par les pairs ; chocs concomitants (industrie, droits de douane américains 2025).",
+   "sources": [
+    {
+     "tier": 1,
+     "value": 44,
+     "year": 2026,
+     "citation": "Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler · Generative AI and Unemployment · UZH / KOF ETH · 11 décembre 2026",
+     "ai_type": "generative",
+     "url": "https://observatoire.naullynicolas.ch/assets/docs/DEKMS_2026_Generative_AI_and_Unemployment.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Part des tâches que l'IA pourrait faire entièrement seule · selon les utilisateurs (Anthropic Economic Index, déc. 2026)",
+   "unit": "%",
+   "n_sources": 1,
+   "value_min": 36.3,
+   "value_max": 44.2,
+   "value_median": 44.2,
+   "summary_fr": "Selon l'enquête de l'Anthropic Economic Index, la part des tâches que l'IA pourrait faire entièrement seule est passée de 36,3% à 44,2% entre avril et octobre 2026. Aux États-Unis, la productivité accélère dans les branches exposées sans écart de chômage visible.",
+   "description_fr": "Enquête mensuelle auprès d'utilisateurs de Claude (panel avril-octobre 2026), données américaines. Productivité horaire +20% dans les branches exposées depuis ChatGPT contre +3% ; apport prudent de l'IA 0,3 à 1 point par an ; écart de chômage et de salaire stable. Les scores révisés sont repris pour 22 métiers suisses. Contraste avec la Suisse, où l'étude DEKMS mesure +44% de chômage dans les métiers les plus exposés. Source de première partie (Anthropic, éditeur de Claude).",
+   "sources": [
+    {
+     "tier": 1,
+     "value": 44.2,
+     "year": 2026,
+     "citation": "Anthropic · Legate-Yang, Lyubich, Heller, Massenkoff & McCrory · Anthropic Economic Index report: Undercurrents · 15 décembre 2026",
+     "ai_type": "generative"
+    }
+   ]
+  },
+  {
+   "title": "Chômage des diplômés du supérieur en Suisse · hausse depuis la sortie de ChatGPT",
+   "unit": "%",
+   "n_sources": 1,
+   "value_min": 35,
+   "value_max": 129,
+   "value_median": 129,
+   "summary_fr": "Entre août-octobre 2022 et août-octobre 2026, le nombre de chômeurs inscrits diplômés des hautes écoles a progressé de 129%, contre 41% pour l'ensemble. Le taux de chômage BIT des diplômés du tertiaire a augmenté de 35% depuis 2022, contre 23% au secondaire II.",
+   "description_fr": "Indicateur suivi à part entière depuis décembre 2026, parce que c'est chez les diplômés du supérieur que l'effet de l'IA générative mesuré par Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler est le plus fort. Registre SECO (figure E2) : universités et HES +129%, formation professionnelle supérieure +65%, culture générale +36%, CFC +33%, scolarité obligatoire +20%, total +41%. Taux BIT 25-64 ans (figure E3, Eurostat) : tertiaire +35%, secondaire II +23%, sans diplôme post-obligatoire 0% ; États-Unis +39% pour le tertiaire. Le nombre d'inscrits inclut un effet de composition (plus de diplômés dans la population active), corrigé par le taux BIT.",
+   "sources": [
+    {
+     "tier": 1,
+     "value": 129,
+     "year": 2026,
+     "citation": "Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler · Generative AI and Unemployment · UZH / KOF ETH · 11 décembre 2026 · figure E2 (registre SECO)",
+     "ai_type": "generative",
+     "url": "https://observatoire.naullynicolas.ch/assets/docs/DEKMS_2026_Generative_AI_and_Unemployment.pdf"
+    },
+    {
+     "tier": 1,
+     "value": 35,
+     "year": 2026,
+     "citation": "Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler · Generative AI and Unemployment · UZH / KOF ETH · 11 décembre 2026 · figure E3 (Eurostat EFT, taux BIT 25-64 ans)",
+     "ai_type": "generative",
+     "url": "https://observatoire.naullynicolas.ch/assets/docs/DEKMS_2026_Generative_AI_and_Unemployment.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Part des actifs qui devront changer de métier d'ici 2035 · référence États-Unis (McKinsey Global Institute, sept. 2026)",
+   "unit": "%",
+   "n_sources": 1,
+   "value_min": 7,
+   "value_max": 7,
+   "value_median": 7,
+   "summary_fr": "Selon le McKinsey Global Institute, 11 millions d'actifs américains, soit 7%, devront changer de métier d'ici 2035 (fourchette 6 à 16 millions selon le rythme d'adoption de l'automatisation). Un sur sept seulement dispose d'une passerelle directe vers un métier en croissance.",
+   "description_fr": "Projection modélisée pour les États-Unis, non transposée. Adoption de l'automatisation : 54% des heures de travail d'ici 2035 ; baisse nette de la demande de travail : 21% des heures (~36 millions d'emplois) contre 41 millions créés ; 25 millions de personnes restent dans un métier qui se transforme, 11 millions doivent en changer. Passerelles : 14% directes, 41% sinueuses, 45% non tracées ; 85% des emplois en croissance exigent un titre. Bas salaires 7,6 fois plus concernés, sans diplôme universitaire 1,8 fois. Lecture suisse : DEKMS (UZH / KOF ETH, déc. 2026) mesure déjà une hausse du chômage dans les métiers les plus exposés, surtout chez les diplômés du supérieur, alors que McKinsey attend aux États-Unis des reconversions concentrées chez les bas salaires. Les métiers américains en recul correspondent en Suisse à des apprentissages très suivis (employé·e de commerce CFC, commerce de détail, logistique).",
+   "sources": [
+    {
+     "tier": 1,
+     "value": 7,
+     "year": 2026,
+     "citation": "McKinsey Global Institute · Ramírez, Ellingrud, Catlin, Castresana & Kortis · Workforce in motion: Skills and pathways to future jobs in the United States · 29 septembre 2026",
+     "ai_type": "automation_broad",
+     "url": "https://www.mckinsey.com/mgi/our-research/workforce-in-motion-skills-and-pathways-to-future-jobs-in-the-united-states"
+    }
+   ]
+  },
+  {
+   "title": "Baisse des embauches de développeurs juniors après l'adoption d'un assistant de code (Raymond & Dillon, nov. 2026)",
+   "unit": "%",
+   "n_sources": 1,
+   "value_min": 29,
+   "value_max": 40,
+   "value_median": 40,
+   "summary_fr": "Un an après l'adoption de GitHub Copilot, les multinationales étudiées recrutent 29% de profils techniques en moins et environ 40% de développeurs juniors en moins, sans licencier davantage.",
+   "description_fr": "Estimation causale sur 5 414 multinationales d'Amérique et d'Europe (expérience naturelle sur le calendrier des contrats GitHub, données Revelio 2021-2025). Embauches techniques trimestrielles −29%, développeurs juniors environ −40%, expérimentés inchangés ; pas de hausse des départs ; part des juniors recrutés sur des postes centrés sur le code 72% → 52% ; recrutements externes d'expérimentés −13%. Copilot explique environ la moitié du recul des embauches techniques 2022-2024. Limites : grandes entreprises, première génération d'assistants, co-autrice chez Microsoft. Lecture suisse : l'ajustement par les embauches contraste avec la hausse du chômage mesurée par DEKMS ; l'apprentissage d'informaticien·ne CFC, poste junior centré sur le code, est la porte d'entrée la plus exposée.",
+   "sources": [
+    {
+     "tier": 1,
+     "value": 40,
+     "year": 2026,
+     "citation": "Raymond & Dillon · AI-Assisted Programming and Labor Demand · MIT / Microsoft Research · 6 novembre 2026",
+     "ai_type": "generative",
+     "url": "https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Part de l'emploi où l'IA automatise surtout le cœur du métier · référence États-Unis (Fan & Restrepo, déc. 2026)",
+   "unit": "%",
+   "n_sources": 2,
+   "value_min": 42,
+   "value_max": 70,
+   "value_median": 56.0,
+   "summary_fr": "Aux États-Unis, l'IA actuelle touche surtout le cœur du métier pour 42% de l'emploi, 70% avec une IA plus fiable. Cœur automatisé : le métier se banalise. Périphérie automatisée : les meilleurs creusent l'écart.",
+   "description_fr": "Sur 923 métiers et 18 796 tâches O*NET, l'IA actuelle peut réaliser 11,5% des tâches, 35% si sa fiabilité progresse. 1980-2017 : l'automatisation du cœur a resserré les écarts de salaire et abaissé le salaire moyen, celle de la périphérie les a creusés. Suisse : sur 324 métiers de l'observatoire, 86 penchent vers la banalisation, 60 vers une prime aux meilleurs, 61 subissent les deux forces, 101 ont trop peu de tâches touchées, 16 ne sont pas rattachés (décompte de métiers, non pondéré par l'emploi). Lecture suisse : une grille pour les plans de formation, à croiser avec le chômage mesuré par DEKMS. Limites : exposition et non prévision, mesure américaine notée par IA, rattachement par intitulé établi par l'observatoire, co-auteur membre du conseil consultatif économique d'Anthropic.",
+   "sources": [
+    {
+     "tier": 1,
+     "value": 42,
+     "year": 2026,
+     "citation": "Fan & Restrepo · A Theory of Partial Automation · NBER WP 36136 · 5 décembre 2026 · IA actuelle",
+     "ai_type": "generative",
+     "url": "https://partialautomation.org/paper.pdf"
+    },
+    {
+     "tier": 1,
+     "value": 70,
+     "year": 2026,
+     "citation": "Fan & Restrepo · A Theory of Partial Automation · NBER WP 36136 · 5 décembre 2026 · IA prospective",
+     "ai_type": "generative",
+     "url": "https://partialautomation.org/paper.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Hausse du chômage dans les métiers les plus exposés à l'IA · référence États-Unis (Fed de Cleveland, nov. 2026)",
+   "unit": "points",
+   "n_sources": 2,
+   "value_min": 1.0,
+   "value_max": 2.0,
+   "value_median": 1.5,
+   "summary_fr": "Aux États-Unis, le chômage a augmenté d'environ 1 point de plus dans les métiers les plus exposés que dans les moins exposés, et d'environ 2 points chez les 23-30 ans.",
+   "description_fr": "Cline & Kaymak, enquête CPS, mai 2025 à avril 2026 comparé à 2015-2019, actifs de 23 à 54 ans. Le retour à l'emploi est moins probable d'environ 6 points dans les métiers les plus exposés, sans hausse nette des séparations : le canal est l'embauche. Au plus 1 point chez les 45-54 ans. Lecture suisse : DEKMS mesure au contraire surtout des pertes d'emploi, dans un droit du licenciement plus souple.",
+   "sources": [
+    {
+     "tier": 1,
+     "value": 1.0,
+     "year": 2026,
+     "citation": "Federal Reserve Bank of Cleveland · Cline & Kaymak · Economic Commentary 2026-26 · 9 novembre 2026 · 23-54 ans",
+     "ai_type": "generative",
+     "url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai"
+    },
+    {
+     "tier": 1,
+     "value": 2.0,
+     "year": 2026,
+     "citation": "Federal Reserve Bank of Cleveland · Cline & Kaymak · Economic Commentary 2026-26 · 9 novembre 2026 · 23-30 ans",
+     "ai_type": "generative",
+     "url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai"
+    }
+   ]
+  },
+  {
+   "title": "Perte de salaire à l'entrée pour les diplômés des filières les plus exposées à l'IA · référence États-Unis (Census Bureau, sept. 2026)",
+   "unit": "%",
+   "n_sources": 1,
+   "value_min": 13,
+   "value_max": 13,
+   "value_median": 13,
+   "summary_fr": "Aux États-Unis, les diplômés du décile de filières le plus exposé gagnent environ 13% de moins à l'embauche et ont 5 points de chances en moins d'occuper un premier emploi.",
+   "description_fr": "Orr, Tucker & Warren, document de travail CES-WP-26-56, données administratives. Ampleur comparable à une entrée sur le marché en forte récession. L'étude n'établit pas que l'IA soit seule en cause. Chiffres repris du résumé et de la presse, texte intégral non consulté par l'observatoire. Lecture suisse : DEKMS mesure au contraire surtout des pertes d'emploi, dans un droit du licenciement plus souple.",
+   "sources": [
+    {
+     "tier": 1,
+     "value": 13,
+     "year": 2026,
+     "citation": "U.S. Census Bureau · Orr, Tucker & Warren · Graduating into Disruption · CES-WP-26-56 · septembre 2026",
+     "ai_type": "generative",
+     "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-56.html"
     }
    ]
   }

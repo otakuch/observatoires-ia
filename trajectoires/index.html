@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>/* ds-theme-bootstrap */(function(){try{var t=localStorage.getItem("obs-theme");if(t==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}
+/* anciens liens vers les sections de la présentation */
+if(/^#(apercu|pourquoi|comment|temps-libere|exemples|formules|prevenir|inedit|methode)$/.test(location.hash))location.replace("presentation.html"+location.hash);
+if(/[?&]metier=/.test(location.search))document.documentElement.className="tj-attente";})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trajectoires·ia · que va changer l'IA à votre métier ?</title>
+<link rel="stylesheet" href="../assets/polices.css">
+<link rel="stylesheet" href="trajectoires-clair.css?v=20261230">
+<link rel="stylesheet" href="trajectoires-commun.css?v=20270102">
+<link rel="stylesheet" href="trajectoires-metier.css?v=20270101">
+<meta name="description" content="Tapez votre métier : ce que l'IA sait déjà faire, ce qui reste humain et où aller ensuite. 524 métiers en Suisse et en France, gratuit et sourcé.">
+<link rel="canonical" href="https://observatoire.naullynicolas.ch/trajectoires/">
+<meta property="og:site_name" content="observatoire[s]·ia">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://observatoire.naullynicolas.ch/trajectoires/">
+<meta property="og:title" content="Que va changer l'IA à votre métier ?">
+<meta property="og:description" content="Tapez votre métier : ce que l'IA sait déjà faire, ce qui reste humain et où aller ensuite. 524 métiers en Suisse et en France, gratuit et sourcé.">
+<meta property="og:image" content="https://observatoire.naullynicolas.ch/trajectoires/partage-trajectoires.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#103454">
+<script src="../assets/mesure.js" data-ga="G-Q52TZ7QT84"></script>
+</head>
+<body class="mt accueil">
+<nav class="obs-bar" aria-label="observatoire[s]·ia"><a href="../index.html">observatoire[s]·ia</a></nav>
+<script src="trajectoires-commun.js?v=20261231"></script>
+<main id="contenu" tabindex="-1">
+<div class="mt-scene" id="scene">
+<canvas id="cv" aria-hidden="true"></canvas><div class="mt-voile" aria-hidden="true"></div>
+<div class="mt-haut"><a class="mt-marque" href="index.html">Trajectoires·ia</a><div class="mt-listes"><button type="button" data-liste="plus">Les plus exposés</button><button type="button" data-liste="moins">Les moins exposés</button><button type="button" class="n" data-liste="aller">Où évoluer<span> en 2027</span></button></div></div>
+<div class="mt-cote">
+<h1>Que va changer l'IA à mon métier&nbsp;?</h1>
+<p class="mt-acc" id="accroche"></p>
+<form class="mt-badge" id="badge" role="search" autocomplete="off">
+<div class="mt-pays" role="group" aria-label="Pays"><button type="button" data-pays="CH" aria-pressed="true">Suisse</button><button type="button" data-pays="FR" aria-pressed="false">France</button></div>
+<label for="q">Mon métier</label>
+<div class="mt-champ"><input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="mt-sug" aria-autocomplete="list" enterkeyhint="search" spellcheck="false" placeholder="Tapez-le ici"><button type="submit">Voir</button></div>
+<div class="mt-sug" id="mt-sug" role="listbox" aria-label="Métiers proposés" hidden></div>
+</form>
+<p class="mt-ex">Par exemple</p><div class="mt-puces" id="puces"></div>
+<div class="mt-actes"><button type="button" class="mt-b" id="voir">Voir le rapport complet</button><button type="button" class="mt-b v" id="partager">Partager mon résultat</button></div>
+<p class="mt-src">Tâches réalisables par l'IA : <a href="https://partialautomation.org/" rel="noopener">Fan et Restrepo, NBER, 2026</a>. Étude américaine, non transposée à la Suisse ni à la France.</p>
+</div>
+<div class="mt-res"><p id="legende" aria-live="polite"></p><ul class="mt-cles" id="cles"></ul><div class="mt-trois" id="trois"></div></div>
+</div>
+<div id="rapport" hidden></div>
+<nav class="mt-suite" aria-label="Aller plus loin"><a href="situer.html"><b>Partir de mes tâches</b><span>Décrivez ce que vous faites vraiment, le plan s'adapte.</span></a><a href="tableau-personnel.html"><b>Tableaux de compétences</b><span>Votre niveau actuel, celui que vous visez, et le plan pour y arriver.</span></a><a href="presentation.html#formules"><b>Formules</b><span>La fiche est gratuite, l'abonnement ouvre bientôt.</span></a><a href="presentation.html"><b>Pourquoi cet outil</b><span>La méthode, les sources et leurs limites.</span></a></nav>
+</main>
+<footer class="tb-foot"><span>Trajectoires·ia · Observatoire[s]·ia · Naully Nicolas</span><span><a href="../methodologie.html">Méthodologie</a> · <a href="../contact.html">Contact</a></span></footer>
+<dialog id="dlg" aria-labelledby="dlg-t"><button type="button" class="mt-x" data-fermer>Fermer</button><div id="dlg-c"></div></dialog>
+<noscript><p style="padding:24px">Cette page a besoin de JavaScript. La <a href="presentation.html">présentation</a> reste lisible sans.</p></noscript>
+<script src="metiers-tableaux.js?v=20270110"></script>
+<script src="trajectoires-recherche.js?v=20261230"></script>
+<script src="trajectoires-passerelles.js?v=20261230"></script>
+<script src="trajectoires-scene.js?v=20270103"></script>
+<script src="trajectoires-metier.js?v=20270110"></script>
+</body>
+</html>

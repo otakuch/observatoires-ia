@@ -1,0 +1,68 @@
+name: Publier le site
+
+# Fabrique le dossier du site, le contrôle, puis l'envoie chez Infomaniak en FTP chiffré.
+# Mode d'emploi et réglages : docs/DEPLOYMENT.md
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "simulation : tout vérifier sans rien envoyer"
+        type: choice
+        options: [simulation, publication]
+        default: simulation
+      nettoyer:
+        description: "Supprimer du serveur les anciens fichiers de travail (src, docs, tools, build.py…)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  controler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Contrôler les données et les pages
+        run: |
+          python3 tools/sync_data.py --check
+          node tools/verifier_trajectoires.mjs
+          python3 tools/preparer_publication.py "$RUNNER_TEMP/site"
+
+  publier:
+    needs: controler
+    # Une modification de main ne part en ligne que si la variable PUBLICATION_AUTO vaut « oui ».
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.PUBLICATION_AUTO == 'oui')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Préparer le dossier du site
+        run: python3 tools/preparer_publication.py "$RUNNER_TEMP/site"
+      - name: Envoyer chez Infomaniak
+        env:
+          FTP_HOTE: ${{ secrets.FTP_HOTE }}
+          FTP_UTILISATEUR: ${{ secrets.FTP_UTILISATEUR }}
+          FTP_MOT_DE_PASSE: ${{ secrets.FTP_MOT_DE_PASSE }}
+          FTP_DOSSIER: ${{ vars.FTP_DOSSIER || '/' }}
+          MODE: ${{ inputs.mode || 'publication' }}
+          NETTOYER: ${{ inputs.nettoyer || 'false' }}
+        run: python3 tools/envoyer_site.py "$RUNNER_TEMP/site"
+      - name: Vérifier le site en ligne
+        if: inputs.mode != 'simulation'
+        run: |
+          for p in index.html ch/index.html fr/index.html trajectoires/index.html assets/data/metiers-ia-ch.json; do
+            curl -fsS --retry 3 --max-time 60 "https://observatoire.naullynicolas.ch/$p?v=$GITHUB_SHA" -o "$RUNNER_TEMP/recu"
+            cmp "$RUNNER_TEMP/recu" "$RUNNER_TEMP/site/$p"
+            echo "en ligne et identique : $p"
+          done

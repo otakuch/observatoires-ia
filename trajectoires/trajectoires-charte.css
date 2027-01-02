@@ -1,0 +1,143 @@
+/* Trajectoires·ia · charte de l'accueil illustré, appliquée aux pages de détail :
+   présentation, tâches, fiche métier, tableaux de bord, exemples. Chargée en dernier.
+   Titres très gras, filets épais au lieu de cadres, blocs bleus pour agir, scène low poly en tête. */
+:root{ --fond:#EAF3FA; --fond2:#F8FBFE; --encre:#0F2C47; --txt:#3B4450; --doux:#566677; --carte:#FFFFFF; --trait:rgba(16,52,84,.16); --bleu:#1C77BA; --bloc:#1565A3; --fort:#103454; --surfort:#FFFFFF; --lien:#155E94;
+  --ch-ia:#F08A24; --ch-plus:#F6CF7E; --ch-humain:#1C77BA; }
+html[data-theme="dark"]{ --fond:#081726; --fond2:#0D2238; --encre:#FFFFFF; --txt:#D9E4F2; --doux:#A9BACB; --carte:#0F2A44; --trait:rgba(217,228,242,.2); --fort:#EAF3FA; --surfort:#0E2D49; --lien:#8CC8EE; --ch-humain:#43A5E4; }
+@media screen{
+:root,html[data-theme="dark"]{ --tb-bg:var(--fond); --tb-card:var(--carte); --tb-soft:var(--carte); --tb-line:var(--trait); --tb-ink:var(--encre); --tb-txt:var(--txt); --tb-mut:var(--doux); --tb-navy:var(--encre); --tb-acc:var(--lien); }
+html[lang] body:not(.mt):not(#z){ background:radial-gradient(ellipse 70vw 560px at 62% 330px,var(--fond2) 0,transparent 100%),var(--fond) !important; color:var(--txt) !important; font-weight:500; font-size:16px; line-height:1.45; position:relative; }
+html[lang] body:not(#z) #app > div,html[lang] body:not(#z) #app > div > div{ background:transparent !important; }
+html:not([data-theme="dark"]) body:not(.mt) #app > div{ color:var(--txt) !important; }
+
+/* :not(#z) : pour l'emporter sur trajectoires-clair.css, qui cible les styles en ligne */
+/* barres */
+.tj-bar{ background:transparent; padding-top:22px; padding-bottom:6px; position:relative; z-index:3; }
+.tj-brand{ font-size:22px; font-weight:800; letter-spacing:-.02em; color:var(--encre) !important; }
+.tj-tabs{ gap:4px 22px; font-size:16px; }
+.tj-tabs a,.tj-tabs a[aria-current]{ border:0; border-bottom:3px solid transparent; border-radius:0; background:transparent; padding:8px 0; font-weight:700; color:var(--encre) !important; }
+.tj-tabs a:hover{ color:var(--lien) !important; } .tj-tabs a[aria-current]{ border-color:var(--bleu); } html[data-theme="dark"] body:not(#z) .tj-tabs a[aria-current]{ border-color:#43A5E4; }
+html[lang] body:not(#z) .tj-toc.tj-toc{ background:transparent; border:0; font-size:15px; gap:2px 20px; padding-top:4px; padding-bottom:0; position:relative; z-index:3; }
+html[lang] body:not(#z) .tj-toc.tj-toc a,html[lang] body:not(#z) .tj-toc.tj-toc span{ color:var(--doux); font-weight:600; } html[lang] body:not(#z) .tj-toc.tj-toc a:hover{ color:var(--encre); } html[lang] body:not(#z) .tj-toc.tj-toc [aria-current]{ color:var(--encre); font-weight:700; box-shadow:0 2px 0 var(--encre); }
+
+/* scène en tête de page */
+.ch-scene{ position:absolute; z-index:0; right:var(--tj-pad); width:44%; height:410px; pointer-events:none; }
+.ch-scene.foule{ right:0; width:56%; height:500px; -webkit-mask:radial-gradient(ellipse 52% 50% at 56% 50%,#000 45%,transparent 100%); mask:radial-gradient(ellipse 52% 50% at 56% 50%,#000 45%,transparent 100%); }
+html[lang] body:not(#z) main{ position:relative; z-index:1; }
+html[lang] body:not(#z) .tb > .tb-head,html[lang] body:not(#z) .ch-tete{ display:flex !important; flex-direction:column !important; flex-wrap:nowrap !important; align-items:flex-start !important; justify-content:center !important; gap:20px !important; min-height:378px; max-width:53%; box-sizing:border-box; }
+html[lang] body:not(#z) .ac > .tb-head{ min-height:440px; max-width:50%; }
+html[lang] body:not(#z) .tb > .tb-head > div:first-child{ flex:0 0 auto; gap:14px; }
+html[lang] body:not(#z) .tb{ padding-top:8px; gap:60px; } html[lang] body:not(#z) .ac{ gap:72px; }
+html[lang] body:not(#z) main.wrap{ padding-top:8px !important; gap:44px !important; } html[lang] body:not(#z) #app > div > div{ padding-top:8px !important; gap:60px !important; }
+html[lang] body:not(#z) [role="tabpanel"]:not([hidden]){ gap:60px !important; }
+
+main#app{ padding:0 !important; }
+/* titres et textes */
+html[lang] body:not(.mt):not(#z) h1,html[lang] body:not(.mt):not(#z) h2,html[lang] body:not(.mt):not(#z) h3{ color:var(--encre) !important; font-weight:800 !important; text-wrap:balance; }
+html[lang] body:not(.mt):not(#z) h1{ font-size:clamp(36px,4.6vw,68px) !important; line-height:1 !important; letter-spacing:-.045em; }
+html[lang] body:not(.mt):not(#z) main h2{ font-size:clamp(25px,2.1vw,31px) !important; line-height:1.08 !important; letter-spacing:-.035em; }
+html[lang] body:not(.mt):not(#z) .ac-hd h2{ font-size:clamp(30px,3.4vw,50px) !important; line-height:1.03 !important; max-width:22ch; }
+html[lang] body:not(.mt):not(#z) main h3{ font-size:20px !important; line-height:1.2 !important; letter-spacing:-.02em; }
+.tb-lead{ font-size:19px; line-height:1.42; color:var(--txt); }
+.tb-note,.lbl{ font-size:15px !important; line-height:1.4 !important; color:var(--doux) !important; }
+main [style*="text-transform:uppercase"],main .tag{ text-transform:none !important; letter-spacing:0 !important; font-size:15px !important; line-height:1.4 !important; font-weight:700 !important; }
+main [style*="font-size:12px"],main [style*="font-size:13px"]{ font-size:15px !important; line-height:1.4 !important; }
+main [style*="font-size:14px"],main [style*="font-size:15px"]{ font-size:16px !important; line-height:1.45 !important; }
+html[data-theme] main [style*="color:#93A6C0"],html main [style*="color:#93A6C0"]{ color:var(--doux) !important; }
+main strong,.tb td strong,.xp-c strong,.tb-al b{ font-weight:700; }
+html[lang] body:not(#z) main a:not([class]){ color:var(--lien) !important; font-weight:700; text-underline-offset:3px; }
+
+/* un filet épais ouvre chaque partie, à la place d'un cadre */
+html[lang] body:not(#z) .tb-card,html[lang] body:not(#z) main .card,html[lang] body:not(#z) .ac-p{ background:transparent; border:0; border-top:3px solid var(--encre); border-radius:0; box-shadow:none; padding:16px 0 0; gap:20px; overflow:visible; }
+.tb-hd{ gap:8px; } .tb-hd p{ font-size:17px; line-height:1.4; }
+.tb-2,.tb-2.wide{ gap:60px 56px; } .tb-3,.tb-3.l{ gap:16px; }
+.tb-tw{ margin:0; padding:0; }
+html[lang] body:not(#z) main [style*="gap:20px"]:has(> .card){ gap:60px 56px !important; }
+.xp-leg4 b{ white-space:nowrap; } main [style*="font-size:40px"]{ font-weight:800 !important; font-size:clamp(34px,3.4vw,50px) !important; letter-spacing:-.04em; }
+html[lang] body:not(#z) .ch-tete > .no-print{ gap:12px !important; align-items:flex-end !important; } .ch-tete > .no-print > div{ order:-1; } .ch-tete > .no-print > div:first-of-type{ width:min(360px,100%) !important; } .ch-tete > .no-print > button{ order:2; } .ch-tete > .no-print::after{ content:""; order:1; flex:0 0 100%; }
+.ch-tete > .no-print > div:first-of-type > .lbl:last-child{ position:absolute; top:100%; display:none !important; }
+/* chiffres clés */
+html[lang] body:not(#z) .tb-kpis{ background:transparent; border:0; border-top:3px solid var(--encre); border-radius:0; padding-top:16px; gap:24px 32px; overflow:visible; }
+html[lang] body:not(#z) .tb-kpi{ border:0; padding:0; gap:3px; } .tb-kpi b{ order:-1; font-size:clamp(27px,2.9vw,44px); line-height:1.08; font-weight:800; letter-spacing:-.035em; }
+.tb-kpi span{ font-size:16px; line-height:1.3; color:var(--encre); font-weight:700; } .tb-kpi b + span{ font-weight:500; font-size:15px; color:var(--doux); }
+/* réglages : le badge bleu de l'accueil */
+html[lang] body:not(#z) .ch-reg.ch-reg{ background:var(--bleu) !important; border:0; border-radius:20px; padding:20px 24px 24px !important; color:#FFF; box-shadow:0 16px 34px rgba(16,52,84,.2); }
+html[lang] body:not(#z) .ch-reg .tb-f,html[lang] body:not(#z) .ch-reg > span,html[lang] body:not(#z) .ch-reg .tb-f > span,html[lang] body:not(#z) .ch-reg .tb-err{ color:#FFF !important; font-weight:700; font-size:16px !important; line-height:1.3; }
+html[lang] body:not(#z) .ch-reg .tb-err{ background:#0F2C47; border-radius:8px; padding:8px 12px; }
+html[lang] body:not(#z) .ch-reg .tb-ctl input{ background:#FFF !important; color:#0F2C47 !important; border:0; border-radius:12px; font-weight:800; font-size:20px; letter-spacing:-.015em; min-height:52px; padding:10px 16px; }
+html[lang] body:not(#z) .ch-reg .tb-seg{ background:transparent; border:0; border-radius:0; gap:4px; } html[lang] body:not(#z) .ch-reg .tb-seg button{ color:#FFF; border-radius:999px; font-weight:700; font-size:16px; min-height:52px; padding:8px 16px; } html[lang] body:not(#z) .ch-reg .tb-seg button[aria-pressed=true]{ background:#FFF; color:#103454; }
+html[lang] body:not(#z) .ch-reg [role="group"] > button{ background:transparent !important; border:0 !important; color:#FFF !important; font-weight:700 !important; border-radius:999px !important; } html[lang] body:not(#z) .ch-reg [role="group"] > button[aria-pressed="true"]{ background:#FFF !important; color:#103454 !important; }
+html[lang] body:not(#z) .ch-reg :focus-visible{ outline:3px solid #0F2C47 !important; outline-offset:2px; }
+html[lang] body:not(#z) .ch-reg details summary{ color:#FFF !important; font-weight:700; } html[lang] body:not(#z) .ch-reg details[open] .tb-tw{ background:var(--carte); border-radius:12px; padding:8px 16px; margin:8px 0 14px; } html[lang] body:not(#z) .ch-reg details .tb-btn{ background:#FFF; color:#103454 !important; }
+/* blocs bleus : ce qu'il y a à faire */
+html[lang] body:not(#z) .ch-plan.ch-plan,html[lang] body:not(#z) .tj-3 .tj-pas.tj-pas,html[lang] body:not(#z) .ac-p .ac-cta.ac-cta{ background:var(--bloc) !important; border:0 !important; border-radius:20px; padding:26px 28px 30px !important; color:#FFF; }
+html[lang] body:not(.mt):not(#z) .ch-plan h2,html[lang] body:not(.mt):not(#z) .ch-plan h3,html[lang] body:not(.mt):not(#z) .tj-pas h3,html[lang] body:not(.mt):not(#z) .ac-cta h2,html[lang] body:not(#z) .ch-plan h2,html[lang] body:not(#z) .ch-plan h3,html[lang] body:not(#z) .ch-plan p,html[lang] body:not(#z) .ch-plan .tag,html[lang] body:not(#z) .ch-plan strong,html[lang] body:not(#z) .ch-plan b,html[lang] body:not(#z) .ch-plan label,html[lang] body:not(#z) .ch-plan .tb-chk span,html[lang] body:not(#z) .tj-pas.tj-pas h3,html[lang] body:not(#z) .tj-3 .tj-pas.tj-pas p,html[lang] body:not(#z) .tj-3 .tj-pas.tj-pas a,html[lang] body:not(#z) .ac-cta h2,html[lang] body:not(#z) .ac-cta p{ color:#FFF !important; }
+html[lang] body:not(#z) .ch-plan .tb-steps{ gap:28px 34px; } html[lang] body:not(#z) .ch-plan .tb-steps li{ border:0; padding:0; font-size:16px; line-height:1.42; } html[lang] body:not(#z) .ch-plan .tb-steps b{ font-size:21px; line-height:1.14; font-weight:800; letter-spacing:-.02em; margin-bottom:8px; }
+html[lang] body:not(#z) .ch-plan select{ background:#FFF !important; color:#0F2C47 !important; border:0; } html[lang] body:not(#z) .ch-plan .tb-chk input{ accent-color:#0F2C47; } html[lang] body:not(#z) .ch-plan :focus-visible,html[lang] body:not(#z) .ac-cta :focus-visible{ outline:3px solid #FFF !important; }
+html[lang] body:not(#z) .ch-plan .step b{ background:#FFF; color:#103454 !important; } html[lang] body:not(#z) .ac-cta .tb-btn.tb-btn{ background:#FFF !important; color:#103454 !important; box-shadow:none; } html[lang] body:not(#z) .ac-p:has(> .ac-cta){ border:0; padding:0; }
+/* encarts d'information : plus clairs que le fond, sans contour */
+html[lang] body:not(#z) .tb-sub,html[lang] body:not(#z) .tb-r,html[lang] body:not(#z) .xp-c,html[lang] body:not(#z) main .sub,html[lang] body:not(#z) .tj-3 > div,html[lang] body:not(#z) .tj-sit,html[lang] body:not(#z) .tj-relais,html[lang] body:not(#z) .tb-txt,html[lang] body:not(#z) #app .card [style*="border-radius:12px"]:not(button),html[lang] body:not(#z) #app .card [style*="border-radius:10px"]:not(button):not(input){ background:var(--carte) !important; border:0 !important; border-radius:14px !important; padding:18px 20px !important; }
+html[lang] body:not(#z) .tb-r.on,html[lang] body:not(#z) #app .card [style*="solid #43A5E4"]:not(button){ box-shadow:inset 0 0 0 3px var(--bleu); } html[data-theme="dark"] body:not(#z) .tb-r.on,html[data-theme="dark"] #app .card [style*="solid #43A5E4"]:not(button){ box-shadow:inset 0 0 0 3px #43A5E4; }
+html[lang] body:not(#z) main .card[style*="solid #43A5E4"]{ border:0 !important; border-top:3px solid var(--bleu) !important; }
+html[lang] body:not(#z) main .card[style*="background:#133556"]:not(.ch-reg){ background:var(--carte) !important; border:0 !important; border-radius:20px; padding:24px 28px 28px !important; }
+html[lang] body:not(#z) .tb-ban,html[lang] body:not(#z) .banner{ border-radius:14px; padding:14px 18px; font-size:16px; line-height:1.42; margin:0; }
+.tb-r{ font-size:16px; line-height:1.42; gap:10px; } .tb-r dt{ font-size:14px; } .tb-txt{ font-size:16px; line-height:1.5; }
+.tj-3 h3{ color:var(--encre) !important; } .tj-3 p,.tj-sit p,.tj-relais p{ font-size:17px !important; line-height:1.4 !important; } .tj-plan li,html[lang] body:not(#z) .tj-plan li.tj-plan{ border-color:var(--trait) !important; font-size:16px; line-height:1.42; } .tj-quand b{ font-weight:800; font-size:17px; color:var(--encre); }
+/* boutons */
+html[lang] body:not(#z) .tb-btn,html[lang] body:not(#z) main .btn,html[lang] body:not(#z) .tj-act,html[lang] body:not(#z) .tj-more,html[lang] body:not(#z) .ch-tete button#share-btn,html[lang] body:not(#z) .ch-tete button#pdf-btn,html[lang] body:not(#z) #app a[style*="border-radius:999px"],html[lang] body:not(#z) #app form button[type=submit]{ border:0 !important; border-radius:12px !important; font-weight:700 !important; font-size:16px !important; line-height:1.2 !important; min-height:46px; padding:12px 18px 13px !important; background:transparent !important; color:var(--encre) !important; box-shadow:inset 0 0 0 2px var(--encre); }
+html[lang] body:not(#z) .tb-btn.s{ min-height:42px; padding:9px 15px 10px !important; }
+html[lang] body:not(#z) .tb-btn:hover,html[lang] body:not(#z) main .btn:hover,html[lang] body:not(#z) .tj-act:hover,html[lang] body:not(#z) .tj-more:hover,html[lang] body:not(#z) .ch-tete button#pdf-btn:hover{ background:var(--encre) !important; color:var(--fond) !important; }
+html[lang] body:not(#z) .tb-btn.p,html[lang] body:not(#z) main .btn.p,html[lang] body:not(#z) .tj-act.p,html[lang] body:not(#z) .ch-tete button#share-btn,html[lang] body:not(#z) #app a[style*="border-radius:999px"],html[lang] body:not(#z) #app form button[type=submit]{ background:var(--fort) !important; color:var(--surfort) !important; box-shadow:none; }
+html[lang] body:not(#z) .tb-btn.p:hover,html[lang] body:not(#z) main .btn.p:hover,html[lang] body:not(#z) .tj-act.p:hover,html[lang] body:not(#z) .ch-tete button#share-btn:hover,html[lang] body:not(#z) #app a[style*="border-radius:999px"]:hover,html[lang] body:not(#z) #app form button[type=submit]:hover{ background:var(--bleu) !important; color:#FFF !important; }
+html[lang] body:not(#z) .ch-tete button#share-btn,html[lang] body:not(#z) .ch-tete button#pdf-btn{ margin-top:0 !important; }
+html[lang] body:not(#z) .tb-x{ font-size:15px; color:var(--doux); }
+/* choix */
+html[lang] body:not(#z) main .tb-seg,html[lang] body:not(#z) main [role="tablist"]{ background:var(--carte); border:0; border-radius:12px; } .tb-seg button,html[lang] body:not(#z) [role="tab"]{ font-size:16px; font-weight:600; }
+html[lang] body:not(#z) main .tb-seg button[aria-pressed=true],html[lang] body:not(#z) main [role="tab"][aria-selected="true"],html[lang] body:not(#z) main .tj-seg button[aria-pressed="true"]{ background:var(--fort) !important; color:var(--surfort) !important; border-color:transparent !important; font-weight:700; border-radius:12px; }
+html[lang] body:not(#z) main .tj-seg button{ border:0; border-radius:12px; font-size:16px; min-height:44px; background:var(--carte); color:var(--encre); font-weight:600; } html[lang] body:not(#z) #taches .no-print .tj-seg button:not([aria-pressed="true"]),html[lang] body:not(#z) #piste-detail .tj-seg button:not([aria-pressed="true"]){ background:var(--fond); }
+html[lang] body:not(#z) .ch-tete [role="group"]{ border:0 !important; background:var(--carte); border-radius:12px !important; margin-top:0 !important; } html[lang] body:not(#z) .ch-tete [role="group"] button{ font-weight:600 !important; border-radius:12px; } html[lang] body:not(#z) .ch-tete [role="group"] button[aria-pressed="true"]{ background:var(--fort) !important; color:var(--surfort) !important; }
+html[lang] body:not(#z) main .tb-chip,html[lang] body:not(#z) main .chip{ border-radius:8px; font-size:14px; line-height:1.3; padding:4px 9px; font-weight:600; }
+/* champs */
+html[lang] body:not(#z) .tb input[type=text],html[lang] body:not(#z) .tb input[type=number],html[lang] body:not(#z) .tb input[type=email],html[lang] body:not(#z) .tb select,html[lang] body:not(#z) .in,html[lang] body:not(#z) #app #tq,html[lang] body:not(#z) #app #alert-email{ border:0 !important; border-radius:10px !important; box-shadow:inset 0 0 0 1.5px var(--trait); background:var(--carte) !important; color:var(--encre) !important; font-weight:600; font-size:16px; }
+html[lang] body:not(#z) #app #tq,html[lang] body:not(#z) .in#metier-q{ box-shadow:inset 0 0 0 2px var(--encre); font-weight:800; font-size:19px; letter-spacing:-.015em; padding:12px 16px; border-radius:12px !important; min-height:50px !important; }
+html[lang] body:not(#z) .tb :focus-visible,html[lang] body:not(#z) #app :focus-visible,html[lang] body:not(#z) main.wrap :focus-visible{ outline:3px solid var(--encre) !important; outline-offset:2px; }
+html[lang] body:not(#z) .ck{ background:var(--carte); border:0 !important; border-radius:12px; font-size:16px; padding:12px 14px; font-weight:600; color:var(--encre); } html[lang] body:not(#z) .ck:has(input:checked){ box-shadow:inset 0 0 0 2px var(--encre); } html[lang] body:not(#z) .ck input{ accent-color:var(--bleu); } html[lang] body:not(#z) .f,html[lang] body:not(#z) legend{ font-size:17px !important; font-weight:700; color:var(--encre) !important; } html[lang] body:not(#z) .f .lbl,html[lang] body:not(#z) legend .lbl,html[lang] body:not(#z) .f > span{ font-weight:500; }
+html[lang] body:not(#z) .tj-bub span{ font-size:16px; border-radius:12px; font-weight:600; } html[lang] body:not(#z) .tj-item{ font-size:16px; line-height:1.35; border-radius:12px; } html[lang] body:not(#z) .tj-bub input:checked + span{ background:var(--bleu); border-color:var(--bleu); font-weight:600; }
+/* tableaux et barres */
+.tb table,html[lang] body:not(#z) main table{ font-size:16px; line-height:1.35; } .tb th,html[lang] body:not(#z) main th{ font-size:15px; font-weight:700; color:var(--doux) !important; } .tb th,.tb td,html[lang] body:not(#z) main th,html[lang] body:not(#z) main td{ border-color:var(--trait) !important; } .tb .tb-note{ font-size:14px !important; } .tb-tw select,.tb-tw input{ font-size:15px !important; }
+.tb-row,.tb-cov,.tb-list,.tb-al > div{ font-size:16px; line-height:1.35; } .tb-row strong{ font-size:17px; } .tb-al output,.tb-al .v{ font-size:16px; font-weight:700; } .tb-leg{ font-size:15px; font-weight:600; }
+html[lang] body:not(#z) main th{ text-transform:none; letter-spacing:0; } main .card > .chip{ align-self:flex-start; }
+/* la bande de 25 cubes : orange IA actuelle, jaune IA plus fiable, bleu ce qui reste humain */
+html[lang] body:not(#z) .tb-m{ height:18px; border-radius:3px; background:var(--ch-humain); -webkit-mask:repeating-linear-gradient(90deg,#000 0 calc(4% - 1.5px),transparent calc(4% - 1.5px) 4%); mask:repeating-linear-gradient(90deg,#000 0 calc(4% - 1.5px),transparent calc(4% - 1.5px) 4%); } html[lang] body:not(#z) .tb-row .tb-m{ height:26px; } html[lang] body:not(#z) .tb-m.nd{ background:var(--trait); }
+html[lang] body:not(#z) .tb-m i.x{ background:var(--ch-plus); border-radius:0; } html[lang] body:not(#z) .tb-m i.n{ background:var(--ch-ia); box-shadow:none; border-radius:0; } td .tb-m + .num{ display:block; margin-top:5px; font-size:15px; }
+.tb-split i{ font-size:15px; font-weight:700; }
+html[lang] body:not(#z) .tb details.tb-card{ padding:12px 0 0; } html[lang] body:not(#z) summary{ color:var(--encre) !important; font-weight:700 !important; font-size:17px !important; } html[lang] body:not(#z) .ch-plan summary{ color:#FFF !important; }
+/* fenêtre « Exporter en image » */
+html[lang] body:not(#z) #share-dlg > div{ background:var(--fond2) !important; border:0 !important; border-radius:20px !important; padding:26px !important; font-size:16px; } html[lang] body:not(#z) #share-dlg h2{ font-size:30px !important; line-height:1.08; } html[lang] body:not(#z) #share-dlg p{ font-size:16px !important; line-height:1.42 !important; } html[lang] body:not(#z) #share-dlg img{ border:0 !important; }
+html[lang] body:not(#z) #share-dlg [role="group"]{ border:0 !important; background:var(--carte); border-radius:12px !important; } html[lang] body:not(#z) #share-dlg .cur-btn{ font-size:16px; font-weight:600; border-radius:12px; color:var(--encre); } html[lang] body:not(#z) #share-dlg .cur-btn[aria-pressed="true"]{ background:var(--fort); color:var(--surfort); }
+html[lang] body:not(#z) #share-dlg a,html[lang] body:not(#z) #share-dlg button:not(.cur-btn){ border:0 !important; border-radius:12px !important; font-weight:700 !important; font-size:16px !important; background:transparent !important; color:var(--encre) !important; box-shadow:inset 0 0 0 2px var(--encre); } html[lang] body:not(#z) #share-dlg #share-dl{ background:var(--fort) !important; color:var(--surfort) !important; box-shadow:none; }
+/* présentation */
+html[lang] body:not(#z) .ac-hd{ padding:0 0 26px; border:0; gap:14px; } .ac-hd p{ font-size:19px; line-height:1.42; }
+html[lang] body:not(#z) .ac-g{ background:transparent; gap:40px 48px; } html[lang] body:not(#z) .ac-g > *{ background:transparent; padding:0; } .ac-g p{ font-size:17px; line-height:1.45; } html[lang] body:not(#z) .ac-g h3{ font-size:23px !important; }
+html[lang] body:not(#z) .ac-g .xp-c{ background:transparent !important; border-top:1px solid var(--trait) !important; border-radius:0 !important; padding:13px 0 0 !important; font-size:16px; line-height:1.42; } html[lang] body:not(#z) .ac-g .xp-c strong{ font-size:18px; line-height:1.25; }
+html[lang] body:not(#z) .ac-g.g4:has(.fo-price){ gap:16px; } html[lang] body:not(#z) .ac-g.g4:has(.fo-price) > *{ background:var(--carte); border-radius:20px; padding:22px; } html[lang] body:not(#z) .ac-g.g4:has(.fo-price) > .hi{ box-shadow:inset 0 0 0 3px var(--bleu); } .fo-price b,.ac-dl dd:not(.s){ font-size:38px !important; line-height:1.1 !important; font-weight:800 !important; letter-spacing:-.04em; } .fo-price + .tb-note{ margin-top:-6px; }
+.ac-l{ font-size:16px; line-height:1.4; } .ac-top{ font-size:17px; font-weight:700; } .ac-step{ display:none; } .ac-n .xp-av{ width:44px; height:44px; border-radius:12px; background:var(--bleu); color:#FFF; font-weight:800; font-size:21px; }
+html[lang] body:not(#z) .fo-b{ border-top:0; margin-top:44px; } html[lang] body:not(#z) .fo-pad{ padding:0; } .tb .fo-cmp th[scope=row]{ font-size:16px; line-height:1.35; }
+/* exemples : un tableau posé sur la page, portrait low poly */
+html[lang] body:not(#z) .xp-app{ background:var(--carte); border:0; border-radius:20px; box-shadow:0 16px 34px rgba(16,52,84,.12); } html[data-theme="dark"] body:not(#z) .xp-app{ box-shadow:none; }
+html[lang] body:not(#z) .xp-app h2{ font-size:22px !important; } .xp-s{ padding:24px; } html[lang] body:not(#z) .xp-app .xp-c{ background:var(--fond) !important; padding:13px 15px !important; font-size:16px; line-height:1.38; }
+.xp-who{ flex-direction:column; align-items:flex-start; gap:8px; } .xp-pt{ display:flex; } .xp-pt img{ display:block; width:min(190px,100%); height:auto; margin:-8px 0 -6px -6px; } .xp-pt img + img{ margin-left:-52%; } .xp-pt:has(img + img) img{ width:58%; }
+.xp-av{ border-radius:10px; font-weight:800; } .xp-dl,.xp-fb,.xp-act,.xp-leg4,.xp-tip,.xp-ends{ font-size:16px; line-height:1.38; } .xp-dl dt,.xp-act span,.xp-ends small{ font-size:14px; } .xp-dl dd,.xp-ends{ font-weight:700; } .xp-tabs button{ font-size:16px; font-weight:600; } .xp-tabs button[aria-pressed=true]{ font-weight:700; border-bottom-width:3px; border-color:var(--bleu); } .xp-path i{ height:12px; border-radius:3px; } .xp-act li{ grid-template-columns:86px minmax(0,1fr); }
+html[lang] body:not(#z) .xp-th button{ border:0; border-radius:14px; background:var(--carte); } html[lang] body:not(#z) .xp-th button[aria-pressed=true]{ box-shadow:0 0 0 3px var(--bleu); background:var(--carte); } .xp-th strong{ font-weight:700; font-size:16px; } .xp-th .im,.xp-im{ border:0; }
+/* démonstration et pied de page */
+html[lang] body:not(#z) .dm{ border:0; border-radius:20px; background:var(--fond2); } html[lang] body:not(#z) .dm-h h2{ font-size:28px; font-weight:800; letter-spacing:-.03em; color:var(--encre); } .dm-s,.dm-a{ font-size:16px; } .dm-s li::before{ font-weight:800; }
+.tb-foot{ font-size:15px; }
+}
+@media screen and (max-width:1000px){
+  .ch-scene,.ch-scene.foule{ position:relative; display:block; right:auto; width:calc(100% - 2*var(--tj-pad)); height:min(72vw,360px); margin:6px var(--tj-pad) 0; } .ch-scene.foule{ width:100%; margin:0; height:230px; -webkit-mask:linear-gradient(transparent,#000 22%,#000 72%,transparent); mask:linear-gradient(transparent,#000 22%,#000 72%,transparent); }
+  html[lang] body:not(#z) .tb > .tb-head,html[lang] body:not(#z) .ch-tete,html[lang] body:not(#z) .ac > .tb-head{ min-height:0; max-width:none; }
+  html[lang] body:not(#z) .tb,html[lang] body:not(#z) .ac,html[lang] body:not(#z) #app > div > div,html[lang] body:not(#z) [role="tabpanel"]:not([hidden]){ gap:44px !important; } .tb-2,.tb-2.wide,html[lang] body:not(#z) main [style*="gap:20px"]:has(> .card){ gap:44px !important; }
+}
+@media screen and (max-width:900px){ .tj-bar{ flex-wrap:wrap; padding-top:16px; } .tj-tabs{ flex-wrap:nowrap; overflow-x:auto; max-width:100%; scrollbar-width:thin; padding-bottom:6px; } .tj-tabs a{ white-space:nowrap; } }
+@media screen and (max-width:720px){ html[lang] body:not(#z) .ch-reg.ch-reg,html[lang] body:not(#z) .ch-plan.ch-plan,html[lang] body:not(#z) .ac-p .ac-cta.ac-cta{ padding:18px 18px 22px !important; } .tb-row{ gap:6px 12px; } .tb-lead{ font-size:17px; } html[lang] body:not(#z) .tb-kpis{ grid-template-columns:1fr 1fr; } .tb-kpi:nth-child(n+3){ border:0 !important; } }
+@media print{ html[lang] body:not(#z) .tb .tb-m.tb-m:not(.nd){ background-color:#1C77BA !important; } .ch-scene,.xp-pt{ display:none !important; } html[lang] body:not(#z) .tb .tb-m.tb-m i.n{ background-color:#F08A24 !important; } html[lang] body:not(#z) .tb .tb-m.tb-m i.x{ background-color:#F6CF7E !important; } }

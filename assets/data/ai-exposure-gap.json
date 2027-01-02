@@ -1,14 +1,16 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "version": "1.0",
+  "version": "1.1",
   "source_primary": "Anthropic Economic Index · Massenkoff M. & McCrory P. · Labor market impacts of AI: A new measure and early evidence · 5 mars 2026",
   "source_urls": [
     "https://www.anthropic.com/research/labor-market-impacts",
-    "https://cdn.sanity.io/files/4zrzovbb/website/2b5bbaf2c1eb81dbf6e6fb813c1a24e35a64d376.pdf"
+    "https://cdn.sanity.io/files/4zrzovbb/website/2b5bbaf2c1eb81dbf6e6fb813c1a24e35a64d376.pdf",
+    "https://www.anthropic.com/research/economic-index-december-2026-report",
+    "https://huggingface.co/datasets/Anthropic/EconomicIndex/tree/main/labor_market_impacts/2026_12"
   ],
   "methodology": "Comparaison de l'exposition THÉORIQUE des tâches d'une famille professionnelle aux LLM (Eloundou et al. 2023, β sur tâches O*NET) et de l'exposition OBSERVÉE dérivée des conversations Claude réelles dans des contextes professionnels (Anthropic Economic Index, datasets août et novembre 2025). Les tâches sont agrégées au niveau occupation puis pondérées par emploi total au niveau famille SOC US.",
   "license": "Données publiques Anthropic Economic Index. Transposition FR/CH par l'observatoire selon mapping SOC → ROME (France) et SOC → NP 2010 (Suisse) avec ajustement par parts d'emploi nationales.",
-  "compiled_at": "2026-05-12",
+  "compiled_at": "2026-12-16",
   "context": {
     "fr": {
       "title": "L'écart entre ce que l'IA <em>pourrait faire</em> et ce qu'elle <em>fait vraiment</em>.",
@@ -29,7 +31,9 @@
       "theoretical": 94.3,
       "observed": 35.8,
       "fr_rome_mapping": "M18 (systèmes d'information et numérique)",
-      "ch_np2010_mapping": "Groupe 25 (spécialistes en TIC)"
+      "ch_np2010_mapping": "Groupe 25 (spécialistes en TIC)",
+      "observed_2026_12": 42.8,
+      "observed_change_unweighted_pp": 7.4
     },
     {
       "code": "BUS_FIN",
@@ -38,7 +42,9 @@
       "theoretical": 94.3,
       "observed": 28.4,
       "fr_rome_mapping": "C (banque, assurance, immobilier) + M16 (comptabilité, gestion)",
-      "ch_np2010_mapping": "Groupe 24 (spécialistes administration et commerce) + 33 (employés finance)"
+      "ch_np2010_mapping": "Groupe 24 (spécialistes administration et commerce) + 33 (employés finance)",
+      "observed_2026_12": 32.2,
+      "observed_change_unweighted_pp": 2.3
     },
     {
       "code": "MGMT",
@@ -47,7 +53,9 @@
       "theoretical": 91.3,
       "observed": 14.0,
       "fr_rome_mapping": "M13 (direction d'entreprise) + M14 (direction de pôle)",
-      "ch_np2010_mapping": "Groupe 11-14 (dirigeants et cadres supérieurs)"
+      "ch_np2010_mapping": "Groupe 11-14 (dirigeants et cadres supérieurs)",
+      "observed_2026_12": 15.8,
+      "observed_change_unweighted_pp": 1.2
     },
     {
       "code": "OFFICE_ADMIN",
@@ -56,7 +64,9 @@
       "theoretical": 90.0,
       "observed": 34.3,
       "fr_rome_mapping": "M15 (logistique) + M16 (comptabilité) + M17 (relations clients)",
-      "ch_np2010_mapping": "Groupe 41-44 (employés de bureau)"
+      "ch_np2010_mapping": "Groupe 41-44 (employés de bureau)",
+      "observed_2026_12": 38.9,
+      "observed_change_unweighted_pp": 2.6
     },
     {
       "code": "LEGAL",
@@ -65,7 +75,9 @@
       "theoretical": 89.0,
       "observed": 20.4,
       "fr_rome_mapping": "K (services à la collectivité, professions juridiques)",
-      "ch_np2010_mapping": "Groupe 261 (spécialistes du droit)"
+      "ch_np2010_mapping": "Groupe 261 (spécialistes du droit)",
+      "observed_2026_12": 21.5,
+      "observed_change_unweighted_pp": 1.2
     },
     {
       "code": "ARCH_ENG",
@@ -74,7 +86,9 @@
       "theoretical": 84.8,
       "observed": 18.0,
       "fr_rome_mapping": "H1 (études et conception) + F1 (études du BTP)",
-      "ch_np2010_mapping": "Groupe 21 (architectes, ingénieurs)"
+      "ch_np2010_mapping": "Groupe 21 (architectes, ingénieurs)",
+      "observed_2026_12": 23.0,
+      "observed_change_unweighted_pp": 1.1
     },
     {
       "code": "ARTS_MEDIA",
@@ -83,7 +97,9 @@
       "theoretical": 83.7,
       "observed": 19.2,
       "fr_rome_mapping": "L (arts et façonnage d'ouvrages d'art) + E (communication, média)",
-      "ch_np2010_mapping": "Groupe 26 (spécialistes des arts et de la création) + 264 (journalistes)"
+      "ch_np2010_mapping": "Groupe 26 (spécialistes des arts et de la création) + 264 (journalistes)",
+      "observed_2026_12": 20.8,
+      "observed_change_unweighted_pp": 1.2
     },
     {
       "code": "LIFE_SCI",
@@ -92,7 +108,9 @@
       "theoretical": 77.0,
       "observed": 28.0,
       "fr_rome_mapping": "K1 (services de l'enseignement supérieur) + recherche en sciences",
-      "ch_np2010_mapping": "Groupe 21 (spécialistes des sciences) + 23 (spécialistes de l'enseignement)"
+      "ch_np2010_mapping": "Groupe 21 (spécialistes des sciences) + 23 (spécialistes de l'enseignement)",
+      "observed_2026_12": 30.1,
+      "observed_change_unweighted_pp": 0.9
     },
     {
       "code": "SALES",
@@ -101,7 +119,9 @@
       "theoretical": 62.0,
       "observed": 26.9,
       "fr_rome_mapping": "D (commerce, vente et grande distribution)",
-      "ch_np2010_mapping": "Groupe 52 (vendeurs et démonstrateurs)"
+      "ch_np2010_mapping": "Groupe 52 (vendeurs et démonstrateurs)",
+      "observed_2026_12": 29.4,
+      "observed_change_unweighted_pp": 2.2
     },
     {
       "code": "EDU",
@@ -110,7 +130,9 @@
       "theoretical": 61.7,
       "observed": 18.2,
       "fr_rome_mapping": "K2 (enseignement et formation)",
-      "ch_np2010_mapping": "Groupe 23 (spécialistes de l'enseignement)"
+      "ch_np2010_mapping": "Groupe 23 (spécialistes de l'enseignement)",
+      "observed_2026_12": 19.6,
+      "observed_change_unweighted_pp": 1.0
     },
     {
       "code": "HEALTH",
@@ -119,7 +141,9 @@
       "theoretical": 59.9,
       "observed": 6.0,
       "fr_rome_mapping": "J (santé)",
-      "ch_np2010_mapping": "Groupe 22 (spécialistes de la santé) + 32 (techniciens médecine et santé)"
+      "ch_np2010_mapping": "Groupe 22 (spécialistes de la santé) + 32 (techniciens médecine et santé)",
+      "observed_2026_12": 7.1,
+      "observed_change_unweighted_pp": 0.7
     },
     {
       "code": "FARM",
@@ -128,7 +152,13 @@
       "theoretical": 22.0,
       "observed": 2.0,
       "fr_rome_mapping": "A (agriculture et pêche, espaces naturels)",
-      "ch_np2010_mapping": "Groupe 6 (agriculteurs) + 92 (manoeuvres agriculture)"
+      "ch_np2010_mapping": "Groupe 6 (agriculteurs) + 92 (manoeuvres agriculture)",
+      "observed_2026_12": 2.0,
+      "observed_change_unweighted_pp": 0.0
     }
-  ]
+  ],
+  "update_2026_12": {
+    "fr": "Décembre 2026 : Anthropic a révisé les scores d'exposition observée (nouvelle correspondance O*NET 20.1 → 27.2, même usage d'août et novembre 2025). Le champ observed_2026_12 applique à chaque famille la variation relative de la moyenne non pondérée des scores de ses métiers SOC entre la version de mars et celle de décembre 2026 · estimation de l'observatoire, faute de pondération par l'emploi US. Le champ observed conserve la valeur publiée en mars 2026.",
+    "en": "December 2026: Anthropic revised its observed exposure scores (new O*NET 20.1 → 27.2 crosswalk, same August and November 2025 usage). The observed_2026_12 field applies to each family the relative change in the unweighted mean score of its SOC occupations between the March and December 2026 versions · observatory estimate, as US employment weights are not applied. The observed field keeps the value published in March 2026."
+  }
 }

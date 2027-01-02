@@ -7,6 +7,7 @@ Inputs:  /tmp/data_in_ch/dist/*
 Outputs: /home/claude/site/assets/data/*-ch.json
 """
 import json
+import re
 from pathlib import Path
 
 SRC_DIR = Path("/tmp/data_in_ch/dist")
@@ -38,6 +39,16 @@ NP_DOMAINS = {
 }
 
 # === IA type inference (same heuristic as France) ===
+FAMILLES = re.compile(r"^(Eloundou et al\.|Gmyrek et al\.|ILO WP140|Massenkoff & McCrory|"
+                      r"Anthropic Economic Index déc|Digital Planet · Tufts)")
+
+
+def publiee(s):
+    """Chiffre publié métier par métier : même règle que notePubliee() dans ch/ et fr/index.html."""
+    return s["val"] is not None and s["val"] <= 10 and bool(FAMILLES.match(s["src"])) \
+        and not s["src"].endswith(" · source à confirmer")
+
+
 def infer_ai_type(src_text: str) -> str:
     s = (src_text or "").lower()
     if any(k in s for k in ["agentique", "agent", "richmond", "openai jobs"]):
@@ -72,10 +83,10 @@ def compile_metiers():
     metiers = []
     for job in unique_jobs:
         sources = job.get("sources", [])
-        sorted_src = sorted(sources, key=lambda s: (s["tier"], -s["year"])) if sources else []
+        sorted_src = sorted(filter(publiee, sources), key=lambda s: (s["tier"], -s["year"]))
         primary_score = sorted_src[0]["val"] if sorted_src else None
 
-        scores = [s["val"] for s in sources if isinstance(s["val"], (int, float))]
+        scores = [s["val"] for s in sources if publiee(s)]
         avg_score = round(sum(scores) / len(scores), 1) if scores else None
 
         sources_clean = []
@@ -86,6 +97,7 @@ def compile_metiers():
                 "year": s["year"],
                 "citation": s["src"],
                 "ai_type": infer_ai_type(s["src"]),
+                "published_per_occupation": publiee(s),
             })
 
         metier = {
@@ -97,7 +109,7 @@ def compile_metiers():
             "headcount_ch_2024": job.get("eff"),
             "exposure_score_primary": primary_score,
             "exposure_score_avg": avg_score,
-            "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
+            "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true. Une valeur de source supérieure à 10 est un pourcentage.",
             "rationale_value": job.get("rat"),  # numeric (0 or score)
             "reconversion_paths": [
                 {"role": rn["t"], "explanation_fr": rn["x"]}

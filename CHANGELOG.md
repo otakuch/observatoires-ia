@@ -4,6 +4,551 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Scores fondés sur les seuls chiffres publiés (2 janvier 2027)
+
+### Changed
+
+- Le score d'un métier ne retient que les chiffres publiés métier par métier (Eloundou et al., OIT,
+  Massenkoff & McCrory / Anthropic, Tufts). Les autres sources restent listées comme contexte
+- Sans chiffre publié (96 métiers suisses, 81 français), le métier affiche « n.d. » et sort des moyennes, des filtres
+  de score et des classements
+- Données ouvertes 0.4.0 : champ `published_per_occupation` par source, `exposure_score_avg` et `exposure_score_primary`
+  calculés sur ces seules sources, `null` sinon
+- Méthodologie réécrite dans les quatre langues de /ch/ et sur /fr/. Textes sur une correction suisse des scores Tufts
+  et sur un facteur réglementaire retirés : aucun des deux n'entre dans le calcul
+
+### Fixed
+
+- Mêmes sources et mêmes pistes d'évolution partout : pages Métiers, Trajectoires et données ouvertes. Les 26 métiers
+  français concernés reprennent les pistes de /fr/, accents corrigés
+- Massenkoff & McCrory : chiffre publié pour « DJ / Producteur musical » (SOC 27-3011, 6,3 %), niveau T1 partout
+- Liens vers le formulaire de contact depuis trois Dispatchs, adresse e-mail de /ch/
+
+## [Unreleased] · Revue de cohérence des notes (2 janvier 2027)
+
+### Fixed
+
+- Massenkoff & McCrory : 19 notes françaises du jeu de données, et les notes équivalentes des pages /ch/ et /fr/,
+  reprennent le pourcentage de job_exposure.csv (mars 2026). Doublons de la même étude retirés
+- Digital Planet · Tufts : la note suit la correction de 20 % écrite dans la citation (score publié x 0,8)
+- /fr/ : les parts de tâches Coface (en %) ne comptent plus comme des notes sur 10, comme dans Trajectoires
+- Années des sources alignées sur l'année citée. Eloundou et al. en 2024 partout
+- Trajectoires reprend exactement les sources des données ouvertes (49 métiers en avaient moins)
+- Copies src/ et src/site/ des données identiques à assets/
+
+### Added
+
+- Mention « source à confirmer » étendue à toutes les citations qui ne permettent pas de retrouver le document
+
+## [Unreleased] · Notes de l'OIT en France et sources à confirmer (2 janvier 2027)
+
+### Fixed
+
+- France : 30 notes de l'OIT (document de travail 140) reprennent le score publié par les auteurs. 17 dépassaient
+  d'au moins 1 point le chiffre de leur propre citation. 7 citations visaient un mauvais métier ou une mauvaise moyenne
+
+### Added
+
+- Suisse : mention « source à confirmer » sur les notes dont le document n'a pas été retrouvé ou ne donne pas de note
+  par métier (McKinsey, NZZ, Le Temps, France Stratégie, Acemoglu & Restrepo, Goldman Sachs, 2 à 3 notes de l'OIT).
+  Notes et scores inchangés. Sur /ch/, la fiche du métier indique combien de notes sont à confirmer
+
+## [Unreleased] · Notes sans valeur par métier retirées (2 janvier 2027)
+
+### Removed
+
+- 99 notes que leur source ne publie pas par métier. Suisse : WEF Future of Jobs 2025 (59, croissance de
+  l'emploi par fonction, pas d'exposition), MIT CCI (24, part de la valeur de l'IA par activité) et Eloundou et al.
+  sans métier équivalent (10). France : Eloundou et al. sans métier équivalent (6). Aucun métier sans source
+
+### Fixed
+
+- Suisse : 42 notes de l'OIT (document de travail 140) reprennent le score moyen publié par métier ISCO-08
+  (github.com/pgmyrek/2025_GenAI_scores_ISCO08) au lieu d'une valeur unique de 2 (et de 5 pour l'enseignement
+  primaire). Rattachement aux métiers ISCO fait par l'observatoire, « métier proche » signalé
+- Notes répétées laissées en place, source introuvable ou non consultable : McKinsey, NZZ, Le Temps,
+  France Stratégie, Acemoglu & Restrepo, Goldman Sachs
+
+## [Unreleased] · Notes Eloundou et al. remplacées par les chiffres de l'étude (2 janvier 2027)
+
+### Fixed
+
+- 222 notes attribuées à Eloundou et al. (148 en Suisse, 74 en France) étaient des valeurs arrondies par famille.
+  Elles reprennent l'indice β noté par GPT-4 du fichier publié par les auteurs (github.com/openai/GPTs-are-GPTs,
+  data/occ_level.csv), multiplié par 10, pour le métier O*NET déjà rattaché à chaque métier. Chaque citation
+  nomme le métier américain et son code ; 33 rattachements à un métier proche sont signalés
+- Moyennes recalculées, y compris 44 moyennes des fichiers de données qui ne correspondaient plus à leurs sources
+- 16 notes sans métier équivalent dans l'étude restent à traiter : 10 en Suisse, 6 en France
+
+## [Unreleased] · Sources vérifiées pour l'assistante de direction (2 janvier 2027)
+
+### Fixed
+
+- Suisse, assistante de direction : deux sources de potentiel ajoutées (Eloundou et al. 6,5 ; OIT, document
+  de travail 140, 5,4) à la seule note d'usage constaté (2,3). Moyenne 4,7, et explication de l'écart dans la fiche
+- Suisse, secrétaire médical·e : tâches de l'orientation gestion du brevet de médecine ambulatoire corrigées
+  (facturation, encaissements, commandes)
+
+## [Unreleased] · Pistes d'évolution corrigées, roue des compétences (1er janvier 2027)
+
+### Fixed
+
+- Suisse : employé·e de commerce, secrétaire médical·e et assistante de direction affichaient les pistes
+  et deux notes d'études d'un présentateur TV. Pistes réécrites à partir des brevets et diplômes fédéraux
+  (orientation.ch), deux notes retirées, moyennes recalculées
+- Suisse : pistes et sources absentes de la fiche pour le designer d'interaction et le chef de projet IT,
+  sources absentes pour le data scientist, reprises de la page Métiers en Suisse
+- Suisse : 22 métiers renvoyaient à des dispositifs ou termes français (RE2020, ENM, PLIE, RASED, SACD…) ou
+  comportaient une coquille
+- France : domaines décalés (Inconnu, Recherche, Éducation) remis sur Médias & Audiovisuel, Droit &
+  Justice, Immobilier & Conseil, Éducation & Formation ; ESPE devient INSPÉ
+- Un métier voisin n'est plus proposé comme « moins exposé » si l'IA actuelle y réalise plus de travail
+
+### Added
+
+- Tableau de bord personnel : roue des compétences, niveau actuel et niveau visé, à remplir soi-même
+  (`trajectoires-roue.js`, commun avec les exemples)
+
+## [Unreleased] · Charte illustrée sur tout le site, version dosée (1er janvier 2027)
+
+### Changed
+
+- En-têtes clairs, titres serrés et boutons à angles doux sur toutes les pages hors Trajectoires :
+  `assets/charte-illustree.css`, injectée en dernier par `tools/inject_cm.py`, et une section
+  équivalente dans `ciel-marine-tableaux.css` pour `/ch/` et `/fr/`
+- Illustrations : foule de métiers à l'accueil, trois métiers sur France, Suisse et Europe, aucune
+  sur les tableaux de bord ni les dépêches. Couleurs des graphiques et données inchangées
+
+### Fixed
+
+- Europe : un ancien bloc de jetons gardait cette page en beige, hors de la charte du site
+- Barre du site en anglais : le bouton de thème dépassait à droite à 1 280 px
+
+## [Unreleased] · Trajectoires·ia : la charte de l'accueil sur toutes les pages (1er janvier 2027)
+
+### Changed
+
+- Tableaux de bord, fiche métier, situer, présentation et exemples reprennent la charte de l'accueil :
+  titres, filets, blocs bleus, boutons et scène low poly en tête de page (`trajectoires-charte.css/.js`)
+- Jauge en 25 cubes dans les tableaux de bord, portraits low poly à la place des initiales
+- Image « Exporter en image » de la fiche redessinée, claire et sombre
+- Vignettes et démos animées régénérées
+
+## [Unreleased] · Trajectoires·ia : nouvel accueil illustré (1er janvier 2027)
+
+### Added
+
+- `trajectoires/index.html` : on tape son métier, la scène affiche un poste de travail et un mur de
+  25 cubes (environ 4 % du travail chacun), puis un rapport : plan 2027, tâches, frictions, études,
+  pistes, métiers voisins, comparaison. Listes « plus exposés », « moins exposés », « où évoluer »
+- Image à partager créée sur l'appareil, et image d'aperçu `partage-trajectoires.jpg`
+- `metiers-rapport.json`, généré par `tools/build_tableaux_trajectoires.mjs`
+- Illustrations low poly détaillées (33 personnages au travail, 11 décors, cubes, sols) dans
+  `trajectoires/illustrations/`, modélisées et rendues par `tools/illustrations_low_poly.mjs`
+
+### Changed
+
+- L'ancienne page d'accueil devient `trajectoires/presentation.html` ; les anciens liens vers ses
+  sections (`#formules`, etc.) y renvoient
+- Barre, titres et boutons accordés sur toutes les pages Trajectoires
+
+## [Unreleased] · Singularité analogique, hypothèse à tester (30 décembre 2026)
+
+### Added
+
+- `singularite-analogique.html` (FR et EN) : hypothèse de recherche, six propositions réfutables,
+  huit indicateurs affichés « n.d. », cas du microfilm. Aucun score du site n'en dépend
+- Menu « Méthodologie » déroulant, lien en pied de page et section 13 de la méthodologie
+- Veille : communiqué Kodak du 8 décembre 2026
+
+## [Unreleased] · Trajectoires·ia : suites de l'analyse externe (30 décembre 2026)
+
+### Added
+
+- Recherche de métiers tolérante : féminin, pluriel, accents, fautes légères et mots courants.
+  Sans fiche exacte, la page le dit et propose les métiers les plus proches
+- Fiche métier : « Ma réponse » en 30 secondes, reprise des tâches, du secteur et de l'objectif
+  saisis dans Situer, plan sur 90 jours avec dates et fichier d'agenda, dossier de 2 pages
+  pour un conseiller, relais CEP (France), orientation.ch et viamia (Suisse)
+- `assets/mesure.js` : Google Analytics chargé seulement après accord, choix modifiable en bas de page
+- `assets/polices.css` et `assets/fonts/` : polices hébergées sur le site, plus d'appel à Google Fonts
+- `tools/verifier_trajectoires.mjs` : contrôle des libellés, des échelles et de 210 recherches courantes
+
+### Changed
+
+- Métiers voisins : regroupements par tâches et compétences proches, à relire par des professionnels,
+  à la place du rapprochement par la première lettre du code FAP
+- Seules les notes sur 10 entrent dans la fourchette. Les parts de tâches (Coface) et la prime
+  de prix (Imas & Mandel) s'affichent à part, dans leur unité
+- Mention « Lecture par famille de métiers » quand plusieurs métiers partagent les mêmes sources
+- Accessibilité des pages Trajectoires : contrastes, zones tactiles, repères, lien « Aller au contenu »,
+  liste de recherche utilisable au clavier. Sur téléphone, trois sections longues se déplient à la demande
+
+### Fixed
+
+- `metiers-ia-fr.json` : `exposure_score_avg` de 19 métiers mélangeait des échelles différentes
+- Texte « sans tracker » de la page À propos, qui ne correspondait pas à la pratique
+
+## [Unreleased] · Orientation et embauches de jeunes depuis 2019 (28 décembre 2026)
+
+### Added
+
+- `observatoires/france.html`, section « Choisir ses études » : quadrant interactif et
+  tableau repliable de 36 métiers visés, avec leur exposition à l'IA et les embauches de jeunes en CDI, comparées à 2019 ou à
+  novembre 2022. Point de départ : article d'Alain Goudey sur Parcoursup 2027
+- `assets/data/embauches-jeunes-metiers-lift-2026.json` : données de la section, recalculées
+  depuis le tracker du LIFT (HEC Paris, CC BY 4.0)
+- Veille, indicateur France et tableau `/fr/` v89 (une tuile Prédictions)
+
+### Changed
+
+- Page France, note LIFT : précision sur novembre 2022, sommet d'après-Covid
+
+## [Unreleased] · Trajectoires·ia : tableaux de bord et responsabilités nouvelles (24 décembre 2026)
+
+### Added
+
+- `trajectoires/tableau-personnel.html`, `tableau-equipe.html`,
+  `tableau-organisation.html` : trois tableaux de bord interactifs. Personnel :
+  usage du temps libéré, responsabilités à prendre, plan à 90 jours, texte
+  d'entretien. Équipe et Organisation : démonstrations modifiables (données
+  fictives), saisies gardées dans l'onglet seulement, export CSV pour Organisation
+- `exemples-tableaux.html` : sept exemples remplis (fictifs) en trois colonnes, avec
+  parcours, roue des compétences, actions et activité
+- `trajectoires/index.html` : page principale reprise dans l'interface des tableaux de
+  bord (panneaux à colonnes, aperçu interactif), styles dans `trajectoires-accueil.css`
+- Exemples de tableaux présentés par vignettes cliquables (`trajectoires/vignettes/`,
+  produites par `tools/vignettes_tableaux.mjs`) ; tâches en bulles sélectionnables sur
+  « Situer mon métier » et la fiche métier
+- Démonstrations animées des trois tableaux (`trajectoires/demos/*.gif`, 1920 × 1080,
+  produites par `tools/demos_tableaux.mjs`), ouvertes en pop-up au clic
+- `trajectoires-responsabilites.js` : dix responsabilités nouvelles, classées par
+  règles selon la tendance du métier, les IA en concurrence, les frictions et
+  l'expérience
+- Fiche métier : section « Le temps libéré par l'IA, pour faire quoi ? »
+- Présentation : section sur le temps libéré et l'anticipation côté RH
+- `trajectoires/metiers-tableaux.js`, généré par
+  `tools/build_tableaux_trajectoires.mjs` : à relancer après chaque mise à jour
+  des données de la fiche métier
+
+### Changed
+
+- `trajectoires/index.html`, section Formules : quatre formules par abonnement avec
+  leurs prix (mensuel ou annuel, CHF ou EUR), comparatif et inscription « Me prévenir »
+  par formule (Mailchimp, champ Source). Aucun paiement ni compte à ce stade.
+  Prix et textes à garder identiques dans `trajectoires-formules.js` et la page
+- `exemple-equipe.html` et `exemple-organisation.html` redirigent vers les
+  tableaux de bord, qui reprennent leur contenu avec les scores à jour
+- Onglet « Tableaux de bord » dans la barre Trajectoires·ia
+
+## [Unreleased] · Trajectoires·ia : barre commune, fiche interactive, mode clair (22 décembre 2026)
+
+### Changed
+
+- Les 6 pages `trajectoires/` partagent la barre du site, les onglets et les
+  marges (`trajectoires-commun.css`, `trajectoires-commun.js`)
+- Mode clair par défaut, sans suivre la préférence système ; le mode sombre
+  reste disponible par le bouton
+- Bouton « Partager en image » renommé « Exporter en image »
+- Menu « Pays » : chaque page métiers est rattachée à son pays (pays en gras,
+  métiers en retrait), à l'identique sur tout le site, ordinateur et mobile
+- Menu mobile des tableaux de bord : les liens du groupe « Pays » ne sont plus
+  collés sur une même ligne
+
+### Added
+
+- Fiche métier interactive : choix de la technologie, détail de chaque tâche,
+  retrait des tâches non exercées avec recalcul, filtre des sources par niveau
+  de preuve, adresse de la page synchronisée avec le métier
+- `trajectoires/taches-onet.json` : tâches O*NET, chargées à la demande, au format
+  `[original anglais, traduction]` ; 3971 libellés traduits par une IA, non relus,
+  avec une mention et l'original anglais sur la fiche
+
+### Fixed
+
+- Réintègre les PR #3 et #4 (9 décembre), absentes des livraisons des 18 et 21 décembre
+
+## [Unreleased] · Trajectoires·ia : pleine largeur et impression légère
+
+### Changed
+
+- Pages `trajectoires/` : les blocs occupent toute la largeur de l'écran sur
+  desktop (plus de colonne centrée à 1120-1376 px), marges latérales fluides
+- Accueil Trajectoires·ia : l'introduction « Pourquoi cet outil » passe sur
+  deux colonnes
+- Barre de navigation des pages Trajectoires·ia : ajout de « Métiers en
+  Suisse », « Métiers en France » et « Trajectoires·ia »
+
+### Added
+
+- `trajectoires/trajectoires-print.css` : feuille d'impression partagée,
+  fond blanc, texte sombre, navigation et contrôles masqués, seuls les
+  repères de couleur utiles imprimés, sauts de page propres (A4)
+- Bouton « Imprimer / PDF » sur la fiche trajectoire et les trois exemples
+- Fiche trajectoire : bouton « Partager en image » qui génère dans le
+  navigateur une carte PNG 1200 × 1500 (métier, exposition, tendance, IA la
+  plus en concurrence, 3 pistes, lien vers l'outil), à télécharger ou
+  partager (partage natif sur mobile), avec copie du lien de la fiche
+- Mode clair pour les pages `trajectoires/` (`trajectoires-clair.css`) : il suit
+  le réglage clair/sombre du site (`obs-theme`, sinon préférence système),
+  bouton Clair/Sombre dans la barre du haut
+- Carte « Partager en image » : choix fond sombre ou fond clair
+
+## [Unreleased] · treemap dashboards `/ch/` and `/fr/`
+
+### Fixed · treemap height (2026-12-09)
+
+- The treemap was squeezed to about 160 px on short screens and its SVG was
+  stretched (`preserveAspectRatio="none"`), which distorted the labels. It now
+  takes most of the window height (520 to 960 px, 62 % of the screen on
+  mobile), the matrix tab scrolls to reach the legend, and the SVG keeps its
+  proportions
+
+### Changed · one Ciel & Marine interface for both countries
+
+- `ch/` and `fr/` now hold the live dashboards (first commit: files as
+  deployed, unchanged), so the repository matches the server
+- `assets/ciel-marine-tableaux.css` and `assets/ciel-marine-tableaux.js`:
+  one style layer and one treemap renderer, injected identically into both
+  pages by `tools/inject_tableaux.py` (between `CMT:BEGIN` / `CMT:END`)
+- Charter: navy header, blue for interaction only, orange exposure scale
+  (`--exp-1` to `--exp-5`) on tiles and legend, Figtree throughout
+- Same level of detail: domain tiles show name, average score, number of
+  jobs and a « détail » hint; job tiles show name and weighted score;
+  same back bar, legend, summary bar and detail panel order
+- Switzerland: skip link, ARIA tabs, FR/CH switch, « Plus » menu (À propos,
+  Formations), same tab order as France; empty « Régulation » list column
+  removed; long reinvention note folded into a disclosure
+- France: header subtitle and legend title aligned on Switzerland
+### Added · the dashboards are part of the main site
+
+- Main navigation (« Pays » menu, mobile menu, footer) lists « Métiers en
+  Suisse » (`ch/`) and « Métiers en France » (`fr/`), in every page that
+  inlines `components.js` and in `assets/components.js`
+- Home page: « Tableaux de bord des métiers » section with one card per
+  country
+- Country pages and comparer: links to the dashboards open in the same
+  tab, as site pages (relative `../ch/`, `../fr/`), no longer as external
+- Both dashboards show the site's navy navigation bar (same links, current
+  entry highlighted), which replaces their « Accueil observatoire » tab
+- `sitemap.xml`: `/ch/` and `/fr/`
+
+- No data, score, source, job or domain label changed (checked by comparing
+  the inline data arrays before and after)
+
+## [0.6.3] · 2026-12-07
+
+### Added · Trajectoires·ia (free version)
+
+- New folder `trajectoires/`: `index.html` (presentation), `situer.html`
+  (job, country, sector, experience, tasks) and `trajectoire.html` (job
+  sheet: outlook summary, frictions, competing AI categories, exposure
+  range from the sources, three reinvention paths, 3-step plan). Data
+  embedded from `metiers-ia-ch.json` and `metiers-ia-fr.json`
+- Paid formulas shown as « Bientôt disponible », linked to `contact.html`
+- Tasks, employer sectors, trends, frictions and AI categories per job
+  are editorial (to validate); the average exposure is recomputed from
+  sources normalised to 0-10
+- Nav: « Trajectoires » entry (desktop, mobile, footer), FR and EN keys
+  `nav.trajectoires`; home page section `#trajectoires`; sitemap entries
+- Examples (fictional profiles, observatory data): `exemple-personnelle.html`
+  (Trajectoire personnelle report, chef de communication, Switzerland and
+  France), `exemple-equipe.html` (team interface, Switzerland) and
+  `exemple-organisation.html` (organisation interface, France), presented
+  in a new `#exemples` section of the Trajectoires home page
+- « Exporter en PDF » button on the free job sheet (browser print, A4)
+
+## [0.6.2] · 2026-12-03
+
+### Added · catalogue entry for the economiesuisse special debrief
+
+- `briefings.html`: entry `#S01`, debrief of the economiesuisse round
+  table of 5 November 2026 in Lausanne, « Les PME utilisent déjà l'IA.
+  En 2027, elles devront savoir dire ce qu'elles en font. »
+- Deliberately without a link: `special: true` and `inProgress: true`,
+  two flags the renderer already supports. The card shows « Édition
+  spéciale » and « En cours de rédaction », a plain-text title and
+  « Publication imminente » instead of the reading link. No change to the
+  renderer or the CSS
+- Numbered outside the series (`S01`), since #011 is the Switzerland 2027
+  roadmap; listed first in the catalogue
+
+### Fixed · latest dispatch on the home page
+
+- `tools/sync_data.py` now ignores entries in preparation (`inProgress`)
+  as well as announced ones (`upcoming`) when choosing the « Dernière
+  dépêche » of the home page, which stays on #010
+
+## [0.6.1] · 2026-10-18
+
+### Changed · full-width text and blocks on desktop, block consistency
+
+- Reading caps removed: paragraphs, titles, ledes and boxes now fill the
+  common 1,280 px container instead of stopping at 68ch, 62ch or 680 to
+  1,000 px (main pages, dispatches, briefings, matrices, country sheets)
+- One text edge site-wide: every page now aligns text on the same left
+  and right margins at 1,440 px (112 / 1,328 px); dispatches #008 to #010,
+  #006, the matrices, the style guide and the post-factum #002 were off by
+  32 to 80 px
+- Section rails (« § 01 / rubrique », methodology numbering) moved above
+  the content, as the manifesto and context blocks already were
+- Grids rebalanced where widening left holes: #005 key figures (4 × 2),
+  #002 BCG map (3 × 2), debate and archetype grids (4), Switzerland and
+  France insight cards (3 × 2), home field notes (3), France sector cards
+- Dispatch #002 post-factum brought into the charter: navy header instead
+  of a cream block under white text, readable logo and menu, navy
+  sovereignty band
+- #005 press lede set in Figtree like the rest of the site (was Tinos)
+- Legacy inline colours in dispatches (coral, red, black bars) mapped to
+  the charter like the SVG colours
+- Contrast fixes found during the audit: debate takeaway and Europe
+  clusters in dark mode, JSON schema block on Données, EU column on
+  Comparer, BCG percentages, Europe layer chips, post-factum footer
+- Checked: no horizontal scroll at 390, 834, 1,440 and 1,920 px on the
+  28 pages, no script error, data files unchanged
+
+## [0.6.0] · 2026-10-18
+
+### Added · country sheet with map on the Switzerland and France pages
+
+A « Le pays en un coup d'œil » section now opens both country pages, right
+under the navy header: a map with switchable layers, structural facts with
+source, date and tier, and an accessible table of the map data.
+
+- Switzerland: 26 cantons and lakes; layers official languages, FSO major
+  regions (NUTS 2), concern about AI from the University of Zurich survey
+  (7 May 2026: 49 % French-speaking, 37 % German-speaking, Ticino n.a. since
+  not covered; cantons assigned by majority language, noted on the map);
+  facts 26 cantons, 9,124,300 inhabitants end 2025 (FSO), main languages 2023
+  (FSO), 7 major regions, occupations mapped
+- France: 13 mainland regions plus 5 overseas tiles; layers regions and AI
+  exposure by region, which stays n.a. until a dated regional series exists;
+  facts 18 regions, 101 departments, 69.1 million inhabitants on 1 January
+  2026 (Insee, provisional), occupations mapped
+- Single source `assets/data/fiche-pays.json` (new dataset, CC BY 4.0
+  compilation) and `assets/geo/` (paths pre-projected and simplified);
+  occupation counts read from the métiers files
+- `tools/build_fiche_pays.py` writes the block between `FICHE-PAYS` markers,
+  checks the rest of each page is unchanged, `--check` / `--remove`
+- Works without script (French, first layer) and offline (inline data);
+  follows the site language through the `lang` attribute; labels hidden on
+  phones, data table always available; contrast AA in both themes
+- Map attribution shown under each map. Swiss boundaries: FSO GEOSTAT,
+  free use with attribution, commercial use on request (opendata.swiss
+  « terms_by_ask »). French boundaries: IGN Admin Express, Licence Ouverte
+
+## [0.5.1] · 2026-10-18
+
+### Changed · « Ciel & Marine » on the sub-pages
+
+The 12 dispatches of `briefings/`, the two matrices of `infographies/` and
+`templates/TEMPLATE-dispatch.html` now follow the charter. Same method as the
+main pages: one block between `CM:BEGIN` / `CM:END` markers at the end of
+`<head>`, nothing else changed (checked byte for byte against 0.5.0, scripts
+pass `node --check`), `--remove` restores every page.
+
+- New layer `assets/ciel-marine-sous-pages.css`. Pages built on the site
+  template (dispatches 01 to 04, template, matrices) receive both layers;
+  pages built on the Dispatch·iA kit (05 to 10, #004 sponsored) receive the
+  sub-page layer only, because their own `--measure` and layout tokens must
+  stay untouched
+- `tools/inject_cm.py` now discovers `briefings/`, `infographies/` and
+  `templates/` by itself and picks the family from the page header: a new
+  dispatch gets the charter on the next run
+- Dispatch·iA tokens mapped to the site: cream paper -> white and pale blue,
+  editorial red -> steel, signal blue -> interactive blue, warm ramp ->
+  exposure orange ramp, the #006 colours -> navy and sky; dark theme derived
+  from navy
+- Headers, controls bar, dark bands (TL;DR, call to action, partner word)
+  and footers in navy, with tokens redefined inside each band so every text
+  turns light; cards and KPI tiles placed in a band keep dark text
+- Figtree served from `assets/fonts/` (SIL OFL 1.1, licence included) under
+  the names the kits call (Fraunces, Inter, Instrument Sans): titles and body
+  switch, monospace source lines stay as they are
+- Chart colours written as SVG attributes by the dispatch scripts remapped
+- Footer of dispatches 01 to 04 and of both matrices now linked by
+  `tools/sync_data.py` (last update 1 October 2026, version from this file)
+- Contrast (WCAG AA, light theme, 1440 px), on the six dispatches measured
+  before and after: failing texts 261 -> 26, the rest mostly 10 px chart
+  labels; phone overflow removed on #008, #010 and both matrices
+
+## [0.5.0] · 2026-10-18
+
+### Changed · pages linked to every reference dataset
+
+`tools/sync_data.py` now derives every copied value and every count written
+in the text from `assets/data/` and from the `BRIEFINGS` catalog of
+`briefings.html`. Data files are untouched (checksums identical). Each
+replacement is anchored and must find the expected number of occurrences,
+otherwise the script stops without writing. `--check` exits 1 on drift.
+
+- Home · « Dernière dépêche » block now follows the catalog: #010
+  (16 September 2026) instead of #006 (May 2026), link included
+- Home · field report eyebrow follows the latest entry (October 2026, was
+  April 2026)
+- Footer on every page · last update = most recent data date (1 October
+  2026, was 24 May 2026) · version read from this CHANGELOG
+- Méthodologie · dataset descriptions corrected against the files:
+  indicators FR 15 -> 24, CH 10 -> 18, total 33 -> 42 · up to 18 sources per
+  indicator (was 14) · timeline 2022-2026 (was 2019-2026) · economists FR
+  12 -> 55, CH 18 -> 54, total 42 -> 70 (distinct names)
+- À propos · datasets sentence: 23 -> 42 indicators, 40 -> 104 milestones,
+  38 -> 70 economists, 27 -> 122 field reports
+- Données · new generated list of the 14 analytical datasets (entries,
+  size, compilation date, direct download); the page offered only 2 files
+- Offline fallbacks (exposure and diffusion charts) and the three radars
+  are now checked against their reference on every run
+
+### Changed · reading layout and responsive
+
+New sections 13 to 19 of `assets/ciel-marine.css` (still injected by
+`tools/inject_cm.py`, still removable as one block).
+
+- `--measure` (68ch) defined: it was used by the ds-* blocks but undefined,
+  so their paragraphs ran across the full width
+- One left text edge per screen width: ds-* blocks and closing call to
+  action were 32 px to the left, nested section heads 32 px to the right
+- « label | text » grids (manifesto, context) become one column, label above
+- Field report cards: title no longer overflows onto the summary, date no
+  longer breaks in two
+- Minimum reading sizes on phone: section subtitles 12 -> 16 px, labels and
+  notes 14 px, source lines 12.5 px
+- Tablet: field reports in two columns, cross links stacked; phone: centred
+  call to action left-aligned, full-width buttons, 44 px targets, wide
+  tables scroll inside their box
+- Charts and radars recoloured: exposure in orange, adoption in navy,
+  recruitment decline in dark orange, CH/FR in sky/navy; dark mode plates
+  move from cream paper to Ciel & Marine tokens; radar captions updated
+  (« en orange », « en bleu marine »)
+- `theme-color` set to navy
+
+## [0.4.0] · 2026-10-17
+
+### Changed · « Ciel & Marine » visual charter on the 13 main pages
+
+New additive layer `assets/ciel-marine.css`, injected at the end of each
+page `<head>` by `tools/inject_cm.py` between `CM:BEGIN` / `CM:END`
+markers. No markup, script or data rewritten: overrides by source order
+and tokens only. Removing the block (`--remove`) restores « Encre &
+ardoise » byte for byte.
+
+- Navy navigation, page headers and footer · sky pill CTAs
+- Single sans family (Figtree) · monospace kept for source labels
+- Key figures as floating cards, one colour per figure
+- Editorial emphasis in steel blue, interactive blue reserved to links
+- Light and dark themes, contrasts checked against WCAG 2.1 AA
+
+### Fixed · pages linked to the reference datasets
+
+Each page embeds its own copy of `window.VEILLE_DATA`. Copies had
+drifted: 108, 109 or 121 entries against 122 in `assets/data/veille.json`,
+so the home page missed the 13 latest publications and the Données page
+exported incomplete CSV and JSON files. New `tools/sync_data.py` copies
+the reference files into every page (no value changed, rest of each file
+checked identical) and updates the entry counts and sizes shown on
+`donnees.html` (veille.json was shown as 6 entries, ~3 KB).
+Run it after every data update; `--check` exits 1 on drift.
+
 ## [0.3.16] · 2026-05-08
 
 ### Removed · 9 sections including duplicate ARCHÉTYPES blocks

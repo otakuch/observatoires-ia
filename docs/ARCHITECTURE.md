@@ -105,7 +105,7 @@ Coût : pas de composants réutilisables au sens React. Géré via :
 GA4 tag `G-Q52TZ7QT84` injecté automatiquement par `scripts/build.py` via
 `HEAD_INJECT` snippet. Aucune config par page nécessaire. Pour changer le tag :
 
-1. Modifier `scripts/build.py` ligne `gtag('config', 'G-Q52TZ7QT84')`
+1. Modifier l'attribut `data-ga` de `assets/mesure.js` dans les pages et dans `scripts/build.py`
 2. Rebundler : `python3 scripts/build.py`
 
 ## Gestion des assets
@@ -150,7 +150,8 @@ les corrections de typos).
 
 - **Google Fonts** : Fraunces, Instrument Sans, JetBrains Mono
   (avec preconnect dans le `<head>`)
-- **Google Analytics** : `googletagmanager.com/gtag/js?id=G-Q52TZ7QT84`
+- **Google Analytics** : `assets/mesure.js`, chargé seulement après accord du visiteur (ID dans `data-ga`)
+- **Polices** : hébergées dans `assets/fonts/`, déclarées dans `assets/polices.css`
 
 Aucun autre CDN. Pas de jQuery, pas de Tailwind, pas de Bootstrap, pas
 de Google Maps, pas de Stripe.js (les paiements Le Dispatch·iA passent

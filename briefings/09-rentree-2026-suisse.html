@@ -23,12 +23,10 @@
 <meta property="og:site_name" content="Observatoire[s]·ia">
 <meta name="twitter:card" content="summary_large_image">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- RÈGLE DE PARITÉ TYPOGRAPHIQUE : toute famille présente dans ce lien
      doit être déclarée dans --font-display / --font-sans / --font-mono,
      et réciproquement. Vérifié par grep dans le script QA. -->
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/polices.css">
 
 <script>window.__d3Ready=new Promise((res,rej)=>{window.__d3ReadyResolve=res;window.__d3ReadyReject=rej;});</script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"
@@ -372,6 +370,475 @@ h1 em,h2 em,h3 em,.hero-title em,.section-title em{ color:var(--accent); }
 
 body{ background:var(--paper); color:var(--ink); }
 </style>
+<style id="cielMarine">/* CM:BEGIN */
+/* ==================================================================== */
+/* CIEL & MARINE · couche des sous-pages · v1.0 · 18 octobre 2026       */
+/* Source canonique : assets/ciel-marine-sous-pages.css                 */
+/* Dépêches Dispatch·iA (briefings/) et matrices (infographies/).       */
+/* Injectée en fin de <head> par tools/inject_cm.py, entre marqueurs ;  */
+/* --remove restitue chaque page à l'octet près. Aucun texte, aucune    */
+/* donnée, aucun script modifié : jetons, typographie, couleurs SVG.    */
+/*                                                                      */
+/* Correspondances (gabarit Dispatch·iA -> Ciel & Marine) :             */
+/*   papier crème       -> blanc / bleu très pâle                       */
+/*   rouge éditorial    -> acier (emphase éditoriale du site)           */
+/*   bleu signal        -> bleu interactif du site                      */
+/*   rampe chaude       -> rampe d'exposition orange du site            */
+/*   en-têtes           -> bande marine, comme le site                  */
+/* ==================================================================== */
+
+/* --- 1 · Jetons · thème clair ---------------------------------------- */
+:root{
+  --cm-navy:#103454; --cm-navy-soft:#184864; --cm-band:#30709C;
+  --cm-sky:#43A5E4; --cm-on-sky:#0E2D49; --cm-sky-light:#89C4E9;
+  --cm-on-navy:#FFFFFF; --cm-on-navy-muted:#D9E4F2;
+  --cm-sans:"Figtree","Inter","Helvetica Neue",Arial,sans-serif;
+
+  /* gabarit Dispatch·iA (05 à 10) */
+  --bg:#FFFFFF; --bg-alt:#F4FAFD; --sf:#FFFFFF;
+  --tx:#1A1D21; --tx-sec:#5F6368; --tx-mut:#647092;
+  --br:#E3EEF6; --br-strong:#A5CDE7;
+  --ac:#30709C; --ac-soft:#EAF5FC;
+  --green:#227A35; --amber:#A85A00; --grid:#E3EEF6;
+  --shadow:0 8px 24px rgba(16,52,84,.08);
+  --ink-paper:#FFFFFF; --ink-paper-alt:#F4FAFD;
+  --ink-1:#1A1D21; --ink-2:#5F6368; --ink-3:#647092;
+  --ink-rule:#E3EEF6; --ink-rule-strong:#A5CDE7;
+  --ink-signal:#1C77BA; --ink-signal-soft:#EAF5FC;
+  --ink-editorial:#30709C; --ink-editorial-soft:#EAF5FC;
+  --ink-positive:#227A35; --ink-caution:#A85A00;
+  --ink-warm-1:#FFF1DD; --ink-warm-2:#FFD49A; --ink-warm-3:#FFAE4D; --ink-warm-4:#E67E00; --ink-warm-5:#8F4A00;
+  --ink-grid:#E3EEF6; --ink-shadow:0 8px 24px rgba(16,52,84,.08);
+  /* pont vers les jetons du site (dispatch-bridge) */
+  --paper:#FFFFFF; --paper-2:#F4FAFD; --surface:#FFFFFF; --paper-rgb:255,255,255;
+  --rule:#E3EEF6; --rule-strong:#103454;
+  --ink:#1A1D21; --ink-sec:#5F6368; --ink-3:#647092; --muted:#647092; --ink-rgb:26,29,33;
+  --signal:#1C77BA; --signal-hover:#155E94; --on-signal:#FFFFFF; --signal-rgb:28,119,186;
+  --accent:#30709C; --teal:#30709C; --highlight:#FFF3D6;
+  --t1:#103454; --t2:#30709C; --t3:#7D6430; --t4:#8C5049;
+  --exp-1:#FFF1DD; --exp-2:#FFD49A; --exp-3:#FFAE4D; --exp-4:#E67E00; --exp-5:#8F4A00;
+  --exp-on-1-4:#1A1D21; --exp-on-5:#FFFFFF; --risk:#A85A00;
+  --shadow-1:0 8px 24px rgba(16,52,84,.08);
+  /* couleurs propres au #006 */
+  --sia-blue:#103454; --sia-coral:#43A5E4; --sia-cream:#F4FAFD;
+  /* matrices HBS (infographies/) : risque = orange, boosté = marine,  */
+  /* avec boost = ciel, stagnant = neutre                              */
+  --q-risk:#FFAE4D; --q-risk-deep:#A85A00;
+  --q-boost:#103454; --q-boost-deep:#0B2238;
+  --q-stagnant:#DCE6EF; --q-stagnant-deep:#647092;
+  --q-augmented:#89C4E9; --q-augmented-deep:#30709C;
+  --dot-label:#103454;
+}
+
+/* --- 2 · Jetons · thème sombre (dérivé du marine) --------------------- */
+[data-theme="dark"],html[data-theme="dark"]{
+  --bg:#0B1E31; --bg-alt:#0F2A44; --sf:#102B45;
+  --tx:#EEF4FA; --tx-sec:#B7C6D6; --tx-mut:#93A6C0;
+  --br:#1C3F60; --br-strong:#2A5A80;
+  --ac:#89C4E9; --ac-soft:#133556;
+  --green:#4CC266; --amber:#FFB04D; --grid:#1C3F60;
+  --shadow:0 8px 24px rgba(0,0,0,.35);
+  --ink-paper:#0B1E31; --ink-paper-alt:#0F2A44;
+  --ink-1:#EEF4FA; --ink-2:#B7C6D6; --ink-3:#93A6C0;
+  --ink-rule:#1C3F60; --ink-rule-strong:#2A5A80;
+  --ink-signal:#6EB7E5; --ink-signal-soft:#133556;
+  --ink-editorial:#89C4E9; --ink-editorial-soft:#133556;
+  --ink-positive:#4CC266; --ink-caution:#FFB04D;
+  --ink-warm-1:#3A2F1A; --ink-warm-2:#5C4220; --ink-warm-3:#8A5A1E; --ink-warm-4:#C77A1A; --ink-warm-5:#FFB04D;
+  --ink-grid:#1C3F60; --ink-shadow:0 8px 24px rgba(0,0,0,.35);
+  --paper:#0B1E31; --paper-2:#0F2A44; --surface:#102B45; --paper-rgb:11,30,49;
+  --rule:#1C3F60; --rule-strong:#EEF4FA;
+  --ink:#EEF4FA; --ink-sec:#B7C6D6; --ink-3:#93A6C0; --muted:#93A6C0; --ink-rgb:238,244,250;
+  --signal:#6EB7E5; --signal-hover:#9DCDEF; --on-signal:#0B1E31; --signal-rgb:110,183,229;
+  --accent:#89C4E9; --teal:#89C4E9; --highlight:#3A2F1A;
+  --t1:#9FC4DE; --t2:#89C4E9; --t3:#C7AC72; --t4:#D49186;
+  --exp-1:#3A2F1A; --exp-2:#5C4220; --exp-3:#8A5A1E; --exp-4:#C77A1A; --exp-5:#FFB04D;
+  --exp-on-1-4:#FFFFFF; --exp-on-5:#0B1E31; --risk:#FFB04D;
+  --shadow-1:0 8px 24px rgba(0,0,0,.35);
+  --sia-blue:#0F2A44; --sia-coral:#89C4E9; --sia-cream:#D9E4F2;
+  --dot-label:#D9E4F2;
+}
+html[data-theme="dark"] body,body[data-theme="dark"]{ background:var(--bg); }
+
+/* --- 3 · Typographie : Figtree sous les noms des anciennes familles ---- */
+/* Les gabarits appellent Fraunces (titres) et Inter (texte). Ces faces,  */
+/* déclarées après celles de Google Fonts, l'emportent : les titres et    */
+/* le texte passent en Figtree, la chasse fixe des sources reste intacte. */
+/* Fichiers auto-hébergés dans assets/fonts (licence SIL OFL 1.1).        */
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:100 349;font-display:swap;src:url(../assets/fonts/figtree-latin-300-normal.woff2) format("woff2");}
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:350 449;font-display:swap;src:url(../assets/fonts/figtree-latin-400-normal.woff2) format("woff2");}
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:450 549;font-display:swap;src:url(../assets/fonts/figtree-latin-500-normal.woff2) format("woff2");}
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:550 649;font-display:swap;src:url(../assets/fonts/figtree-latin-600-normal.woff2) format("woff2");}
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:650 1000;font-display:swap;src:url(../assets/fonts/figtree-latin-700-normal.woff2) format("woff2");}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:100 449;font-display:swap;src:url(../assets/fonts/figtree-latin-400-italic.woff2) format("woff2");}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:450 549;font-display:swap;src:url(../assets/fonts/figtree-latin-500-italic.woff2) format("woff2");}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:550 1000;font-display:swap;src:url(../assets/fonts/figtree-latin-600-italic.woff2) format("woff2");}
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 349;font-display:swap;src:url(../assets/fonts/figtree-latin-300-normal.woff2) format("woff2");}
+@font-face{font-family:"Inter";font-style:normal;font-weight:350 449;font-display:swap;src:url(../assets/fonts/figtree-latin-400-normal.woff2) format("woff2");}
+@font-face{font-family:"Inter";font-style:normal;font-weight:450 549;font-display:swap;src:url(../assets/fonts/figtree-latin-500-normal.woff2) format("woff2");}
+@font-face{font-family:"Inter";font-style:normal;font-weight:550 649;font-display:swap;src:url(../assets/fonts/figtree-latin-600-normal.woff2) format("woff2");}
+@font-face{font-family:"Inter";font-style:normal;font-weight:650 1000;font-display:swap;src:url(../assets/fonts/figtree-latin-700-normal.woff2) format("woff2");}
+@font-face{font-family:"Inter";font-style:italic;font-weight:100 449;font-display:swap;src:url(../assets/fonts/figtree-latin-400-italic.woff2) format("woff2");}
+@font-face{font-family:"Inter";font-style:italic;font-weight:450 549;font-display:swap;src:url(../assets/fonts/figtree-latin-500-italic.woff2) format("woff2");}
+@font-face{font-family:"Inter";font-style:italic;font-weight:550 1000;font-display:swap;src:url(../assets/fonts/figtree-latin-600-italic.woff2) format("woff2");}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:100 349;font-display:swap;src:url(../assets/fonts/figtree-latin-300-normal.woff2) format("woff2");}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:350 449;font-display:swap;src:url(../assets/fonts/figtree-latin-400-normal.woff2) format("woff2");}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:450 549;font-display:swap;src:url(../assets/fonts/figtree-latin-500-normal.woff2) format("woff2");}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:550 649;font-display:swap;src:url(../assets/fonts/figtree-latin-600-normal.woff2) format("woff2");}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:650 1000;font-display:swap;src:url(../assets/fonts/figtree-latin-700-normal.woff2) format("woff2");}
+@font-face{font-family:"Instrument Sans";font-style:italic;font-weight:100 449;font-display:swap;src:url(../assets/fonts/figtree-latin-400-italic.woff2) format("woff2");}
+@font-face{font-family:"Instrument Sans";font-style:italic;font-weight:450 549;font-display:swap;src:url(../assets/fonts/figtree-latin-500-italic.woff2) format("woff2");}
+@font-face{font-family:"Instrument Sans";font-style:italic;font-weight:550 1000;font-display:swap;src:url(../assets/fonts/figtree-latin-600-italic.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:100 349;font-display:swap;src:url(../assets/fonts/figtree-latin-300-normal.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:350 449;font-display:swap;src:url(../assets/fonts/figtree-latin-400-normal.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:450 549;font-display:swap;src:url(../assets/fonts/figtree-latin-500-normal.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:550 649;font-display:swap;src:url(../assets/fonts/figtree-latin-600-normal.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:650 1000;font-display:swap;src:url(../assets/fonts/figtree-latin-700-normal.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:italic;font-weight:100 449;font-display:swap;src:url(../assets/fonts/figtree-latin-400-italic.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:italic;font-weight:450 549;font-display:swap;src:url(../assets/fonts/figtree-latin-500-italic.woff2) format("woff2");}
+@font-face{font-family:"Figtree";font-style:italic;font-weight:550 1000;font-display:swap;src:url(../assets/fonts/figtree-latin-600-italic.woff2) format("woff2");}
+h1,h2,h3{ font-weight:600 !important; letter-spacing:-.015em; font-variation-settings:normal !important; }
+h1 em,h2 em,h3 em,[class*="title"] em,.standfirst em{ font-style:normal !important; color:var(--ac) !important; }
+.masthead h1 em,.hero h1 em,.hero [class*="title"] em,.masthead [class*="title"] em{ color:var(--cm-sky) !important; }
+p,li{ text-wrap:pretty; }
+::selection{ background:var(--cm-sky); color:var(--cm-on-sky); }
+
+/* --- 4 · En-têtes en bande marine, comme le site ------------------------ */
+/* Les jetons sont redéfinis dans la bande : tout ce qui s'y lit passe en clair. */
+.masthead,.hero,.dispatch-banner,body > header:has(.header-inner){
+  --tx:#FFFFFF; --tx-sec:#D9E4F2; --tx-mut:#B9CBE0; --br:rgba(255,255,255,.18); --br-strong:rgba(255,255,255,.32);
+  --ac:#43A5E4; --ac-soft:rgba(67,165,228,.16);
+  --ink-1:#FFFFFF; --ink-2:#D9E4F2; --ink-3:#B9CBE0; --ink-rule:rgba(255,255,255,.18);
+  --ink-editorial:#43A5E4; --ink-signal:#89C4E9;
+  --ink:#FFFFFF; --ink-sec:#D9E4F2; --muted:#B9CBE0; --rule:rgba(255,255,255,.18);
+  --signal:#89C4E9; --accent:#89C4E9; --sia-cream:#D9E4F2; --sia-coral:#43A5E4;
+  background:var(--cm-navy) !important; color:#FFFFFF;
+  border-color:transparent !important;
+}
+.masthead,.hero{ padding-bottom:clamp(32px,5vw,56px) !important; }
+.masthead a,.hero a,body > header:has(.header-inner) a{ color:#D9E4F2; }
+.masthead a:hover,.hero a:hover,body > header:has(.header-inner) a:hover{ color:#FFFFFF; }
+body > header:has(.header-inner) .brand,body > header:has(.header-inner) .brand span{ color:#FFFFFF !important; }
+/* Barre de contrôles (langue, thème) au-dessus de l'en-tête des 08 à 10 */
+.controls{ background:var(--cm-navy) !important; border-color:rgba(255,255,255,.12) !important;
+  --tx:#D9E4F2; --tx-sec:#D9E4F2; --tx-mut:#B9CBE0; --br:rgba(255,255,255,.28); --ink-1:#FFFFFF; --ink-2:#D9E4F2; --ink-3:#B9CBE0; }
+.controls .ctrl,.controls button{ color:#D9E4F2; border-color:rgba(255,255,255,.28); background:transparent; }
+.controls [aria-pressed="true"],.controls .active,.controls .on{ color:var(--cm-on-sky) !important; background:var(--cm-sky) !important; border-color:var(--cm-sky) !important; }
+/* Cartes et encadrés posés dans la bande */
+.hero .kpi,.masthead .kpi,.hero [class*="-card"],.masthead [class*="-card"]{
+  --tx:#1A1D21; --tx-sec:#5F6368; --tx-mut:#647092; --br:#E3EEF6; --ink-1:#1A1D21; --ink-2:#5F6368; --ink-3:#647092;
+  --ink:#1A1D21; --ink-sec:#5F6368; --muted:#647092; --ac:#30709C; color:#1A1D21;
+}
+.hero .indep-block,.masthead .indep-block{
+  background:rgba(255,255,255,.07) !important; border:1px solid rgba(255,255,255,.28) !important; color:#D9E4F2;
+}
+.hero .indep-block strong,.masthead .indep-block strong{ color:#FFFFFF !important; }
+.hero .indep-label,.masthead .indep-label{ color:var(--cm-sky-light) !important; }
+.hero .sia-mark,.masthead .sia-mark{ color:var(--cm-sky) !important; }
+.hero-author-info,.hero-author-info *{ color:#D9E4F2 !important; }
+.hero-author-info strong,.hero-author-info b,.hero-author-info > :first-child{ color:#FFFFFF !important; }
+.hero-author-mark{ background:var(--cm-sky) !important; color:var(--cm-on-sky) !important; border-color:var(--cm-sky) !important; }
+/* Barre de navigation interne du #006 */
+nav.nav:not(#siteNav){ background:var(--cm-navy) !important; border-color:rgba(255,255,255,.12) !important;
+  --tx:#FFFFFF; --tx-sec:#D9E4F2; --tx-mut:#B9CBE0; --ac:#43A5E4; --br:rgba(255,255,255,.28); color:#FFFFFF; }
+nav.nav:not(#siteNav) a{ color:#D9E4F2; }
+/* Contrôles des 08 à 10 : texte clair forcé */
+.controls,.controls .mono,.controls span{ color:#D9E4F2 !important; }
+/* Dépêches 01 à 04 : en-tête en bande marine, comme les pages du site */
+.brief-hero{
+  background:var(--cm-navy); color:#FFFFFF;
+  box-shadow:0 0 0 100vmax var(--cm-navy); clip-path:inset(0 -100vmax);
+  padding-bottom:48px !important; margin-bottom:48px !important;
+  --ink:#FFFFFF; --ink-2:#D9E4F2; --ink-sec:#D9E4F2; --ink-3:#B9CBE0; --muted:#B9CBE0; --rule:rgba(255,255,255,.18);
+  --signal:#89C4E9; --accent:#89C4E9;
+}
+.brief-hero-title,.brief-hero h1{ color:#FFFFFF !important; }
+.brief-hero-title em,.brief-hero em{ color:var(--cm-sky) !important; }
+.brief-hero-sub,.brief-byline,.brief-hero-meta,.brief-hero-meta *{ color:#D9E4F2 !important; }
+.brief-byline strong{ color:#FFFFFF !important; }
+.brief-byline,.brief-hero-meta{ border-color:rgba(255,255,255,.18) !important; }
+.brief-hero .meta-edition{ border-color:var(--cm-sky-light) !important; color:var(--cm-sky-light) !important; }
+.brief-hero .meta-num{ color:var(--cm-sky-light) !important; }
+.brief-action{ background:var(--cm-sky) !important; color:var(--cm-on-sky) !important; border:1.5px solid var(--cm-sky) !important; border-radius:999px; font-weight:600; }
+.brief-action--ghost{ background:transparent !important; color:#FFFFFF !important; border-color:var(--cm-sky-light) !important; }
+.brief-action:focus-visible{ outline:2px solid var(--cm-sky); outline-offset:3px; }
+/* Barre de progression de lecture */
+.progress,#progress,#prog{ background:var(--cm-sky) !important; }
+
+/* Pieds de page des dépêches et barre des matrices : marine */
+body > footer:not(.pdf-foot):not(#siteFooter),footer.foot,.site-footer,.site-nav{
+  --bg:#103454; --bg-alt:#103454; --sf:#103454;
+  --tx:#FFFFFF; --tx-sec:#D9E4F2; --tx-mut:#B9CBE0; --br:rgba(255,255,255,.18); --br-strong:rgba(255,255,255,.32);
+  --ac:#43A5E4; --ink-1:#FFFFFF; --ink-2:#D9E4F2; --ink-3:#B9CBE0; --ink-rule:rgba(255,255,255,.18);
+  --ink:#FFFFFF; --ink-sec:#D9E4F2; --muted:#B9CBE0; --rule:rgba(255,255,255,.18); --signal:#89C4E9; --accent:#89C4E9;
+  background:var(--cm-navy) !important; color:#D9E4F2; border-color:transparent !important;
+}
+body > footer:not(.pdf-foot):not(#siteFooter) a,footer.foot a,.site-footer a,.site-nav a{ color:#FFFFFF; }
+.site-nav .logo .bracket,.site-footer .foot-brand .bracket{ color:var(--cm-sky) !important; }
+.site-nav .logo{ color:#FFFFFF !important; }
+.site-nav .menu-btn span,.site-nav .menu-btn span::before,.site-nav .menu-btn span::after{ background:#FFFFFF !important; }
+
+/* Bandes sombres d'origine (encre) : marine, dans les deux thèmes */
+section.tldr,section.cta,.brief-sponsor-section{
+  --tx:#FFFFFF; --tx-sec:#D9E4F2; --tx-mut:#B9CBE0; --br:rgba(255,255,255,.18); --ac:#43A5E4;
+  --paper:#FFFFFF; --ink:#103454; --signal:#89C4E9; --accent:#89C4E9;
+  background:var(--cm-navy) !important; color:#FFFFFF;
+}
+.brief-sponsor-section .lede,.brief-sponsor-body,.brief-sponsor-sig-role{ color:#D9E4F2 !important; }
+.brief-sponsor-eyebrow{ color:var(--cm-sky-light) !important; }
+section.cta .cta-card{ background:rgba(255,255,255,.06) !important; border-color:rgba(255,255,255,.22) !important; }
+section.cta .cta-card-title{ color:var(--cm-sky-light) !important; }
+section.cta .cta-deck,section.cta p{ color:#D9E4F2 !important; }
+/* Pastilles sur fond ciel : texte marine foncé (le blanc tombait à 2,7:1) */
+.hb-coral,.hero .badge,.brief-sponsor-badge,.lang button[aria-pressed="true"],.ctrl[aria-pressed="true"]{
+  background:var(--cm-sky) !important; color:var(--cm-on-sky) !important;
+}
+.brief-sponsor-badge .dot{ color:var(--cm-on-sky) !important; }
+/* Étiquettes de série et encadrés posés dans les bandes marine */
+.dispatch-tag,.dispatch-tag *{ color:var(--tx) !important; }
+.hero .limites-strip,.masthead .limites-strip{ background:rgba(255,255,255,.08) !important; border-color:rgba(255,255,255,.24) !important; }
+.hero .limites-strip a,.hero .limites-strip-mark{ color:var(--cm-sky-light) !important; }
+body > footer :is(b,strong),footer.foot :is(b,strong),.site-footer :is(b,strong){ color:#FFFFFF !important; }
+
+.badge-alt{ background:var(--cm-sky) !important; color:var(--cm-on-sky) !important; }
+section.tldr .tldr-src,section.tldr .tldr-foot{ color:#B9CBE0 !important; }
+section.tldr .tldr-anchor{ color:var(--cm-sky-light) !important; }
+html[data-theme="dark"] .brief-kpi-conf.c1{ color:#4CC266 !important; border-color:#4CC266 !important; }
+
+/* Matrices : liste mobile et infobulle */
+.mobile-legend{ background:var(--bg-alt) !important; }
+.tt{ background:var(--cm-navy) !important; color:#FFFFFF; }
+
+/* --- 5 · Boutons et liens ---------------------------------------------- */
+a{ text-underline-offset:2px; }
+.cta a,.cta-card a,a.call-link,.btn-copy,[class*="cta"] a[href]{ border-radius:999px; }
+
+/* --- 6 · Graphiques : couleurs écrites en attribut par les scripts ------ */
+svg [fill="#B8312F" i]{ fill:var(--ac); }       svg [stroke="#B8312F" i]{ stroke:var(--ac); }
+svg [fill="#BF6B04" i]{ fill:var(--amber); }    svg [stroke="#BF6B04" i]{ stroke:var(--amber); }
+svg [fill="#2D6A4F" i]{ fill:var(--green); }    svg [stroke="#2D6A4F" i]{ stroke:var(--green); }
+svg [fill="#1A1A1A" i],svg [fill="#11110F" i]{ fill:var(--tx,var(--ink)); }
+svg [stroke="#1A1A1A" i],svg [stroke="#11110F" i]{ stroke:var(--tx,var(--ink)); }
+svg [fill="#5B5B5B" i]{ fill:var(--tx-sec); }   svg [fill="#8A8A8A" i],svg [fill="#7A7A7A" i]{ fill:var(--tx-mut,var(--muted)); }
+svg [stroke="#8A8A8A" i],svg [stroke="#7A7A7A" i]{ stroke:var(--tx-mut,var(--muted)); }
+svg [fill="#C9C2B5" i]{ fill:var(--br-strong); } svg [stroke="#C9C2B5" i]{ stroke:var(--br-strong); }
+svg [fill="#E5E0D8" i]{ fill:var(--br); }       svg [stroke="#E5E0D8" i]{ stroke:var(--br); }
+svg [fill="#003081" i]{ fill:var(--cm-navy); }  svg [stroke="#003081" i]{ stroke:var(--cm-navy); }
+svg [fill="#F56476" i]{ fill:var(--cm-sky); }   svg [stroke="#F56476" i]{ stroke:var(--cm-sky); }
+svg [fill="#2C5578" i]{ fill:var(--signal); }   svg [stroke="#2C5578" i]{ stroke:var(--signal); }
+svg [fill="#D03C2F" i]{ fill:var(--exp-4); }    svg [stroke="#D03C2F" i]{ stroke:var(--exp-4); }
+svg [fill="#1F3A3D" i]{ fill:var(--cm-navy); }  svg [stroke="#1F3A3D" i]{ stroke:var(--cm-navy); }
+html[data-theme="dark"] svg [fill="#003081" i],html[data-theme="dark"] svg [fill="#1F3A3D" i],
+[data-theme="dark"] svg [fill="#003081" i],[data-theme="dark"] svg [fill="#1F3A3D" i]{ fill:var(--cm-sky-light); }
+
+/* --- 7 · Lecture et responsive ----------------------------------------- */
+.table-scroll,[class*="table-wrap"]{ overflow-x:auto; -webkit-overflow-scrolling:touch; }
+@media (max-width:960px){
+  .cite{ white-space:normal !important; overflow-wrap:anywhere; }
+  .site-nav,.site-nav-inner,.site-footer{ margin-left:0 !important; margin-right:0 !important; width:auto !important; max-width:100% !important; box-sizing:border-box; }
+}
+@media (max-width:720px){
+  table{ display:block; max-width:100%; overflow-x:auto; }
+  svg{ max-width:100%; height:auto; }
+  .controls .wrap,.controls .col{ flex-wrap:wrap; gap:8px; }
+}
+
+/* --- 8 · Pleine largeur sur ordinateur (18 octobre 2026) --------------- */
+/* Les dépêches et briefings plafonnaient textes et blocs entre 680 et   */
+/* 1 000 px dans un conteneur de 1 280 px. Un seul conteneur, 1 280 px,  */
+/* et tout ce qu'il contient l'occupe entièrement.                       */
+:root,body{ --measure:none; --w-col:calc(var(--max-w,1280px) - 64px); --maxw:1280px; --gut:32px;
+  --pf-grid:1280px; --pf-wide:none; --pf-medium:none; --pf-prose:none; }
+p,li,dd,dt,blockquote,figcaption,h1,h2,h3,h4,h5,h6,
+.standfirst,.lede,.deck,.section-deck,.hero-deck,.hero-author,.hero-title,.cta-deck,
+.tldr-foot,.tldr-head,.indep-block,.source-body,.section-content,.sub,
+.brief-hero-title,.brief-hero-sub,.brief-quote,.brief-quote-author,.brief-checklist,
+.brief-twocol,.brief-roles-grid,.brief-roles-footer,.brief-critical-inner,
+.brief-critical-item,.brief-critical-source,.brief-critical-item-source,.brief-sources-item,
+.brief-source-cited,.brief-cta-head,.brief-cta-grid,.brief-cta-followup,
+[class^="brief-"][class$="-eyebrow"],[class^="brief-"][class*="-eyebrow "],
+[class^="brief-"][class$="-title"],[class^="brief-"][class$="-lede"],
+[class^="brief-"][class*="-grid"],[class^="brief-"][class$="-synthesis"],
+[class^="brief-"][class$="-sector"],[class^="brief-"][class$="-takeaway"],
+.brief-section-eyebrow,.brief-section-title,
+.frame-footer,.debate-head,.cmp-dim-head,.pt-questions-head,.honest-box,.brief-sources-list{ max-width:none !important; }
+/* Blocs plafonnés en style en ligne dans les dépêches */
+.wrap div[style*="max-width"],.wrap p[style*="max-width"],.wrap h2[style*="max-width"],
+.section-content div[style*="max-width"]{ max-width:none !important; }
+/* Conteneurs à 1 200 ou 680 px alignés sur le conteneur commun */
+.nav-inner,.foot-inner,.breadcrumb-inner,.dispatch-banner-inner,.sg-wrap{ max-width:var(--max-w,1280px) !important; }
+/* Rail « § 01 / rubrique » des dépêches : repère au-dessus, contenu sur  */
+/* toute la largeur, comme sur les pages principales.                     */
+.wrap > .section-head:has(> .section-num){ grid-template-columns:minmax(0,1fr) !important; gap:12px !important; margin-bottom:32px !important; }
+.wrap > .section-content{ margin-left:0 !important; }
+.section-num{ position:static !important; }
+/* Une seule famille de texte : le chapô « presse » du #005 était en Tinos */
+.lede,.lede p{ font-family:"Figtree",system-ui,sans-serif !important; }
+/* Grilles élargies : un nombre de colonnes qui remplit chaque rangée.    */
+@media (min-width:1100px){
+  .keyfigs:has(> :nth-child(8):last-child){ grid-template-columns:repeat(4,minmax(0,1fr)) !important; }
+  .brief-bcgmap-grid:has(> :nth-child(6):last-child){ grid-template-columns:repeat(3,minmax(0,1fr)) !important; }
+  .brief-debate-grid:has(> :nth-child(4):last-child),
+  .brief-archetypes-grid:has(> :nth-child(4):last-child),
+  .brief-arch-grid:has(> :nth-child(4):last-child){ grid-template-columns:repeat(4,minmax(0,1fr)) !important; }
+  .brief-chempirie-grid--2col:has(> :nth-child(9):last-child){ grid-template-columns:repeat(3,minmax(0,1fr)) !important; }
+}
+
+/* --- 9 · Dépêche #002 post-factum : jetons « pf » du prototype --------- */
+/* Ses couleurs propres (!important) l'emportaient sur la charte : en-tête */
+/* crème sous un titre blanc, logo et menu marine sur fond marine.        */
+:root,body{
+  --pf-paper:var(--paper-2); --pf-deep:var(--cm-navy); --pf-rule:var(--cm-navy);
+  --pf-ink:var(--ink); --pf-muted:var(--muted); --pf-mist:var(--br-strong);
+  --pf-teal:var(--ac); --pf-blue:var(--signal); --pf-signal:var(--ac);
+}
+body .brief-hero{ background:var(--cm-navy) !important; }
+body .brief-hero em,body .brief-hero .brief-hero-title em{ color:var(--cm-sky) !important; }
+body .brief-hero .brief-hero-sub{ color:var(--cm-on-navy-muted) !important; }
+body .brief-hero .brief-byline{ justify-content:center; }
+body .brief-hero .brief-byline,body .brief-hero .brief-byline *{ color:var(--cm-on-navy-muted) !important; }
+#siteNav .logo{ color:var(--cm-on-navy) !important; }
+#siteNav .nav-links > a,#siteNav .nav-dropdown-toggle{ color:var(--cm-on-navy-muted) !important; }
+#siteNav .nav-links > a.current,#siteNav .nav-links > a:hover{ color:var(--cm-sky-light) !important; }
+#siteNav .logo .bracket{ color:var(--cm-sky-light) !important; }
+body .brief-hero i{ color:var(--cm-sky) !important; }
+/* Bloc souveraineté : fond quasi noir et titre marine -> bande marine     */
+body .brief-sov,body .brief-sov-inner{ background:var(--cm-navy) !important; }
+body .brief-sov h2,body .brief-sov h3,body .brief-sov h4,body .brief-sov strong{ color:#FFFFFF !important; }
+body .brief-sov p,body .brief-sov li,body .brief-sov [class*="-eyebrow"]{ color:var(--cm-on-navy-muted) !important; }
+body .brief-sov em,body .brief-sov i{ color:var(--cm-sky-light) !important; }
+/* Pourcentages des segments BCG : orange trop clair sur blanc            */
+.brief-bcg-seg-pct{ color:var(--risk) !important; }
+[data-theme="dark"] .brief-bcg-seg-pct{ color:#FFB04D !important; }
+body .brief-sov-card-tag{ color:var(--cm-sky-light) !important; }
+footer .foot-col-label{ color:var(--cm-on-navy-muted) !important; }
+body footer .foot-license,body footer .foot-version,body footer .foot-bottom span{ color:var(--cm-on-navy-muted) !important; }
+/* Matrices : le contenu s'alignait 32 px à gauche du logo               */
+body > .wrap{ padding-left:var(--cm-gutter,32px); padding-right:var(--cm-gutter,32px); box-sizing:border-box; }
+/* Bandes pleine largeur : contenu aligné sur la marge commune (112 px à  */
+/* 1 440 px), sans double marge intérieure ni débord jusqu'au bord.       */
+.brief-sponsor-inner{ max-width:calc(var(--max-w,1280px) - 64px) !important; }
+.brief-tco{ padding-left:0 !important; padding-right:0 !important; }
+body > .brief-section.brief-sources,body > .brief-disclosure{ max-width:var(--max-w,1280px) !important; margin-left:auto !important; margin-right:auto !important; box-sizing:border-box; }
+.brief-cta-actions > .section-head{ padding-left:0 !important; padding-right:0 !important; }
+/* Couleurs écrites en style en ligne (barres, pastilles) : même table de */
+/* correspondance que pour les SVG (section 6).                           */
+[style*="background:#f56476" i]{ background:var(--cm-sky) !important; color:var(--cm-on-sky) !important; }
+[style*="background:#B8312F" i]{ background:var(--ac) !important; }
+[style*="background:#BF6B04" i]{ background:var(--amber) !important; }
+[style*="background:#2D6A4F" i]{ background:var(--green) !important; }
+[style*="background:#D03C2F" i]{ background:var(--exp-4) !important; }
+[style*="background:#003081" i],[style*="background:#1F3A3D" i],[style*="background:#062053" i]{ background:var(--cm-navy) !important; }
+[style*="background:#1A1A1A" i]{ background:var(--tx,var(--ink)) !important; }
+[style*="background:#5B5B5B" i]{ background:var(--tx-sec) !important; }
+[style*="background:#8A8A8A" i]{ background:var(--tx-mut,var(--muted)) !important; }
+[style*="background:#C9C2B5" i]{ background:var(--br-strong) !important; }
+[style*="color:#459dac" i]{ color:var(--ac) !important; }
+body footer .foot-update span{ color:var(--cm-on-navy-muted) !important; }
+.brief-role-pivot-label{ color:var(--cm-navy) !important; }
+[data-theme="dark"] .brief-role-pivot-label{ color:var(--cm-sky-light) !important; }
+[style*="background:#062053" i] [style*="color:#459dac" i]{ color:var(--cm-sky-light) !important; }
+
+/* ==================================================================== */
+/* CHARTE ILLUSTRÉE, version dosée · v1.0 · 1er janvier 2027            */
+/* Source canonique : assets/charte-illustree.css                       */
+/* Accorde le site à l'accueil de Trajectoires·ia : en-têtes clairs,    */
+/* titres serrés, boutons à angles doux. Injectée par tools/inject_cm.py */
+/* après Ciel & Marine, sur les pages du site et les dépêches. Les      */
+/* tableaux /ch/ et /fr/ ont leur équivalent dans                       */
+/* ciel-marine-tableaux.css (section « charte illustrée »).             */
+/*                                                                      */
+/* Dosage des illustrations : foule à l'accueil, trois métiers sur les  */
+/* pages pays, aucune sur les tableaux de bord ni les dépêches.         */
+/* Les couleurs des graphiques ne changent pas.                         */
+/* ==================================================================== */
+
+/* --- 1 · Jetons -------------------------------------------------------- */
+:root{ --ci-fond:#EAF3FA; --ci-fond2:#F8FBFE; --ci-encre:#0F2C47; --ci-txt:#3B4450; --ci-doux:#566677; --ci-bleu:#1C77BA; --ci-bleu2:#155E94; --ci-sur:#FFFFFF; --ci-trait:rgba(16,52,84,.18); }
+html[data-theme="dark"],body[data-theme="dark"]{ --ci-fond:#0F2A44; --ci-fond2:#0D2238; --ci-encre:#FFFFFF; --ci-txt:#D9E4F2; --ci-doux:#A9BACB; --ci-bleu:#6EB7E5; --ci-bleu2:#9DCDEF; --ci-sur:#0B1E31; --ci-trait:rgba(217,228,242,.22); }
+
+/* --- 2 · Titres --------------------------------------------------------- */
+body :is(h1,h2,h3),body :is(.hero-title,.dash-title,.frame-title,.debate-title,.warning-title,.section-title,.ds-title,.fp-title,.dispatch-tease-title,.brief-hero-title,.brief-section-title){ font-weight:700 !important; letter-spacing:-.03em !important; text-wrap:balance; }
+body :is(.stat-num,.fp-v,.kpi .fig,.kpi-val){ font-weight:700 !important; letter-spacing:-.035em; }
+body :is(.frame-eyebrow,.fp-eyebrow,.section-eyebrow,.ds-eyebrow,.debate-eyebrow,.hero-eyebrow,.eu-eyebrow){ font-family:var(--cm-sans) !important; font-size:15px !important; font-weight:700 !important; letter-spacing:0 !important; text-transform:none !important; }
+
+body :is(h1,h2) em,body :is(h1,h2) i{ font-weight:inherit !important; font-style:normal !important; }
+body .tldr{ border-left-width:1px !important; }
+
+/* --- 3 · En-têtes clairs ------------------------------------------------ */
+/* Les jetons sont redéfinis dans la bande : ce qui s'y lit suit le thème.  */
+body :is(.hero,.dash-header,.masthead,.brief-hero){
+  --tx:var(--ci-encre); --tx-sec:var(--ci-txt); --tx-mut:var(--ci-doux); --br:var(--ci-trait); --br-strong:var(--ci-trait); --ac:var(--ci-bleu);
+  --ink-1:var(--ci-encre); --ink-2:var(--ci-txt); --ink-3:var(--ci-doux); --ink-rule:var(--ci-trait); --ink-editorial:var(--ci-bleu); --ink-signal:var(--ci-bleu);
+  --ink:var(--ci-encre); --ink-sec:var(--ci-txt); --muted:var(--ci-doux); --rule:var(--ci-trait); --signal:var(--ci-bleu); --accent:var(--ci-bleu);
+  --sia-cream:var(--ci-txt); --sia-coral:var(--ci-bleu);
+  background:var(--ci-fond) !important; color:var(--ci-txt) !important;
+}
+/* pas sur .hero : son ombre couvrirait le bandeau des dépêches 05 et 06 */
+body :is(.dash-header,.brief-hero){ box-shadow:0 0 0 100vmax var(--ci-fond); }
+body :is(.hero,.dash-header,.masthead,.brief-hero) :is(h1,.hero-title,.dash-title,.brief-hero-title){ color:var(--ci-encre) !important; letter-spacing:-.04em !important; line-height:1.03 !important; }
+body :is(.hero,.dash-header,.masthead,.brief-hero) :is(em,i,.accent-bracket):not(.btn *){ color:var(--ci-bleu) !important; }
+body :is(.hero-pitch,.dash-lede,.standfirst,.hero-deck,.brief-hero-sub,.brief-hero .brief-hero-sub){ color:var(--ci-txt) !important; }
+body :is(.hero,.dash-header,.masthead,.brief-hero) :is(.mono,[class*="eyebrow"],.dash-flag,.meta-num,.hero-author-info,.hero-author-info *,.brief-byline,.brief-byline *,.brief-hero-meta *,.indep-label,.limites-strip,.limites-strip *):not(.ds-badge){ color:var(--ci-doux) !important; }
+body :is(.hero-author-info,.brief-byline) :is(strong,b){ color:var(--ci-encre) !important; }
+body :is(.hero,.dash-header,.masthead,.brief-hero) a:not(.btn):not(.brief-action):not([class*="cta"]){ color:var(--ci-bleu2) !important; }
+body :is(.hero,.masthead) :is(.indep-block,.limites-strip){ background:var(--ci-fond2) !important; border-color:var(--ci-trait) !important; color:var(--ci-txt) !important; }
+body :is(.hero,.masthead) .indep-block strong{ color:var(--ci-encre) !important; }
+body .brief-hero .meta-edition{ border-color:var(--ci-doux) !important; }
+body .masthead h1{ font-size:clamp(34px,4.6vw,58px) !important; }
+
+/* --- 4 · Boutons et cartes ---------------------------------------------- */
+body :is(.btn,.ds-cta,.dl-btn,.brief-action,.closing-cta a[class]){ border-radius:12px !important; font-weight:700 !important; }
+body :is(.hero,.dash-header) .btn-primary,body .brief-hero .brief-action:not(.brief-action--ghost){ background:var(--ci-bleu) !important; border:2px solid var(--ci-bleu) !important; color:var(--ci-sur) !important; box-shadow:none !important; }
+body :is(.hero,.dash-header) .btn-primary:hover,body .brief-hero .brief-action:not(.brief-action--ghost):hover{ background:var(--ci-bleu2) !important; border-color:var(--ci-bleu2) !important; }
+body :is(.hero,.dash-header) .btn-secondary,body .brief-hero .brief-action--ghost{ background:var(--ci-fond2) !important; border:2px solid var(--ci-encre) !important; color:var(--ci-encre) !important; }
+body :is(.hero,.dash-header) .btn-secondary:hover,body .brief-hero .brief-action--ghost:hover{ background:var(--ci-encre) !important; color:var(--ci-fond2) !important; }
+body :is(.hero,.dash-header,.brief-hero) :focus-visible{ outline:3px solid var(--ci-encre) !important; outline-offset:3px; }
+body :is(.stat,.frame-card,.warning-card,.debate-col,.ds-source-card,.ds-dispatch-card,.ds-job-card,.field-card,.brief-card,.dl-card,.obs-card,.fp-card,.fp-fact,.kpi,.tldr){ border-radius:16px; }
+
+/* --- 5 · Accueil : la foule de métiers ---------------------------------- */
+.hero--foule{ width:100%; max-width:none !important; min-height:min(640px,calc(100svh - 62px)); box-sizing:border-box; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; position:relative; overflow:hidden; clip-path:none !important; box-shadow:none !important; padding:56px 24px !important; }
+.hero--foule > *{ position:relative; z-index:2; }
+.hero--foule > canvas{ position:absolute; inset:0; width:100%; height:100%; z-index:0; }
+.hero--foule > .hero-voile{ position:absolute; inset:0; z-index:1; pointer-events:none; background:linear-gradient(0deg,var(--ci-fond) 0,transparent 90px),radial-gradient(ellipse 54% 58% at 50% 50%,var(--ci-fond2) 0,var(--ci-fond2) 62%,transparent 100%); }
+.hero--foule .hero-title{ font-size:clamp(38px,6vw,78px) !important; max-width:14ch !important; margin-inline:auto; line-height:.99 !important; }
+.hero--foule .hero-pitch{ max-width:720px !important; margin-inline:auto; font-weight:500; }
+.hero--foule .cta-row{ justify-content:center; }
+@media (max-width:720px){
+  .hero--foule{ padding:104px 24px 132px !important; }
+  .hero--foule > .hero-voile{ background:linear-gradient(transparent 0,var(--ci-fond2) 104px,var(--ci-fond2) calc(100% - 140px),transparent calc(100% - 50px)); }
+}
+
+/* --- 6 · Pages pays : trois métiers ------------------------------------- */
+.dash-header--metiers{ position:relative; }
+.entete-metiers{ display:flex; pointer-events:none; }
+.entete-metiers img{ display:block; width:200px; height:auto; }
+.entete-metiers img + img{ margin-left:-34px; }
+@media (min-width:961px){
+  .entete-metiers{ position:absolute; right:22px; bottom:6px; }
+  .dash-header--metiers .dash-title,.dash-header--metiers .dash-lede{ max-width:calc(100% - 560px) !important; }
+}
+@media (max-width:960px){ .entete-metiers{ margin:24px 0 -32px -12px; } .entete-metiers img{ width:36%; max-width:170px; } .entete-metiers img + img{ margin-left:-5%; } }
+
+/* --- 7 · Impression ----------------------------------------------------- */
+@media print{
+  .hero--foule > canvas,.hero--foule > .hero-voile,.entete-metiers{ display:none !important; }
+  .hero--foule{ min-height:0; padding:24px 0 !important; }
+}
+
+/* --- 8 · Pastilles des dépêches 05 et 06 -------------------------------- */
+body .hero :is(.hb-blue,.badge-coral){ background:var(--cm-navy) !important; color:#FFFFFF !important; }
+body .hero .badge-edition{ color:var(--ci-encre) !important; }
+body .hero .sia-mark{ color:var(--ci-bleu2) !important; }
+/* halo flou de la 05, pensé pour la bande marine */
+body .hero:not(.hero--foule)::before,body .hero:not(.hero--foule)::after{ display:none !important; }
+html[data-theme="dark"] :is(.hero,.masthead) .kpi{ --tx:var(--ci-encre); --tx-sec:var(--ci-txt); --tx-mut:var(--ci-doux); --ink-1:var(--ci-encre); --ink-2:var(--ci-txt); --ink:var(--ci-encre); --muted:var(--ci-doux); color:var(--ci-encre); }
+/* chiffres clés jointifs (04, hors-série) : pas d'angles arrondis isolés */
+body .hero .kpi{ border-radius:0; }
+
+/* --- 9 · Barre du site : en anglais, le bouton de thème sortait à 1 280 px */
+@media (min-width:961px) and (max-width:1360px){ #siteNav .nav-links{ gap:14px !important; } }
+/* CM:END */</style>
 </head>
 
 <body>
@@ -561,7 +1028,9 @@ body{ background:var(--paper); color:var(--ink); }
             <tr><td>SEFRI et gfs.bern, Baromètre des transitions 2026, juin 2026</td><td data-i18n="tbl.r9n">Enquête institutionnelle mandatée</td><td>10 800 jeunes · 7 700 entreprises · fév.-avr. 2026 · CH</td><td class="tier">T1/C2</td></tr>
             <tr><td>Adecco Group et Stellenmarkt-Monitor Schweiz, Université de Zurich, Swiss Job Market Index T2 2026, juillet 2026</td><td data-i18n="tbl.r10n">Indice commercial et académique</td><td>Offres d'emploi presse et web · T2 2026 · CH</td><td class="tier">T2/C2</td></tr>
             <tr><td>Jobcloud, jobs.ch KI-Report 2026, juin 2026</td><td data-i18n="tbl.r11n">Rapport commercial mono-source</td><td>7,3 M d'offres · 3 600 salariés · 850 entreprises · 2019-2025 · CH</td><td class="tier">T3/C3</td></tr>
+            <tr><td><a href="https://observatoire.naullynicolas.ch/assets/docs/DEKMS_2026_Generative_AI_and_Unemployment.pdf" target="_blank" rel="noopener">Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler, Université de Zurich et KOF ETH Zurich, Generative AI and Unemployment, 11 décembre 2026</a></td><td data-i18n="tbl.r12n">Working paper académique · registre administratif complet</td><td>Registre SECO de l'assurance-chômage · nov. 2017 - oct. 2026 · 118 professions × 19 branches · CH</td><td class="tier">T1/C2</td></tr>
             <tr><td>OFS ESPA · SECO · emploi des jeunes par exposition IA, Suisse</td><td data-i18n="tbl.r6n">Statistique publique · série non disponible</td><td>n.d.</td><td class="tier">n.d.</td></tr>
+            <tr><td><a href="https://partialautomation.org/index.html">Fan et Restrepo, A Theory of Partial Automation, NBER WP 36136, décembre 2026</a></td><td data-i18n="tbl.fann">Document de travail académique · États-Unis, non transposable</td><td data-i18n="tbl.fanb">923 métiers O*NET, 18 796 tâches</td><td class="tier">T1/C2</td></tr>
           </tbody>
         </table>
       </div>
@@ -572,12 +1041,34 @@ body{ background:var(--paper); color:var(--ink); }
     </div></div>
   </section>
 
+  <!-- ═══════════ §06 · MISE À JOUR DÉCEMBRE 2026 ═══════════ -->
+  <section class="sec" id="s06">
+    <div class="wrap"><div class="col">
+      <span class="num" data-i18n="upd.num">§06 · Mise à jour · 16 décembre 2026</span>
+      <h2 data-i18n="upd.title">La série manquante existe : en Suisse, l'IA passe déjà par le chômage</h2>
+      <p data-i18n="upd.p1">En septembre, ce numéro notait qu'aucune série suisse ne croisait chômage, métier et exposition à l'IA. Le 11 décembre, l'Université de Zurich et le KOF de l'ETH Zurich ont publié cette mesure sur l'univers complet du registre de l'assurance-chômage, de novembre 2017 à octobre 2026 <span class="cite">Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler, 2026 · T1/C2</span>. Depuis la sortie de ChatGPT, le chômage des professions les plus exposées a progressé de 44 % de plus que celui des moins exposées, et l'écart se creuse encore.</p>
+      <p data-i18n="upd.p2">Trois enseignements corrigent la lecture de la rentrée. Premièrement, l'effet passe d'abord par des licenciements, pour deux tiers, et pour un tiers par un retour à l'emploi plus lent. Deuxièmement, il ne vise pas d'abord les juniors : les 18-34 et 35-49 ans sont touchés de façon comparable, les profils expérimentés davantage que les débutants, et les universitaires le plus. Troisièmement, il est plus fort dans les branches qui ont le plus adopté l'IA. Sous des hypothèses prudentes, l'IA générative expliquerait 0,8 point de chômage, plus de la moitié de la hausse observée dans les branches privées étudiées.</p>
+      <p data-i18n="upd.p3">Conséquence pour l'agenda du §04 : le ratio juniors sur seniors reste utile, mais ne suffit plus. Les directions gagnent à suivre aussi les départs dans les fonctions exposées et à financer les passerelles avant la fin des contrats. Côté pouvoirs publics, l'indicateur demandé est désormais constructible à partir des données SECO ; reste à savoir quelles mesures du marché du travail aident ce nouveau public, une question que les auteurs laissent ouverte. Limites : document de travail non évalué par les pairs, effets relatifs entre métiers, chocs concomitants dans l'industrie d'exportation.</p>
+    </div></div>
+  </section>
+
+  <!-- ═══════════ §07 · MISE À JOUR 21 DÉCEMBRE 2026 ═══════════ -->
+  <section class="sec" id="s07">
+    <div class="wrap"><div class="col">
+      <span class="num" data-i18n="upd2.num">§07 · Mise à jour · 21 décembre 2026</span>
+      <h2 data-i18n="upd2.title">Quelles tâches, et pas seulement combien</h2>
+      <p data-i18n="upd2.p1">DEKMS établit que le chômage monte dans les métiers suisses exposés. Il ne dit pas quelles tâches sont en cause. Une étude américaine propose une clé de lecture : une IA qui prend les tâches du cœur d'un métier en resserre les écarts et le banalise, une IA qui prend les tâches périphériques avantage les meilleurs et réduit le besoin de monde <span class="cite">Fan et Restrepo, NBER WP 36136, déc. 2026 · T1/C2</span>. Sur données américaines de 1980 à 2017, le premier cas s'accompagne d'une baisse du salaire moyen du métier, le second d'une hausse, avec moins d'emplois.</p>
+      <p data-i18n="upd2.p2">L'observatoire a rapproché 308 des 324 métiers suisses suivis de leur équivalent américain. Avec l'IA actuelle, 86 sont surtout touchés au cœur, 60 surtout en périphérie, 61 des deux côtés, et 101 le sont trop peu pour conclure. Avec une IA plus fiable, le cœur domine dans 183 métiers. C'est une mesure d'exposition sur des tâches américaines, pas une prévision pour la Suisse, et le rapprochement par intitulé n'a pas été validé par un tiers.</p>
+      <p data-i18n="upd2.p3">Pour les directions, la question à ajouter à l'agenda du §04 tient en une ligne : dans chaque fonction exposée, l'outil prend-il ce qui distingue vos meilleurs collaborateurs, ou ce qui les ralentit ? La réponse oriente vers une reconversion dans le premier cas, vers une spécialisation dans le second. Le détail par métier est disponible dans <a href="../trajectoires/index.html">Trajectoires IA</a>.</p>
+    </div></div>
+  </section>
+
   <!-- ═══════════ CLÔTURE ═══════════ -->
   <section class="sec">
     <div class="wrap"><div class="col">
       <div class="cta">
-        <a href="contact.html?type=custom"><strong data-i18n="cta1.t">Dispatch sur mesure</strong><span data-i18n="cta1.b">Une analyse sur votre périmètre.</span></a>
-        <a href="contact.html?type=ops"><strong data-i18n="cta2.t">Mise en œuvre opérationnelle</strong><span data-i18n="cta2.b">Du diagnostic à la feuille de route.</span></a>
+        <a href="../contact.html?type=custom"><strong data-i18n="cta1.t">Dispatch sur mesure</strong><span data-i18n="cta1.b">Une analyse sur votre périmètre.</span></a>
+        <a href="../contact.html?type=ops"><strong data-i18n="cta2.t">Mise en œuvre opérationnelle</strong><span data-i18n="cta2.b">Du diagnostic à la feuille de route.</span></a>
       </div>
       <p class="sig" data-i18n="sig">Naully</p>
     </div></div>
@@ -589,7 +1080,7 @@ body{ background:var(--paper); color:var(--ink); }
   <div class="wrap">
     <div class="col">
       <p data-i18n="foot.body">Observatoire[s]·ia · publication indépendante.</p>
-      <p class="ver">Dispatch·iA #009 · v1.0 · 2026-09-08</p>
+      <p class="ver">Dispatch·iA #009 · v1.2 · 2026-09-08 · mis à jour le 2026-12-21</p>
     </div>
   </div>
 </footer>
@@ -604,7 +1095,7 @@ const DISPATCH_CONFIG = {
   number: '009',
   slug: '09-rentree-2026-suisse',
   date: '2026-09-08',
-  version: '1.0',
+  version: '1.2',
   langs: ['fr','en'],
   defaultLang: 'fr'
 };
@@ -613,6 +1104,13 @@ const LANGS = DISPATCH_CONFIG.langs;
 
 const PAGE_I18N = {
   fr: {
+    "upd2.num":"§07 · Mise à jour · 21 décembre 2026",
+    "upd2.title":"Quelles tâches, et pas seulement combien",
+    "upd2.p1":"DEKMS établit que le chômage monte dans les métiers suisses exposés. Il ne dit pas quelles tâches sont en cause. Une étude américaine propose une clé de lecture : une IA qui prend les tâches du cœur d'un métier en resserre les écarts et le banalise, une IA qui prend les tâches périphériques avantage les meilleurs et réduit le besoin de monde <span class=\"cite\">Fan et Restrepo, NBER WP 36136, déc. 2026 · T1/C2</span>. Sur données américaines de 1980 à 2017, le premier cas s'accompagne d'une baisse du salaire moyen du métier, le second d'une hausse, avec moins d'emplois.",
+    "upd2.p2":"L'observatoire a rapproché 308 des 324 métiers suisses suivis de leur équivalent américain. Avec l'IA actuelle, 86 sont surtout touchés au cœur, 60 surtout en périphérie, 61 des deux côtés, et 101 le sont trop peu pour conclure. Avec une IA plus fiable, le cœur domine dans 183 métiers. C'est une mesure d'exposition sur des tâches américaines, pas une prévision pour la Suisse, et le rapprochement par intitulé n'a pas été validé par un tiers.",
+    "upd2.p3":"Pour les directions, la question à ajouter à l'agenda du §04 tient en une ligne : dans chaque fonction exposée, l'outil prend-il ce qui distingue vos meilleurs collaborateurs, ou ce qui les ralentit ? La réponse oriente vers une reconversion dans le premier cas, vers une spécialisation dans le second. Le détail par métier est disponible dans <a href=\"../trajectoires/index.html\">Trajectoires IA</a>.",
+    "tbl.fann":"Document de travail académique · États-Unis, non transposable",
+    "tbl.fanb":"923 métiers O*NET, 18 796 tâches",
     "ui.series":"Observatoire[s]·ia · Dispatch·iA",
     "ui.theme":"Thème",
     "hero.kicker":"Dispatch·iA #009 · Spécial rentrée · Édition du 8 septembre 2026",
@@ -706,11 +1204,24 @@ const PAGE_I18N = {
     "tbl.r9n":"Enquête institutionnelle mandatée",
     "tbl.r10n":"Indice commercial et académique",
     "tbl.r11n":"Rapport commercial mono-source",
+    "upd.num":"§06 · Mise à jour · 16 décembre 2026",
+    "upd.title":"La série manquante existe : en Suisse, l'IA passe déjà par le chômage",
+    "upd.p1":"En septembre, ce numéro notait qu'aucune série suisse ne croisait chômage, métier et exposition à l'IA. Le 11 décembre, l'Université de Zurich et le KOF de l'ETH Zurich ont publié cette mesure sur l'univers complet du registre de l'assurance-chômage, de novembre 2017 à octobre 2026 <span class=\"cite\">Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler, 2026 · T1/C2</span>. Depuis la sortie de ChatGPT, le chômage des professions les plus exposées a progressé de 44 % de plus que celui des moins exposées, et l'écart se creuse encore.",
+    "upd.p2":"Trois enseignements corrigent la lecture de la rentrée. Premièrement, l'effet passe d'abord par des licenciements, pour deux tiers, et pour un tiers par un retour à l'emploi plus lent. Deuxièmement, il ne vise pas d'abord les juniors : les 18-34 et 35-49 ans sont touchés de façon comparable, les profils expérimentés davantage que les débutants, et les universitaires le plus. Troisièmement, il est plus fort dans les branches qui ont le plus adopté l'IA. Sous des hypothèses prudentes, l'IA générative expliquerait 0,8 point de chômage, plus de la moitié de la hausse observée dans les branches privées étudiées.",
+    "upd.p3":"Conséquence pour l'agenda du §04 : le ratio juniors sur seniors reste utile, mais ne suffit plus. Les directions gagnent à suivre aussi les départs dans les fonctions exposées et à financer les passerelles avant la fin des contrats. Côté pouvoirs publics, l'indicateur demandé est désormais constructible à partir des données SECO ; reste à savoir quelles mesures du marché du travail aident ce nouveau public, une question que les auteurs laissent ouverte. Limites : document de travail non évalué par les pairs, effets relatifs entre métiers, chocs concomitants dans l'industrie d'exportation.",
+    "tbl.r12n":"Working paper académique · registre administratif complet",
     "infog1.cap":"Infographie 1 · Le knowing-doing gap suisse, en quatre chiffres · Colombus Consulting, Oracle & HEG-Genève, 2026 · T2/C2",
     "infog2.cap":"Infographie 2 · IA agentique, la Suisse choisit l'autonomie proportionnée · Colombus Consulting, Oracle & HEG-Genève, 2026 · T2/C2",
     "infog3.cap":"Infographie 3 · Trois mesures, trois réponses · Brynjolfsson et al., 2026 · jobs.ch, 2026 · SECO, 2026 · série suisse croisée : n.d."
   },
   en: {
+    "upd2.num":"§07 · Update · December 21, 2026",
+    "upd2.title":"Which tasks, not just how many",
+    "upd2.p1":"DEKMS establishes that unemployment is rising in exposed Swiss occupations. It does not say which tasks are responsible. A US study offers a reading key: AI that takes the core tasks of a job narrows the gaps between workers and commoditizes it, AI that takes peripheral tasks favours the best performers and reduces the number of people needed <span class=\"cite\">Fan and Restrepo, NBER WP 36136, Dec. 2026 · T1/C2</span>. In US data from 1980 to 2017, the first case goes with a lower average wage in the occupation, the second with a higher one and fewer jobs.",
+    "upd2.p2":"The observatory matched 308 of the 324 Swiss occupations it tracks to a US equivalent. With current AI, 86 are mainly affected at the core, 60 mainly at the periphery, 61 on both sides, and 101 too little to conclude. With more reliable AI, the core dominates in 183 occupations. This measures exposure on US tasks, it is not a forecast for Switzerland, and the matching by job title has not been validated by a third party.",
+    "upd2.p3":"For executive teams, the question to add to the §04 agenda fits in one line: in each exposed function, does the tool take what sets your best people apart, or what slows them down? The answer points to reskilling in the first case and to specialization in the second. The detail by occupation is available in <a href=\"../trajectoires/index.html\">Trajectoires IA</a> (in French).",
+    "tbl.fann":"Academic working paper · United States, not transferable",
+    "tbl.fanb":"923 O*NET occupations, 18,796 tasks",
     "ui.series":"Observatoire[s]·ia · Dispatch·iA",
     "ui.theme":"Theme",
     "hero.kicker":"Dispatch·iA #009 · Back-to-work special · Issue of 8 September 2026",
@@ -804,6 +1315,12 @@ const PAGE_I18N = {
     "tbl.r9n":"Commissioned institutional survey",
     "tbl.r10n":"Commercial and academic index",
     "tbl.r11n":"Single-source commercial report",
+    "upd.num":"§06 · Update · December 16, 2026",
+    "upd.title":"The missing series exists: in Switzerland, AI already shows up in unemployment",
+    "upd.p1":"In September, this issue noted that no Swiss series crossed unemployment, occupation and AI exposure. On December 11, the University of Zurich and KOF at ETH Zurich published that measure on the full unemployment insurance register, from November 2017 to October 2026 <span class=\"cite\">Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler, 2026 · T1/C2</span>. Since the release of ChatGPT, unemployment in the most exposed occupations has risen 44% more than in the least exposed, and the gap is still widening.",
+    "upd.p2":"Three lessons correct the autumn reading. First, the effect runs mainly through layoffs, for two-thirds, and for one third through slower job finding. Second, it does not target juniors first: ages 18-34 and 35-49 are hit comparably, experienced workers more than entrants, and university graduates most. Third, it is stronger in the industries that adopted AI most widely. Under cautious assumptions, generative AI accounts for 0.8 points of unemployment, more than half of the rise observed in the private industries studied.",
+    "upd.p3":"Consequence for the §04 agenda: the junior to senior ratio remains useful but is no longer enough. Executive teams should also track separations in exposed functions and fund transitions before contracts end. For public authorities, the requested indicator can now be built from SECO data; what remains open, as the authors stress, is which labour market measures help this new group. Limits: working paper not yet peer reviewed, relative effects across occupations, concurrent shocks in export manufacturing.",
+    "tbl.r12n":"Academic working paper · full administrative register",
     "infog1.cap":"Infographic 1 · The Swiss knowing-doing gap in four figures · Colombus Consulting, Oracle & HEG-Genève, 2026 · T2/C2",
     "infog2.cap":"Infographic 2 · Agentic AI, Switzerland opts for proportionate autonomy · Colombus Consulting, Oracle & HEG-Genève, 2026 · T2/C2",
     "infog3.cap":"Infographic 3 · Three measures, three answers · Brynjolfsson et al., 2026 · jobs.ch, 2026 · SECO, 2026 · crossed Swiss series: n.d."

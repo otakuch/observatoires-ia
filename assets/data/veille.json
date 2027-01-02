@@ -1,5 +1,175 @@
 [
   {
+    "date": "2026-12-28",
+    "source": "Alain Goudey · blog SIDE · Parcoursup 2027 : l'IA doit-elle vraiment changer les vœux de votre enfant ?",
+    "country": "FR",
+    "title": {
+      "fr": "Alain Goudey · Parcoursup 2027 · l'exposition à l'IA ne suffit pas pour écarter une filière · embauches de jeunes en CDI à −1,1% de 2019, contre −16,6% depuis novembre 2022",
+      "en": "Alain Goudey · Parcoursup 2027 · AI exposure alone is no reason to rule out a course · permanent hires of young people 1.1% below 2019, against 16.6% below November 2022"
+    },
+    "excerpt": {
+      "fr": "Article d'Alain Goudey (directeur général adjoint de NEOMA Business School, intérêt déclaré), 28 décembre 2026. Il croise 98 filières et débouchés avec le rang d'exposition à l'IA et les embauches en CDI des 21-29 ans du tracker du LIFT (HEC Paris, données Dares), ainsi que les vœux Parcoursup 2026. Novembre 2022, point de départ habituel, est un sommet d'après-Covid : comparées à 2019, les embauches de jeunes sont presque stables. Une faible exposition ne protège pas (maçons, électriciens et architectes reculent nettement), et des métiers exposés tiennent bon. Dans les métiers les plus exposés, les trentenaires reculent autant que les débutants. Vérification de l'observatoire sur les données du LIFT : les calculs contrôlés sont confirmés, mais l'écart entre métiers exposés et peu exposés subsiste face à 2019 (−12,4% contre +4,0%). Résultats descriptifs, secteur privé seulement.",
+      "en": "Article by Alain Goudey (deputy director general of NEOMA Business School, interest declared), December 28, 2026. It crosses 98 courses and career outcomes with the AI exposure rank and permanent hires of 21-29 year-olds from the LIFT tracker (HEC Paris, Dares data), and with 2026 Parcoursup applications. November 2022, the usual starting point, is a post-Covid peak: compared with 2019, hiring of young people is almost flat. Low exposure is no protection (masons, electricians and architects fall sharply), and some exposed occupations hold up. In the most exposed occupations, people in their thirties fall as much as beginners. Check by the observatory on LIFT data: the calculations tested are confirmed, but the gap between exposed and less exposed occupations persists against 2019 (−12.4% versus +4.0%). Descriptive results, private sector only."
+    },
+    "summary": {
+      "fr": "Pour s'orienter, regarder le métier visé plutôt que le nom de la filière, et demander depuis quelle date un chiffre alarmant est calculé.",
+      "en": "When choosing a course, look at the target occupation rather than the course name, and ask which date an alarming figure starts from."
+    },
+    "url": "https://alain.goudey.eu/side/2026/12/28/parcoursup-2027-lia-doit-elle-vraiment-changer-les-voeux-de-votre-enfant/",
+    "ai_type": "generative"
+  },
+  {
+    "date": "2026-12-21",
+    "source": "The New York Times · Ben Casselman & Sydney Ember",
+    "country": "US",
+    "title": {
+      "fr": "New York Times · les économistes voient désormais un effet de l'IA sur l'embauche des jeunes · effet modeste et concentré",
+      "en": "New York Times · economists now see an AI effect on hiring of young workers · modest and concentrated"
+    },
+    "excerpt": {
+      "fr": "Article de synthèse du 21 décembre 2026. Des économistes jusqu'ici sceptiques jugent désormais que l'IA pèse sur l'emploi des jeunes, par un ralentissement des embauches plutôt que par des licenciements. L'effet reste modeste à l'échelle du pays (chômage américain à 4%). L'observatoire est remonté aux études citées : Fed de Cleveland (chômage +1 point dans les métiers les plus exposés, +2 points à 23-30 ans), Census Bureau (salaire d'entrée −13% dans les filières les plus exposées), Burning Glass Institute (1,5 million d'emplois de bureau sous la tendance), Raymond & Dillon (embauches techniques −29%). Données américaines, non transposées.",
+      "en": "Overview article of December 21, 2026. Economists who had been skeptical now think AI is weighing on youth employment, through slower hiring rather than layoffs. The effect remains modest nationwide (US unemployment at 4%). The observatory went back to the studies cited: Cleveland Fed (unemployment +1 point in the most exposed occupations, +2 points at ages 23-30), Census Bureau (starting pay −13% in the most exposed majors), Burning Glass Institute (1.5 million white-collar jobs below trend), Raymond & Dillon (technical hiring −29%). US data, not transposed."
+    },
+    "summary": {
+      "fr": "Le débat bascule aux États-Unis : l'IA freine l'embauche des jeunes dans les métiers exposés, sans vague de licenciements. Quatre études convergent, l'ampleur reste modeste.",
+      "en": "The US debate is shifting: AI slows the hiring of young people in exposed occupations, without a wave of layoffs. Four studies converge; the size remains modest."
+    },
+    "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+    "ai_type": "generative"
+  },
+  {
+    "date": "2026-12-15",
+    "source": "Anthropic · Economic Index report: Undercurrents · Legate-Yang, Lyubich, Heller, Massenkoff & McCrory",
+    "country": "INT",
+    "title": {
+      "fr": "Anthropic Economic Index · Undercurrents · productivité +20% dans les branches exposées, mais pas d'écart de chômage visible aux États-Unis · l'IA pourrait faire seule 44% des tâches selon les utilisateurs",
+      "en": "Anthropic Economic Index · Undercurrents · productivity +20% in exposed industries, but no visible unemployment gap in the US · users say AI could do 44% of their tasks on its own"
+    },
+    "excerpt": {
+      "fr": "Rapport de l'Anthropic Economic Index publié le 15 décembre 2026 par Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff et Peter McCrory. Il suit trois indicateurs aux États-Unis (productivité, chômage, salaires) en regroupant branches et métiers selon leur exposition observée, c'est-à-dire la fréquence d'usage de Claude pour leurs tâches. Productivité : dans les branches exposées, la production par heure dépasse de plus de 20% son niveau d'avant ChatGPT, contre 3% ailleurs ; depuis 2025, le quart le plus exposé accélère de 6 points par an de plus que les autres ; estimation prudente de l'apport de l'IA : 0,3 à 1 point de productivité par an. Emploi : l'écart de chômage et de salaire entre métiers exposés et peu exposés reste stable depuis la fin de la pandémie ; la part du revenu du travail baisse de nouveau depuis 2025. Enquête auprès des utilisateurs : 84% des actifs en métier exposé jugent le gain de productivité important (73% en avril) ; la part des tâches que l'IA pourrait faire seule passe de 36,3% à 44,2% entre avril et octobre 2026, et est anticipée à 50,8% en avril 2027 ; environ 10% craignent de perdre leur emploi. Inscriptions en informatique dans les universités américaines : −20% depuis 2024. Le rapport s'accompagne de scores d'exposition observée révisés (nouvelle correspondance O*NET 20.1 vers 27.2), nettement relevés pour certains métiers (développeurs logiciels 28,8% → 68,9%). Source de première partie, données américaines.",
+      "en": "Anthropic Economic Index report published December 15, 2026 by Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff and Peter McCrory. It tracks three US indicators (productivity, unemployment, pay) by grouping industries and occupations by observed exposure, i.e. how often Claude is used for their tasks. Productivity: exposed industries produce over 20% more per hour than before ChatGPT, against 3% elsewhere; since 2025 the most exposed quarter grew 6 points a year faster; cautious estimate of AI's contribution: 0.3 to 1 point of productivity growth per year. Employment: unemployment and pay gaps between more and less exposed occupations have held steady since the pandemic; the labour share has been declining again since 2025. User survey: 84% of workers in exposed jobs report large productivity gains (73% in April); the share of tasks AI could do entirely on its own rose from 36.3% to 44.2% between April and October 2026, with 50.8% expected by April 2027; about 10% fear losing their job. US computing enrollment: −20% since 2024. The report comes with revised observed exposure scores (new O*NET 20.1 to 27.2 crosswalk), sharply higher for some occupations (software developers 28.8% → 68.9%). First-party source, US data."
+    },
+    "summary": {
+      "fr": "Aux États-Unis, l'IA accélère la productivité des branches exposées sans effet visible sur le chômage ou les salaires, tandis que les utilisateurs estiment qu'elle pourrait faire seule 44% de leurs tâches. Scores d'exposition observée révisés à la hausse.",
+      "en": "In the US, AI speeds up productivity in exposed industries with no visible effect on unemployment or pay, while users say it could do 44% of their tasks on its own. Observed exposure scores revised upwards."
+    },
+    "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+    "ai_type": "generative"
+  },
+  {
+    "date": "2026-12-11",
+    "source": "Université de Zurich · KOF ETH Zurich · Dorn, Etingin-Frati, Klaeui, Mueller & Siegenthaler · Generative AI and Unemployment",
+    "country": "CH",
+    "title": {
+      "fr": "UZH / KOF ETH · l'IA générative fait monter le chômage en Suisse · +44% dans les métiers les plus exposés depuis ChatGPT · plus de la moitié de la hausse du chômage attribuée à l'IA · registre SECO complet",
+      "en": "UZH / KOF ETH · generative AI raises unemployment in Switzerland · +44% in the most exposed occupations since ChatGPT · more than half of the rise in unemployment attributed to AI · full SECO register"
+    },
+    "excerpt": {
+      "fr": "Document de travail du 11 décembre 2026 de David Dorn et Andreas I. Mueller (Université de Zurich), Giulian Etingin-Frati, Jeremias Klaeui et Michael Siegenthaler (KOF ETH Zurich), financé par le FNS, sur données du SECO. Il prolonge et révise l'étude KOF n°186 de 2025. Données : univers complet du registre de l'assurance-chômage, novembre 2017 à octobre 2026, 118 professions ISCO-08 × 19 branches NOGA ; exposition GPT-4 d'Eloundou et al. (2024) ; adoption de l'IA par branche selon les enquêtes d'innovation KOF 2023 et 2025. Méthode : event-study avec effets fixes branche × période. Résultat central : entre la sortie de ChatGPT et octobre 2026, le chômage des professions au 90e centile d'exposition a progressé de 44% de plus qu'au 10e centile ; en brut, +72% dans les métiers très exposés contre +18% dans les peu exposés. L'effet est modeste en 2023, croît depuis 2024 et ne plafonne pas. Deux tiers de l'effet viennent de pertes d'emploi plus fréquentes (taux de séparation +27%), un tiers d'un retour à l'emploi plus lent (taux de sortie −10%). L'effet est comparable chez les 18-34 et 35-49 ans, deux fois moindre chez les 50-65 ans, plus fort chez les expérimentés que chez les débutants, et maximal chez les universitaires (+86% pour un demi-point d'exposition, contre +20 à +22%). Les indemnités versées augmentent de 57% de plus (P90 vs P10), car les nouveaux chômeurs avaient des salaires plus élevés. Agrégat : 0,8 point de chômage attribué à l'IA générative, plus de la moitié de la hausse dans les branches privées enquêtées, et environ trois quarts de la hausse des indemnités. L'effet est plus fort là où les entreprises ont le plus adopté l'IA. Les auteurs relient ce résultat à une adoption de pointe (41% des actifs suisses utilisent l'IA générative au travail, contre 22% dans l'UE) et à une protection contre le licenciement parmi les plus faibles de l'OCDE : la Suisse pourrait préfigurer ce qui se produira ailleurs. Limites : document de travail non évalué par les pairs, effets relatifs entre métiers, chocs concomitants (récession industrielle, droits de douane américains de 39% en 2025).",
+      "en": "Working paper of December 11, 2026 by David Dorn and Andreas I. Mueller (University of Zurich), Giulian Etingin-Frati, Jeremias Klaeui and Michael Siegenthaler (KOF ETH Zurich), funded by the SNSF, on SECO data. It extends and revises KOF study no. 186 of 2025. Data: the full unemployment insurance register, November 2017 to October 2026, 118 ISCO-08 occupations × 19 NOGA industries; GPT-4 exposure from Eloundou et al. (2024); industry AI adoption from the KOF innovation surveys 2023 and 2025. Method: event study with industry × period fixed effects. Main result: between the release of ChatGPT and October 2026, unemployment in occupations at the 90th exposure percentile rose 44% more than at the 10th; in raw terms, +72% in highly exposed occupations against +18% in low-exposure ones. The effect is modest in 2023, grows from 2024 and shows no sign of leveling off. Two-thirds comes from more frequent job loss (separation rate +27%), one third from slower job finding (exit rate −10%). The effect is similar at ages 18-34 and 35-49, half as large at 50-65, stronger among experienced workers than entrants, and largest among university graduates (+86% for half a point of exposure, against +20 to +22%). Benefits paid rose 57% more (P90 vs P10), because the new unemployed had higher salaries. Aggregate: 0.8 points of unemployment attributed to generative AI, more than half of the rise in surveyed private industries, and about three quarters of the rise in benefits. The effect is stronger where firms adopted AI most widely. The authors link this to frontier adoption (41% of Swiss workers use generative AI at work, against 22% in the EU) and to dismissal protection among the weakest in the OECD: Switzerland may preview what happens elsewhere. Limits: working paper not yet peer reviewed, relative effects across occupations, concurrent shocks (industrial recession, 39% US tariffs in 2025)."
+    },
+    "summary": {
+      "fr": "Étude UZH / KOF ETH sur le registre complet du chômage suisse : depuis ChatGPT, le chômage des métiers les plus exposés à l'IA générative a progressé de 44% de plus que celui des moins exposés, surtout par des licenciements, et touche d'abord les universitaires. L'IA expliquerait plus de la moitié de la hausse récente du chômage.",
+      "en": "UZH / KOF ETH study on the full Swiss unemployment register: since ChatGPT, unemployment in the occupations most exposed to generative AI rose 44% more than in the least exposed, mainly through layoffs, hitting university graduates first. AI would account for more than half of the recent rise in unemployment."
+    },
+    "url": "https://observatoire.naullynicolas.ch/assets/docs/DEKMS_2026_Generative_AI_and_Unemployment.pdf",
+    "ai_type": "generative"
+  },
+  {
+    "date": "2026-12-08",
+    "source": "Eastman Kodak Company · communiqué d'entreprise",
+    "country": "INT",
+    "title": {
+      "fr": "Kodak relance le microfilm pour les archives · vente à partir de 2027 · affirmation du fabricant, sans lien démontré avec l'IA",
+      "en": "Kodak brings back microfilm for archives · on sale from 2027 · manufacturer's claim, no demonstrated link to AI"
+    },
+    "excerpt": {
+      "fr": "Communiqué du 8 décembre 2026. Kodak annonce une gamme de microfilms, distribuée par Genus à partir de 2027 et présentée comme un complément aux archives numériques. La durée de conservation de 500 ans est avancée par le fabricant, sous conditions de traitement et de stockage. D'après Phototrend, Fujifilm a cessé de prendre des commandes de microfilm fin 2025 : la relance peut répondre à une pénurie. L'observatoire y voit un cas à suivre pour son hypothèse de singularité analogique, pas une preuve.",
+      "en": "Press release of December 8, 2026. Kodak announces a microfilm range, distributed by Genus from 2027 and presented as a complement to digital archives. The 500-year lifespan is the manufacturer's claim, subject to processing and storage conditions. According to Phototrend, Fujifilm stopped taking microfilm orders at the end of 2025: the relaunch may respond to a shortage. The observatory sees it as a case to follow for its analog singularity hypothesis, not as evidence."
+    },
+    "summary": {
+      "fr": "Un support analogique revient sur le marché. Reste à savoir si la cause est l'IA, les cyberattaques ou le départ d'un fournisseur.",
+      "en": "An analog medium returns to the market. Whether the cause is AI, cyberattacks or a supplier's exit remains an open question."
+    },
+    "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+  },
+  {
+    "date": "2026-12-05",
+    "source": "NBER Working Paper 36136 · Tianyu Fan (Princeton) & Pascual Restrepo (Yale)",
+    "country": "US",
+    "title": {
+      "fr": "Fan & Restrepo · automatisation partielle · cœur du métier automatisé : banalisation · périphérie automatisée : prime aux meilleurs",
+      "en": "Fan & Restrepo · partial automation · core automated: commoditization · periphery automated: winner-take-all"
+    },
+    "excerpt": {
+      "fr": "Document de travail du 5 décembre 2026, données et code publics. L'IA automatise rarement un métier entier : la question est de savoir quelles tâches elle prend. Si elle prend le cœur, le métier s'ouvre à davantage de personnes, les écarts se resserrent et la prime de compétence s'érode. Si elle prend la périphérie, les meilleurs se concentrent sur ce qui fait la différence et creusent l'écart. Sur 306 métiers américains de 1980 à 2017, les technologies passées confirment les deux effets. Pour l'IA, sur 923 métiers O*NET : 11,5% des tâches réalisables aujourd'hui, 35% avec une fiabilité accrue ; 42% de l'emploi américain penche vers le cœur, 70% à terme. L'observatoire a rattaché ses métiers : 56 sur 200 en France et 86 sur 324 en Suisse penchent vers la banalisation, 42 et 60 vers une prime aux meilleurs. Limites : exposition et non prévision, notation par IA, rattachement par intitulé. Pascual Restrepo siège au conseil consultatif économique d'Anthropic.",
+      "en": "Working paper of December 5, 2026, with public data and code. AI rarely automates a whole occupation: what matters is which tasks it takes. If it takes the core, the job opens to more people, gaps narrow and the skill premium erodes. If it takes the periphery, top performers focus on what sets them apart and pull ahead. Across 306 US occupations from 1980 to 2017, past technologies confirm both effects. For AI, across 923 O*NET occupations: 11.5% of tasks feasible today, 35% with better reliability; 42% of US employment tilts to the core, 70% prospectively. The observatory matched its own occupations: 56 of 200 in France and 86 of 324 in Switzerland tilt towards commoditization, 42 and 60 towards winner-take-all. Limits: exposure, not a forecast; AI-rated; matching by title. Pascual Restrepo sits on Anthropic's Economic Advisory Council."
+    },
+    "summary": {
+      "fr": "La bonne question n'est pas combien de tâches l'IA prend, mais lesquelles. Cœur automatisé : le métier se banalise. Périphérie automatisée : les meilleurs creusent l'écart.",
+      "en": "The question is not how many tasks AI takes, but which ones. Core automated: the job is commoditized. Periphery automated: top performers pull ahead."
+    },
+    "url": "https://partialautomation.org/index.html",
+    "ai_type": "generative"
+  },
+  {
+    "date": "2026-11-09",
+    "source": "Federal Reserve Bank of Cleveland · Cline & Kaymak · Economic Commentary 2026-26",
+    "country": "US",
+    "title": {
+      "fr": "Fed de Cleveland · chômage +1 point dans les métiers les plus exposés à l'IA · +2 points chez les 23-30 ans",
+      "en": "Cleveland Fed · unemployment +1 point in the occupations most exposed to AI · +2 points at ages 23-30"
+    },
+    "excerpt": {
+      "fr": "Enquête CPS, mai 2025 à avril 2026 comparé à 2015-2019. Le chômage des 23-54 ans a augmenté d'environ 1 point de plus dans les métiers les plus exposés, environ 2 points chez les 23-30 ans et au plus 1 point chez les 45-54 ans. La probabilité de retrouver un emploi y est inférieure d'environ 6 points (moyenne 34%) et la durée du chômage passe de 10,5 à plus de 13 semaines. Pas de hausse nette des séparations. Données américaines, non transposées.",
+      "en": "CPS survey, May 2025 to April 2026 compared with 2015-2019. Unemployment at ages 23-54 rose about 1 point more in the most exposed occupations, about 2 points at ages 23-30 and at most 1 point at 45-54. The job-finding probability is about 6 points lower (mean 34%) and unemployment duration rises from 10.5 to over 13 weeks. No consistent rise in separations. US data, not transposed."
+    },
+    "summary": {
+      "fr": "Aux États-Unis, les actifs des métiers exposés ne perdent pas plus souvent leur emploi : ils mettent plus longtemps à en retrouver un, surtout les plus jeunes.",
+      "en": "In the US, workers in exposed occupations do not lose jobs more often: they take longer to find a new one, especially the youngest."
+    },
+    "url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai",
+    "ai_type": "generative"
+  },
+  {
+    "date": "2026-11-06",
+    "source": "MIT · Microsoft Research · Lindsey Raymond & Eleanor Dillon · AI-Assisted Programming and Labor Demand",
+    "country": "INT",
+    "title": {
+      "fr": "MIT / Microsoft Research · un an après l'adoption de GitHub Copilot, les embauches techniques reculent de 29% · développeurs juniors −40% · aucun licenciement supplémentaire · 5 414 multinationales d'Amérique et d'Europe",
+      "en": "MIT / Microsoft Research · one year after adopting GitHub Copilot, technical hiring falls 29% · junior developers −40% · no additional separations · 5,414 multinationals in the Americas and Europe"
+    },
+    "excerpt": {
+      "fr": "Document de travail de Lindsey Raymond (MIT) et Eleanor Dillon (Microsoft Research), 6 novembre 2026. Les auteures suivent l'adoption de GitHub Copilot dans 5 414 multinationales d'Amérique et d'Europe (45 millions de salariés, 38% des programmeurs américains) entre janvier 2021 et juin 2025, et isolent l'effet causal grâce au calendrier des révisions de contrat GitHub, fixé avant le lancement de l'outil. Un an après, l'adoption réduit les embauches trimestrielles de profils techniques de 29%, sans hausse des départs ni baisse des effectifs. La baisse se concentre sur les postes juniors les plus centrés sur l'écriture de code : environ −40% pour les développeurs juniors, rien pour les expérimentés et les ingénieurs systèmes. La part des juniors recrutés dans ces postes passe de 72% à 52%. Les entreprises relèvent leurs exigences pour les postes expérimentés (+1,3 an d'expérience, plus de masters et doctorats) et recrutent moins à l'extérieur (−13%). Copilot explique environ la moitié du recul des embauches techniques entre 2022 et 2024.",
+      "en": "Working paper by Lindsey Raymond (MIT) and Eleanor Dillon (Microsoft Research), November 6, 2026. The authors track GitHub Copilot adoption across 5,414 multinationals in the Americas and Europe (45 million employees, 38% of US programmers) from January 2021 to June 2025, and isolate the causal effect using GitHub contract review schedules set before the tool's launch. One year on, adoption cuts quarterly technical hiring by 29%, with no rise in separations or fall in headcount. The drop is concentrated in the most code-intensive junior roles: about −40% for junior software engineers, nothing for experienced engineers or systems engineers. The share of junior hires into those roles falls from 72% to 52%. Firms raise the bar for experienced hires (+1.3 years of experience, more master's and PhD holders) and hire less externally (−13%). Copilot explains about half of the 2022-2024 drop in technical hiring."
+    },
+    "summary": {
+      "fr": "L'IA de programmation ferme d'abord la porte d'entrée : les entreprises qui adoptent Copilot recrutent beaucoup moins de développeurs juniors, sans licencier, et deviennent plus exigeantes pour les postes expérimentés.",
+      "en": "AI coding tools close the entry door first: firms adopting Copilot hire far fewer junior developers, without layoffs, and become more demanding for experienced roles."
+    },
+    "url": "https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf",
+    "ai_type": "generative"
+  },
+  {
+    "date": "2026-11-01",
+    "source": "Burning Glass Institute · Carr, Leiden, Restuccia, Sigelman, Mamertino & Ahamide · RAISE US",
+    "country": "US",
+    "title": {
+      "fr": "Burning Glass Institute · Fewer Rungs, New Bridges · 1,5 million d'emplois de bureau sous la tendance · 98 passerelles",
+      "en": "Burning Glass Institute · Fewer Rungs, New Bridges · 1.5 million white-collar jobs below trend · 98 bridges"
+    },
+    "excerpt": {
+      "fr": "Rapport de novembre 2026 (jour exact non précisé). Dans le tiers des métiers les plus exposés, les emplois aidés par l'IA gagnent 1,4 million de postes entre 2023 et 2025, ceux qu'elle peut remplacer en perdent 820 000. L'emploi de bureau se situe environ 1,5 million sous sa tendance. Le rapport identifie 98 passerelles vers des métiers mieux payés, avec un gain type de 35% ; l'IA comblerait près d'un tiers de l'écart de compétences. Les non-diplômés occupent 80% des emplois les plus remplaçables. Données américaines, non transposées.",
+      "en": "November 2026 report (exact day not stated). In the most exposed third of occupations, jobs helped by AI gained 1.4 million positions between 2023 and 2025, while those it can replace lost 820,000. White-collar employment is about 1.5 million below trend. The report identifies 98 bridges to better-paid jobs, with a typical raise of 35%; AI would close nearly a third of the skills gap. Non-graduates hold 80% of the most replaceable jobs. US data, not transposed."
+    },
+    "summary": {
+      "fr": "Moins de premiers barreaux, mais de nouvelles passerelles : l'IA réduit certains emplois d'entrée et raccourcit l'apprentissage vers des métiers mieux payés.",
+      "en": "Fewer rungs but new bridges: AI cuts some entry jobs and shortens the learning path to better-paid ones."
+    },
+    "url": "https://www.burningglassinstitute.org/research/fewer-rungs-new-bridges",
+    "ai_type": "generative"
+  },
+  {
     "date": "2026-10-01",
     "source": "LIFT · HEC Paris · Policy Paper 2026-02 · Bergeaud, Bertheau, Bunel, Degos & Palladino",
     "country": "FR",
@@ -17,6 +187,25 @@
     },
     "url": "https://heclift.github.io/website/files/papers/LIFT_PolicyNote_1.pdf",
     "ai_type": "generative"
+  },
+  {
+    "date": "2026-09-29",
+    "source": "McKinsey Global Institute · Ramírez, Ellingrud, Catlin, Castresana & Kortis · Workforce in motion: Skills and pathways to future jobs in the United States",
+    "country": "INT",
+    "title": {
+      "fr": "McKinsey Global Institute · Workforce in motion · 11 millions d'Américains devront changer de métier d'ici 2035 · 41 millions d'emplois créés pour 36 millions supprimés · une passerelle directe pour un sur sept",
+      "en": "McKinsey Global Institute · Workforce in motion · 11 million Americans may need to change occupation by 2035 · 41 million jobs created against 36 million lost · one in seven has a direct pathway"
+    },
+    "excerpt": {
+      "fr": "Rapport du McKinsey Global Institute publié le 29 septembre 2026 (82 pages) par María Jesús Ramírez, Kweilin Ellingrud, Tanguy Catlin, Diego Castresana et Anna Kortis. Aux États-Unis, l'automatisation pourrait prendre en charge 54% des heures de travail d'ici 2035, mais quatre mécanismes en compensent environ 60% (moins d'heures supplémentaires, effet Jevons, nouvelles tâches, freins au licenciement) : la demande de travail baisse de 21% des heures, soit environ 36 millions d'emplois, tandis que 41 millions sont créés (santé, construction, management, technologie). 25 millions de personnes restent dans leur métier, qui se transforme ; 11 millions (7% des actifs, fourchette 6 à 16 millions) devront en changer, soit 770 000 changements de groupe professionnel par an, 3,6 fois la moyenne historique. Plus de 75% viennent du bureau et de l'administration (−26%), de la vente (−12%) et du transport et de la logistique. Seuls 14% disposent d'une passerelle directe, 41% d'une passerelle sinueuse et 45% d'une passerelle non tracée ; 85% des emplois en croissance exigent un titre ou une certification. Les bas salaires sont 7,6 fois plus concernés, les personnes sans diplôme universitaire 1,8 fois, les moins de 25 ans et les femmes 1,6 fois. La demande de maîtrise de l'IA a été multipliée par 11 depuis 2022.",
+      "en": "McKinsey Global Institute report published September 29, 2026 (82 pages) by María Jesús Ramírez, Kweilin Ellingrud, Tanguy Catlin, Diego Castresana and Anna Kortis. In the US, automation could take on 54% of work hours by 2035, but four mechanisms offset about 60% of that (less overtime, Jevons effect, new tasks, barriers to displacement): labour demand falls by 21% of hours, about 36 million jobs, while 41 million are created (health, construction, management, technology). 25 million workers stay in a changing occupation; 11 million (7% of workers, range 6 to 16 million) may need to switch, i.e. 770,000 moves between occupational groups a year, 3.6 times the historical average. Over 75% come from office and administrative support (−26%), retail and sales (−12%) and transportation and logistics. Only 14% have a direct pathway, 41% a winding one and 45% an unpaved one; 85% of growing jobs require a credential. Low-wage workers are 7.6 times more likely to be affected, workers without a bachelor's degree 1.8 times, under-25s and women 1.6 times. Demand for AI fluency has grown elevenfold since 2022."
+    },
+    "summary": {
+      "fr": "Aux États-Unis, le défi de la décennie est la mobilité, pas la rareté des emplois : 11 millions d'actifs devront changer de métier, surtout dans le bureau, la vente et la logistique, et un sur sept seulement dispose d'une passerelle directe. Données US non transposées à la France ni à la Suisse.",
+      "en": "In the US, the challenge of the decade is mobility, not job scarcity: 11 million workers may need to change occupation, mostly in office, retail and logistics, and only one in seven has a direct pathway. US data, not transposed to France or Switzerland."
+    },
+    "url": "https://www.mckinsey.com/mgi/our-research/workforce-in-motion-skills-and-pathways-to-future-jobs-in-the-united-states",
+    "ai_type": "automation_broad"
   },
   {
     "date": "2026-09-16",
@@ -65,6 +254,25 @@
     "summary": "",
     "url": "https://www.economist.com/finance-and-economics/2026/09/04/the-jobs-apocalypse-is-postponed-an-ai-jobs-boom-is-here",
     "ai_type": "generative_and_agentic"
+  },
+  {
+    "date": "2026-09-01",
+    "source": "U.S. Census Bureau · Orr, Tucker & Warren · CES-WP-26-56",
+    "country": "US",
+    "title": {
+      "fr": "Census Bureau · diplômés des filières les plus exposées à l'IA · premier emploi −5 points · salaire d'entrée −13%",
+      "en": "Census Bureau · graduates of the majors most exposed to AI · initial employment −5 points · starting pay −13%"
+    },
+    "excerpt": {
+      "fr": "Document de travail de septembre 2026 (jour exact non précisé), données administratives. Les diplômés du décile de filières le plus exposé ont 5 points de chances en moins d'avoir un premier emploi et des revenus d'entrée inférieurs d'environ 13%, une ampleur comparable à une entrée sur le marché en forte récession. L'étude n'établit pas que l'IA soit seule en cause. Chiffres repris du résumé et de la presse, texte intégral non consulté par l'observatoire. Données américaines, non transposées.",
+      "en": "Working paper of September 2026 (exact day not stated), administrative data. Graduates of the most exposed decile of majors are 5 points less likely to have an initial job and earn about 13% less at entry, comparable to graduating into a large recession. The study does not establish that AI alone is responsible. Figures taken from the abstract and press coverage; full text not read by the observatory. US data, not transposed."
+    },
+    "summary": {
+      "fr": "Aux États-Unis, sortir d'une filière très exposée à l'IA pénalise l'entrée dans la vie active autant qu'une forte récession.",
+      "en": "In the US, graduating from a highly AI-exposed major hurts labour market entry as much as a large recession."
+    },
+    "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-56.html",
+    "ai_type": "generative"
   },
   {
     "date": "2026-08-06",
@@ -1406,6 +1614,25 @@
       "fr": "Travaux du LaborIA (Ministère du Travail × Inria) sur l'usage des algorithmes dans le recrutement. Biais documentés, équité dans les recommandations d'emploi, hommes vs femmes. Régulation et encadrement des solutions IA en RH. Études de cas sur 250 décideurs RH.",
       "en": "LaborIA (Ministry of Labour × Inria) work on algorithm use in recruitment. Documented biases, fairness in job recommendations, men vs women. Regulation and oversight of HR AI solutions. Case studies on 250 HR decision-makers."
     }
+  },
+  {
+    "date": "2026-03-24",
+    "source": "Insee · Raphaële Adjerad & Gaston Vermersch · Note de conjoncture, éclairage",
+    "country": "FR",
+    "title": {
+      "fr": "Insee · l'emploi des jeunes recule dans les secteurs les plus utilisateurs d'IA · informatique −7,4% en un an",
+      "en": "Insee · youth employment falls in the sectors using AI most · IT −7.4% in one year"
+    },
+    "excerpt": {
+      "fr": "Éclairage de la Note de conjoncture du 24 mars 2026. Au quatrième trimestre 2025, l'emploi salarié des 15-29 ans (hors alternants) baisse sur un an de 7,4% dans les activités informatiques, 5,8% dans l'édition, 3,7% dans le conseil en gestion et les sièges sociaux, contre 0,7% dans l'ensemble du secteur marchand non agricole. De fin 2023 à fin 2025, l'emploi de l'informatique et des services d'information baisse de 3,0% : les jeunes y contribuent pour −3,8 points, les 30-54 ans pour +1,4 point. L'activité, elle, continue de croître. 42% des entreprises de l'information-communication utilisaient l'IA en 2024, contre 10% en moyenne. L'Insee juge impossible d'attribuer directement cette évolution à la seule IA générative.",
+      "en": "Focus from the March 24, 2026 economic outlook. In the fourth quarter of 2025, salaried employment at ages 15-29 (excluding work-study) fell over one year by 7.4% in IT, 5.8% in publishing and 3.7% in management consulting and head offices, against 0.7% in the whole non-farm market sector. From end 2023 to end 2025, IT and information services employment fell 3.0%: young workers contributed −3.8 points, ages 30-54 +1.4 points. Output keeps growing. 42% of information and communication firms used AI in 2024, against 10% on average. Insee considers it impossible to attribute this directly to generative AI alone."
+    },
+    "summary": {
+      "fr": "En France, le recul de l'emploi dans l'informatique passe entièrement par les jeunes, alors que l'activité progresse. L'Insee n'en attribue pas la cause à la seule IA.",
+      "en": "In France, the decline in IT employment comes entirely from young workers while output grows. Insee does not attribute it to AI alone."
+    },
+    "url": "https://www.insee.fr/fr/statistiques/8907419?sommaire=8907467",
+    "ai_type": "generative"
   },
   {
     "date": "2026-03-23",

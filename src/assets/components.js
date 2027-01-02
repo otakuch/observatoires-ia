@@ -30,6 +30,7 @@ const I18N = {
     "nav.suisse": "Suisse",
     "nav.france": "France",
     "nav.comparer": "Comparer",
+    "nav.trajectoires": "Trajectoires",
     "nav.memos": "Le Dispatch·iA",
     "nav.veille": "Veille",
     "nav.data": "Données",
@@ -68,6 +69,7 @@ const I18N = {
     "nav.suisse": "Switzerland",
     "nav.france": "France",
     "nav.comparer": "Compare",
+    "nav.trajectoires": "Trajectories",
     "nav.memos": "The Dispatch·iA",
     "nav.veille": "Field Report",
     "nav.data": "Open Data",
@@ -192,6 +194,7 @@ function renderNav(currentPage) {
         ${link("observatoires/suisse.html", "suisse", "suisse")}
         ${link("observatoires/france.html", "france", "france")}
         ${link("observatoires/comparer.html", "comparer", "comparer")}
+        ${link("trajectoires/index.html", "trajectoires", "trajectoires")}
         ${link("briefings.html", "memos", "briefings")}
         ${link("veille.html", "veille", "veille")}
         ${link("donnees.html", "data", "donnees")}
@@ -218,6 +221,7 @@ function renderNav(currentPage) {
       <a href="${root}observatoires/suisse.html" data-i18n="nav.suisse">${t("nav.suisse")}</a>
       <a href="${root}observatoires/france.html" data-i18n="nav.france">${t("nav.france")}</a>
       <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>
+      <a href="${root}trajectoires/index.html" data-i18n="nav.trajectoires">${t("nav.trajectoires")}</a>
       <a href="${root}briefings.html" data-i18n="nav.memos">${t("nav.memos")}</a>
       <a href="${root}veille.html" data-i18n="nav.veille">${t("nav.veille")}</a>
       <a href="${root}donnees.html" data-i18n="nav.data">${t("nav.data")}</a>
@@ -244,6 +248,7 @@ function renderFooter() {
         <a href="${root}observatoires/suisse.html" data-i18n="nav.suisse">${t("nav.suisse")}</a>
         <a href="${root}observatoires/france.html" data-i18n="nav.france">${t("nav.france")}</a>
         <a href="${root}observatoires/comparer.html" data-i18n="nav.comparer">${t("nav.comparer")}</a>
+        <a href="${root}trajectoires/index.html" data-i18n="nav.trajectoires">${t("nav.trajectoires")}</a>
         <a href="${root}briefings.html" data-i18n="nav.memos">${t("nav.memos")}</a>
       </div>
       <div class="foot-col foot-col-links">

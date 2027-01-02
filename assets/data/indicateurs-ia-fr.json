@@ -1,13 +1,13 @@
 {
   "$schema": "https://github.com/otakuch/observatoires-ia/blob/main/schemas/indicateurs-ia-fr.schema.json",
   "version": "0.3.0",
-  "compiled_at": "2026-09-17",
+  "compiled_at": "2026-12-28",
   "country": "FR",
   "scope": "Indicateurs prospectifs IA & emploi · France",
   "license": "CC BY 4.0",
   "source_aggregator": "Naully Nicolas · observatoire[s]·ia",
   "documentation_url": "https://observatoire-ia.naullynicolas.ch/methodologie.html",
-  "count": 24,
+  "count": 33,
   "indicators": [
     {
       "title": "% emplois français automatisables d'ici 2030",
@@ -1327,6 +1327,218 @@
           "year": 2026,
           "citation": "Bergeaud, Bertheau, Bunel, Degos & Palladino · LIFT Policy Paper 2026-02 · HEC Paris, octobre 2026 · données Dares MMO janvier 2019 à mars 2026 · écart sur les embauches en CDI des 21-29 ans",
           "url": "https://heclift.github.io/website/files/papers/LIFT_PolicyNote_1.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Part des tâches que l'IA pourrait faire entièrement seule · selon les utilisateurs (Anthropic Economic Index, déc. 2026)",
+      "unit": "%",
+      "n_sources": 1,
+      "value_min": 36.3,
+      "value_max": 44.2,
+      "value_median": 44.2,
+      "summary_fr": "Selon l'enquête de l'Anthropic Economic Index, la part des tâches que l'IA pourrait faire entièrement seule est passée de 36,3% à 44,2% entre avril et octobre 2026. Aux États-Unis, la productivité accélère dans les branches exposées sans écart de chômage visible.",
+      "description_fr": "Enquête mensuelle auprès d'utilisateurs de Claude (panel avril-octobre 2026), données américaines. Productivité horaire +20% dans les branches exposées depuis ChatGPT contre +3% ; apport prudent de l'IA 0,3 à 1 point par an ; écart de chômage et de salaire stable. Les scores révisés sont repris pour 26 métiers français. Convergence avec LIFT (2026) : en France, l'ajustement passe par le gel des embauches de jeunes plutôt que par le chômage des actifs en poste. Source de première partie (Anthropic, éditeur de Claude).",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 44.2,
+          "year": 2026,
+          "citation": "Anthropic · Legate-Yang, Lyubich, Heller, Massenkoff & McCrory · Anthropic Economic Index report: Undercurrents · 15 décembre 2026",
+          "ai_type": "generative",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        }
+      ]
+    },
+    {
+      "title": "Taux de chômage des diplômés du supérieur en France",
+      "unit": "%",
+      "n_sources": 1,
+      "value_min": 4.7,
+      "value_max": 5.3,
+      "value_median": 5.0,
+      "summary_fr": "Le taux de chômage des diplômés du supérieur passe de 4,7% en 2022 à 5,3% en 2025 (Insee), une hausse relative d'environ 13%, comparable à celle des moins diplômés (13,2% à 14,7%). La bascule observée en Suisse (+35% pour le tertiaire) n'apparaît pas encore en France.",
+      "description_fr": "Indicateur de veille ajouté en décembre 2026 après l'étude suisse DEKMS, qui situe l'effet le plus fort de l'IA générative chez les diplômés du supérieur. Insee, enquête Emploi, taux de chômage au sens du BIT : 4,7% (2022), 5,0% (2023), 5,0% (2024), 5,3% (2025) ; au plus brevet 13,2%, 13,3%, 13,8%, 14,7% ; ensemble 7,7% en 2025. Valeurs 2022-2024 issues des éditions antérieures de la fiche Inégalités face au chômage. Indicateur descriptif, sans attribution à l'IA.",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 5.3,
+          "year": 2025,
+          "citation": "Insee · Emploi, chômage, revenus du travail · Inégalités face au chômage · enquête Emploi 2025 (éditions 2023 à 2026)",
+          "ai_type": "unspecified",
+          "url": "https://www.insee.fr/fr/statistiques/8733055"
+        }
+      ]
+    },
+    {
+      "title": "Part des actifs qui devront changer de métier d'ici 2035 · référence États-Unis (McKinsey Global Institute, sept. 2026)",
+      "unit": "%",
+      "n_sources": 1,
+      "value_min": 7,
+      "value_max": 7,
+      "value_median": 7,
+      "summary_fr": "Selon le McKinsey Global Institute, 11 millions d'actifs américains, soit 7%, devront changer de métier d'ici 2035 (fourchette 6 à 16 millions selon le rythme d'adoption de l'automatisation). Un sur sept seulement dispose d'une passerelle directe vers un métier en croissance.",
+      "description_fr": "Projection modélisée pour les États-Unis, non transposée. Adoption de l'automatisation : 54% des heures de travail d'ici 2035 ; baisse nette de la demande de travail : 21% des heures (~36 millions d'emplois) contre 41 millions créés ; 25 millions de personnes restent dans un métier qui se transforme, 11 millions doivent en changer. Passerelles : 14% directes, 41% sinueuses, 45% non tracées ; 85% des emplois en croissance exigent un titre. Bas salaires 7,6 fois plus concernés, sans diplôme universitaire 1,8 fois. Lecture France : la surexposition des moins de 25 ans (1,6 fois) rejoint le gel des embauches de jeunes mesuré par LIFT (HEC, 2026). L'étude cite la France pour son taux de remplacement du revenu après six mois de chômage (65% contre 55% aux États-Unis, OCDE) et pour le Compte personnel de formation.",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 7,
+          "year": 2026,
+          "citation": "McKinsey Global Institute · Ramírez, Ellingrud, Catlin, Castresana & Kortis · Workforce in motion: Skills and pathways to future jobs in the United States · 29 septembre 2026",
+          "ai_type": "automation_broad",
+          "url": "https://www.mckinsey.com/mgi/our-research/workforce-in-motion-skills-and-pathways-to-future-jobs-in-the-united-states"
+        }
+      ]
+    },
+    {
+      "title": "Baisse des embauches de développeurs juniors après l'adoption d'un assistant de code (Raymond & Dillon, nov. 2026)",
+      "unit": "%",
+      "n_sources": 1,
+      "value_min": 29,
+      "value_max": 40,
+      "value_median": 40,
+      "summary_fr": "Un an après l'adoption de GitHub Copilot, les multinationales étudiées recrutent 29% de profils techniques en moins et environ 40% de développeurs juniors en moins, sans licencier davantage.",
+      "description_fr": "Estimation causale sur 5 414 multinationales d'Amérique et d'Europe (expérience naturelle sur le calendrier des contrats GitHub, données Revelio 2021-2025). Embauches techniques trimestrielles −29%, développeurs juniors environ −40%, expérimentés inchangés ; pas de hausse des départs ; part des juniors recrutés sur des postes centrés sur le code 72% → 52% ; recrutements externes d'expérimentés −13%. Copilot explique environ la moitié du recul des embauches techniques 2022-2024. Limites : grandes entreprises, première génération d'assistants, co-autrice chez Microsoft. Lecture France : même mécanisme que le gel des embauches de jeunes en CDI dans les métiers exposés mesuré par LIFT (HEC, 2026).",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 40,
+          "year": 2026,
+          "citation": "Raymond & Dillon · AI-Assisted Programming and Labor Demand · MIT / Microsoft Research · 6 novembre 2026",
+          "ai_type": "generative",
+          "url": "https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Part de l'emploi où l'IA automatise surtout le cœur du métier · référence États-Unis (Fan & Restrepo, déc. 2026)",
+      "unit": "%",
+      "n_sources": 2,
+      "value_min": 42,
+      "value_max": 70,
+      "value_median": 56.0,
+      "summary_fr": "Aux États-Unis, l'IA actuelle touche surtout le cœur du métier pour 42% de l'emploi, 70% avec une IA plus fiable. Cœur automatisé : le métier se banalise. Périphérie automatisée : les meilleurs creusent l'écart.",
+      "description_fr": "Sur 923 métiers et 18 796 tâches O*NET, l'IA actuelle peut réaliser 11,5% des tâches, 35% si sa fiabilité progresse. 1980-2017 : l'automatisation du cœur a resserré les écarts de salaire et abaissé le salaire moyen, celle de la périphérie les a creusés. France : sur 200 métiers de l'observatoire, 56 penchent vers la banalisation, 42 vers une prime aux meilleurs, 33 subissent les deux forces, 62 ont trop peu de tâches touchées, 7 ne sont pas rattachés (décompte de métiers, non pondéré par l'emploi). Lecture France : une grille pour les entretiens de GPEC, pas une prévision. Limites : exposition et non prévision, mesure américaine notée par IA, rattachement par intitulé établi par l'observatoire, co-auteur membre du conseil consultatif économique d'Anthropic.",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 42,
+          "year": 2026,
+          "citation": "Fan & Restrepo · A Theory of Partial Automation · NBER WP 36136 · 5 décembre 2026 · IA actuelle",
+          "ai_type": "generative",
+          "url": "https://partialautomation.org/paper.pdf"
+        },
+        {
+          "tier": 1,
+          "value": 70,
+          "year": 2026,
+          "citation": "Fan & Restrepo · A Theory of Partial Automation · NBER WP 36136 · 5 décembre 2026 · IA prospective",
+          "ai_type": "generative",
+          "url": "https://partialautomation.org/paper.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Recul de l'emploi salarié des 15-29 ans dans les secteurs les plus utilisateurs d'IA · France (Insee, T4 2025)",
+      "unit": "%",
+      "n_sources": 3,
+      "value_min": 3.7,
+      "value_max": 7.4,
+      "value_median": 5.8,
+      "summary_fr": "Fin 2025, l'emploi des 15-29 ans (hors alternants) recule sur un an de 7,4% dans l'informatique, 5,8% dans l'édition et 3,7% dans le conseil et les sièges sociaux, contre 0,7% dans l'ensemble du secteur marchand non agricole.",
+      "description_fr": "Entre fin 2023 et fin 2025, l'emploi des activités informatiques et services d'information baisse de 3,0% : les jeunes y contribuent pour −3,8 points, les 30-54 ans pour +1,4 point. Édition : −1,8%, dont −1,7 point dû aux jeunes. Conseil : emploi total en hausse, mais contribution des jeunes de −1,0 point. La valeur ajoutée de l'informatique continue de croître. 42% des entreprises de l'information-communication utilisaient l'IA en 2024, contre 10% en moyenne. L'Insee juge impossible d'attribuer directement cette évolution à la seule IA générative.",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 7.4,
+          "year": 2026,
+          "citation": "Insee · Adjerad & Vermersch · Note de conjoncture, éclairage · 24 mars 2026 · informatique",
+          "ai_type": "generative",
+          "url": "https://www.insee.fr/fr/statistiques/8907419?sommaire=8907467"
+        },
+        {
+          "tier": 1,
+          "value": 5.8,
+          "year": 2026,
+          "citation": "Insee · Adjerad & Vermersch · Note de conjoncture, éclairage · 24 mars 2026 · édition",
+          "ai_type": "generative",
+          "url": "https://www.insee.fr/fr/statistiques/8907419?sommaire=8907467"
+        },
+        {
+          "tier": 1,
+          "value": 3.7,
+          "year": 2026,
+          "citation": "Insee · Adjerad & Vermersch · Note de conjoncture, éclairage · 24 mars 2026 · conseil et sièges sociaux",
+          "ai_type": "generative",
+          "url": "https://www.insee.fr/fr/statistiques/8907419?sommaire=8907467"
+        }
+      ]
+    },
+    {
+      "title": "Hausse du chômage dans les métiers les plus exposés à l'IA · référence États-Unis (Fed de Cleveland, nov. 2026)",
+      "unit": "points",
+      "n_sources": 2,
+      "value_min": 1.0,
+      "value_max": 2.0,
+      "value_median": 1.5,
+      "summary_fr": "Aux États-Unis, le chômage a augmenté d'environ 1 point de plus dans les métiers les plus exposés que dans les moins exposés, et d'environ 2 points chez les 23-30 ans.",
+      "description_fr": "Cline & Kaymak, enquête CPS, mai 2025 à avril 2026 comparé à 2015-2019, actifs de 23 à 54 ans. Le retour à l'emploi est moins probable d'environ 6 points dans les métiers les plus exposés, sans hausse nette des séparations : le canal est l'embauche. Au plus 1 point chez les 45-54 ans. Lecture France : même signal d'entrée que l'Insee et LIFT, sans transposition des chiffres.",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 1.0,
+          "year": 2026,
+          "citation": "Federal Reserve Bank of Cleveland · Cline & Kaymak · Economic Commentary 2026-26 · 9 novembre 2026 · 23-54 ans",
+          "ai_type": "generative",
+          "url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai"
+        },
+        {
+          "tier": 1,
+          "value": 2.0,
+          "year": 2026,
+          "citation": "Federal Reserve Bank of Cleveland · Cline & Kaymak · Economic Commentary 2026-26 · 9 novembre 2026 · 23-30 ans",
+          "ai_type": "generative",
+          "url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai"
+        }
+      ]
+    },
+    {
+      "title": "Perte de salaire à l'entrée pour les diplômés des filières les plus exposées à l'IA · référence États-Unis (Census Bureau, sept. 2026)",
+      "unit": "%",
+      "n_sources": 1,
+      "value_min": 13,
+      "value_max": 13,
+      "value_median": 13,
+      "summary_fr": "Aux États-Unis, les diplômés du décile de filières le plus exposé gagnent environ 13% de moins à l'embauche et ont 5 points de chances en moins d'occuper un premier emploi.",
+      "description_fr": "Orr, Tucker & Warren, document de travail CES-WP-26-56, données administratives. Ampleur comparable à une entrée sur le marché en forte récession. L'étude n'établit pas que l'IA soit seule en cause. Chiffres repris du résumé et de la presse, texte intégral non consulté par l'observatoire. Lecture France : même signal d'entrée que l'Insee et LIFT, sans transposition des chiffres.",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 13,
+          "year": 2026,
+          "citation": "U.S. Census Bureau · Orr, Tucker & Warren · Graduating into Disruption · CES-WP-26-56 · septembre 2026",
+          "ai_type": "generative",
+          "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-56.html"
+        }
+      ]
+    },
+    {
+      "title": "Embauches de jeunes en CDI dans les métiers les plus exposés, par rapport à 2019 (LIFT, déc. 2026)",
+      "unit": "%",
+      "n_sources": 1,
+      "value_min": 12.4,
+      "value_max": 12.4,
+      "value_median": 12.4,
+      "summary_fr": "Comparées à 2019, les embauches en CDI des 21-29 ans reculent de 12,4% dans les métiers les plus exposés et progressent de 4,0% dans les moins exposés. Tous métiers confondus, elles sont à −1,1%.",
+      "description_fr": "Calcul de l'observatoire sur les données ouvertes du LIFT (HEC Paris, Dares) : douze mois d'avril 2025 à mars 2026 comparés à l'année 2019, secteur privé. Novembre 2022, base du chiffre de −28,3%, est un sommet d'après-Covid ; changer de base réduit le recul mais laisse 16 points d'écart entre métiers exposés et peu exposés. Les 30-39 ans reculent autant (−14,3%). Point de départ signalé par Alain Goudey (blog SIDE, 28 décembre 2026) à propos de Parcoursup 2027. Résultat descriptif, sans lien causal établi avec l'IA.",
+      "sources": [
+        {
+          "tier": 1,
+          "value": 12.4,
+          "year": 2026,
+          "citation": "LIFT, HEC Paris · tracker Métiers exposés à l'IA générative · données Dares MMO janvier 2019 à mars 2026 · calcul observatoire[s]·ia, d'après une question posée par Alain Goudey (SIDE, 28 décembre 2026)",
+          "ai_type": "generative",
+          "url": "https://heclift.github.io/website/ai-trackers/metiers-exposes/"
         }
       ]
     }
