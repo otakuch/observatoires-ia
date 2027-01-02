@@ -46,6 +46,11 @@ def publiee(s):
         and not s["src"].endswith(" · source à confirmer")
 
 
+def usage(s):
+    """Chiffre publié qui mesure un usage déjà observé, pas le potentiel : même règle que usageSeul() dans les pages."""
+    return bool(re.match(r"(Massenkoff|Anthropic)", s["src"]))
+
+
 def infer_ai_type(src_text: str) -> str:
     """Guess which type of AI a source refers to based on its description."""
     s = src_text.lower()
@@ -73,12 +78,12 @@ def compile_metiers():
         # Extract latest validated tier-1 or tier-2 source for the headline score
         sorted_src = sorted(filter(publiee, job["sources"]),
                             key=lambda s: (s["tier"], -s["year"]))
-        primary_score = sorted_src[0]["val"] if sorted_src else None
+        primary_score = sorted_src[0]["val"] if sorted_src and not all(map(usage, sorted_src)) else None
 
         # Average of all source values (rounded)
         scores = [s["val"] for s in job["sources"] if publiee(s)]
         notes = scores
-        avg_score = round(sum(notes) / len(notes), 1) if notes else None
+        avg_score = round(sum(notes) / len(notes), 1) if primary_score is not None else None
 
         # Sources transformed
         sources = []
@@ -90,6 +95,7 @@ def compile_metiers():
                 "citation": s["src"],
                 "ai_type": infer_ai_type(s["src"]),
                 "published_per_occupation": publiee(s),
+                **({"observed_use": usage(s)} if publiee(s) else {}),
             })
 
         metier = {
@@ -102,7 +108,7 @@ def compile_metiers():
             "applicable_regulations": job.get("reg", []),
             "exposure_score_primary": primary_score,
             "exposure_score_avg": avg_score,
-            "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true. Une valeur de source supérieure à 10 est un pourcentage.",
+            "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
             "impact_pattern": job.get("impact"),  # "pol" (polarisation) ou "vol" (volume)
             "openai_archetype": job.get("archetype_openai"),
             "rationale_fr": job.get("rat"),

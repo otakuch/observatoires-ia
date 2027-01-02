@@ -4,6 +4,27 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Usage observé et WEF Future of Jobs 2027 (2 janvier 2027)
+
+### Changed
+
+- Un métier dont tous les chiffres publiés mesurent l'usage déjà observé de l'IA (Massenkoff & McCrory / Anthropic)
+  affiche « n.d. » : 38 métiers suisses et 11 français. Le chiffre reste visible comme contexte
+- Données ouvertes 0.5.0 : champ `observed_use` sur les sources qui publient un chiffre par métier
+
+### Added
+
+- WEF Future of Jobs Report 2027, reprise de la pull request 1 : champ `wef_fojr_2027` sur 19 métiers suisses et
+  13 français (évolution nette des emplois 2027-2032 attendue par les employeurs), affiché hors score sur /ch/, /fr/ et
+  dans Trajectoires depuis `assets/wef-2027.js` (`node tools/build_wef_2027.mjs`)
+- Même rapport dans 4 indicateurs (sans valeur, médianes inchangées), 2 entrées de veille et 1 jalon
+
+### Fixed
+
+- Par rapport à la pull request 1 : data engineers rattachés au rôle « Data engineers » (+23 %) et non « Big data
+  specialists » (+31 %), assistante de direction retirée (valeur non imprimée dans le rapport), sixième édition et non cinquième
+- /ch/ : mention d'une correction réglementaire des scores Digital Planet retirée, elle n'existe pas dans le calcul
+
 ## [Unreleased] · Scores fondés sur les seuls chiffres publiés (2 janvier 2027)
 
 ### Changed

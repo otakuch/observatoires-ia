@@ -307,17 +307,22 @@
   (function cmSources(){
     var sum=document.getElementById("psum");if(!sum||typeof window.openP!=="function")return;
     var W={
-      fr:{u:" Il mesure l'usage de l'IA déjà observé, pas son potentiel : 0 veut dire « aucun usage observé ».",n:"Aucune étude ne publie de chiffre d'exposition pour ce métier.",s:function(n){return "Score calculé sur "+n+(n>1?" chiffres publiés":" chiffre publié")+" pour ce métier.";},c:function(k,m){return " "+k+(k>1?" autres sources servent":" autre source sert")+" de contexte"+(m?", dont "+m+" à confirmer":"")+".";}},
-      de:{u:" Er misst die bereits beobachtete KI-Nutzung, nicht das Potenzial: 0 heisst «keine Nutzung beobachtet».",n:"Keine Studie veröffentlicht einen Expositionswert für diesen Beruf.",s:function(n){return "Score berechnet aus "+n+(n>1?" veröffentlichten Werten":" veröffentlichten Wert")+" für diesen Beruf.";},c:function(k,m){return " "+k+(k>1?" weitere Quellen dienen":" weitere Quelle dient")+" als Kontext"+(m?", davon "+m+" noch zu bestätigen":"")+".";}},
-      it:{u:" Misura l'uso dell'IA già osservato, non il potenziale: 0 significa «nessun uso osservato».",n:"Nessuno studio pubblica un valore di esposizione per questa professione.",s:function(n){return "Punteggio calcolato su "+n+(n>1?" valori pubblicati":" valore pubblicato")+" per questa professione.";},c:function(k,m){return " "+k+(k>1?" altre fonti servono":" altra fonte serve")+" da contesto"+(m?", di cui "+m+" da confermare":"")+".";}},
-      en:{u:" It measures AI use already observed, not potential: 0 means “no use observed”.",n:"No study publishes an exposure figure for this occupation.",s:function(n){return "Score based on "+n+" published "+(n>1?"figures":"figure")+" for this occupation.";},c:function(k,m){return " "+k+" other "+(k>1?"sources provide":"source provides")+" context"+(m?", including "+m+" to be confirmed":"")+".";}}
+      fr:{u:function(v){return "Le score affiche « n.d. » : pour ce métier, nos sources chiffrées ne mesurent que l'usage de l'IA déjà observé ("+v+" sur 10), pas ce qu'elle pourrait y faire.";},n:"Aucune étude ne publie de chiffre d'exposition pour ce métier.",s:function(n){return "Score calculé sur "+n+(n>1?" chiffres publiés":" chiffre publié")+" pour ce métier.";},c:function(k,m){return " "+k+(k>1?" autres sources servent":" autre source sert")+" de contexte"+(m?", dont "+m+" à confirmer":"")+".";}},
+      de:{u:function(v){return "Der Score zeigt «n.d.»: Für diesen Beruf messen unsere Zahlenquellen nur die bereits beobachtete KI-Nutzung ("+v+" von 10), nicht das Potenzial.";},n:"Keine Studie veröffentlicht einen Expositionswert für diesen Beruf.",s:function(n){return "Score berechnet aus "+n+(n>1?" veröffentlichten Werten":" veröffentlichten Wert")+" für diesen Beruf.";},c:function(k,m){return " "+k+(k>1?" weitere Quellen dienen":" weitere Quelle dient")+" als Kontext"+(m?", davon "+m+" noch zu bestätigen":"")+".";}},
+      it:{u:function(v){return "Il punteggio mostra «n.d.»: per questa professione le nostre fonti numeriche misurano solo l'uso dell'IA già osservato ("+v+" su 10), non il potenziale.";},n:"Nessuno studio pubblica un valore di esposizione per questa professione.",s:function(n){return "Punteggio calcolato su "+n+(n>1?" valori pubblicati":" valore pubblicato")+" per questa professione.";},c:function(k,m){return " "+k+(k>1?" altre fonti servono":" altra fonte serve")+" da contesto"+(m?", di cui "+m+" da confermare":"")+".";}},
+      en:{u:function(v){return "The score shows “n.d.”: for this occupation, our numeric sources only measure AI use already observed ("+v+" out of 10), not its potential.";},n:"No study publishes an exposure figure for this occupation.",s:function(n){return "Score based on "+n+" published "+(n>1?"figures":"figure")+" for this occupation.";},c:function(k,m){return " "+k+" other "+(k>1?"sources provide":"source provides")+" context"+(m?", including "+m+" to be confirmed":"")+".";}}
     };
     var p=document.createElement("p"),last=null;p.id="p-aconfirmer";p.className="cm-cp-src";p.hidden=true;sum.parentNode.insertBefore(p,sum.nextSibling);
+    /* WEF 2027 : prévision d'emploi des employeurs, hors score (assets/wef-2027.js) */
+    var q=document.createElement("p"),PAYS=/\/fr\//.test(location.pathname)?"FR":"CH";q.id="p-wef";q.className="cm-cp-src";q.hidden=true;p.parentNode.insertBefore(q,p.nextSibling);
+    function LG(){return typeof CUR_LANG!=="undefined"&&W[CUR_LANG]?CUR_LANG:"fr";}
+    function CUR(a,b){return /fr|it/.test(LG())?a:b;}
     function render(job){
       if(!job)return;last=job;
-      var w=W[typeof CUR_LANG!=="undefined"&&W[CUR_LANG]?CUR_LANG:"fr"],S=job.sources||[],n=S.filter(notePubliee).length,k=S.length-n,m=S.filter(function(s){return / · source à confirmer$/.test(s.src);}).length;
+      var w=W[LG()],S=job.sources||[],n=S.filter(notePubliee).length,k=S.length-n,m=S.filter(function(s){return / · source à confirmer$/.test(s.src);}).length;
       var u=n&&S.filter(notePubliee).every(function(s){return /^(Massenkoff|Anthropic)/.test(s.src);});
-      p.hidden=false;p.textContent=(n?w.s(n):w.n)+(u?w.u:"")+(k?w.c(k,m):"");
+      p.hidden=false;p.textContent=(u?w.u(S.filter(notePubliee).map(function(s){return String(s.val).replace(".",CUR(",","."));}).join(" / ")):n?w.s(n):w.n)+(k?w.c(k,m):"");
+      var f=window.WEF2027&&WEF2027.texte(PAYS,job.l,LG());q.hidden=!f;q.textContent=f||"";
     }
     var base=window.openP;
     window.openP=function(job){base(job);render(job);};
