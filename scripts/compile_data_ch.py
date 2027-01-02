@@ -49,6 +49,11 @@ def publiee(s):
         and not s["src"].endswith(" · source à confirmer")
 
 
+def usage(s):
+    """Chiffre publié qui mesure un usage déjà observé, pas le potentiel : même règle que usageSeul() dans les pages."""
+    return bool(re.match(r"(Massenkoff|Anthropic)", s["src"]))
+
+
 def infer_ai_type(src_text: str) -> str:
     s = (src_text or "").lower()
     if any(k in s for k in ["agentique", "agent", "richmond", "openai jobs"]):
@@ -84,10 +89,10 @@ def compile_metiers():
     for job in unique_jobs:
         sources = job.get("sources", [])
         sorted_src = sorted(filter(publiee, sources), key=lambda s: (s["tier"], -s["year"]))
-        primary_score = sorted_src[0]["val"] if sorted_src else None
+        primary_score = sorted_src[0]["val"] if sorted_src and not all(map(usage, sorted_src)) else None
 
         scores = [s["val"] for s in sources if publiee(s)]
-        avg_score = round(sum(scores) / len(scores), 1) if scores else None
+        avg_score = round(sum(scores) / len(scores), 1) if primary_score is not None else None
 
         sources_clean = []
         for s in sources:
@@ -98,6 +103,7 @@ def compile_metiers():
                 "citation": s["src"],
                 "ai_type": infer_ai_type(s["src"]),
                 "published_per_occupation": publiee(s),
+                **({"observed_use": usage(s)} if publiee(s) else {}),
             })
 
         metier = {
@@ -109,7 +115,7 @@ def compile_metiers():
             "headcount_ch_2024": job.get("eff"),
             "exposure_score_primary": primary_score,
             "exposure_score_avg": avg_score,
-            "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true. Une valeur de source supérieure à 10 est un pourcentage.",
+            "exposure_scale": "0 à 10. Les moyennes ne retiennent que les sources dont published_per_occupation vaut true, et restent vides si toutes mesurent seulement l'usage déjà observé (observed_use). Une valeur de source supérieure à 10 est un pourcentage.",
             "rationale_value": job.get("rat"),  # numeric (0 or score)
             "reconversion_paths": [
                 {"role": rn["t"], "explanation_fr": rn["x"]}

@@ -4,6 +4,8 @@
    des tâches types, plus de 5 % de mots courants sans métier trouvé. */
 import fs from 'node:fs';
 import vm from 'node:vm';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 const dir = new URL('../trajectoires/', import.meta.url);
 const lire = (f) => fs.readFileSync(new URL(f, dir), 'utf8');
 const bloc = (s, n) => JSON.parse(s.match(new RegExp('^const ' + n + ' ?= ?(.*?);?$', 'm'))[1]);
@@ -12,6 +14,7 @@ const ctx = { window: {} }; vm.createContext(ctx);
 for (const f of ['trajectoires-mesures.js', 'trajectoires-recherche.js', 'trajectoires-passerelles.js']) vm.runInContext(lire(f), ctx);
 const { TJRech, TJPass, TJMes } = ctx.window;
 const err = [];
+try { execFileSync(process.execPath, [fileURLToPath(new URL('build_wef_2027.mjs', import.meta.url)), '--check'], { stdio: 'pipe' }); } catch (e) { err.push(String(e.stderr || e.message).trim()); }
 for (const c of ['FR', 'CH']) {
   const L = new Set(M[c].map((x) => x.l));
   TJPass.groupes[c].forEach((g) => g.split(';').forEach((l) => { if (!L.has(l.replace(/^-/, ''))) err.push(`passerelle ${c}, libellé inconnu : ${l}`); }));

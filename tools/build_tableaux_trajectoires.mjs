@@ -16,7 +16,8 @@ const read = (name) => {
 const M = read('M'), JOB = read('PA_JOB'), OCC = read('PA_OCC');
 /* seuls les chiffres publiés métier par métier comptent : règle lue dans trajectoires-mesures.js */
 const ctx = { window: {} }; vm.runInNewContext(fs.readFileSync(new URL('trajectoires-mesures.js', root), 'utf8'), ctx);
-const { notes, contexte } = ctx.window.TJMes;
+const { notes, contexte, usage } = ctx.window.TJMes;
+vm.runInNewContext(fs.readFileSync(new URL('../assets/wef-2027.js', root), 'utf8'), ctx);
 const out = { CH: [], FR: [], occ: {} };
 for (const pays of ['CH', 'FR']) {
   for (const x of M[pays]) {
@@ -41,7 +42,7 @@ const rap = { cats: bloc('CATS'), fric: bloc('FRIC'), out: bloc('OUT'), occ: {},
 for (const pays of ['CH', 'FR']) {
   for (const x of M[pays]) {
     const j = JOB[x.l];
-    rap[pays][x.l] = { s: notes(x.s), c: contexte(x.s).length, r: x.r, sal: x.$ || null, emp: x.h || null, near: j && j[1] ? 1 : 0 };
+    rap[pays][x.l] = { s: notes(x.s), c: contexte(x.s).length, u: usage(x.s).map((s) => s[1]), w: ctx.window.WEF2027.texte(pays, x.l, 'fr') || undefined, r: x.r, sal: x.$ || null, emp: x.h || null, near: j && j[1] ? 1 : 0 };
     if (j && OCC[j[0]]) { const o = OCC[j[0]]; rap.occ[j[0]] = { t: o.t, n: o.s.length, k: [o.k[0][0], o.k[1][0]], x: o.n.slice(0, 3).map((t) => t[1]) }; }
   }
 }
