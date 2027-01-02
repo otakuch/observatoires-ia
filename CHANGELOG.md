@@ -14,7 +14,7 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Fixed
 
-- Suisse : 41 notes de l'OIT (document de travail 140) reprennent le score moyen publié par métier ISCO-08
+- Suisse : 42 notes de l'OIT (document de travail 140) reprennent le score moyen publié par métier ISCO-08
   (github.com/pgmyrek/2025_GenAI_scores_ISCO08) au lieu d'une valeur unique de 2 (et de 5 pour l'enseignement
   primaire). Rattachement aux métiers ISCO fait par l'observatoire, « métier proche » signalé
 - Notes répétées laissées en place, source introuvable ou non consultable : McKinsey, NZZ, Le Temps,
