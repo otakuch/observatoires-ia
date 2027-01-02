@@ -27,7 +27,7 @@ print('✓ valid')
 
 ## Validation CI
 
-Le workflow `.github/workflows/deploy.yml` valide automatiquement chaque JSON
+Le workflow `.github/workflows/publier.yml` valide automatiquement chaque JSON
 à chaque push sur `main`.
 
 ## Évolution des schémas

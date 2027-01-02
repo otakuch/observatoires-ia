@@ -2,52 +2,43 @@
 
 ## Production : `https://observatoire.naullynicolas.ch`
 
-Le site est servi via **GitHub Pages** avec custom domain pointant vers
-le DNS Infomaniak. Le déploiement est automatique à chaque push sur la
-branche `main` via GitHub Actions.
+Le site est hébergé chez Infomaniak. Le workflow GitHub Actions « Publier le site »
+(`.github/workflows/publier.yml`) contrôle la branche `main`, puis l'envoie en FTP chiffré.
 
-## Configuration GitHub Pages
+| Étape | Script | Arrête tout si |
+|---|---|---|
+| Données reliées aux pages | `tools/sync_data.py --check` | un chiffre affiché diffère des données |
+| Données de Trajectoires | `tools/verifier_trajectoires.mjs` | libellé inconnu, valeur hors échelle |
+| Dossier du site | `tools/preparer_publication.py` | JSON illisible, lien interne cassé |
+| Envoi | `tools/envoyer_site.py` | certificat refusé, mauvais dossier, fichier reçu incomplet |
+| Site en ligne | cinq fichiers relus | contenu différent de celui envoyé |
 
-### 1. Activation Pages
+Les fichiers de travail (`src/`, `docs/`, `tools/`…) ne partent jamais en ligne, et les fichiers
+cachés du serveur, `.htaccess` compris, ne sont pas touchés.
 
-Dans le repo GitHub :
-1. Settings → Pages
-2. Source : **GitHub Actions** (et non « Deploy from a branch »)
-3. Le workflow `.github/workflows/deploy.yml` prend le relais
+## Réglages à faire une fois
 
-### 2. Custom Domain
+1. **Infomaniak**, Manager, hébergement, FTP / SSH, Ajouter : créer un compte **FTP** (pas FTP + SSH)
+   limité au dossier du site, `/observatoire.naullynicolas.ch`.
+2. **GitHub**, Settings, Secrets and variables, Actions, onglet Secrets : créer `FTP_HOTE` (le nom du
+   serveur seul, sans `ftp://`), `FTP_UTILISATEUR` et `FTP_MOT_DE_PASSE`.
+3. Variable facultative `FTP_DOSSIER` (onglet Variables), si le compte n'arrive pas directement dans le
+   dossier du site. Par défaut : `/`.
 
-Le fichier `CNAME` à la racine contient `observatoire.naullynicolas.ch`.
-GitHub Pages le détecte automatiquement.
+## Publier
 
-### 3. DNS chez Infomaniak
+Onglet **Actions**, « Publier le site », **Run workflow**, branche `main` :
 
-Configurer un CNAME chez Infomaniak :
+- `simulation` se connecte, vérifie le dossier distant et n'envoie rien. À faire en premier.
+- `publication` envoie le site.
+- La case « Supprimer du serveur les anciens fichiers de travail » n'agit qu'avec `publication`.
 
-```
-observatoire.naullynicolas.ch.   CNAME   otakuch.github.io.
-```
+Quand une publication manuelle a réussi, créer la variable `PUBLICATION_AUTO` avec la valeur `oui` :
+chaque modification de `main` part alors en ligne toute seule. Supprimer la variable l'arrête.
 
-Ou un enregistrement ALIAS / ANAME selon ce que supporte le panneau.
+## Revenir en arrière
 
-Pour le HTTPS, GitHub Pages provisionne automatiquement un certificat
-Let's Encrypt après la propagation DNS (peut prendre jusqu'à 24h).
-
-### 4. Vérification post-deploy
-
-```bash
-# Vérifier que la page d'accueil charge
-curl -I https://observatoire.naullynicolas.ch
-
-# Vérifier le sitemap
-curl https://observatoire.naullynicolas.ch/sitemap.xml | head -20
-
-# Vérifier robots.txt
-curl https://observatoire.naullynicolas.ch/robots.txt
-
-# Vérifier qu'un dataset est servi
-curl https://observatoire.naullynicolas.ch/assets/data/metiers-ia-fr.json | head
-```
+Annuler la modification sur `main` (bouton Revert de la pull request), puis publier de nouveau.
 
 ## Google Analytics
 
@@ -70,56 +61,12 @@ Après le premier déploiement réussi :
 2. Vérifier la propriété (méthode : balise HTML, déjà préparée pour DNS)
 3. Soumettre le sitemap : `https://observatoire.naullynicolas.ch/sitemap.xml`
 
-## Déploiement manuel (en cas de besoin)
-
-Si le workflow GitHub Actions échoue, déploiement manuel :
-
-```bash
-# 1. Build local
-python3 scripts/build.py
-
-# 2. Vérifier le résultat
-python3 -m http.server 8000
-# Naviguer dans tout le site
-
-# 3. Push avec --force-with-lease seulement en cas d'urgence
-git add .
-git commit -m "deploy: hotfix"
-git push origin main
-```
-
-## Rollback
-
-Pour revenir à une version antérieure :
-
-```bash
-# Lister les tags
-git tag -l
-
-# Revenir au tag v0.1.0
-git checkout v0.1.0
-git checkout -b hotfix/rollback-from-v0.2
-git push origin hotfix/rollback-from-v0.2
-
-# Puis merger sur main via PR
-```
-
-GitHub Pages servira la nouvelle version après que le workflow ait tourné.
-
 ## Troubleshooting
 
-### Le site renvoie 404
+### La publication échoue
 
-- Vérifier que `Settings → Pages → Source = GitHub Actions`
-- Vérifier que la branche est bien `main`
-- Vérifier le run du workflow dans `Actions` tab
-
-### Le custom domain ne fonctionne pas
-
-- Vérifier que `CNAME` est bien à la racine
-- Vérifier le DNS : `dig observatoire.naullynicolas.ch`
-- Attendre la propagation DNS (jusqu'à 48h)
-- Vérifier le statut SSL dans Settings → Pages
+Le site en ligne garde alors ses fichiers précédents, sauf ceux déjà remplacés avant l'arrêt : relancer
+« Publier le site ». Le message de l'étape en erreur nomme le réglage, le fichier ou le lien en cause.
 
 ### Une page affiche les clés i18n brutes
 
