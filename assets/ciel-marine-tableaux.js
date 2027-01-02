@@ -311,7 +311,7 @@
     var p=document.createElement("p"),last=null;p.id="p-aconfirmer";p.className="cm-cp-src";p.hidden=true;sum.parentNode.insertBefore(p,sum.nextSibling);
     function render(job){
       if(!job)return;last=job;
-      var w=W[typeof CUR_LANG!=="undefined"&&W[CUR_LANG]?CUR_LANG:"fr"],S=job.sources||[],n=S.filter(function(s){return / · source à confirmer$/.test(s.src);}).length;
+      var w=W[typeof CUR_LANG!=="undefined"&&W[CUR_LANG]?CUR_LANG:"fr"],S=(job.sources||[]).filter(function(s){return s.val<=10;}),n=S.filter(function(s){return / · source à confirmer$/.test(s.src);}).length;
       p.hidden=!n;p.textContent=n?w[2]+" "+S.length+" "+w[S.length>1?4:3]+" · "+n+" "+w[n>1?1:0]:"";
     }
     var base=window.openP;

@@ -4,6 +4,22 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] · Revue de cohérence des notes (2 janvier 2027)
+
+### Fixed
+
+- Massenkoff & McCrory : 19 notes françaises du jeu de données, et les notes équivalentes des pages /ch/ et /fr/,
+  reprennent le pourcentage de job_exposure.csv (mars 2026). Doublons de la même étude retirés
+- Digital Planet · Tufts : la note suit la correction de 20 % écrite dans la citation (score publié x 0,8)
+- /fr/ : les parts de tâches Coface (en %) ne comptent plus comme des notes sur 10, comme dans Trajectoires
+- Années des sources alignées sur l'année citée. Eloundou et al. en 2024 partout
+- Trajectoires reprend exactement les sources des données ouvertes (49 métiers en avaient moins)
+- Copies src/ et src/site/ des données identiques à assets/
+
+### Added
+
+- Mention « source à confirmer » étendue à toutes les citations qui ne permettent pas de retrouver le document
+
 ## [Unreleased] · Notes de l'OIT en France et sources à confirmer (2 janvier 2027)
 
 ### Fixed

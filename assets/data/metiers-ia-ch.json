@@ -41,21 +41,21 @@
           "tier": 2,
           "exposure_score": 2,
           "year": 2023,
-          "citation": "France Stratégie · automatisation agriculture",
+          "citation": "France Stratégie · automatisation agriculture · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 1,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "Frey & Osborne 2024 update",
+          "citation": "Frey & Osborne 2024 update · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "Le Monde · IA et agriculture",
+          "citation": "Le Monde · IA et agriculture · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -112,7 +112,7 @@
           "tier": 2,
           "exposure_score": 2,
           "year": 2022,
-          "citation": "OCDE · automatisation agriculture",
+          "citation": "OCDE · automatisation agriculture · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
@@ -176,14 +176,14 @@
           "tier": 2,
           "exposure_score": 2,
           "year": 2023,
-          "citation": "INRAE · robots de traite",
+          "citation": "INRAE · robots de traite · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "La France Agricole · robots et IA",
+          "citation": "La France Agricole · robots et IA · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -247,21 +247,21 @@
           "tier": 2,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "BCE · IA secteur bancaire",
+          "citation": "BCE · IA secteur bancaire · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 2,
           "exposure_score": 6,
           "year": 2023,
-          "citation": "McKinsey · bancassurance",
+          "citation": "McKinsey · bancassurance · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 8,
           "year": 2025,
-          "citation": "Les Échos · robo-advisors",
+          "citation": "Les Échos · robo-advisors · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -318,21 +318,21 @@
           "tier": 1,
           "exposure_score": 9,
           "year": 2023,
-          "citation": "NBER · modélisation ML & assurance",
+          "citation": "NBER · modélisation ML & assurance · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 1,
           "exposure_score": 8,
           "year": 2024,
-          "citation": "Brynjolfsson · tâches analytiques",
+          "citation": "Brynjolfsson · tâches analytiques · source à confirmer",
           "ai_type": "generative"
         },
         {
           "tier": 2,
           "exposure_score": 9,
           "year": 2024,
-          "citation": "IMF WP · assurance & IA",
+          "citation": "IMF WP · assurance & IA · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -388,7 +388,7 @@
         {
           "tier": 1,
           "exposure_score": 5.3,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Financial Risk Specialists (SOC 13-2054) : indice β de 0,533 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -396,14 +396,14 @@
           "tier": 2,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "BIS · IA & risques financiers",
+          "citation": "BIS · IA & risques financiers · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 8,
           "year": 2024,
-          "citation": "Reuters · IA compliance",
+          "citation": "Reuters · IA compliance · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -460,21 +460,21 @@
           "tier": 2,
           "exposure_score": 5,
           "year": 2023,
-          "citation": "McKinsey · proptech & agences",
+          "citation": "McKinsey · proptech & agences · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 5,
           "year": 2024,
-          "citation": "Le Figaro Immo · visites virtuelles",
+          "citation": "Le Figaro Immo · visites virtuelles · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 4,
           "exposure_score": 6,
           "year": 2025,
-          "citation": "PropTech France · baromètre",
+          "citation": "PropTech France · baromètre · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -531,21 +531,21 @@
           "tier": 2,
           "exposure_score": 5,
           "year": 2024,
-          "citation": "Gartner · SDR automation",
+          "citation": "Gartner · SDR automation · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 1,
           "exposure_score": 4,
           "year": 2023,
-          "citation": "Autor et al. · tâches vs emplois",
+          "citation": "Autor et al. · tâches vs emplois · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 6,
           "year": 2025,
-          "citation": "Harvard Business Review · IA & vente",
+          "citation": "Harvard Business Review · IA & vente · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -609,14 +609,14 @@
           "tier": 2,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "McKinsey · e-commerce automation",
+          "citation": "McKinsey · e-commerce automation · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 7,
           "year": 2025,
-          "citation": "Journal du Net · IA e-commerce",
+          "citation": "Journal du Net · IA e-commerce · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -680,14 +680,14 @@
           "tier": 2,
           "exposure_score": 4,
           "year": 2023,
-          "citation": "McKinsey · automotive retail",
+          "citation": "McKinsey · automotive retail · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 4,
           "year": 2024,
-          "citation": "L'Argus · IA concessions",
+          "citation": "L'Argus · IA concessions · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -721,7 +721,7 @@
       "fap_code": "E1Z10",
       "median_salary_chf_month": 7200,
       "headcount_ch_2024": 14000,
-      "exposure_score_primary": 7,
+      "exposure_score_primary": 2.3,
       "exposure_score_avg": 6.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -744,28 +744,28 @@
           "tier": 1,
           "exposure_score": 7,
           "year": 2023,
-          "citation": "Reuters Institute · IA & journalisme",
+          "citation": "Reuters Institute · IA & journalisme · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 2,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "WAN-IFRA · newsrooms IA",
+          "citation": "WAN-IFRA · newsrooms IA · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 7,
           "year": 2025,
-          "citation": "Libération · IA rédactions françaises",
+          "citation": "Libération · IA rédactions françaises · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 4,
           "exposure_score": 8,
           "year": 2025,
-          "citation": "Enquête rédacteurs en chef FR",
+          "citation": "Enquête rédacteurs en chef FR · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -836,28 +836,28 @@
           "tier": 1,
           "exposure_score": 9,
           "year": 2023,
-          "citation": "Noy & Zhang MIT · LLMs & writing",
+          "citation": "Noy & Zhang MIT · LLMs & writing · source à confirmer",
           "ai_type": "generative"
         },
         {
           "tier": 1,
           "exposure_score": 9,
           "year": 2024,
-          "citation": "Autor MIT · content generation",
+          "citation": "Autor MIT · content generation · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 9,
           "year": 2024,
-          "citation": "McKinsey Global Institute · content work",
+          "citation": "McKinsey Global Institute · content work · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 9,
           "year": 2025,
-          "citation": "Le Monde · freelances vs IA",
+          "citation": "Le Monde · freelances vs IA · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -935,13 +935,13 @@
           "tier": 1,
           "exposure_score": 9,
           "year": 2024,
-          "citation": "Koehn et al. · Neural MT quality",
+          "citation": "Koehn et al. · Neural MT quality · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 1,
           "exposure_score": 8.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Interpreters and Translators (SOC 27-3091) : indice β de 0,88 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -949,7 +949,7 @@
           "tier": 2,
           "exposure_score": 9,
           "year": 2024,
-          "citation": "Commission EU · traduction IA",
+          "citation": "Commission EU · traduction IA · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -997,7 +997,7 @@
       "fap_code": "E2Z10",
       "median_salary_chf_month": 6800,
       "headcount_ch_2024": 18000,
-      "exposure_score_primary": 6,
+      "exposure_score_primary": 3.7,
       "exposure_score_avg": 5.7,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -1020,21 +1020,21 @@
           "tier": 1,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "Dell'Acqua et al. · creative AI tasks",
+          "citation": "Dell'Acqua et al. · creative AI tasks · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 2,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "Adobe · Firefly impact study",
+          "citation": "Adobe · Firefly impact study · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 7,
           "year": 2025,
-          "citation": "Créazine · IA et graphisme",
+          "citation": "Créazine · IA et graphisme · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -1075,7 +1075,7 @@
       "fap_code": "F0Z10",
       "median_salary_chf_month": 6200,
       "headcount_ch_2024": 38000,
-      "exposure_score_primary": 1,
+      "exposure_score_primary": 0,
       "exposure_score_avg": 1.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -1098,21 +1098,21 @@
           "tier": 1,
           "exposure_score": 1,
           "year": 2022,
-          "citation": "Frey & Osborne · construction physique",
+          "citation": "Frey & Osborne · construction physique · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 1,
           "year": 2023,
-          "citation": "OCDE · automatisation BTP",
+          "citation": "OCDE · automatisation BTP · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 2,
           "year": 2024,
-          "citation": "Le Bâtiment · robots chantier",
+          "citation": "Le Bâtiment · robots chantier · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -1183,21 +1183,21 @@
           "tier": 1,
           "exposure_score": 2,
           "year": 2022,
-          "citation": "Frey & Osborne · artisan électrique",
+          "citation": "Frey & Osborne · artisan électrique · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 2,
           "year": 2023,
-          "citation": "FFIE · numérique et électriciens",
+          "citation": "FFIE · numérique et électriciens · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 2,
           "year": 2024,
-          "citation": "Batiactu · IA et diagnostic",
+          "citation": "Batiactu · IA et diagnostic · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -1254,14 +1254,14 @@
           "tier": 2,
           "exposure_score": 5,
           "year": 2023,
-          "citation": "McKinsey · coordination chantier",
+          "citation": "McKinsey · coordination chantier · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 1,
           "exposure_score": 4,
           "year": 2024,
-          "citation": "NBER · managers & IA",
+          "citation": "NBER · managers & IA · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -1324,7 +1324,7 @@
         {
           "tier": 1,
           "exposure_score": 4.9,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Architects, Except Landscape and Naval (SOC 17-1011) : indice β de 0,488 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -1332,14 +1332,14 @@
           "tier": 2,
           "exposure_score": 5,
           "year": 2024,
-          "citation": "Autodesk · AI architecture",
+          "citation": "Autodesk · AI architecture · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "D'architectures · IA Archicad",
+          "citation": "D'architectures · IA Archicad · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -1396,21 +1396,21 @@
           "tier": 1,
           "exposure_score": 2,
           "year": 2022,
-          "citation": "Frey & Osborne · cuisine manuelle",
+          "citation": "Frey & Osborne · cuisine manuelle · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 2,
           "year": 2023,
-          "citation": "UMIH · automatisation restauration",
+          "citation": "UMIH · automatisation restauration · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 2,
           "year": 2024,
-          "citation": "L'Hôtellerie Restauration · robots",
+          "citation": "L'Hôtellerie Restauration · robots · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -1474,21 +1474,21 @@
           "tier": 2,
           "exposure_score": 4,
           "year": 2024,
-          "citation": "Skift · hôtellerie & IA",
+          "citation": "Skift · hôtellerie & IA · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 1,
           "exposure_score": 3,
           "year": 2023,
-          "citation": "Autor · service encounter",
+          "citation": "Autor · service encounter · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 5,
           "year": 2025,
-          "citation": "L'Écho Touristique · chatbots hôtels",
+          "citation": "L'Écho Touristique · chatbots hôtels · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -1545,7 +1545,7 @@
           "tier": 1,
           "exposure_score": 7,
           "year": 2023,
-          "citation": "Brynjolfsson · digital twin automation",
+          "citation": "Brynjolfsson · digital twin automation · source à confirmer",
           "ai_type": "generative"
         },
         {
@@ -1559,7 +1559,7 @@
           "tier": 2,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "Siemens IA report 2024",
+          "citation": "Siemens IA report 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -1623,14 +1623,14 @@
           "tier": 1,
           "exposure_score": 2,
           "year": 2022,
-          "citation": "Frey & Osborne · soudage physique",
+          "citation": "Frey & Osborne · soudage physique · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "Deloitte · cobots & soudage",
+          "citation": "Deloitte · cobots & soudage · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -1687,21 +1687,21 @@
           "tier": 1,
           "exposure_score": 3,
           "year": 2022,
-          "citation": "Frey & Osborne · maintenance physique",
+          "citation": "Frey & Osborne · maintenance physique · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 3,
           "year": 2023,
-          "citation": "Deloitte · predictive maintenance",
+          "citation": "Deloitte · predictive maintenance · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "Industrie & Technologies · IoT maintenance",
+          "citation": "Industrie & Technologies · IoT maintenance · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -1735,7 +1735,7 @@
       "fap_code": "I1Z20",
       "median_salary_chf_month": 8500,
       "headcount_ch_2024": 14000,
-      "exposure_score_primary": 6,
+      "exposure_score_primary": 0,
       "exposure_score_avg": 3.3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -1758,14 +1758,14 @@
           "tier": 1,
           "exposure_score": 5,
           "year": 2023,
-          "citation": "Autor · routine analytical tasks",
+          "citation": "Autor · routine analytical tasks · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 5,
           "year": 2024,
-          "citation": "McKinsey · automation engineering",
+          "citation": "McKinsey · automation engineering · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
@@ -1806,7 +1806,7 @@
       "fap_code": "J3Z40",
       "median_salary_chf_month": 11000,
       "headcount_ch_2024": 18000,
-      "exposure_score_primary": 5.2,
+      "exposure_score_primary": 0,
       "exposure_score_avg": 3.8,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -1829,28 +1829,28 @@
           "tier": 1,
           "exposure_score": 5,
           "year": 2023,
-          "citation": "NEJM · LLMs en médecine générale",
+          "citation": "NEJM · LLMs en médecine générale · source à confirmer",
           "ai_type": "generative"
         },
         {
           "tier": 1,
           "exposure_score": 4,
           "year": 2024,
-          "citation": "JAMA · AI clinical decision",
+          "citation": "JAMA · AI clinical decision · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 2,
           "exposure_score": 5,
           "year": 2024,
-          "citation": "HAS France · IA et médecins",
+          "citation": "HAS France · IA et médecins · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 5,
           "year": 2025,
-          "citation": "Quotidien du Médecin",
+          "citation": "Quotidien du Médecin · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -1891,7 +1891,7 @@
       "fap_code": "J4Z30",
       "median_salary_chf_month": 7800,
       "headcount_ch_2024": 95000,
-      "exposure_score_primary": 3,
+      "exposure_score_primary": 0.6,
       "exposure_score_avg": 2.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -1914,21 +1914,21 @@
           "tier": 1,
           "exposure_score": 3,
           "year": 2023,
-          "citation": "The Lancet · nursing & AI",
+          "citation": "The Lancet · nursing & AI · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 2,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "WHO · digital health nurses",
+          "citation": "WHO · digital health nurses · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "Revue de l'Infirmière · IA soins",
+          "citation": "Revue de l'Infirmière · IA soins · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -1969,7 +1969,7 @@
       "fap_code": "J3Z20",
       "median_salary_chf_month": 15000,
       "headcount_ch_2024": 4500,
-      "exposure_score_primary": 7.8,
+      "exposure_score_primary": 2,
       "exposure_score_avg": 6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -1992,21 +1992,21 @@
           "tier": 1,
           "exposure_score": 8,
           "year": 2024,
-          "citation": "Rajpurkar et al. NEJM · radiology AI",
+          "citation": "Rajpurkar et al. NEJM · radiology AI · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 1,
           "exposure_score": 7,
           "year": 2023,
-          "citation": "Nature Medicine · chest X-ray AI",
+          "citation": "Nature Medicine · chest X-ray AI · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 2,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "HAS France · imagerie IA",
+          "citation": "HAS France · imagerie IA · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -2070,21 +2070,21 @@
           "tier": 1,
           "exposure_score": 2,
           "year": 2022,
-          "citation": "Frey & Osborne · soins physiques",
+          "citation": "Frey & Osborne · soins physiques · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 2,
           "year": 2023,
-          "citation": "OCDE · care workers",
+          "citation": "OCDE · care workers · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 2,
           "year": 2024,
-          "citation": "Soins · IA et aide-soignants",
+          "citation": "Soins · IA et aide-soignants · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -2141,21 +2141,21 @@
           "tier": 1,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "NEJM · pharmacy automation",
+          "citation": "NEJM · pharmacy automation · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 2,
           "exposure_score": 5,
           "year": 2024,
-          "citation": "ANSM · IA et pharmacie",
+          "citation": "ANSM · IA et pharmacie · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 6,
           "year": 2025,
-          "citation": "Le Moniteur des Pharmacies",
+          "citation": "Le Moniteur des Pharmacies · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -2212,21 +2212,21 @@
           "tier": 1,
           "exposure_score": 1,
           "year": 2022,
-          "citation": "Frey & Osborne · care physique",
+          "citation": "Frey & Osborne · care physique · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 1,
           "year": 2023,
-          "citation": "Rapport Blanchet · emploi à domicile",
+          "citation": "Rapport Blanchet · emploi à domicile · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 2,
           "year": 2024,
-          "citation": "Le Particulier Emploi · IA",
+          "citation": "Le Particulier Emploi · IA · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -2283,14 +2283,14 @@
           "tier": 1,
           "exposure_score": 3,
           "year": 2023,
-          "citation": "Autor · social service work",
+          "citation": "Autor · social service work · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 3,
           "year": 2023,
-          "citation": "IGAS · travailleurs sociaux & IA",
+          "citation": "IGAS · travailleurs sociaux & IA · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -2347,21 +2347,21 @@
           "tier": 2,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "INHESJ · IA sécurité intérieure",
+          "citation": "INHESJ · IA sécurité intérieure · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "Cahiers de la Sécurité · algorithmes",
+          "citation": "Cahiers de la Sécurité · algorithmes · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 1,
           "exposure_score": 4,
           "year": 2024,
-          "citation": "Autor · non-routine manual enforcement",
+          "citation": "Autor · non-routine manual enforcement · source à confirmer",
           "ai_type": "automation_broad"
         }
       ],
@@ -2418,21 +2418,21 @@
           "tier": 1,
           "exposure_score": 3,
           "year": 2023,
-          "citation": "Ferraro et al. · creative AI & musicians",
+          "citation": "Ferraro et al. · creative AI & musicians · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 2,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "IRMA · IA et musiciens France",
+          "citation": "IRMA · IA et musiciens France · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 4,
           "year": 2025,
-          "citation": "Télérama · Suno, Udio et musiciens",
+          "citation": "Télérama · Suno, Udio et musiciens · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -2510,14 +2510,14 @@
           "tier": 2,
           "exposure_score": 8,
           "year": 2024,
-          "citation": "PwC · comptabilité & IA France",
+          "citation": "PwC · comptabilité & IA France · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 7,
           "year": 2025,
-          "citation": "L'Expert-Comptable · IA cabinet",
+          "citation": "L'Expert-Comptable · IA cabinet · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -2602,14 +2602,14 @@
           "tier": 1,
           "exposure_score": 7,
           "year": 2023,
-          "citation": "Noy & Zhang · legal writing",
+          "citation": "Noy & Zhang · legal writing · source à confirmer",
           "ai_type": "generative"
         },
         {
           "tier": 2,
           "exposure_score": 8,
           "year": 2024,
-          "citation": "McKinsey · legal automation",
+          "citation": "McKinsey · legal automation · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
@@ -2680,21 +2680,21 @@
           "tier": 1,
           "exposure_score": 9,
           "year": 2023,
-          "citation": "Lopez-Lira & Tang · ChatGPT & markets",
+          "citation": "Lopez-Lira & Tang · ChatGPT & markets · source à confirmer",
           "ai_type": "generative"
         },
         {
           "tier": 2,
           "exposure_score": 8,
           "year": 2024,
-          "citation": "Bloomberg Intelligence · IA finance",
+          "citation": "Bloomberg Intelligence · IA finance · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 9,
           "year": 2025,
-          "citation": "Les Échos · IA et analystes",
+          "citation": "Les Échos · IA et analystes · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -2749,7 +2749,7 @@
       "fap_code": "M1Z40",
       "median_salary_chf_month": 12000,
       "headcount_ch_2024": 9000,
-      "exposure_score_primary": 6.8,
+      "exposure_score_primary": 0,
       "exposure_score_avg": 3.9,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -2772,21 +2772,21 @@
           "tier": 1,
           "exposure_score": 6,
           "year": 2023,
-          "citation": "Autor · managers & routines",
+          "citation": "Autor · managers & routines · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "Gartner · HR automation",
+          "citation": "Gartner · HR automation · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 7,
           "year": 2025,
-          "citation": "RH Info · IA et DRH France",
+          "citation": "RH Info · IA et DRH France · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -2834,7 +2834,7 @@
       "fap_code": "M1Z60",
       "median_salary_chf_month": 9500,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": 6.5,
+      "exposure_score_primary": 2.5,
       "exposure_score_avg": 5.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -2857,21 +2857,21 @@
           "tier": 1,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "Dell'Acqua et al. · creative AI tasks",
+          "citation": "Dell'Acqua et al. · creative AI tasks · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 2,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "Nielsen Norman Group · AI UX",
+          "citation": "Nielsen Norman Group · AI UX · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 7,
           "year": 2025,
-          "citation": "Figma · IA et designers",
+          "citation": "Figma · IA et designers · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -2942,14 +2942,14 @@
           "tier": 2,
           "exposure_score": 8,
           "year": 2024,
-          "citation": "DFCG · IA et contrôle de gestion",
+          "citation": "DFCG · IA et contrôle de gestion · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 7,
           "year": 2025,
-          "citation": "Décideurs · contrôleurs & IA",
+          "citation": "Décideurs · contrôleurs & IA · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -2997,7 +2997,7 @@
       "fap_code": "M1Z70",
       "median_salary_chf_month": 10500,
       "headcount_ch_2024": 22000,
-      "exposure_score_primary": 7.2,
+      "exposure_score_primary": 1.6,
       "exposure_score_avg": 5.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -3020,21 +3020,21 @@
           "tier": 1,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "Autor · project management & AI",
+          "citation": "Autor · project management & AI · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "Gartner · AI in project management",
+          "citation": "Gartner · AI in project management · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 7,
           "year": 2025,
-          "citation": "CIO · IA et chefs de projet",
+          "citation": "CIO · IA et chefs de projet · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -3075,7 +3075,7 @@
       "fap_code": "N4Z10",
       "median_salary_chf_month": 5800,
       "headcount_ch_2024": 42000,
-      "exposure_score_primary": 4,
+      "exposure_score_primary": 0,
       "exposure_score_avg": 3.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -3098,21 +3098,21 @@
           "tier": 1,
           "exposure_score": 4,
           "year": 2023,
-          "citation": "Frey & Osborne update · autonomous trucks",
+          "citation": "Frey & Osborne update · autonomous trucks · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 4,
           "year": 2024,
-          "citation": "France Stratégie · autonomie transport",
+          "citation": "France Stratégie · autonomie transport · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 5,
           "year": 2025,
-          "citation": "Transportinfo · IA chauffeur",
+          "citation": "Transportinfo · IA chauffeur · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -3183,21 +3183,21 @@
           "tier": 1,
           "exposure_score": 6,
           "year": 2023,
-          "citation": "Autor · logistics & AI",
+          "citation": "Autor · logistics & AI · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "McKinsey · supply chain IA",
+          "citation": "McKinsey · supply chain IA · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 6,
           "year": 2025,
-          "citation": "Supply Chain Magazine · IA",
+          "citation": "Supply Chain Magazine · IA · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -3254,21 +3254,21 @@
           "tier": 1,
           "exposure_score": 3,
           "year": 2023,
-          "citation": "Autor · aviation & automation",
+          "citation": "Autor · aviation & automation · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "EASA · IA cockpit",
+          "citation": "EASA · IA cockpit · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "L'Avion · IA et pilotes",
+          "citation": "L'Avion · IA et pilotes · source à confirmer",
           "ai_type": "automation_broad"
         }
       ],
@@ -3332,14 +3332,14 @@
           "tier": 1,
           "exposure_score": 8,
           "year": 2024,
-          "citation": "Noy & Zhang MIT — legal writing tasks automated",
+          "citation": "Noy & Zhang MIT · legal writing tasks automated · source à confirmer",
           "ai_type": "generative"
         },
         {
           "tier": 2,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "McKinsey — legal automation 2024",
+          "citation": "McKinsey · legal automation 2024 · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
@@ -3353,14 +3353,14 @@
           "tier": 2,
           "exposure_score": 8,
           "year": 2024,
-          "citation": "Étude LexisNexis — IA et avocats France 2024",
+          "citation": "Étude LexisNexis · IA et avocats France 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 8,
           "year": 2025,
-          "citation": "Village Justice — LegalTech et avocats France 2025",
+          "citation": "Village Justice · LegalTech et avocats France 2025 · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -3424,21 +3424,21 @@
           "tier": 2,
           "exposure_score": 6,
           "year": 2023,
-          "citation": "France Stratégie — professions juridiques réglementées & IA",
+          "citation": "France Stratégie · professions juridiques réglementées & IA · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "CSN — rapport IA et notariat 2024",
+          "citation": "CSN · rapport IA et notariat 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 6,
           "year": 2025,
-          "citation": "Village Justice — LegalTech & offices notariaux 2025",
+          "citation": "Village Justice · LegalTech & offices notariaux 2025 · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -3502,21 +3502,21 @@
           "tier": 2,
           "exposure_score": 4,
           "year": 2023,
-          "citation": "France Stratégie — IA et professions judiciaires",
+          "citation": "France Stratégie · IA et professions judiciaires · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 5,
           "year": 2024,
-          "citation": "Commission EU — AI Act & justice algorithms",
+          "citation": "Commission EU · AI Act & justice algorithms · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 4,
           "year": 2025,
-          "citation": "Dalloz — IA et aide à la décision judiciaire France 2025",
+          "citation": "Dalloz · IA et aide à la décision judiciaire France 2025 · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -3580,21 +3580,21 @@
           "tier": 2,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "McKinsey — corporate legal automation 2024",
+          "citation": "McKinsey · corporate legal automation 2024 · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "EY LLP — AI in legal departments survey 2024",
+          "citation": "EY LLP · AI in legal departments survey 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 8,
           "year": 2025,
-          "citation": "Les Échos — IA et directions juridiques France 2025",
+          "citation": "Les Échos · IA et directions juridiques France 2025 · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -3651,28 +3651,28 @@
           "tier": 2,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "OCDE — IA et recherche académique 2024",
+          "citation": "OCDE · IA et recherche académique 2024 · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 1,
           "exposure_score": 5,
           "year": 2025,
-          "citation": "Nature — LLMs & scientific discovery 2025",
+          "citation": "Nature · LLMs & scientific discovery 2025 · source à confirmer",
           "ai_type": "generative"
         },
         {
           "tier": 2,
           "exposure_score": 6,
           "year": 2023,
-          "citation": "MESR — rapport IA dans l'enseignement supérieur 2023",
+          "citation": "MESR · rapport IA dans l'enseignement supérieur 2023 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 6,
           "year": 2025,
-          "citation": "Le Monde Université — IA et enseignement supérieur 2025",
+          "citation": "Le Monde Université · IA et enseignement supérieur 2025 · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -3709,28 +3709,28 @@
           "tier": 1,
           "exposure_score": 4,
           "year": 2023,
-          "citation": "Autor — social service work & human interaction tasks",
+          "citation": "Autor · social service work & human interaction tasks · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 4,
           "year": 2024,
-          "citation": "OCDE — IA et orientation scolaire & professionnelle",
+          "citation": "OCDE · IA et orientation scolaire & professionnelle · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 5,
           "year": 2025,
-          "citation": "L'Etudiant — IA et orientation scolaire France 2025",
+          "citation": "L'Etudiant · IA et orientation scolaire France 2025 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 4,
           "exposure_score": 5,
           "year": 2025,
-          "citation": "ONISEP — baromètre orientation & IA 2025",
+          "citation": "ONISEP · baromètre orientation & IA 2025 · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -3787,35 +3787,35 @@
           "tier": 1,
           "exposure_score": 3,
           "year": 2023,
-          "citation": "Autor — emotional labor & therapeutic relationship non-automatable",
+          "citation": "Autor · emotional labor & therapeutic relationship non-automatable · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "OCDE — IA et santé mentale, limites éthiques 2024",
+          "citation": "OCDE · IA et santé mentale, limites éthiques 2024 · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 4,
           "year": 2024,
-          "citation": "HAS France — encadrement IA en psychologie clinique 2024",
+          "citation": "HAS France · encadrement IA en psychologie clinique 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 4,
           "year": 2025,
-          "citation": "Le Monde — chatbots thérapeutiques et psychologues France 2025",
+          "citation": "Le Monde · chatbots thérapeutiques et psychologues France 2025 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 1,
           "exposure_score": 3,
           "year": 2025,
-          "citation": "Nature Medicine — LLMs & psychotherapy clinical limits 2025",
+          "citation": "Nature Medicine · LLMs & psychotherapy clinical limits 2025 · source à confirmer",
           "ai_type": "generative"
         }
       ],
@@ -3872,28 +3872,28 @@
           "tier": 1,
           "exposure_score": 3,
           "year": 2023,
-          "citation": "Autor — physical therapeutic interaction & tactile skills",
+          "citation": "Autor · physical therapeutic interaction & tactile skills · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "HAS — rééducation, IA et actes manuels 2024",
+          "citation": "HAS · rééducation, IA et actes manuels 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 2,
           "exposure_score": 3,
           "year": 2023,
-          "citation": "OCDE — care workers & automation barriers",
+          "citation": "OCDE · care workers & automation barriers · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "Kinésithérapie La Revue — exosquelettes et IA rehab 2024",
+          "citation": "Kinésithérapie La Revue · exosquelettes et IA rehab 2024 · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -3950,21 +3950,21 @@
           "tier": 1,
           "exposure_score": 3,
           "year": 2023,
-          "citation": "The Lancet — midwifery clinical judgment non-automatable",
+          "citation": "The Lancet · midwifery clinical judgment non-automatable · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 2,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "WHO — digital health & midwives 2024",
+          "citation": "WHO · digital health & midwives 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "Sages-femmes.net — IA et surveillance foetale France 2024",
+          "citation": "Sages-femmes.net · IA et surveillance foetale France 2024 · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -4028,21 +4028,21 @@
           "tier": 2,
           "exposure_score": 4,
           "year": 2024,
-          "citation": "OCDE — automatisation professions libérales de santé 2024",
+          "citation": "OCDE · automatisation professions libérales de santé 2024 · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 5,
           "year": 2025,
-          "citation": "La Semaine Vétérinaire — IA en diagnostic animal France 2025",
+          "citation": "La Semaine Vétérinaire · IA en diagnostic animal France 2025 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 4,
           "exposure_score": 4,
           "year": 2024,
-          "citation": "ONVS — rapport IA & pratique vétérinaire 2024",
+          "citation": "ONVS · rapport IA & pratique vétérinaire 2024 · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -4106,14 +4106,14 @@
           "tier": 1,
           "exposure_score": 9,
           "year": 2023,
-          "citation": "Noy & Zhang MIT — writing & content tasks automated by LLM",
+          "citation": "Noy & Zhang MIT · writing & content tasks automated by LLM · source à confirmer",
           "ai_type": "generative"
         },
         {
           "tier": 2,
           "exposure_score": 8,
           "year": 2024,
-          "citation": "McKinsey — marketing content automation 2024",
+          "citation": "McKinsey · marketing content automation 2024 · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
@@ -4127,7 +4127,7 @@
           "tier": 3,
           "exposure_score": 9,
           "year": 2025,
-          "citation": "Journal du Net — IA et community managers France 2025",
+          "citation": "Journal du Net · IA et community managers France 2025 · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -4191,21 +4191,21 @@
           "tier": 2,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "McKinsey — management consulting automation 2024",
+          "citation": "McKinsey · management consulting automation 2024 · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "BCG — AI & consultants internal study 2024",
+          "citation": "BCG · AI & consultants internal study 2024",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 8,
           "year": 2025,
-          "citation": "Les Échos — IA et cabinets de conseil en France 2025",
+          "citation": "Les Échos · IA et cabinets de conseil en France 2025 · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -4262,28 +4262,28 @@
           "tier": 1,
           "exposure_score": 3,
           "year": 2022,
-          "citation": "Frey & Osborne — skilled manual repairs non-automatable",
+          "citation": "Frey & Osborne · skilled manual repairs non-automatable · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 3,
           "year": 2023,
-          "citation": "ANFA — rapport formation automotive & numérisation 2023",
+          "citation": "ANFA · rapport formation automotive & numérisation 2023 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 4,
           "year": 2024,
-          "citation": "L'Argus Pro — IA et diagnostic auto France 2024",
+          "citation": "L'Argus Pro · IA et diagnostic auto France 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 2,
           "exposure_score": 4,
           "year": 2024,
-          "citation": "INA/FCBA — transition VE et compétences garagistes 2024",
+          "citation": "INA/FCBA · transition VE et compétences garagistes 2024 · source à confirmer",
           "ai_type": "unspecified"
         }
       ],
@@ -4340,21 +4340,21 @@
           "tier": 1,
           "exposure_score": 1,
           "year": 2022,
-          "citation": "Frey & Osborne — personal appearance services, manual & relational",
+          "citation": "Frey & Osborne · personal appearance services, manual & relational · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 2,
           "exposure_score": 1,
           "year": 2023,
-          "citation": "OCDE — services de contact physique non-automatisables",
+          "citation": "OCDE · services de contact physique non-automatisables · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
           "tier": 3,
           "exposure_score": 2,
           "year": 2024,
-          "citation": "L'Officiel des Coiffeurs — IA et essayage virtuel 2024",
+          "citation": "L'Officiel des Coiffeurs · IA et essayage virtuel 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -4636,7 +4636,7 @@
       "fap_code": "2641",
       "median_salary_chf_month": 8500,
       "headcount_ch_2024": 3500,
-      "exposure_score_primary": 6,
+      "exposure_score_primary": 2.1,
       "exposure_score_avg": 5,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -4659,14 +4659,14 @@
           "tier": 2,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "MAZ Lucerne · journaliste plateau et IA 2024",
+          "citation": "MAZ Lucerne · journaliste plateau et IA 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 2,
           "exposure_score": 7,
           "year": 2025,
-          "citation": "RTSR · impact IA sur les présentateurs TV",
+          "citation": "RTSR · impact IA sur les présentateurs TV · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -4707,7 +4707,7 @@
       "fap_code": "2654",
       "median_salary_chf_month": 8000,
       "headcount_ch_2024": 2000,
-      "exposure_score_primary": 6,
+      "exposure_score_primary": 0.9,
       "exposure_score_avg": 3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -4730,7 +4730,7 @@
           "tier": 2,
           "exposure_score": 5,
           "year": 2024,
-          "citation": "SSA · IA et droits des réalisateurs suisses 2024",
+          "citation": "SSA · IA et droits des réalisateurs suisses 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -4771,7 +4771,7 @@
       "fap_code": "2655",
       "median_salary_chf_month": 7500,
       "headcount_ch_2024": 5000,
-      "exposure_score_primary": 8,
+      "exposure_score_primary": 2.2,
       "exposure_score_avg": 5.1,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -4794,7 +4794,7 @@
           "tier": 2,
           "exposure_score": 8,
           "year": 2024,
-          "citation": "Adobe · IA Premiere Pro adoption 2024",
+          "citation": "Adobe · IA Premiere Pro adoption 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -4899,7 +4899,7 @@
       "fap_code": "2651",
       "median_salary_chf_month": 6200,
       "headcount_ch_2024": 1800,
-      "exposure_score_primary": 6,
+      "exposure_score_primary": 2,
       "exposure_score_avg": 4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -4922,7 +4922,7 @@
           "tier": 2,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "SUISSIMAGE · droits image et IA en Suisse 2024",
+          "citation": "SUISSIMAGE · droits image et IA en Suisse 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -4963,7 +4963,7 @@
       "fap_code": "2642",
       "median_salary_chf_month": 6500,
       "headcount_ch_2024": 1200,
-      "exposure_score_primary": 7,
+      "exposure_score_primary": 0.9,
       "exposure_score_avg": 4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -4986,7 +4986,7 @@
           "tier": 2,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "SUISA · IA et production audio Suisse 2024",
+          "citation": "SUISA · IA et production audio Suisse 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -5027,7 +5027,7 @@
       "fap_code": "1221",
       "median_salary_chf_month": 14000,
       "headcount_ch_2024": 3500,
-      "exposure_score_primary": 6,
+      "exposure_score_primary": 2.3,
       "exposure_score_avg": 4.2,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -5050,7 +5050,7 @@
           "tier": 2,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "SPRI Suisse · IA et directeurs communication 2024",
+          "citation": "SPRI Suisse · IA et directeurs communication 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -5091,7 +5091,7 @@
       "fap_code": "2611",
       "median_salary_chf_month": 14000,
       "headcount_ch_2024": 1200,
-      "exposure_score_primary": 3,
+      "exposure_score_primary": 1.7,
       "exposure_score_avg": 2.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -5114,7 +5114,7 @@
           "tier": 2,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "JUDICIAL Suisse · IA et magistrature 2024",
+          "citation": "JUDICIAL Suisse · IA et magistrature 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -5155,7 +5155,7 @@
       "fap_code": "3411",
       "median_salary_chf_month": 7500,
       "headcount_ch_2024": 2000,
-      "exposure_score_primary": 7,
+      "exposure_score_primary": 1,
       "exposure_score_avg": 4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -5178,7 +5178,7 @@
           "tier": 2,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "GBC Suisse · IA et greffiers 2024",
+          "citation": "GBC Suisse · IA et greffiers 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -5219,7 +5219,7 @@
       "fap_code": "2632",
       "median_salary_chf_month": 9000,
       "headcount_ch_2024": 800,
-      "exposure_score_primary": 6,
+      "exposure_score_primary": 0,
       "exposure_score_avg": 3,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -5242,7 +5242,7 @@
           "tier": 2,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "fedpol · IA en criminalistique suisse 2024",
+          "citation": "fedpol · IA en criminalistique suisse 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -5283,7 +5283,7 @@
       "fap_code": "2611",
       "median_salary_chf_month": 10000,
       "headcount_ch_2024": 1800,
-      "exposure_score_primary": 7,
+      "exposure_score_primary": 1.7,
       "exposure_score_avg": 4.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -5306,7 +5306,7 @@
           "tier": 2,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "SAV/FSA · IA et barreau pénal suisse 2024",
+          "citation": "SAV/FSA · IA et barreau pénal suisse 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -5347,7 +5347,7 @@
       "fap_code": "2635",
       "median_salary_chf_month": 6800,
       "headcount_ch_2024": 1200,
-      "exposure_score_primary": 3,
+      "exposure_score_primary": 0,
       "exposure_score_avg": 1.5,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -5370,7 +5370,7 @@
           "tier": 2,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "AvenirSocial · IA et travail social judiciaire",
+          "citation": "AvenirSocial · IA et travail social judiciaire · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -5411,7 +5411,7 @@
       "fap_code": "2611",
       "median_salary_chf_month": 10000,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": 7,
+      "exposure_score_primary": 1.7,
       "exposure_score_avg": 4.4,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -5434,7 +5434,7 @@
           "tier": 2,
           "exposure_score": 7,
           "year": 2024,
-          "citation": "SAV/FSA · juristes d'entreprise et IA 2024",
+          "citation": "SAV/FSA · juristes d'entreprise et IA 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -5475,7 +5475,7 @@
       "fap_code": "2611",
       "median_salary_chf_month": 11000,
       "headcount_ch_2024": 6000,
-      "exposure_score_primary": 9,
+      "exposure_score_primary": 1.7,
       "exposure_score_avg": 4.9,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -5498,7 +5498,7 @@
           "tier": 2,
           "exposure_score": 8,
           "year": 2024,
-          "citation": "SAV/FSA · IA et avocats suisses 2024",
+          "citation": "SAV/FSA · IA et avocats suisses 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -5539,7 +5539,7 @@
       "fap_code": "2612",
       "median_salary_chf_month": 14000,
       "headcount_ch_2024": 2000,
-      "exposure_score_primary": 3,
+      "exposure_score_primary": 3.1,
       "exposure_score_avg": 3.1,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -5562,7 +5562,7 @@
           "tier": 2,
           "exposure_score": 3,
           "year": 2024,
-          "citation": "JUDICIAL Suisse · IA et justice 2024",
+          "citation": "JUDICIAL Suisse · IA et justice 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -5603,7 +5603,7 @@
       "fap_code": "2611",
       "median_salary_chf_month": 11500,
       "headcount_ch_2024": 5000,
-      "exposure_score_primary": 8,
+      "exposure_score_primary": 1.7,
       "exposure_score_avg": 4.9,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -5626,7 +5626,7 @@
           "tier": 2,
           "exposure_score": 8,
           "year": 2024,
-          "citation": "IFJ Suisse · IA et juristes in-house 2024",
+          "citation": "IFJ Suisse · IA et juristes in-house 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -5690,7 +5690,7 @@
           "tier": 1,
           "exposure_score": 5,
           "year": 2024,
-          "citation": "OCDE · IA en éducation 2024 — Gradient 2",
+          "citation": "OCDE · IA en éducation 2024 · Gradient 2 · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
@@ -5745,7 +5745,7 @@
       "fap_code": "2330",
       "median_salary_chf_month": 9800,
       "headcount_ch_2024": 42000,
-      "exposure_score_primary": 5,
+      "exposure_score_primary": 2.9,
       "exposure_score_avg": 3.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -5768,7 +5768,7 @@
           "tier": 1,
           "exposure_score": 5,
           "year": 2024,
-          "citation": "OCDE · IA et enseignants secondaires 2024",
+          "citation": "OCDE · IA et enseignants secondaires 2024 · source à confirmer",
           "ai_type": "automation_broad"
         },
         {
@@ -5816,7 +5816,7 @@
       "fap_code": "2310",
       "median_salary_chf_month": 12500,
       "headcount_ch_2024": 8000,
-      "exposure_score_primary": 4,
+      "exposure_score_primary": 1.3,
       "exposure_score_avg": 2.7,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -5839,7 +5839,7 @@
           "tier": 1,
           "exposure_score": 4,
           "year": 2024,
-          "citation": "FNS · IA et recherche académique suisse 2024",
+          "citation": "FNS · IA et recherche académique suisse 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -5860,7 +5860,7 @@
       "fap_code": "2423",
       "median_salary_chf_month": 8500,
       "headcount_ch_2024": 4000,
-      "exposure_score_primary": 6,
+      "exposure_score_primary": 1.2,
       "exposure_score_avg": 4.1,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -5883,14 +5883,14 @@
           "tier": 1,
           "exposure_score": 6,
           "year": 2024,
-          "citation": "CSFO · IA et orientation scolaire CH 2024",
+          "citation": "CSFO · IA et orientation scolaire CH 2024 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 3,
           "exposure_score": 5,
           "year": 2025,
-          "citation": "orientation.ch · IA et conseil professionnel",
+          "citation": "orientation.ch · IA et conseil professionnel · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -5931,7 +5931,7 @@
       "fap_code": "2351",
       "median_salary_chf_month": 7500,
       "headcount_ch_2024": 28000,
-      "exposure_score_primary": 4,
+      "exposure_score_primary": 2.8,
       "exposure_score_avg": 3.6,
       "exposure_scale": "0-10 (sources académiques) ou 0-100 (Tufts/Coface). Voir methodologie.",
       "rationale_value": 0,
@@ -5954,14 +5954,14 @@
           "tier": 1,
           "exposure_score": 4,
           "year": 2024,
-          "citation": "SEFRI · IA et formation professionnelle duale CH",
+          "citation": "SEFRI · IA et formation professionnelle duale CH · source à confirmer",
           "ai_type": "unspecified"
         },
         {
           "tier": 2,
           "exposure_score": 4,
           "year": 2025,
-          "citation": "ORP · formateurs en entreprise face à l'IA 2025",
+          "citation": "ORP · formateurs en entreprise face à l'IA 2025 · source à confirmer",
           "ai_type": "unspecified"
         },
         {
@@ -7108,7 +7108,7 @@
         {
           "tier": 1,
           "exposure_score": 3.9,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Photographers (SOC 27-4021) : indice β de 0,385 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -7612,7 +7612,7 @@
         {
           "tier": 1,
           "exposure_score": 5.2,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Claims Adjusters, Examiners, and Investigators (SOC 13-1031) : indice β de 0,52 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -7683,7 +7683,7 @@
         {
           "tier": 1,
           "exposure_score": 5.7,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Insurance Underwriters (SOC 13-2053) : indice β de 0,571 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -7754,7 +7754,7 @@
         {
           "tier": 1,
           "exposure_score": 5.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Insurance Sales Agents (SOC 41-3021) : indice β de 0,576 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -8102,7 +8102,7 @@
         {
           "tier": 1,
           "exposure_score": 5.2,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Compliance Managers (SOC 11-9199.02) : indice β de 0,52 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -8173,7 +8173,7 @@
         {
           "tier": 1,
           "exposure_score": 5.9,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Loan Officers (SOC 13-2072) : indice β de 0,591 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         },
@@ -8244,7 +8244,7 @@
         {
           "tier": 1,
           "exposure_score": 4.7,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Purchasing Agents, Except Wholesale, Retail, and Farm Products (SOC 13-1023) : indice β de 0,474 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -8379,7 +8379,7 @@
         {
           "tier": 1,
           "exposure_score": 4.7,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Wholesale and Retail Buyers, Except Farm Products (SOC 13-1022) : indice β de 0,467 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -8450,7 +8450,7 @@
         {
           "tier": 1,
           "exposure_score": 6.2,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products (SOC 41-4012) : indice β de 0,621 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         },
@@ -8521,7 +8521,7 @@
         {
           "tier": 1,
           "exposure_score": 3,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Merchandise Displayers and Window Trimmers (SOC 27-1026) : indice β de 0,305 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -8592,7 +8592,7 @@
         {
           "tier": 1,
           "exposure_score": 5.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Freight Forwarders (SOC 43-5011.01) : indice β de 0,585 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         },
@@ -8663,7 +8663,7 @@
         {
           "tier": 1,
           "exposure_score": 6.2,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products (SOC 41-4012) : indice β de 0,621 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -8734,7 +8734,7 @@
         {
           "tier": 1,
           "exposure_score": 3.4,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Retail Salespersons (SOC 41-2031) : indice β de 0,342 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -8869,7 +8869,7 @@
         {
           "tier": 1,
           "exposure_score": 5.9,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Public Relations Specialists (SOC 27-3031) : indice β de 0,591 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -8940,7 +8940,7 @@
         {
           "tier": 1,
           "exposure_score": 8.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Interpreters and Translators (SOC 27-3091) : indice β de 0,88 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -9153,7 +9153,7 @@
         {
           "tier": 1,
           "exposure_score": 5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Marketing Managers (SOC 11-2021) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -9650,7 +9650,7 @@
         {
           "tier": 1,
           "exposure_score": 5.4,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Architectural and Civil Drafters (SOC 17-3011) : indice β de 0,54 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -9721,7 +9721,7 @@
         {
           "tier": 1,
           "exposure_score": 4.6,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Lodging Managers (SOC 11-9081) : indice β de 0,457 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -10090,7 +10090,7 @@
         {
           "tier": 1,
           "exposure_score": 4.7,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Concierges (SOC 39-6012) : indice β de 0,467 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -10168,7 +10168,7 @@
         {
           "tier": 1,
           "exposure_score": 4.9,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Meeting, Convention, and Event Planners (SOC 13-1121) : indice β de 0,486 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -10459,7 +10459,7 @@
         {
           "tier": 1,
           "exposure_score": 3.5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Electro-Mechanical and Mechatronics Technologists and Technicians (SOC 17-3024) : indice β de 0,354 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -11176,7 +11176,7 @@
         {
           "tier": 1,
           "exposure_score": 5.9,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Robotics Engineers (SOC 17-2199.08) : indice β de 0,591 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -11247,7 +11247,7 @@
         {
           "tier": 1,
           "exposure_score": 3.5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Electro-Mechanical and Mechatronics Technologists and Technicians (SOC 17-3024) : indice β de 0,354 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -11460,7 +11460,7 @@
         {
           "tier": 1,
           "exposure_score": 5.5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Dietitians and Nutritionists (SOC 29-1031) : indice β de 0,549 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -11602,7 +11602,7 @@
         {
           "tier": 1,
           "exposure_score": 3.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Radiologic Technologists and Technicians (SOC 29-2034) : indice β de 0,377 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -11744,7 +11744,7 @@
         {
           "tier": 1,
           "exposure_score": 2.3,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Medical and Clinical Laboratory Technologists (SOC 29-2011) : indice β de 0,232 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -12099,7 +12099,7 @@
         {
           "tier": 1,
           "exposure_score": 1.7,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Security Guards (SOC 33-9032) : indice β de 0,167 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -12454,7 +12454,7 @@
         {
           "tier": 1,
           "exposure_score": 4.7,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Producers and Directors (SOC 27-2012) : indice β de 0,468 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -12525,7 +12525,7 @@
         {
           "tier": 1,
           "exposure_score": 4.3,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Sound Engineering Technicians (SOC 27-4014) : indice β de 0,426 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -12596,7 +12596,7 @@
         {
           "tier": 1,
           "exposure_score": 1.6,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Lighting Technicians (SOC 27-4015) : indice β de 0,156 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -12873,7 +12873,7 @@
         {
           "tier": 1,
           "exposure_score": 4.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Human Resources Managers (SOC 11-3121) : indice β de 0,48 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -13008,7 +13008,7 @@
         {
           "tier": 1,
           "exposure_score": 4.9,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Supply Chain Managers (SOC 11-3071.04) : indice β de 0,491 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -13079,7 +13079,7 @@
         {
           "tier": 1,
           "exposure_score": 5.3,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Computer and Information Systems Managers (SOC 11-3021) : indice β de 0,53 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -13299,7 +13299,7 @@
         {
           "tier": 1,
           "exposure_score": 5.1,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Quality Control Systems Managers (SOC 11-3051.01) : indice β de 0,509 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -13370,7 +13370,7 @@
         {
           "tier": 1,
           "exposure_score": 3.4,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Air Traffic Controllers (SOC 53-2021) : indice β de 0,341 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -13441,7 +13441,7 @@
         {
           "tier": 1,
           "exposure_score": 6.7,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Dispatchers, Except Police, Fire, and Ambulance (SOC 43-5032) : indice β de 0,674 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -13512,7 +13512,7 @@
         {
           "tier": 1,
           "exposure_score": 4.7,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Cargo and Freight Agents (SOC 43-5011) : indice β de 0,47 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -13718,7 +13718,7 @@
         {
           "tier": 1,
           "exposure_score": 4.7,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Producers and Directors (SOC 27-2012) : indice β de 0,468 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -13789,7 +13789,7 @@
         {
           "tier": 1,
           "exposure_score": 6.5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Broadcast Announcers and Radio Disc Jockeys (SOC 27-3011) : indice β de 0,65 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -13860,7 +13860,7 @@
         {
           "tier": 1,
           "exposure_score": 4.2,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Camera Operators, Television, Video, and Film (SOC 27-4031) : indice β de 0,424 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -13931,7 +13931,7 @@
         {
           "tier": 1,
           "exposure_score": 6.5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Editors (SOC 27-3041) : indice β de 0,647 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -14181,7 +14181,7 @@
         {
           "tier": 1,
           "exposure_score": 4.2,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Lawyers (SOC 23-1011) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -14502,7 +14502,7 @@
         {
           "tier": 1,
           "exposure_score": 6.4,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Human Resources Specialists (SOC 13-1071) : indice β de 0,644 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -14715,7 +14715,7 @@
         {
           "tier": 1,
           "exposure_score": 5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Personal Financial Advisors (SOC 13-2052) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -14830,7 +14830,7 @@
         {
           "tier": 1,
           "exposure_score": 5.5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Training and Development Specialists (SOC 13-1151) : indice β de 0,553 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -14901,7 +14901,7 @@
         {
           "tier": 1,
           "exposure_score": 3.3,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Secondary School Teachers, Except Special and Career/Technical Education (SOC 25-2031) : indice β de 0,333 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -15165,7 +15165,7 @@
         {
           "tier": 1,
           "exposure_score": 7.7,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Computer Systems Engineers/Architects (SOC 15-1299.08) : indice β de 0,768 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         },
@@ -15236,7 +15236,7 @@
         {
           "tier": 1,
           "exposure_score": 7.3,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Network and Computer Systems Administrators (SOC 15-1244) : indice β de 0,73 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         },
@@ -15307,7 +15307,7 @@
         {
           "tier": 1,
           "exposure_score": 6.5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Information Security Analysts (SOC 15-1212) : indice β de 0,652 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -15378,7 +15378,7 @@
         {
           "tier": 1,
           "exposure_score": 8.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Database Architects (SOC 15-1243) : indice β de 0,878 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         },
@@ -15493,7 +15493,7 @@
         {
           "tier": 1,
           "exposure_score": 6.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Information Security Engineers (SOC 15-1299.05) : indice β de 0,675 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -15841,7 +15841,7 @@
         {
           "tier": 1,
           "exposure_score": 4.9,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Soil and Plant Scientists (SOC 19-1013) : indice β de 0,489 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -16084,7 +16084,7 @@
         {
           "tier": 1,
           "exposure_score": 3.2,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Agricultural Technicians (SOC 19-4012) : indice β de 0,319 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -16361,7 +16361,7 @@
         {
           "tier": 1,
           "exposure_score": 5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Archivists (SOC 25-4011) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -16688,7 +16688,7 @@
         {
           "tier": 1,
           "exposure_score": 4.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Financial Managers (SOC 11-3031) : indice β de 0,481 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -16981,7 +16981,7 @@
         {
           "tier": 1,
           "exposure_score": 4.5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Sales Managers (SOC 11-2022) : indice β de 0,45 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -17045,7 +17045,7 @@
         {
           "tier": 1,
           "exposure_score": 4.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Transportation, Storage, and Distribution Managers (SOC 11-3071) : indice β de 0,482 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -17109,7 +17109,7 @@
         {
           "tier": 1,
           "exposure_score": 3.4,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Retail Salespersons (SOC 41-2031) : indice β de 0,342 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         }
@@ -17210,7 +17210,7 @@
         {
           "tier": 1,
           "exposure_score": 5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Marketing Managers (SOC 11-2021) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -17281,7 +17281,7 @@
         {
           "tier": 1,
           "exposure_score": 6.2,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products (SOC 41-4012) : indice β de 0,621 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         }
@@ -17345,7 +17345,7 @@
         {
           "tier": 1,
           "exposure_score": 4.5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Sales Managers (SOC 11-2022) : indice β de 0,45 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -17409,7 +17409,7 @@
         {
           "tier": 1,
           "exposure_score": 6.2,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products (SOC 41-4012) : indice β de 0,621 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -17537,7 +17537,7 @@
         {
           "tier": 1,
           "exposure_score": 5.5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Public Relations Managers (SOC 11-2032) : indice β de 0,55 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -17665,7 +17665,7 @@
         {
           "tier": 1,
           "exposure_score": 5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Cost Estimators (SOC 13-1051) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -17800,7 +17800,7 @@
         {
           "tier": 1,
           "exposure_score": 5.4,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Architectural and Civil Drafters (SOC 17-3011) : indice β de 0,54 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         }
@@ -18398,7 +18398,7 @@
         {
           "tier": 1,
           "exposure_score": 5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Hotel, Motel, and Resort Desk Clerks (SOC 43-4081) : indice β de 0,5 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         }
@@ -18462,7 +18462,7 @@
         {
           "tier": 1,
           "exposure_score": 2.7,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Tour Guides and Escorts (SOC 39-7011) : indice β de 0,269 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -18810,7 +18810,7 @@
         {
           "tier": 1,
           "exposure_score": 2.5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Computer Numerically Controlled Tool Operators (SOC 51-9161) : indice β de 0,25 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -18874,7 +18874,7 @@
         {
           "tier": 1,
           "exposure_score": 0.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic (SOC 51-4072) : indice β de 0,081 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -19151,7 +19151,7 @@
         {
           "tier": 1,
           "exposure_score": 4.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Manufacturing Engineers (SOC 17-2112.03) : indice β de 0,479 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -19506,7 +19506,7 @@
         {
           "tier": 1,
           "exposure_score": 2.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Telecommunications Equipment Installers and Repairers, Except Line Installers (SOC 49-2022) : indice β de 0,281 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -20232,7 +20232,7 @@
         {
           "tier": 1,
           "exposure_score": 2.9,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Educational, Guidance, and Career Counselors and Advisors (SOC 21-1012) : indice β de 0,289 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -20296,7 +20296,7 @@
         {
           "tier": 1,
           "exposure_score": 4.4,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Audio and Video Technicians (SOC 27-4011) : indice β de 0,438 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -20559,7 +20559,7 @@
         {
           "tier": 1,
           "exposure_score": 2,
-          "year": 2024,
+          "year": 2025,
           "citation": "ILO WP140 · exposition minimale · source à confirmer",
           "ai_type": "automation_broad"
         },
@@ -20610,7 +20610,7 @@
         {
           "tier": 1,
           "exposure_score": 4.6,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Chief Executives (SOC 11-1011) : indice β de 0,46 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -20674,7 +20674,7 @@
         {
           "tier": 1,
           "exposure_score": 4.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Financial Managers (SOC 11-3031) : indice β de 0,481 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -20738,7 +20738,7 @@
         {
           "tier": 1,
           "exposure_score": 5.3,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Computer and Information Systems Managers (SOC 11-3021) : indice β de 0,53 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -20866,7 +20866,7 @@
         {
           "tier": 1,
           "exposure_score": 5.6,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Chief Sustainability Officers (SOC 11-1011.03) : indice β de 0,556 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -21072,7 +21072,7 @@
         {
           "tier": 1,
           "exposure_score": 4.5,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Customs and Border Protection Officers (SOC 33-3051.04) : indice β de 0,452 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -21136,7 +21136,7 @@
         {
           "tier": 1,
           "exposure_score": 5.8,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Freight Forwarders (SOC 43-5011.01) : indice β de 0,585 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -21271,7 +21271,7 @@
         {
           "tier": 1,
           "exposure_score": 0.4,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Laborers and Freight, Stock, and Material Movers, Hand (SOC 53-7062) : indice β de 0,04 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -21470,7 +21470,7 @@
         {
           "tier": 1,
           "exposure_score": 4.2,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Lawyers (SOC 23-1011) : indice β de 0,425 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -21662,7 +21662,7 @@
         {
           "tier": 1,
           "exposure_score": 2,
-          "year": 2024,
+          "year": 2025,
           "citation": "ILO WP140 · exposition minimale · source à confirmer",
           "ai_type": "automation_broad"
         },
@@ -21986,7 +21986,7 @@
         {
           "tier": 1,
           "exposure_score": 4.9,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Instructional Coordinators (SOC 25-9031) : indice β de 0,488 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -22192,7 +22192,7 @@
         {
           "tier": 1,
           "exposure_score": 8.7,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Software Developers (SOC 15-1252) : indice β de 0,868 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         },
@@ -22405,7 +22405,7 @@
         {
           "tier": 1,
           "exposure_score": 5.7,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Information Technology Project Managers (SOC 15-1299.09) : indice β de 0,571 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -22469,7 +22469,7 @@
         {
           "tier": 1,
           "exposure_score": 7.3,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Network and Computer Systems Administrators (SOC 15-1244) : indice β de 0,73 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -22533,7 +22533,7 @@
         {
           "tier": 1,
           "exposure_score": 5.2,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Compliance Managers (SOC 11-9199.02) : indice β de 0,52 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US",
           "ai_type": "generative"
         }
@@ -22597,7 +22597,7 @@
         {
           "tier": 1,
           "exposure_score": 5.7,
-          "year": 2023,
+          "year": 2024,
           "citation": "Eloundou et al. · GPTs are GPTs · Information Technology Project Managers (SOC 15-1299.09) : indice β de 0,571 noté par GPT-4 · potentiel technique, pas usage constaté · mesure US, métier proche",
           "ai_type": "generative"
         }

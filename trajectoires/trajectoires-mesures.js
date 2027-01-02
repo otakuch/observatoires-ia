@@ -14,5 +14,5 @@
     notes:function(S){ return S.filter(function(s){ return s[1]<=10; }); },
     autres:function(S){ return S.filter(function(s){ return s[1]>10; }).map(function(s){ var t=TYPES[type(s)]||{ n:'Autre mesure', u:String, x:'unité à préciser' }; return { nom:t.n, val:t.u(fr(s[1])), ex:t.x, cite:s[2]+(s[3]?' ('+s[3]+')':''), tier:'T'+s[0] }; }); },
     /* Tufts : le score publié est sur 100, la note retenue tient compte d'une correction */
-    precision:function(s){ if(/ · source à confirmer$/.test(s[2])) return 'Le document cité n’a pas été retrouvé, ou ne donne pas cette note par métier. Elle reste affichée en attendant.'; var m=/score (\d+)\/100/.exec(s[2]); return m&&/correction geo/.test(s[2])?'Score publié : '+m[1]+' sur 100 (États-Unis). Note retenue par l’observatoire après correction : '+fr(s[1])+' sur 10.':''; } };
+    precision:function(s){ if(/ · source à confirmer$/.test(s[2])) return 'Note non vérifiée à ce jour : la citation ne permet pas de retrouver le document, ou celui-ci ne donne pas de note par métier.'; var m=/score (\d+)\/100/.exec(s[2]); return m&&/correction geo/.test(s[2])?'Score publié : '+m[1]+' sur 100 (États-Unis). Note retenue par l’observatoire après correction : '+fr(s[1])+' sur 10.':''; } };
 })();
